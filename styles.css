@@ -732,3 +732,187 @@ body {
   .quiz-tools { margin-left: 0; width: 100%; justify-content: flex-end; }
   .panel, .question-card, .explanation-card { padding: 16px; }
 }
+
+
+/* === Batch, 3-Mode Grid & Anti-Cheat === */
+.mode-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+@media (max-width: 640px) {
+  .mode-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mode-card-serious.active {
+  border-color: var(--danger);
+  background: var(--danger-dim);
+}
+
+.field-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.field-label-row .field-label {
+  margin-bottom: 0;
+}
+
+.cache-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--success-dim);
+  color: var(--success);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.tryout-info {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.badge-cheat {
+  background: var(--danger-dim);
+  color: var(--danger);
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  font-weight: 700;
+}
+
+/* Anti-Cheat Warning Modal */
+@keyframes cheatShake {
+  0%, 100% { transform: translateX(0) scale(1); }
+  15% { transform: translateX(-10px) rotate(-1deg); }
+  30% { transform: translateX(10px) rotate(1deg); }
+  45% { transform: translateX(-8px); }
+  60% { transform: translateX(8px); }
+  75% { transform: translateX(-4px); }
+}
+
+@keyframes sirenPulse {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 8px rgba(244, 63, 94, 0.5)); }
+  50% { transform: scale(1.18); filter: drop-shadow(0 0 22px rgba(244, 63, 94, 0.95)); }
+}
+
+.cheat-modal {
+  background: rgba(15, 6, 12, 0.82);
+  backdrop-filter: blur(6px);
+}
+
+.cheat-modal-content {
+  text-align: center;
+  max-width: 420px;
+  border: 2px solid var(--danger);
+  box-shadow: 0 0 40px rgba(244, 63, 94, 0.35);
+  animation: cheatShake 0.55s ease;
+}
+
+.cheat-siren {
+  font-size: 3.4rem;
+  line-height: 1;
+  margin-bottom: 10px;
+  display: inline-block;
+  animation: sirenPulse 0.9s infinite;
+}
+
+.cheat-pill {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--danger);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+.cheat-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--danger);
+  margin-bottom: 8px;
+}
+
+.cheat-desc {
+  font-size: 0.9rem;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.cheat-warn-note {
+  font-size: 0.82rem;
+  color: var(--warn);
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* Sad Animation Banner (3rd Cheat Strike) */
+@keyframes sadBob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(6px) rotate(-4deg); }
+}
+
+@keyframes tearDrop {
+  0% { opacity: 0; transform: translateY(-4px) scale(0.7); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(22px) scale(1); }
+}
+
+.sad-cheat-banner {
+  background: linear-gradient(135deg, rgba(244, 63, 94, 0.14), rgba(100, 116, 139, 0.14));
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  border-radius: 16px;
+  padding: 20px 16px;
+  margin-bottom: 20px;
+  text-align: center;
+  animation: fadeUp 0.4s ease-out;
+}
+
+.sad-face-wrap {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.sad-face {
+  font-size: 3.6rem;
+  display: inline-block;
+  animation: sadBob 2.2s ease-in-out infinite;
+}
+
+.sad-tear {
+  position: absolute;
+  font-size: 1rem;
+  top: 28px;
+  animation: tearDrop 1.6s ease-in infinite;
+}
+
+.sad-tear.tear-1 { left: 4px; animation-delay: 0s; }
+.sad-tear.tear-2 { right: 4px; animation-delay: 0.8s; }
+
+.sad-cheat-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--danger);
+  margin-bottom: 6px;
+}
+
+.sad-cheat-sub {
+  font-size: 0.86rem;
+  color: var(--muted);
+  max-width: 440px;
+  margin: 0 auto;
+}

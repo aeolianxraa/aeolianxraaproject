@@ -77,28 +77,47 @@
 
       <section class="panel">
         <div class="panel-section">
-          <label class="field-label">Filter Stase / Bank</label>
-          <div id="staseChips" class="chip-group"></div>
-        </div>
-
-        <div class="panel-section">
           <label class="field-label">Pilih Mode Belajar</label>
-          <div class="mode-grid">
+          <div class="mode-grid mode-grid-3">
             <button class="mode-card active" data-mode="practice">
               <div class="mode-head">
                 <span class="mode-emoji">⚡</span>
                 <strong>Mode Latihan</strong>
               </div>
-              <span>Kunci, highlight kata kunci, &amp; pembahasan langsung muncul tiap jawab.</span>
+              <span>Per batch 50 soal (offline per batch). Kunci &amp; pembahasan langsung muncul.</span>
             </button>
             <button class="mode-card" data-mode="cbt">
               <div class="mode-head">
                 <span class="mode-emoji">⏱️</span>
-                <strong>Mode Tryout CBT</strong>
+                <strong>Tryout CBT (100)</strong>
               </div>
-              <span>Timer berjalan, tombol ragu-ragu, skor &amp; evaluasi lengkap di akhir.</span>
+              <span>100 soal acak lintas stase, timer berjalan, offline selama sesi.</span>
+            </button>
+            <button class="mode-card mode-card-serious" data-mode="serious">
+              <div class="mode-head">
+                <span class="mode-emoji">🛡️</span>
+                <strong>Mode Serius (150)</strong>
+              </div>
+              <span>150 soal acak + Anti-Cheat. Pindah tab 3x = sesi langsung batal!</span>
             </button>
           </div>
+        </div>
+
+        <div class="panel-section" id="staseSection">
+          <label class="field-label">Filter Stase / Bank</label>
+          <div id="staseChips" class="chip-group"></div>
+        </div>
+
+        <div class="panel-section hidden" id="batchSection">
+          <div class="field-label-row">
+            <label class="field-label">Pilih Batch (50 Soal / Batch)</label>
+            <span id="offlineCacheInfo" class="cache-pill hidden">Offline Ready</span>
+          </div>
+          <div id="batchChips" class="chip-group"></div>
+        </div>
+
+        <div id="tryoutInfoBox" class="tryout-info hidden">
+          <span id="tryoutInfoText"></span>
         </div>
 
         <button id="btnStart" class="btn-primary btn-full btn-lg">
@@ -116,8 +135,9 @@
       </div>
 
       <div class="quiz-meta">
-        <span id="qCounter" class="badge">Soal 1 / 5</span>
+        <span id="qCounter" class="badge">Soal 1 / 50</span>
         <span id="qStase" class="badge badge-accent">Psikiatri</span>
+        <span id="cheatBadge" class="badge badge-cheat hidden" title="Pelanggaran pindah tab (Mode Serius)">🛡️ 0/3</span>
         <span id="comboBadge" class="badge badge-combo hidden">🔥 2 beruntun</span>
         <div class="quiz-tools">
           <button id="btnHighlight" class="btn-chip" title="Sorot kata kunci klinis (H)">✦ Highlight</button>
@@ -151,6 +171,16 @@
     <!-- RESULT VIEW -->
     <main id="viewResult" class="view hidden">
       <section class="panel result-panel">
+        <div id="sadCheatBanner" class="sad-cheat-banner hidden">
+          <div class="sad-face-wrap" aria-hidden="true">
+            <span class="sad-face">😢</span>
+            <span class="sad-tear tear-1">💧</span>
+            <span class="sad-tear tear-2">💧</span>
+          </div>
+          <div class="sad-cheat-title">Sesi Dibatalkan — Terdeteksi 3x Pindah Tab</div>
+          <p class="sad-cheat-sub">Yah, pengerjaan dihentikan otomatis karena kamu tidak serius mengerjakan di Mode Serius. Yuk fokus lagi tanpa buka tab lain!</p>
+        </div>
+
         <div class="result-badge" id="resBadge">Sesi Selesai</div>
         <h2 id="resTitle">Hasil Sesi</h2>
         <div class="score-ring" id="scoreRing">
@@ -177,11 +207,28 @@
         </div>
 
         <div class="result-actions">
+          <button id="btnNextBatch" class="btn-primary hidden">Lanjut Batch Berikutnya →</button>
           <button id="btnReviewAll" class="btn-primary">Review Pembahasan</button>
           <button id="btnBackHome" class="btn-secondary">Kembali ke Beranda</button>
         </div>
       </section>
     </main>
+
+    <!-- ANTI-CHEAT WARNING MODAL -->
+    <div id="cheatModal" class="modal cheat-modal hidden">
+      <div class="modal-content cheat-modal-content">
+        <div class="cheat-siren" aria-hidden="true">🚨</div>
+        <div class="cheat-pill" id="cheatCountPill">PERINGATAN 1 / 3</div>
+        <h3 class="cheat-title">Ketahuan Buka Tab Lain!</h3>
+        <p class="cheat-desc" id="cheatDesc">
+          Indikasi menyontek terdeteksi. Di Mode Serius, dilarang berpindah tab atau keluar dari halaman ujian.
+        </p>
+        <p class="cheat-warn-note" id="cheatWarnNote">
+          Sisa kesempatan: 2x lagi sebelum sesi dibatalkan otomatis.
+        </p>
+        <button id="btnCloseCheat" class="btn-danger btn-full">Saya Mengerti, Kembali Mengerjakan</button>
+      </div>
+    </div>
 
     <!-- NAVIGATOR MODAL -->
     <div id="navModal" class="modal hidden">

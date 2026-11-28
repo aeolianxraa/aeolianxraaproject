@@ -2,18 +2,34 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
 
+const ACTIVE_BATCH_CACHE = 'uknpdpd-active-batch';
+const VIRTUAL_SESSION_URL = './data/chunks/_active-session.json';
+
 const STORAGE_WRONG = 'ukmppd_wrong_ids';
 const STORAGE_SAVED = 'ukmppd_saved_ids';
 const STORAGE_MASTERED = 'ukmppd_mastered_ids';
+const STORAGE_WRONG_BANK = 'ukmppd_wrong_bank';
+const STORAGE_SAVED_BANK = 'ukmppd_saved_bank';
 const STORAGE_STREAK = 'ukmppd_streak_data';
 const STORAGE_THEME = 'ukmppd_theme';
+const STORAGE_CACHED_LABEL = 'ukmppd_cached_label';
 
-let allQuestions = [];
+const TRYOUT_TARGET = 100;
+const SERIOUS_TARGET = 150;
+const MAX_CHEAT_STRIKES = 3;
+
+let manifest = null;
+let fallbackQuestions = null; // Hanya dipakai jika manifest.json belum ada
 let sessionQuestions = [];
 let currentIndex = 0;
-let selectedStase = 'Semua';
-let selectedMode = 'practice'; // 'practice' | 'cbt'
+
+let selectedMode = 'practice'; // 'practice' | 'cbt' | 'serious'
+let selectedStase = ''; // nama stase | 'Pernah Salah' | 'Bookmark'
+let selectedBatchIndex = 1;
+let activeBatchMeta = null; // { staseName, staseSlug, batchIndex, totalBatches, path }
+
 let isReviewing = false;
+let isSessionActive = false;
 let showHighlight = false;
 let comboCount = 0;
 
@@ -22,9 +38,15 @@ let flagged = new Set();
 let wrongIds = new Set(JSON.parse(localStorage.getItem(STORAGE_WRONG) || '[]'));
 let savedIds = new Set(JSON.parse(localStorage.getItem(STORAGE_SAVED) || '[]'));
 let masteredIds = new Set(JSON.parse(localStorage.getItem(STORAGE_MASTERED) || '[]'));
+let wrongBank = JSON.parse(localStorage.getItem(STORAGE_WRONG_BANK) || '{}');
+let savedBank = JSON.parse(localStorage.getItem(STORAGE_SAVED_BANK) || '{}');
 
 let timerInterval = null;
 let secondsLeft = 0;
+
+// Anti-cheat state (Mode Serius)
+let cheatStrikes = 0;
+let lastCheatTime = 0;
 
 const $ = (id) => document.getElementById(id);
 
@@ -66,33 +88,165 @@ function recordStudyActivity() {
   $('streakCount').textContent = data.count;
 }
 
-async function init() {
-  initTheme();
-  $('streakCount').textContent = loadStreak().count;
-
-  try {
-    const res = await fetch('./questions.json');
-    allQuestions = await res.json();
-  } catch (e) {
-    alert('Gagal memuat questions.json. Jalankan lewat local server atau GitHub Pages.');
-    return;
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
   }
-
-  renderHome();
-  bindEvents();
+  return copy;
 }
 
 function saveLocal() {
   localStorage.setItem(STORAGE_WRONG, JSON.stringify([...wrongIds]));
   localStorage.setItem(STORAGE_SAVED, JSON.stringify([...savedIds]));
   localStorage.setItem(STORAGE_MASTERED, JSON.stringify([...masteredIds]));
+  try {
+    localStorage.setItem(STORAGE_WRONG_BANK, JSON.stringify(wrongBank));
+    localStorage.setItem(STORAGE_SAVED_BANK, JSON.stringify(savedBank));
+  } catch (_) {
+    // Abaikan jika storage penuh
+  }
 }
 
-function getFilteredQuestions(stase) {
-  if (stase === 'Semua') return [...allQuestions];
-  if (stase === 'Pernah Salah') return allQuestions.filter((q) => wrongIds.has(q.id));
-  if (stase === 'Bookmark') return allQuestions.filter((q) => savedIds.has(q.id));
-  return allQuestions.filter((q) => q.stase === stase);
+// === Cache API: Simpan 1 batch/sesi aktif, hapus batch lama setelah batch baru berhasil turun ===
+async function replaceActiveCache(url, jsonData, label) {
+  if (!('caches' in window)) return;
+  const cache = await caches.open(ACTIVE_BATCH_CACHE);
+  const existingKeys = await cache.keys();
+  const response = new Response(JSON.stringify(jsonData), {
+    headers: { 'Content-Type': 'application/json' }
+  });
+  await cache.put(url, response);
+  // Hapus semua cache batch sebelumnya agar tidak memberatkan penyimpanan HP
+  await Promise.all(
+    existingKeys
+      .filter((req) => new URL(req.url).pathname !== new URL(url, location.href).pathname)
+      .map((req) => cache.delete(req))
+  );
+  if (label) localStorage.setItem(STORAGE_CACHED_LABEL, label);
+}
+
+async function fetchBatchWithOfflineCache(batchPath, label) {
+  const url = './' + batchPath.replace(/^\.\//, '');
+
+  // Cek apakah batch ini sudah ada di cache aktif
+  if ('caches' in window) {
+    const cache = await caches.open(ACTIVE_BATCH_CACHE);
+    const cached = await cache.match(url);
+    if (cached) {
+      return await cached.json();
+    }
+  }
+
+  // Ambil secara online -> jika sukses baru hapus batch lama & simpan batch baru
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  await replaceActiveCache(url, data, label);
+  return data;
+}
+
+async function buildRandomCrossStaseSession(targetCount, label) {
+  if (!manifest || !manifest.stases.length) {
+    if (fallbackQuestions) {
+      return shuffleArray(fallbackQuestions).slice(0, targetCount);
+    }
+    throw new Error('Manifest soal tidak tersedia.');
+  }
+
+  // Ambil batch secara merata lintas stase (round-robin teracak) agar tidak cuma 1 stase
+  const staseBuckets = shuffleArray(manifest.stases).map((s) => ({
+    name: s.name,
+    batches: shuffleArray(s.batches)
+  }));
+
+  const selectedBatchPaths = [];
+  let estimatedCount = 0;
+  let round = 0;
+
+  while (estimatedCount < targetCount) {
+    let addedInRound = false;
+    for (const bucket of staseBuckets) {
+      if (round < bucket.batches.length) {
+        selectedBatchPaths.push(bucket.batches[round].path);
+        estimatedCount += bucket.batches[round].count;
+        addedInRound = true;
+        if (estimatedCount >= targetCount + 25) break; // sedikit buffer untuk variasi acak
+      }
+    }
+    if (!addedInRound) break;
+    round++;
+  }
+
+  // Fetch paralel chunk yang dibutuhkan
+  const fetchedArrays = await Promise.all(
+    selectedBatchPaths.map(async (p) => {
+      const res = await fetch('./' + p.replace(/^\.\//, ''));
+      if (!res.ok) throw new Error(`Gagal unduh ${p}`);
+      return res.json();
+    })
+  );
+
+  const pool = fetchedArrays.flat();
+  const picked = shuffleArray(pool).slice(0, targetCount);
+
+  // Simpan HANYA paket tryout/serius ini ke cache aktif (hapus batch lama)
+  await replaceActiveCache(VIRTUAL_SESSION_URL, picked, label);
+  return picked;
+}
+
+async function init() {
+  initTheme();
+  $('streakCount').textContent = loadStreak().count;
+
+  try {
+    const res = await fetch('./data/manifest.json');
+    if (res.ok) {
+      manifest = await res.json();
+    } else {
+      throw new Error('No manifest');
+    }
+  } catch (_) {
+    // Fallback ke questions.json jika manifest belum dibuat
+    try {
+      const res = await fetch('./questions.json');
+      fallbackQuestions = await res.json();
+      const byStase = new Map();
+      fallbackQuestions.forEach((q) => {
+        const s = q.stase || 'Umum';
+        if (!byStase.has(s)) byStase.set(s, []);
+        byStase.get(s).push(q);
+      });
+      manifest = {
+        batchSize: 50,
+        totalQuestions: fallbackQuestions.length,
+        stases: [...byStase.entries()].map(([name, list]) => {
+          const batches = [];
+          for (let i = 0; i < list.length; i += 50) {
+            batches.push({
+              index: Math.floor(i / 50) + 1,
+              count: Math.min(50, list.length - i),
+              path: null
+            });
+          }
+          return { name, slug: name.toLowerCase(), total: list.length, batches };
+        })
+      };
+    } catch (e) {
+      alert('Gagal memuat bank soal. Jalankan lewat local server atau GitHub Pages.');
+      return;
+    }
+  }
+
+  if (manifest.stases.length > 0) {
+    selectedStase = manifest.stases[0].name;
+  } else {
+    selectedStase = 'Pernah Salah';
+  }
+
+  renderHome();
+  bindEvents();
 }
 
 function showView(viewId) {
@@ -112,54 +266,168 @@ function showView(viewId) {
   if (!inQuiz) {
     clearInterval(timerInterval);
     $('timerBadge').classList.add('hidden');
+    $('cheatBadge').classList.add('hidden');
+    isSessionActive = false;
   }
 }
 
+function getSelectedStaseObj() {
+  return manifest?.stases?.find((s) => s.name === selectedStase) || null;
+}
+
 function renderHome() {
-  $('statTotal').textContent = allQuestions.length;
+  const totalQ = manifest?.totalQuestions || 0;
+  $('statTotal').textContent = totalQ;
   $('statWrong').textContent = wrongIds.size;
   $('statSaved').textContent = savedIds.size;
   $('streakCount').textContent = loadStreak().count;
 
-  // Mastery progress
-  const total = allQuestions.length || 1;
-  const masteredCount = allQuestions.filter((q) => masteredIds.has(q.id)).length;
-  const pct = Math.round((masteredCount / total) * 100);
-  $('masterySub').textContent = `${masteredCount} dari ${allQuestions.length} soal dikuasai`;
+  const masteredCount = masteredIds.size;
+  const pct = totalQ > 0 ? Math.min(100, Math.round((masteredCount / totalQ) * 100)) : 0;
+  $('masterySub').textContent = `${masteredCount} dari ${totalQ} soal dikuasai`;
   $('masteryPct').textContent = `${pct}%`;
   $('masteryBar').style.width = `${pct}%`;
 
-  const staseList = ['Semua', ...new Set(allQuestions.map((q) => q.stase)), 'Pernah Salah', 'Bookmark'];
-  const container = $('staseChips');
-  container.innerHTML = '';
+  const isPractice = selectedMode === 'practice';
+  $('staseSection').classList.toggle('hidden', !isPractice);
+  $('tryoutInfoBox').classList.toggle('hidden', isPractice);
 
-  staseList.forEach((stase) => {
-    const count = getFilteredQuestions(stase).length;
-    const btn = document.createElement('button');
-    btn.className = 'btn-chip' + (selectedStase === stase ? ' active' : '');
-    btn.innerHTML = `${stase} <span class="chip-count">${count}</span>`;
-    btn.onclick = () => {
-      selectedStase = stase;
-      renderHome();
-    };
-    container.appendChild(btn);
-  });
+  if (isPractice) {
+    const container = $('staseChips');
+    container.innerHTML = '';
 
-  const selectedCount = getFilteredQuestions(selectedStase).length;
-  const modeLabel = selectedMode === 'cbt' ? 'Tryout CBT' : 'Latihan';
-  $('btnStart').textContent = selectedCount > 0
-    ? `Mulai ${modeLabel} (${selectedCount} Soal) →`
-    : `Belum Ada Soal di Filter Ini`;
-  $('btnStart').disabled = selectedCount === 0;
+    const items = [
+      ...(manifest?.stases || []).map((s) => ({ name: s.name, count: s.total })),
+      { name: 'Pernah Salah', count: Object.keys(wrongBank).length || wrongIds.size },
+      { name: 'Bookmark', count: Object.keys(savedBank).length || savedIds.size }
+    ];
+
+    items.forEach((item) => {
+      const btn = document.createElement('button');
+      btn.className = 'btn-chip' + (selectedStase === item.name ? ' active' : '');
+      btn.innerHTML = `${item.name} <span class="chip-count">${item.count}</span>`;
+      btn.onclick = () => {
+        selectedStase = item.name;
+        selectedBatchIndex = 1;
+        renderHome();
+      };
+      container.appendChild(btn);
+    });
+
+    const staseObj = getSelectedStaseObj();
+    if (staseObj && staseObj.batches.length > 0) {
+      $('batchSection').classList.remove('hidden');
+      const batchContainer = $('batchChips');
+      batchContainer.innerHTML = '';
+
+      const cachedLabel = localStorage.getItem(STORAGE_CACHED_LABEL) || '';
+      const cachePill = $('offlineCacheInfo');
+      if (cachedLabel) {
+        cachePill.textContent = `Offline: ${cachedLabel}`;
+        cachePill.classList.remove('hidden');
+      } else {
+        cachePill.classList.add('hidden');
+      }
+
+      if (selectedBatchIndex > staseObj.batches.length) selectedBatchIndex = 1;
+
+      staseObj.batches.forEach((b) => {
+        const startNo = (b.index - 1) * (manifest.batchSize || 50) + 1;
+        const endNo = startNo + b.count - 1;
+        const btn = document.createElement('button');
+        btn.className = 'btn-chip' + (selectedBatchIndex === b.index ? ' active' : '');
+        btn.innerHTML = `Batch ${b.index} <span class="chip-count">${startNo}–${endNo}</span>`;
+        btn.onclick = () => {
+          selectedBatchIndex = b.index;
+          renderHome();
+        };
+        batchContainer.appendChild(btn);
+      });
+
+      const currentBatch = staseObj.batches.find((b) => b.index === selectedBatchIndex) || staseObj.batches[0];
+      $('btnStart').textContent = `Mulai Latihan ${staseObj.name} — Batch ${currentBatch.index} (${currentBatch.count} Soal) →`;
+      $('btnStart').disabled = false;
+    } else {
+      $('batchSection').classList.add('hidden');
+      const count = selectedStase === 'Pernah Salah'
+        ? Object.keys(wrongBank).length
+        : Object.keys(savedBank).length;
+      $('btnStart').textContent = count > 0
+        ? `Mulai Latihan ${selectedStase} (${count} Soal) →`
+        : `Belum Ada Soal di ${selectedStase}`;
+      $('btnStart').disabled = count === 0;
+    }
+  } else {
+    $('batchSection').classList.add('hidden');
+    const target = selectedMode === 'serious' ? SERIOUS_TARGET : TRYOUT_TARGET;
+    const actualCount = Math.min(target, totalQ);
+    const modeLabel = selectedMode === 'serious' ? 'Mode Serius (Anti-Cheat)' : 'Tryout CBT';
+    $('tryoutInfoText').textContent = selectedMode === 'serious'
+      ? `🛡️ Mengambil ${actualCount} soal acak lintas stase (${actualCount} menit). Dilarang berpindah tab/keluar layar — 3x pelanggaran langsung membatalkan sesi.`
+      : `⏱️ Mengambil ${actualCount} soal acak lintas stase (${actualCount} menit). Soal diunduh sekali untuk sesi ini lalu bisa dikerjakan offline.`;
+    $('btnStart').textContent = actualCount > 0
+      ? `Mulai ${modeLabel} (${actualCount} Soal) →`
+      : 'Bank Soal Masih Kosong';
+    $('btnStart').disabled = actualCount === 0;
+  }
 
   showView('viewHome');
 }
 
-function startSession() {
-  sessionQuestions = getFilteredQuestions(selectedStase);
+async function startSession(overrideBatch = null) {
+  const btn = $('btnStart');
+  const prevText = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = 'Menyiapkan soal offline...';
 
-  if (sessionQuestions.length === 0) {
-    alert('Belum ada soal di filter ini.');
+  activeBatchMeta = null;
+
+  try {
+    if (selectedMode === 'practice') {
+      if (selectedStase === 'Pernah Salah') {
+        sessionQuestions = Object.values(wrongBank);
+      } else if (selectedStase === 'Bookmark') {
+        sessionQuestions = Object.values(savedBank);
+      } else {
+        const staseObj = getSelectedStaseObj();
+        const bIdx = overrideBatch ?? selectedBatchIndex;
+        const batchObj = staseObj?.batches.find((b) => b.index === bIdx);
+        if (!staseObj || !batchObj) throw new Error('Batch tidak ditemukan');
+
+        const label = `${staseObj.name} B${batchObj.index}`;
+        if (batchObj.path) {
+          sessionQuestions = await fetchBatchWithOfflineCache(batchObj.path, label);
+        } else if (fallbackQuestions) {
+          const filtered = fallbackQuestions.filter((q) => (q.stase || 'Umum') === staseObj.name);
+          const start = (batchObj.index - 1) * 50;
+          sessionQuestions = filtered.slice(start, start + 50);
+        }
+
+        activeBatchMeta = {
+          staseName: staseObj.name,
+          staseSlug: staseObj.slug,
+          batchIndex: batchObj.index,
+          totalBatches: staseObj.batches.length,
+          path: batchObj.path
+        };
+      }
+    } else {
+      const target = selectedMode === 'serious' ? SERIOUS_TARGET : TRYOUT_TARGET;
+      const label = selectedMode === 'serious' ? `Serius (${target})` : `Tryout (${target})`;
+      sessionQuestions = await buildRandomCrossStaseSession(target, label);
+    }
+  } catch (err) {
+    alert('Gagal memuat soal. Pastikan koneksi internet aktif saat mengunduh batch baru.\n' + err.message);
+    btn.disabled = false;
+    btn.textContent = prevText;
+    return;
+  }
+
+  btn.disabled = false;
+  btn.textContent = prevText;
+
+  if (!sessionQuestions || sessionQuestions.length === 0) {
+    alert('Belum ada soal yang tersedia untuk sesi ini.');
     return;
   }
 
@@ -167,10 +435,13 @@ function startSession() {
   answers = {};
   flagged = new Set();
   isReviewing = false;
+  isSessionActive = true;
   showHighlight = false;
   comboCount = 0;
+  cheatStrikes = 0;
+  lastCheatTime = 0;
 
-  if (selectedMode === 'cbt') {
+  if (selectedMode === 'cbt' || selectedMode === 'serious') {
     secondsLeft = sessionQuestions.length * 60; // 1 menit per soal
     updateTimerDisplay();
     $('timerBadge').classList.remove('hidden');
@@ -184,6 +455,13 @@ function startSession() {
     }, 1000);
   }
 
+  if (selectedMode === 'serious') {
+    $('cheatBadge').textContent = `🛡️ 0/${MAX_CHEAT_STRIKES}`;
+    $('cheatBadge').classList.remove('hidden');
+  } else {
+    $('cheatBadge').classList.add('hidden');
+  }
+
   showView('viewQuiz');
   renderQuestion();
 }
@@ -192,6 +470,35 @@ function updateTimerDisplay() {
   const m = String(Math.floor(Math.max(0, secondsLeft) / 60)).padStart(2, '0');
   const s = String(Math.max(0, secondsLeft) % 60).padStart(2, '0');
   $('timerBadge').textContent = `⏱ ${m}:${s}`;
+}
+
+function handleCheatViolation() {
+  if (!isSessionActive || isReviewing || selectedMode !== 'serious') return;
+  const now = Date.now();
+  if (now - lastCheatTime < 1200) return; // debounce blur + visibilitychange
+  lastCheatTime = now;
+
+  cheatStrikes++;
+  $('cheatBadge').textContent = `🛡️ ${cheatStrikes}/${MAX_CHEAT_STRIKES}`;
+
+  if (cheatStrikes >= MAX_CHEAT_STRIKES) {
+    $('cheatModal').classList.add('hidden');
+    finishSession({ abortedByCheat: true });
+    return;
+  }
+
+  const remaining = MAX_CHEAT_STRIKES - cheatStrikes;
+  $('cheatCountPill').textContent = `PERINGATAN ${cheatStrikes} / ${MAX_CHEAT_STRIKES}`;
+  $('cheatWarnNote').textContent = remaining === 1
+    ? 'PERINGATAN TERAKHIR! Sekali lagi pindah tab, sesi langsung dibatalkan otomatis.'
+    : `Sisa kesempatan: ${remaining}x lagi sebelum sesi dibatalkan otomatis.`;
+
+  // Restart shake animation
+  const modalBox = $('cheatModal').querySelector('.cheat-modal-content');
+  modalBox.style.animation = 'none';
+  void modalBox.offsetWidth;
+  modalBox.style.animation = '';
+  $('cheatModal').classList.remove('hidden');
 }
 
 function highlightText(text, keywords) {
@@ -216,7 +523,8 @@ function renderQuestion() {
   const progressPct = ((currentIndex + 1) / sessionQuestions.length) * 100;
   $('quizProgressBar').style.width = `${progressPct}%`;
 
-  $('qCounter').textContent = `Soal ${currentIndex + 1} / ${sessionQuestions.length}`;
+  const batchTag = activeBatchMeta ? ` • B${activeBatchMeta.batchIndex}` : '';
+  $('qCounter').textContent = `Soal ${currentIndex + 1} / ${sessionQuestions.length}${batchTag}`;
   $('qStase').textContent = q.stase;
   $('qVignette').innerHTML = highlightText(q.vignette, q.keywords);
 
@@ -279,10 +587,12 @@ function selectOption(q, key) {
 
   if (key === q.answer) {
     wrongIds.delete(q.id);
+    delete wrongBank[q.id];
     masteredIds.add(q.id);
     comboCount++;
   } else {
     wrongIds.add(q.id);
+    wrongBank[q.id] = q;
     masteredIds.delete(q.id);
     comboCount = 0;
   }
@@ -290,16 +600,21 @@ function selectOption(q, key) {
   renderQuestion();
 }
 
-function finishSession() {
+function finishSession(opts = {}) {
+  const { abortedByCheat = false } = opts;
+  isSessionActive = false;
   clearInterval(timerInterval);
+
   let correct = 0;
   sessionQuestions.forEach((q) => {
     if (answers[q.id] === q.answer) {
       correct++;
       wrongIds.delete(q.id);
+      delete wrongBank[q.id];
       masteredIds.add(q.id);
-    } else {
+    } else if (answers[q.id]) {
       wrongIds.add(q.id);
+      wrongBank[q.id] = q;
       masteredIds.delete(q.id);
     }
   });
@@ -314,22 +629,45 @@ function finishSession() {
   $('resCorrect').textContent = correct;
   $('resWrong').textContent = wrong;
   $('resTotal').textContent = total;
-  $('resSummary').textContent = `Kamu menjawab benar ${correct} dari ${total} soal pada sesi ini.`;
 
   const ring = $('scoreRing');
   ring.style.setProperty('--pct', `${pct}%`);
-  if (pct >= 80) {
-    ring.style.setProperty('--ring-color', 'var(--success)');
-    $('resBadge').textContent = 'Kompeten • Siap One Shot';
-    $('resTitle').textContent = 'Mantap, Pertahankan!';
-  } else if (pct >= 60) {
-    ring.style.setProperty('--ring-color', 'var(--warn)');
-    $('resBadge').textContent = 'Cukup Baik';
-    $('resTitle').textContent = 'Sedikit Lagi Tembus Target!';
-  } else {
+
+  if (abortedByCheat) {
+    $('sadCheatBanner').classList.remove('hidden');
     ring.style.setProperty('--ring-color', 'var(--danger)');
-    $('resBadge').textContent = 'Perlu Review';
-    $('resTitle').textContent = 'Yuk Bedah Pembahasannya';
+    $('resBadge').textContent = 'Sesi Dibatalkan (Anti-Cheat)';
+    $('resTitle').textContent = 'Yah, Kurang Serius Nih...';
+    $('resSummary').textContent = `Pengerjaan dihentikan pada pelanggaran ke-3. Skor sementara kamu: ${correct} benar dari ${total} soal.`;
+  } else {
+    $('sadCheatBanner').classList.add('hidden');
+    $('resSummary').textContent = `Kamu menjawab benar ${correct} dari ${total} soal pada sesi ini.`;
+    if (pct >= 80) {
+      ring.style.setProperty('--ring-color', 'var(--success)');
+      $('resBadge').textContent = 'Kompeten • Siap One Shot';
+      $('resTitle').textContent = 'Mantap, Pertahankan!';
+    } else if (pct >= 60) {
+      ring.style.setProperty('--ring-color', 'var(--warn)');
+      $('resBadge').textContent = 'Cukup Baik';
+      $('resTitle').textContent = 'Sedikit Lagi Tembus Target!';
+    } else {
+      ring.style.setProperty('--ring-color', 'var(--danger)');
+      $('resBadge').textContent = 'Perlu Review';
+      $('resTitle').textContent = 'Yuk Bedah Pembahasannya';
+    }
+  }
+
+  // Tampilkan tombol Next Batch jika sedang di Mode Latihan dan masih ada batch berikutnya
+  const hasNextBatch =
+    selectedMode === 'practice' &&
+    activeBatchMeta &&
+    activeBatchMeta.batchIndex < activeBatchMeta.totalBatches;
+  const btnNextBatch = $('btnNextBatch');
+  if (hasNextBatch) {
+    btnNextBatch.textContent = `Lanjut Batch ${activeBatchMeta.batchIndex + 1} →`;
+    btnNextBatch.classList.remove('hidden');
+  } else {
+    btnNextBatch.classList.add('hidden');
   }
 
   showView('viewResult');
@@ -370,9 +708,15 @@ function bindEvents() {
     applyTheme(current === 'dark' ? 'light' : 'dark');
   };
 
-  $('btnStart').onclick = startSession;
+  $('btnStart').onclick = () => startSession();
   $('btnHome').onclick = renderHome;
   $('btnBackHome').onclick = renderHome;
+
+  $('btnNextBatch').onclick = () => {
+    if (!activeBatchMeta) return;
+    selectedBatchIndex = activeBatchMeta.batchIndex + 1;
+    startSession(selectedBatchIndex);
+  };
 
   $('btnPrev').onclick = () => {
     if (currentIndex > 0) {
@@ -390,7 +734,7 @@ function bindEvents() {
     }
   };
 
-  $('btnFinish').onclick = finishSession;
+  $('btnFinish').onclick = () => finishSession();
 
   $('btnReviewAll').onclick = () => {
     isReviewing = true;
@@ -413,9 +757,14 @@ function bindEvents() {
   };
 
   $('btnBookmark').onclick = () => {
-    const id = sessionQuestions[currentIndex].id;
-    if (savedIds.has(id)) savedIds.delete(id);
-    else savedIds.add(id);
+    const q = sessionQuestions[currentIndex];
+    if (savedIds.has(q.id)) {
+      savedIds.delete(q.id);
+      delete savedBank[q.id];
+    } else {
+      savedIds.add(q.id);
+      savedBank[q.id] = q;
+    }
     saveLocal();
     renderQuestion();
   };
@@ -426,9 +775,20 @@ function bindEvents() {
     if (e.target === $('navModal')) $('navModal').classList.add('hidden');
   };
 
+  $('btnCloseCheat').onclick = () => $('cheatModal').classList.add('hidden');
+
+  // Anti-cheat listeners (Mode Serius)
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) handleCheatViolation();
+  });
+  window.addEventListener('blur', () => {
+    handleCheatViolation();
+  });
+
   // Keyboard shortcuts in quiz view
   document.addEventListener('keydown', (e) => {
     if ($('viewQuiz').classList.contains('hidden')) return;
+    if (!$('cheatModal').classList.contains('hidden')) return;
     if (!$('navModal').classList.contains('hidden')) {
       if (e.key === 'Escape') $('navModal').classList.add('hidden');
       return;
