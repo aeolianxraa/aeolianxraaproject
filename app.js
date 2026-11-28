@@ -787,6 +787,25 @@ function bindEvents() {
   if ($('btnMateriRetry')) $('btnMateriRetry').onclick = () => openMateriList();
   if ($('materiSearchInput')) {
     $('materiSearchInput').oninput = () => renderMateriList();
+    $('materiSearchInput').onkeydown = (e) => {
+      if (e.key !== 'Enter') return;
+      const rawQuery = ($('materiSearchInput').value || '').trim();
+      if (!rawQuery || !materiIndex) return;
+      const q = rawQuery.toLowerCase();
+      const matched = [];
+      materiIndex.stases.forEach((stase) => {
+        stase.topics.forEach((t) => {
+          const hay = `${t.title} ${t.subtitle || ''} ${stase.name} ${t.skdi || ''}`.toLowerCase();
+          if (hay.includes(q)) matched.push({ ...t, staseName: stase.name });
+        });
+      });
+      if (matched.length > 0) {
+        openMateriDetail(matched[0]);
+      } else {
+        const gUrl = `https://www.google.com/search?q=${encodeURIComponent(rawQuery + ' diagnosis tatalaksana PPK UKMPPD')}`;
+        window.open(gUrl, '_blank', 'noopener,noreferrer');
+      }
+    };
   }
 
   $('btnNextBatch').onclick = () => {
@@ -1003,7 +1022,17 @@ function renderMateriList() {
 
   grid.innerHTML = '';
   if (!topics.length) {
-    grid.innerHTML = '<div class="materi-offline-box"><p>Topik tidak ditemukan untuk pencarian tersebut.</p></div>';
+    const rawQuery = ($('materiSearchInput')?.value || '').trim();
+    const gUrl = `https://www.google.com/search?q=${encodeURIComponent(rawQuery + ' diagnosis tatalaksana PPK UKMPPD')}`;
+    grid.innerHTML = `
+      <div class="materi-offline-box" style="grid-column: 1 / -1;">
+        <div class="materi-offline-icon">🔍</div>
+        <h3>"${rawQuery}" belum ada di daftar materi</h3>
+        <p>Kamu bisa langsung cari referensi medisnya di Google (diagnosis &amp; tatalaksana PPK/UKMPPD).</p>
+        <a class="btn-primary" href="${gUrl}" target="_blank" rel="noopener noreferrer" style="display:inline-block;text-decoration:none;">
+          Cari "${rawQuery}" di Google →
+        </a>
+      </div>`;
     return;
   }
   topics.forEach((topic) => {
