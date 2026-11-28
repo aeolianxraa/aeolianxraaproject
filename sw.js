@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'uknpdpd-shell-v31';
+const SHELL_CACHE = 'uknpdpd-shell-v32';
 const ACTIVE_BATCH_CACHE = 'uknpdpd-active-batch';
 
 const SHELL_ASSETS = [
@@ -55,16 +55,18 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Manifest: network-first agar selalu dapat daftar stase/batch terbaru, fallback ke cache
+  // Manifest: network-first (no-store) agar selalu dapat jumlah soal & stase terbaru saat online
   if (url.pathname.endsWith('/data/manifest.json')) {
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, { cache: 'no-store' })
         .then((res) => {
-          const clone = res.clone();
-          caches.open(SHELL_CACHE).then((cache) => cache.put(event.request, clone));
+          if (res && res.ok) {
+            const clone = res.clone();
+            caches.open(SHELL_CACHE).then((cache) => cache.put('./data/manifest.json', clone));
+          }
           return res;
         })
-        .catch(() => caches.match(event.request, { ignoreSearch: true }))
+        .catch(() => caches.match('./data/manifest.json', { ignoreSearch: true }))
     );
     return;
   }

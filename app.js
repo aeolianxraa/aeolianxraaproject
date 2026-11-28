@@ -444,7 +444,9 @@ async function init() {
   $('streakCount').textContent = loadStreak().count;
 
   try {
-    const res = await fetch('./data/manifest.json');
+    const isOnline = typeof navigator === 'undefined' || navigator.onLine !== false;
+    const manifestUrl = isOnline ? `./data/manifest.json?t=${Date.now()}` : './data/manifest.json';
+    const res = await fetch(manifestUrl, isOnline ? { cache: 'no-store' } : {});
     if (res.ok) {
       manifest = await res.json();
     } else {
