@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=17" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -32,6 +32,7 @@
         </span>
         <span id="timerBadge" class="badge badge-timer hidden">00:00</span>
         <button id="btnNavGrid" class="btn-icon hidden" title="Daftar Soal">⊞</button>
+        <button id="musicFab" class="btn-icon" title="Backsound Fokus Belajar" aria-label="Backsound Belajar">🎵</button>
         <button id="btnTheme" class="btn-icon" title="Ganti Tema Terang/Gelap" aria-label="Ganti Tema">☀</button>
       </div>
     </header>
@@ -331,8 +332,48 @@
         <div id="navGrid" class="nav-grid"></div>
       </div>
     </div>
+    <!-- POPOVER MUSIK & BACKSOUND FOKUS (DI BAWAH TOPBAR, TIDAK MENGHALANGI LAYAR) -->
+    <aside id="musicPanel" class="music-panel hidden" aria-label="Musik &amp; Backsound Belajar">
+      <div class="music-panel-head">
+        <strong>🎵 Musik Belajar</strong>
+        <button id="btnCloseMusic" class="btn-icon" type="button" title="Tutup">✕</button>
+      </div>
+
+      <div class="music-tabs">
+        <button class="music-tab active" data-mtab="playlist" type="button">🎧 Playlist Cozy</button>
+        <button class="music-tab" data-mtab="focus" type="button">🌧️ Backsound</button>
+      </div>
+
+      <!-- TAB 1: PLAYLIST COZY FULL (0 IKLAN, AUTO-NEXT) -->
+      <div id="musicTabPlaylist" class="music-tab-body">
+        <div id="cozyTrackList" class="music-results"></div>
+        <div id="cozyNowPlaying" class="music-now-playing hidden">
+          <div class="music-np-info">
+            <strong id="cozyNpTitle">-</strong>
+            <span id="cozyNpArtist">-</span>
+          </div>
+          <audio id="cozyAudio" controls playsinline></audio>
+        </div>
+      </div>
+
+      <!-- TAB 2: BACKSOUND FOKUS (OFFLINE, 0 IKLAN) -->
+      <div id="musicTabFocus" class="music-tab-body hidden">
+        <p class="music-empty" style="margin-bottom:10px;text-align:left;">Bebas iklan • Jalan terus • Bisa offline.</p>
+        <div class="focus-sound-grid">
+          <button class="focus-btn" data-sound="piano" type="button">🎹 Piano Santai</button>
+          <button class="focus-btn" data-sound="guitar" type="button">🎸 Gitar Akustik</button>
+          <button class="focus-btn" data-sound="rain" type="button">🌧️ Hujan</button>
+          <button class="focus-btn" data-sound="brown" type="button">🌊 Brown Noise</button>
+        </div>
+        <div class="focus-vol-row">
+          <span>🔊</span>
+          <input id="focusVolume" type="range" min="0" max="100" value="45" />
+          <button id="btnStopFocus" class="btn-secondary btn-sm" type="button">Stop</button>
+        </div>
+      </div>
+    </aside>
   </div>
 
-  <script src="app.js?v=12"></script>
+  <script src="app.js?v=19"></script>
 </body>
 </html>
