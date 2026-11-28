@@ -13,7 +13,16 @@ import {
 } from './sync-logic.js';
 
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').catch(() => {});
+  let swReloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!swReloaded) {
+      swReloaded = true;
+      window.location.reload();
+    }
+  });
+  navigator.serviceWorker.register('./sw.js').then((reg) => {
+    reg.update().catch(() => {});
+  }).catch(() => {});
 }
 
 const ACTIVE_BATCH_CACHE = 'uknpdpd-active-batch';
@@ -341,6 +350,14 @@ async function replaceActiveCache(url, jsonData, label) {
       .map((req) => cache.delete(req))
   );
   if (label) localStorage.setItem(STORAGE_CACHED_LABEL, label);
+}
+
+async function clearActiveBatchCache() {
+  localStorage.removeItem(STORAGE_CACHED_LABEL);
+  if (!('caches' in window)) return;
+  try {
+    await caches.delete(ACTIVE_BATCH_CACHE);
+  } catch (_) {}
 }
 
 async function fetchBatchWithOfflineCache(batchPath, label) {
@@ -945,6 +962,7 @@ function finishSession(opts = {}) {
   });
   saveLocal();
   recordStudyActivity();
+  clearActiveBatchCache();
 
   const total = sessionQuestions.length;
   const wrong = total - correct;
