@@ -346,21 +346,31 @@ async function replaceActiveCache(url, jsonData, label) {
 async function fetchBatchWithOfflineCache(batchPath, label) {
   const url = './' + batchPath.replace(/^\.\//, '');
 
-  // Cek apakah batch ini sudah ada di cache aktif
+  // Jika sedang online, ambil versi terbaru dari server lalu perbarui cache aktif
+  if (typeof navigator === 'undefined' || navigator.onLine !== false) {
+    try {
+      const bust = manifest?.version ? `?v=${encodeURIComponent(manifest.version)}` : '';
+      const res = await fetch(url + bust, { cache: 'no-store' });
+      if (res.ok) {
+        const data = await res.json();
+        await replaceActiveCache(url, data, label);
+        return data;
+      }
+    } catch (_) {
+      // Fallback ke cache offline di bawah
+    }
+  }
+
+  // Mode offline atau gagal jaringan: gunakan cache batch aktif
   if ('caches' in window) {
     const cache = await caches.open(ACTIVE_BATCH_CACHE);
-    const cached = await cache.match(url);
+    const cached = await cache.match(url, { ignoreSearch: true });
     if (cached) {
       return await cached.json();
     }
   }
 
-  // Ambil secara online -> jika sukses baru hapus batch lama & simpan batch baru
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
-  await replaceActiveCache(url, data, label);
-  return data;
+  throw new Error('Batch soal belum tersedia secara offline.');
 }
 
 async function buildRandomCrossStaseSession(targetCount, label) {
