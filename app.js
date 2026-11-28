@@ -776,12 +776,15 @@ function bindEvents() {
   $('btnHome').onclick = renderHome;
   $('btnBackHome').onclick = renderHome;
 
-  // Materi High-Yield (Full Online)
+  // Materi (Full Online)
   if ($('btnMateriTop')) $('btnMateriTop').onclick = () => openMateriList();
-  if ($('btnOpenMateriHome')) $('btnOpenMateriHome').onclick = () => openMateriList();
+  if ($('btnHubMateri')) $('btnHubMateri').onclick = () => openMateriList();
   if ($('btnMateriBackHome')) $('btnMateriBackHome').onclick = renderHome;
   if ($('btnMateriBackList')) $('btnMateriBackList').onclick = () => showView('viewMateriList');
   if ($('btnMateriRetry')) $('btnMateriRetry').onclick = () => openMateriList();
+  if ($('materiSearchInput')) {
+    $('materiSearchInput').oninput = () => renderMateriList();
+  }
 
   $('btnNextBatch').onclick = () => {
     if (!activeBatchMeta) return;
@@ -961,17 +964,23 @@ function renderMateriList() {
   if (!materiIndex) return;
   const chipsWrap = $('materiStaseChips');
   const grid = $('materiTopicGrid');
+  const query = ($('materiSearchInput')?.value || '').trim().toLowerCase();
 
-  const staseNames = ['Semua', ...materiIndex.stases.map((s) => s.name)];
-  if (!staseNames.includes(selectedMateriStase)) selectedMateriStase = 'Semua';
+  const totalAll = materiIndex.stases.reduce((acc, s) => acc + s.topics.length, 0);
+  const staseItems = [
+    { name: 'Semua', count: totalAll },
+    ...materiIndex.stases.map((s) => ({ name: s.name, count: s.topics.length }))
+  ];
+  if (!staseItems.some((s) => s.name === selectedMateriStase)) selectedMateriStase = 'Semua';
 
   chipsWrap.innerHTML = '';
-  staseNames.forEach((name) => {
+  staseItems.forEach((item) => {
     const btn = document.createElement('button');
-    btn.className = 'chip' + (selectedMateriStase === name ? ' active' : '');
-    btn.textContent = name;
+    btn.type = 'button';
+    btn.className = 'materi-stase-tab' + (selectedMateriStase === item.name ? ' active' : '');
+    btn.innerHTML = `<span>${item.name}</span><span class="materi-tab-count">${item.count}</span>`;
     btn.onclick = () => {
-      selectedMateriStase = name;
+      selectedMateriStase = item.name;
       renderMateriList();
     };
     chipsWrap.appendChild(btn);
@@ -980,11 +989,20 @@ function renderMateriList() {
   const topics = [];
   materiIndex.stases.forEach((stase) => {
     if (selectedMateriStase === 'Semua' || selectedMateriStase === stase.name) {
-      stase.topics.forEach((t) => topics.push({ ...t, staseName: stase.name }));
+      stase.topics.forEach((t) => {
+        const hay = `${t.title} ${t.subtitle || ''} ${stase.name} ${t.skdi || ''}`.toLowerCase();
+        if (!query || hay.includes(query)) {
+          topics.push({ ...t, staseName: stase.name });
+        }
+      });
     }
   });
 
   grid.innerHTML = '';
+  if (!topics.length) {
+    grid.innerHTML = '<div class="materi-offline-box"><p>Topik tidak ditemukan untuk pencarian tersebut.</p></div>';
+    return;
+  }
   topics.forEach((topic) => {
     const card = document.createElement('div');
     card.className = 'materi-topic-card';
@@ -1185,5 +1203,36 @@ function renderMateriDetail(data) {
     });
   }
 }
+
+// =========================================================
+// PROTEKSI KONTEN (BLOKIR KLIK KANAN, LONG-PRESS HP & DEVTOOLS)
+// =========================================================
+(function initContentProtection() {
+  const isEditable = (el) => el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.isContentEditable);
+
+  document.addEventListener('contextmenu', (e) => {
+    if (!isEditable(e.target)) e.preventDefault();
+  });
+
+  ['copy', 'cut', 'selectstart', 'dragstart'].forEach((evt) => {
+    document.addEventListener(evt, (e) => {
+      if (!isEditable(e.target)) e.preventDefault();
+    });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    const key = (e.key || '').toUpperCase();
+    const ctrlOrMeta = e.ctrlKey || e.metaKey;
+    if (
+      e.key === 'F12' ||
+      (ctrlOrMeta && e.shiftKey && ['I', 'J', 'C'].includes(key)) ||
+      (ctrlOrMeta && ['U', 'S'].includes(key)) ||
+      (ctrlOrMeta && key === 'C' && !isEditable(e.target))
+    ) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  });
+})();
 
 init();

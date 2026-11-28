@@ -53,6 +53,14 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   transition: background 0.25s ease, color 0.25s ease;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+input, textarea {
+  user-select: text;
+  -webkit-user-select: text;
 }
 
 .bg-glow {
@@ -1497,4 +1505,127 @@ body {
   background: var(--accent-dim);
   font-size: 0.84rem;
   line-height: 1.5;
+}
+
+/* Home Main Menu Choice (Soal vs Materi) */
+.home-hub-switcher {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.hub-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.hub-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+.hub-card.active {
+  border-color: var(--accent);
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(45, 212, 191, 0.08));
+  box-shadow: 0 8px 22px rgba(56, 189, 248, 0.14);
+}
+.hub-card-icon {
+  font-size: 1.5rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.hub-card-body strong {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+.hub-card-body span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.35;
+}
+@media (max-width: 540px) {
+  .home-hub-switcher {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Materi Controls: Search + Polished Stase Tabs */
+.materi-controls-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.materi-search-input {
+  width: 100%;
+  padding: 11px 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.materi-search-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+.materi-stase-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.materi-stase-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+.materi-stase-tab:hover {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+.materi-stase-tab.active {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #08101e;
+  border-color: transparent;
+  box-shadow: 0 6px 16px rgba(56, 189, 248, 0.25);
+}
+.materi-tab-count {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.2);
+}
+.materi-stase-tab.active .materi-tab-count {
+  background: rgba(8, 16, 30, 0.18);
+  color: #08101e;
 }

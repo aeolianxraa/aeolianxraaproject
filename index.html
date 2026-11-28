@@ -44,6 +44,24 @@
         <p class="subtitle">Latihan soal terstruktur per stase dengan sorotan kata kunci otomatis dan simulasi tryout berwaktu.</p>
       </section>
 
+      <!-- Main Menu Choice: Bank Soal vs Materi -->
+      <section class="home-hub-switcher" aria-label="Pilih Menu Utama">
+        <button class="hub-card active" id="btnHubSoal" type="button">
+          <div class="hub-card-icon">📝</div>
+          <div class="hub-card-body">
+            <strong>Bank Soal &amp; CBT</strong>
+            <span>Latihan batch, Tryout 100, Mode Serius</span>
+          </div>
+        </button>
+        <button class="hub-card" id="btnHubMateri" type="button">
+          <div class="hub-card-icon">📖</div>
+          <div class="hub-card-body">
+            <strong>Ringkasan Materi</strong>
+            <span>Catatan per stase, flashcard &amp; kuis cepat</span>
+          </div>
+        </button>
+      </section>
+
       <!-- Mastery Bar -->
       <section class="mastery-card">
         <div class="mastery-top">
@@ -126,29 +144,22 @@
           Mulai Sesi →
         </button>
       </section>
-
-      <!-- Materi High-Yield Banner -->
-      <section class="materi-entry-card" id="btnOpenMateriHome" role="button" tabindex="0">
-        <div class="materi-entry-left">
-          <div class="materi-entry-pill">🌐 Full Online • 0 MB Cache HP</div>
-          <h3>📖 Materi High-Yield &amp; Flashcard</h3>
-          <p>Ringkasan cepat hafal, diagram alur animasi, trias klasik, flip flashcard, dan quick question per penyakit.</p>
-        </div>
-        <div class="materi-entry-arrow">→</div>
-      </section>
     </main>
 
     <!-- MATERI LIST VIEW -->
     <main id="viewMateriList" class="view hidden">
       <div class="materi-topbar">
         <button id="btnMateriBackHome" class="btn-secondary btn-sm">← Beranda</button>
-        <span class="badge badge-online">🌐 Full Online</span>
+        <span class="badge badge-online">● Online</span>
       </div>
       <section class="materi-hero">
-        <h2>📖 Materi High-Yield UKNPDPD</h2>
-        <p class="subtitle">Dipisah per penyakit &amp; dimuat langsung dari internet agar penyimpanan HP tetap lega.</p>
+        <h2>Ringkasan Materi</h2>
+        <p class="subtitle">Pilih stase dan topik untuk membaca catatan ringkas, flashcard, dan latihan cepat.</p>
       </section>
-      <div id="materiStaseChips" class="chip-group" style="margin-bottom: 16px;"></div>
+      <div class="materi-controls-bar">
+        <input id="materiSearchInput" class="materi-search-input" type="search" placeholder="Cari topik atau penyakit..." autocomplete="off" />
+        <div id="materiStaseChips" class="materi-stase-tabs"></div>
+      </div>
       <div id="materiOfflineBox" class="materi-offline-box hidden">
         <div class="materi-offline-icon">📡</div>
         <h3>Fitur Materi Memerlukan Koneksi Internet</h3>
