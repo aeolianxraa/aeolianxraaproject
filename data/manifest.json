@@ -1,7 +1,7 @@
 {
-  "version": "2026-11-28T15:16:03.822249Z",
+  "version": "2026-11-28T22:00:06.800228Z",
   "batchSize": 50,
-  "totalQuestions": 75,
+  "totalQuestions": 90,
   "stases": [
     {
       "name": "Psikiatri",
@@ -30,11 +30,11 @@
     {
       "name": "Bedah",
       "slug": "bedah",
-      "total": 1,
+      "total": 16,
       "batches": [
         {
           "index": 1,
-          "count": 1,
+          "count": 16,
           "path": "data/chunks/bedah/batch-001.json"
         }
       ]
