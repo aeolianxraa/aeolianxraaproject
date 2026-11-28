@@ -3,83 +3,130 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="theme-color" content="#0b1120" />
   <title>UKMPPD Prep — Bank Soal & CBT</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="bg-glow" aria-hidden="true"></div>
   <div class="app-shell">
     <!-- Top Header -->
     <header class="topbar">
       <div class="brand" id="btnHome" role="button" tabindex="0">
-        <span class="brand-dot"></span>
-        <span>UKMPPD <strong>Prep</strong></span>
+        <span class="brand-mark">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+          </svg>
+        </span>
+        <span class="brand-text">UKMPPD <strong>Prep</strong></span>
       </div>
       <div class="topbar-actions">
+        <span id="streakPill" class="badge badge-streak" title="Streak belajar harian">
+          🔥 <span id="streakCount">0</span> hari
+        </span>
         <span id="timerBadge" class="badge badge-timer hidden">00:00</span>
         <button id="btnNavGrid" class="btn-icon hidden" title="Daftar Soal">⊞</button>
+        <button id="btnTheme" class="btn-icon" title="Ganti Tema Terang/Gelap" aria-label="Ganti Tema">☀</button>
       </div>
     </header>
 
     <!-- HOME VIEW -->
-    <main id="viewHome" class="view">
+    <main id="viewHome" class="view view-enter">
       <section class="hero">
-        <h1>Latihan Soal &amp; Tryout CBT</h1>
-        <p class="subtitle">Pilih stase dan mode belajar. Bisa dipakai offline setelah di-install ke Home Screen.</p>
+        <div class="hero-pill">One Shot UKMPPD • Offline Ready</div>
+        <h1>Asah Insting Klinis, <span class="text-gradient">Taklukkan CBT</span></h1>
+        <p class="subtitle">Latihan soal terstruktur per stase dengan sorotan kata kunci otomatis dan simulasi tryout berwaktu.</p>
+      </section>
+
+      <!-- Mastery Bar -->
+      <section class="mastery-card">
+        <div class="mastery-top">
+          <div>
+            <div class="mastery-title">Progres Penguasaan Bank Soal</div>
+            <div class="mastery-sub" id="masterySub">0 dari 0 soal dikuasai</div>
+          </div>
+          <div class="mastery-pct" id="masteryPct">0%</div>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="masteryBar" style="width: 0%"></div>
+        </div>
       </section>
 
       <section class="stats-row">
         <div class="stat-card">
+          <div class="stat-icon stat-icon-blue">📚</div>
           <div class="stat-value" id="statTotal">0</div>
           <div class="stat-label">Total Soal</div>
         </div>
         <div class="stat-card">
+          <div class="stat-icon stat-icon-red">🎯</div>
           <div class="stat-value" id="statWrong">0</div>
           <div class="stat-label">Pernah Salah</div>
         </div>
         <div class="stat-card">
+          <div class="stat-icon stat-icon-amber">★</div>
           <div class="stat-value" id="statSaved">0</div>
           <div class="stat-label">Bookmark</div>
         </div>
       </section>
 
       <section class="panel">
-        <label class="field-label">Filter Stase / Bank</label>
-        <div id="staseChips" class="chip-group"></div>
-
-        <label class="field-label" style="margin-top: 18px;">Mode Belajar</label>
-        <div class="mode-grid">
-          <button class="mode-card active" data-mode="practice">
-            <strong>Mode Latihan</strong>
-            <span>Kunci, highlight kata kunci, &amp; pembahasan langsung muncul tiap jawab.</span>
-          </button>
-          <button class="mode-card" data-mode="cbt">
-            <strong>Mode Tryout CBT</strong>
-            <span>Timer berjalan, tombol ragu-ragu, skor &amp; pembahasan di akhir.</span>
-          </button>
+        <div class="panel-section">
+          <label class="field-label">Filter Stase / Bank</label>
+          <div id="staseChips" class="chip-group"></div>
         </div>
 
-        <button id="btnStart" class="btn-primary btn-full" style="margin-top: 20px;">
-          Mulai Sesi
+        <div class="panel-section">
+          <label class="field-label">Pilih Mode Belajar</label>
+          <div class="mode-grid">
+            <button class="mode-card active" data-mode="practice">
+              <div class="mode-head">
+                <span class="mode-emoji">⚡</span>
+                <strong>Mode Latihan</strong>
+              </div>
+              <span>Kunci, highlight kata kunci, &amp; pembahasan langsung muncul tiap jawab.</span>
+            </button>
+            <button class="mode-card" data-mode="cbt">
+              <div class="mode-head">
+                <span class="mode-emoji">⏱️</span>
+                <strong>Mode Tryout CBT</strong>
+              </div>
+              <span>Timer berjalan, tombol ragu-ragu, skor &amp; evaluasi lengkap di akhir.</span>
+            </button>
+          </div>
+        </div>
+
+        <button id="btnStart" class="btn-primary btn-full btn-lg">
+          Mulai Sesi →
         </button>
       </section>
     </main>
 
     <!-- QUIZ VIEW -->
     <main id="viewQuiz" class="view hidden">
+      <div class="quiz-progress-wrap">
+        <div class="progress-track progress-thin">
+          <div class="progress-fill" id="quizProgressBar" style="width: 0%"></div>
+        </div>
+      </div>
+
       <div class="quiz-meta">
         <span id="qCounter" class="badge">Soal 1 / 5</span>
         <span id="qStase" class="badge badge-accent">Psikiatri</span>
+        <span id="comboBadge" class="badge badge-combo hidden">🔥 2 beruntun</span>
         <div class="quiz-tools">
-          <button id="btnHighlight" class="btn-chip" title="Sorot kata kunci klinis">Highlight</button>
-          <button id="btnFlag" class="btn-chip" title="Tandai ragu-ragu">Ragu</button>
+          <button id="btnHighlight" class="btn-chip" title="Sorot kata kunci klinis (H)">✦ Highlight</button>
+          <button id="btnFlag" class="btn-chip" title="Tandai ragu-ragu (F)">⚑ Ragu</button>
           <button id="btnBookmark" class="btn-chip" title="Simpan soal">★</button>
         </div>
       </div>
 
-      <article class="question-card">
+      <article class="question-card" id="questionCard">
         <p id="qVignette" class="vignette"></p>
         <div id="qOptions" class="options-list"></div>
       </article>
@@ -89,12 +136,14 @@
           <span class="badge badge-success" id="expDx">Diagnosis</span>
         </div>
         <p id="expText" class="exp-text"></p>
+        <div class="exp-divider"></div>
+        <div class="exp-notes-title">Analisis Opsi Jawaban</div>
         <ul id="expNotes" class="exp-notes"></ul>
       </section>
 
       <footer class="quiz-footer">
         <button id="btnPrev" class="btn-secondary">← Sebelumnya</button>
-        <button id="btnFinish" class="btn-danger hidden">Selesai</button>
+        <button id="btnFinish" class="btn-danger hidden">Selesai &amp; Nilai</button>
         <button id="btnNext" class="btn-primary">Berikutnya →</button>
       </footer>
     </main>
@@ -102,11 +151,31 @@
     <!-- RESULT VIEW -->
     <main id="viewResult" class="view hidden">
       <section class="panel result-panel">
-        <h2>Hasil Sesi</h2>
-        <div class="score-ring">
-          <span id="resScore">0%</span>
+        <div class="result-badge" id="resBadge">Sesi Selesai</div>
+        <h2 id="resTitle">Hasil Sesi</h2>
+        <div class="score-ring" id="scoreRing">
+          <div class="score-ring-inner">
+            <span id="resScore">0%</span>
+            <small>Akurasi</small>
+          </div>
         </div>
         <p id="resSummary" class="subtitle"></p>
+
+        <div class="result-breakdown">
+          <div class="rb-item rb-correct">
+            <strong id="resCorrect">0</strong>
+            <span>Benar</span>
+          </div>
+          <div class="rb-item rb-wrong">
+            <strong id="resWrong">0</strong>
+            <span>Salah</span>
+          </div>
+          <div class="rb-item rb-total">
+            <strong id="resTotal">0</strong>
+            <span>Total</span>
+          </div>
+        </div>
+
         <div class="result-actions">
           <button id="btnReviewAll" class="btn-primary">Review Pembahasan</button>
           <button id="btnBackHome" class="btn-secondary">Kembali ke Beranda</button>
@@ -120,6 +189,11 @@
         <div class="modal-header">
           <strong>Navigasi Soal</strong>
           <button id="btnCloseNav" class="btn-icon">✕</button>
+        </div>
+        <div class="nav-legend">
+          <span><i class="dot dot-answered"></i> Dijawab</span>
+          <span><i class="dot dot-flagged"></i> Ragu</span>
+          <span><i class="dot dot-empty"></i> Belum</span>
         </div>
         <div id="navGrid" class="nav-grid"></div>
       </div>
