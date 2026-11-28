@@ -848,7 +848,7 @@ function renderQuestion() {
   const imgWrap = $('qImageWrap');
   if (imgWrap) {
     if (q.image) {
-      imgWrap.innerHTML = `<img src="${q.image}" alt="Gambar penunjang soal" loading="lazy" /><span class="q-image-caption">Klik gambar untuk memperbesar (tetap di halaman ini)</span>`;
+      imgWrap.innerHTML = `<img src="${q.image}" alt="Gambar penunjang soal" loading="lazy" /><span class="q-image-caption">Ketuk gambar untuk memperbesar</span>`;
       const imgEl = imgWrap.querySelector('img');
       if (imgEl) imgEl.onclick = () => openImageZoom(q.image, 'Gambar Penunjang Soal');
       imgWrap.classList.remove('hidden');

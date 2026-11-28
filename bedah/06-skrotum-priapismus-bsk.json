@@ -1,0 +1,79 @@
+{
+  "id": "bed-06",
+  "stase": "Bedah",
+  "skdi": "SKDI 3B / 3A",
+  "icon": "⚡",
+  "title": "Torsio Testis, Priapismus, Kriptorkidismus & BSK",
+  "subtitle": "Prehn/Kremaster, Priapismus Low vs High-Flow, waktu rujuk UDT, & ukuran terapi Batu Saluran Kemih.",
+  "summary": "Kelainan skrotum akut, ereksi berkepanjangan (priapismus), testis tidak turun, dan batu saluran kemih.",
+  "clinical_pearls": [
+    {
+      "label": "Torsio Testis (<6 jam)",
+      "text": "Nyeri mendadak hebat, testis horizontal/tinggi, kremaster (-), Prehn (-) → Detorsi + Orkidopeksi bilateral."
+    },
+    {
+      "label": "Epididimo-orkitis",
+      "text": "Demam, disuria, Prehn (+) (nyeri berkurang saat skrotum diangkat), kremaster (+) → Antibiotik."
+    },
+    {
+      "label": "Priapismus (>4 jam)",
+      "text": "Low-Flow (iskemik, sangat nyeri, gelap) → Aspirasi + Fenilefrin. High-Flow (trauma, tidak nyeri) → Kompres dingin."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#f43f5e\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"42\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Nyeri Skrotum Akut</text><text x=\"166\" y=\"66\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Prehn (-)</text><text x=\"166\" y=\"84\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Kremaster (-) → Torsio</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#f59e0b\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Golden Period <6 Jam</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Detorsi + Orkidopeksi</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Priapismus >4 Jam</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Nyeri: Aspirasi • Trauma: Es</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">BSK ≤10 mm Stabil</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">MET: Tamsulosin s.d. 4 Mgg</text></g></svg>",
+  "sections": [
+    {
+      "icon": "🪨",
+      "title": "Panduan Cepat Terapi Batu Saluran Kemih (BSK)",
+      "table": {
+        "headers": [
+          "Ukuran / Jenis Batu",
+          "Tatalaksana Utama"
+        ],
+        "rows": [
+          [
+            "<strong>&lt;5 mm – ≤10 mm</strong> (tanpa infeksi/obstruksi berat)",
+            "Konservatif + <strong>MET (Tamsulosin)</strong> s.d. 4–6 minggu"
+          ],
+          [
+            "<strong>10 – 20 mm</strong> (ginjal/ureter proksimal)",
+            "<strong>ESWL</strong> atau URS"
+          ],
+          [
+            "<strong>&gt;20 mm</strong> atau Batu Staghorn",
+            "<strong>PCNL</strong> (Percutaneous Nephrolithotomy)"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "Kriptorkidismus (UDT): bila testis belum turun hingga usia <strong>6 bulan</strong> → rujuk bedah untuk <strong>orkidopeksi</strong> (ideal sebelum usia 12–18 bulan) untuk mencegah infertilitas & keganasan testis!"
+  ],
+  "mnemonics": [
+    "<strong>Torsio = Prehn (-), Kremaster (-); Epididimitis = Prehn (+), Demam.</strong>"
+  ],
+  "flashcards": [
+    {
+      "front": "Kapan bayi dengan Kriptorkidismus (Undescended Testis) harus dirujuk untuk tindakan operasi?",
+      "back": "Setelah usia 6 bulan bila testis tidak kunjung turun spontan (orkidopeksi ideal usia 6–12 bulan)."
+    },
+    {
+      "front": "Beda tatalaksana awal Priapismus Iskemik (Low-Flow) vs Non-Iskemik (High-Flow)?",
+      "back": "Low-Flow (sangat nyeri): Aspirasi darah korpus kavernosum + injeksi fenilefrin. High-Flow (trauma, tidak nyeri): Kompres dingin & observasi."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Laki-laki 22 tahun nyeri skrotum kanan sejak 2 hari, demam 38,5°C, nyeri saat BAK. Saat skrotum diangkat nyeri berkurang (Prehn +), refleks kremaster (+). Diagnosis?",
+      "options": [
+        "Epididimo-orkitis akut",
+        "Torsio testis",
+        "Varikokel",
+        "Hidrokel"
+      ],
+      "answerIndex": 0,
+      "explanation": "Demam + gejala ISK + Prehn sign (+) + kremaster utuh adalah gambaran klasik Epididimo-orkitis akut."
+    }
+  ]
+}

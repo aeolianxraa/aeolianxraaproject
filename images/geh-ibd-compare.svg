@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-label="Perbandingan Crohn Disease vs Kolitis Ulseratif">
+  <rect width="720" height="220" rx="16" fill="#0f172a"/>
+  <text x="360" y="30" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="17" font-weight="800">IBD: Crohn Disease vs Kolitis Ulseratif</text>
+  <rect x="24" y="48" width="324" height="150" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="186" y="76" text-anchor="middle" fill="#f59e0b" font-family="sans-serif" font-size="15" font-weight="800">Crohn Disease (Mulut – Anus)</text>
+  <text x="186" y="104" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="12.5">• Pola SKIP LESION (melompat-lompat)</text>
+  <text x="186" y="128" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Transmural → Fistula &amp; Striktur</text>
+  <text x="186" y="152" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Cobblestone appearance &amp; String sign</text>
+  <text x="186" y="178" text-anchor="middle" fill="#f59e0b" font-family="sans-serif" font-size="11.5" font-weight="700">Granuloma non-kaseosa (+)</text>
+
+  <rect x="372" y="48" width="324" height="150" rx="12" fill="#1e293b" stroke="#f43f5e" stroke-width="1.8"/>
+  <text x="534" y="76" text-anchor="middle" fill="#f43f5e" font-family="sans-serif" font-size="15" font-weight="800">Kolitis Ulseratif (Kolon &amp; Rektum)</text>
+  <text x="534" y="104" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="12.5">• Pola KONTINU mulai dari rektum</text>
+  <text x="534" y="128" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Hanya mukosa–submukosa (BAB darah ↑)</text>
+  <text x="534" y="152" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Lead-pipe colon &amp; Pseudopolip</text>
+  <text x="534" y="178" text-anchor="middle" fill="#f43f5e" font-family="sans-serif" font-size="11.5" font-weight="700">Terapi utama: 5-ASA (Mesalazin)</text>
+</svg>
