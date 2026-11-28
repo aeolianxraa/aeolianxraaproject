@@ -1,7 +1,7 @@
 {
-  "name": "UKMPPD Prep — Bank Soal & CBT",
-  "short_name": "UKMPPD Prep",
-  "description": "Aplikasi PWA latihan soal & tryout CBT kedokteran UKMPPD dengan highlight kata kunci dan pembahasan.",
+  "name": "UKNPDPD Prep — Bank Soal & CBT",
+  "short_name": "UKNPDPD Prep",
+  "description": "Aplikasi PWA latihan soal & tryout CBT kedokteran UKNPDPD dengan highlight kata kunci dan pembahasan.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0b1120",

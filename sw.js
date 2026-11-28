@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ukmppd-prep-v2';
+const CACHE_NAME = 'uknpdpd-prep-v3';
 const ASSETS = [
   './',
   './index.html',

@@ -1,0 +1,13 @@
+{
+  "name": "uknpdpdxraa",
+  "version": "1.0.0",
+  "description": "UKNPDPD x Raa — Web App Bank Soal, Pipeline Validasi/Merge, dan Evaluasi Promptfoo",
+  "type": "module",
+  "scripts": {
+    "serve": "npx --yes serve . -l 4173",
+    "validate": "node scripts/validate_questions.mjs questions.json",
+    "merge": "node scripts/merge_questions.mjs",
+    "eval": "promptfoo eval -c eval/promptfooconfig.yaml",
+    "eval:view": "promptfoo view"
+  }
+}
