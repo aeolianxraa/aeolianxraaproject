@@ -1,0 +1,64 @@
+{
+  "id": "neuro-18",
+  "stase": "Neurologi",
+  "skdi": "SKDI 2",
+  "icon": "🧬",
+  "title": "ALS, Multiple Sclerosis & Syringomyelia",
+  "subtitle": "UMN+LMN tanpa sensorik (ALS), neuritis optik & Lhermitte (MS), dan cape-like loss (Syringomyelia).",
+  "summary": "Tiga kelainan degeneratif & demielinisasi SSP tingkat kompetensi 2 yang sering muncul sebagai diagnosis banding.",
+  "clinical_pearls": [
+    {
+      "label": "ALS",
+      "text": "Kombinasi UMN (Babinski +, spastik) + LMN (atrofi, fasikulasi) TANPA gangguan sensorik/kognitif/sfingter."
+    },
+    {
+      "label": "Multiple Sclerosis",
+      "text": "Wanita muda, defisit neurologis relaps-remisi (neuritis optik, diplopia, Lhermitte sign), MRI: Dawson's fingers."
+    },
+    {
+      "label": "Syringomyelia",
+      "text": "Rongga kistik di kanalis sentralis servikal → hilangnya sensasi NYERI & SUHU bilateral pola CAPE-LIKE (bahu-lengan), raba/propioseptif utuh."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">UMN + LMN Bersamaan</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Sensorik Utuh → ALS</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"42\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Relaps-Remisi Wanita Muda</text><text x=\"514\" y=\"66\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Neuritis Optik → Multiple</text><text x=\"514\" y=\"84\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Sclerosis</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Nyeri & Suhu Hilang</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Pola Cape-Like → Syringomyelia</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#38bdf8\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Penunjang Utama</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">MRI Otak / Medula Spinalis</text></g></svg>",
+  "sections": [
+    {
+      "icon": "🔎",
+      "title": "Kata Kunci Cepat",
+      "bullets": [
+        "<strong>ALS (Lou Gehrig Disease):</strong> Terapi memperlambat progresi: <strong>Riluzole</strong>.",
+        "<strong>Multiple Sclerosis (MS):</strong> Trias Charcot (Nistagmus, Intention tremor, Scanning speech), <em>Uhthoff phenomenon</em> (memburuk saat panas). Relaps akut: <strong>Metilprednisolon IV dosis tinggi</strong>.",
+        "<strong>Syringomyelia:</strong> Sering berhubungan dengan malformasi <strong>Arnold-Chiari tipe I</strong>; pasien sering tidak sadar tangannya terbakar saat memasak."
+      ]
+    }
+  ],
+  "red_flags": [
+    "Penurunan penglihatan unilateral nyeri saat menggerakkan bola mata pada wanita muda → curiga Neuritis Optik (tanda awal MS)."
+  ],
+  "mnemonics": [
+    "<strong>Syringomyelia = Syal/Cape (bahu & lengan tidak rasa panas/nyeri, sering luka bakar tanpa sadar).</strong>"
+  ],
+  "flashcards": [
+    {
+      "front": "Tanda klinis patognomonis Amyotrophic Lateral Sclerosis (ALS)?",
+      "back": "Gabungan tanda UMN (spastik, Babinski +) dan LMN (atrofi, fasikulasi) secara bersamaan TANPA gangguan sensorik."
+    },
+    {
+      "front": "Hilangnya sensasi nyeri dan suhu bilateral di kedua bahu & lengan (cape-like distribution) dengan raba halus utuh. Diagnosis?",
+      "back": "Syringomyelia."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Perempuan 26 tahun mengeluh penglihatan mata kanan buram disertai nyeri saat menggerakkan mata, riwayat kesemutan tungkai 6 bulan lalu yang membaik sendiri. MRI tampak plak periventrikular. Diagnosis?",
+      "options": [
+        "Multiple Sclerosis",
+        "Myasthenia Gravis",
+        "ALS",
+        "Syringomyelia"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wanita muda dengan defisit neurologis terpisah dalam ruang dan waktu (neuritis optik + riwayat parestesia) + plak periventrikular = Multiple Sclerosis."
+    }
+  ]
+}

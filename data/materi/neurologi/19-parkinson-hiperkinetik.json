@@ -1,0 +1,83 @@
+{
+  "id": "neuro-19",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3A / 2",
+  "icon": "🤝",
+  "title": "Parkinson Disease & Gangguan Gerakan",
+  "subtitle": "TRAP (Resting tremor, Cogwheel rigidity, Bradikinesia), Levodopa+Carbidopa, & Triheksifenidil.",
+  "summary": "Degenerasi neuron dopaminergik di substansia nigra pars kompakta (Parkinson) serta pembedaan tremor esensial, korea, dan hemibalismus.",
+  "clinical_pearls": [
+    {
+      "label": "Gejala Utama (TRAP)",
+      "text": "Resting Tremor (pill-rolling), Rigidity (cogwheel), Akinesia/Bradikinesia, Postural instability (festinating gait)."
+    },
+    {
+      "label": "Obat Utama (>60 thn)",
+      "text": "Levodopa + Carbidopa (paling efektif!)."
+    },
+    {
+      "label": "Dominan Tremor / Muda",
+      "text": "Triheksifenidil (antikolinergik) atau Agonis dopamin (Pramipeksol/Ropinirol)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Substansia Nigra ↓</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Defisiensi Dopamin</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#f59e0b\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"42\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Gejala TRAP</text><text x=\"514\" y=\"66\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Pill-Rolling</text><text x=\"514\" y=\"84\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Cogwheel</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Terapi Utama</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Levodopa + Carbidopa</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#38bdf8\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Tremor Esensial (Aksi)</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Membaik Alkohol → Propranolol</text></g></svg>",
+  "sections": [
+    {
+      "icon": "⚖️",
+      "title": "Beda Tremor Parkinson vs Tremor Esensial vs Serebelar",
+      "table": {
+        "headers": [
+          "Jenis Tremor",
+          "Kapan Muncul?",
+          "Ciri Khas & Terapi"
+        ],
+        "rows": [
+          [
+            "<strong>Parkinson</strong>",
+            "Saat <strong>istirahat (Resting)</strong>",
+            "<em>Pill-rolling</em>, berkurang saat gerak → <strong>Levodopa+Carbidopa</strong>"
+          ],
+          [
+            "<strong>Tremor Esensial</strong>",
+            "Saat <strong>aksi / postur</strong> (pegang gelas)",
+            "Bilateral, riwayat keluarga, membaik dengan alkohol → <strong>Propranolol</strong>"
+          ],
+          [
+            "<strong>Tremor Serebelar</strong>",
+            "<strong>Intention tremor</strong> (saat mendekati target)",
+            "Dismetria (tes telunjuk-hidung terganggu)"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "Penghentian mendadak obat dopaminergik dapat memicu <em>Parkinsonism-Hyperpyrexia Syndrome</em> (kaku berat + demam tinggi)."
+  ],
+  "mnemonics": [
+    "<strong>Parkinson = TRAP</strong> (<strong>T</strong>remor istirahat, <strong>R</strong>igiditas roda gigi, <strong>A</strong>kinesia/bradikinesia, <strong>P</strong>ostural instability)."
+  ],
+  "flashcards": [
+    {
+      "front": "Sebutkan 4 gejala kardinal Parkinson Disease (TRAP)!",
+      "back": "Resting Tremor (pill-rolling), Rigidity (cogwheel), Akinesia/Bradikinesia, dan Postural instability."
+    },
+    {
+      "front": "Terapi farmakologis paling efektif untuk Parkinson Disease pada lansia?",
+      "back": "Levodopa + Carbidopa (Carbidopa menghambat konversi perifer sehingga lebih banyak masuk ke otak)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Laki-laki 68 tahun berjalan dengan langkah kecil-kecil menyeret, wajah tampak kaku seperti topeng, tangan bergetar seperti menghitung uang saat istirahat, dan tahanan roda gigi (+). Terapi lini pertama?",
+      "options": [
+        "Levodopa + Carbidopa",
+        "Propranolol",
+        "Haloperidol",
+        "Piridostigmin"
+      ],
+      "answerIndex": 0,
+      "explanation": "Resting pill-rolling tremor + cogwheel rigidity + wajah topeng + langkah kecil = Parkinson Disease. Lini pertama lansia adalah Levodopa + Carbidopa."
+    }
+  ]
+}

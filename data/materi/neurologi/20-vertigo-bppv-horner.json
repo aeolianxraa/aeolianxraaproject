@@ -1,0 +1,88 @@
+{
+  "id": "neuro-20",
+  "stase": "Neurologi",
+  "skdi": "SKDI 4A / 2",
+  "icon": "🌀",
+  "title": "Vertigo (BPPV vs Sentral) & Horner Syndrome",
+  "subtitle": "Dix-Hallpike, manuver Epley, Betahistin, beda vertigo perifer vs sentral, & Trias Horner.",
+  "summary": "Pendekatan cepat pusing berputar di FKTP (BPPV kompetensi 4A) dan pengenalan Trias Horner pada lesi saraf simpatis.",
+  "clinical_pearls": [
+    {
+      "label": "BPPV (SKDI 4A)",
+      "text": "Pusing berputar singkat (<1 menit) dipicu perubahan posisi kepala. Tes: Dix-Hallpike (+). Terapi utama: Manuver Epley!"
+    },
+    {
+      "label": "Vertigo Perifer vs Sentral",
+      "text": "Perifer: berat, mual muntah hebat, nistagmus horizontal-rotatoar (fatigable). Sentral: ringan-sedang, nistagmus vertikal, ada defisit neurologis."
+    },
+    {
+      "label": "Trias Horner",
+      "text": "Ptosis (ringan) + Miosis + Anhidrosis ipsilateral (lesi jalur simpatis, misal tumor Pancoast paru)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Pusing Berputar</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Cek Defisit Neurologis?</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Dipicu Posisi (<1 Mnt)</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">BPPV → Dix-Hallpike (+)</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Terapi Utama BPPV</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Manuver Epley + Betahistin</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Ada Defisit / Vertikal</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Vertigo Sentral → Rujuk CT/MRI</text></g></svg>",
+  "sections": [
+    {
+      "icon": "⚖️",
+      "title": "Beda Vertigo Perifer (BPPV/Meniere) vs Sentral",
+      "table": {
+        "headers": [
+          "Parameter",
+          "Vertigo Perifer (BPPV)",
+          "Vertigo Sentral (Stroke Batang Otak/Serebelum)"
+        ],
+        "rows": [
+          [
+            "Intensitas & Mual",
+            "Berat, mual/muntah hebat",
+            "Ringan–sedang"
+          ],
+          [
+            "Nistagmus",
+            "Horizontal / rotatoar, searah, <strong>lelah (fatigable)</strong>",
+            "<strong>Vertikal</strong> / berubah arah, tidak lelah"
+          ],
+          [
+            "Gejala Penyerta",
+            "Tinitus/tuli (pada Meniere/Labirintitis)",
+            "<strong>Defisit neurologis</strong> (diplopia, disartria, ataksia, hemiparesis)"
+          ],
+          [
+            "Tatalaksana",
+            "<strong>Manuver Epley</strong> (BPPV) + Betahistin/Dimenhidrinat",
+            "Rujuk segera (CT-Scan/MRI kepala)"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "Vertigo disertai diplopia, disartria, disfagia, ataksia, atau nistagmus vertikal → curiga <strong>Stroke Vertebrobasilar/Serebelum</strong>!"
+  ],
+  "mnemonics": [
+    "<strong>Horner = PAM:</strong> <strong>P</strong>tosis, <strong>A</strong>nhidrosis, <strong>M</strong>iosis."
+  ],
+  "flashcards": [
+    {
+      "front": "Tes diagnostik dan manuver terapi utama untuk BPPV?",
+      "back": "Diagnostik: Dix-Hallpike maneuver. Terapi utama: Epley maneuver (reposisi kanalit)."
+    },
+    {
+      "front": "Sebutkan 3 komponen Trias Horner Syndrome!",
+      "back": "Ptosis, Miosis, dan Anhidrosis ipsilateral (PAM)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Perempuan 30 tahun mengeluh pusing berputar singkat selama 20 detik setiap kali menoleh ke kanan atau bangun dari tidur, disertai mual tanpa gangguan pendengaran. Terapi non-farmakologis utama?",
+      "options": [
+        "Manuver Epley",
+        "Manuver Valsava",
+        "Kompres es",
+        "Fisioterapi leher"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vertigo singkat (<1 menit) yang dipicu perubahan posisi kepala tanpa tuli/tinitus = BPPV. Terapi utamanya adalah reposisi kanalit (Manuver Epley)."
+    }
+  ]
+}

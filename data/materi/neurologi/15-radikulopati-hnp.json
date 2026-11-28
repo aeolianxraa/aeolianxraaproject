@@ -1,0 +1,87 @@
+{
+  "id": "neuro-15",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3A",
+  "icon": "🦴",
+  "title": "Radikulopati & Herniated Nucleus Pulposus (HNP)",
+  "subtitle": "Lasegue/SLR, Bragard/Sicard, lokalisasi L4–L5–S1, dan kegawatdaruratan Cauda Equina.",
+  "summary": "Nyeri radikular menjalar (iskialgia) akibat penekanan radiks saraf oleh herniasi diskus intervertebralis.",
+  "clinical_pearls": [
+    {
+      "label": "Tes Provokasi HNP Lumbal",
+      "text": "Lasegue (Straight Leg Raise / SLR), Bragard (SLR + dorsofleksi kaki), Sicard (SLR + dorsofleksi ibu jari)."
+    },
+    {
+      "label": "Tes HNP Servikal",
+      "text": "Spurling test (+) — kompresi & ekstensi leher memicu nyeri menjalar ke lengan."
+    },
+    {
+      "label": "Cauda Equina Syndrome",
+      "text": "Saddle anesthesia + retensi/inkontinensia urin & alvi + paraparesis → EMERGENSI BEDAH!"
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Nyeri Menjalar (Iskialgia)</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Memberat Saat Batuk/Mengejan</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Tes Provokasi</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Lasegue / Bragard / Sicard (+)</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Gold Standard</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">MRI Vertebra (Lumbosakral)</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Red Flag: Cauda Equina</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Saddle Anesthesia → Bedah!</text></g></svg>",
+  "sections": [
+    {
+      "icon": "🧭",
+      "title": "Lokalisasi Radiks HNP Lumbal (L4, L5, S1)",
+      "table": {
+        "headers": [
+          "Radiks",
+          "Kelemahan Motorik",
+          "Refleks Menurun",
+          "Baal / Nyeri"
+        ],
+        "rows": [
+          [
+            "<strong>L4</strong>",
+            "Ekstensi lutut (kuadrisep)",
+            "<strong>Refleks Patella ↓</strong>",
+            "Tungkai bawah medial"
+          ],
+          [
+            "<strong>L5</strong>",
+            "Dorsofleksi kaki & ibu jari (<em>foot drop</em>)",
+            "Tidak khas",
+            "Punggung kaki & ibu jari"
+          ],
+          [
+            "<strong>S1</strong>",
+            "Plantarfleksi kaki (tidak bisa jinjit)",
+            "<strong>Refleks Achilles ↓</strong>",
+            "Telapak kaki & sisi lateral"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "<strong>Cauda Equina Syndrome</strong> (baal area pelana / saddle anesthesia + gangguan BAK/BAB) → rujuk bedah dekompresi emergensi <48 jam!"
+  ],
+  "mnemonics": [
+    "<strong>Patella = L4; Achilles = S1; Ibu Jari Ke Atas = L5!</strong>"
+  ],
+  "flashcards": [
+    {
+      "front": "Pemeriksaan penunjang baku emas (gold standard) untuk HNP?",
+      "back": "MRI Vertebra (paling jelas melihat jaringan lunak diskus & kompresi radiks)."
+    },
+    {
+      "front": "Tanda kegawatdaruratan Cauda Equina Syndrome pada HNP?",
+      "back": "Saddle anesthesia (baal area bokong/perineum), retensi/inkontinensia urin & alvi, dan kelemahan tungkai progresif."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Laki-laki 50 tahun kuli bangunan mengeluh nyeri punggung bawah menjalar ke tungkai kiri, memberat saat batuk. Lasegue (+), refleks Achilles kiri menurun, sulit berjinjit. Level radiks?",
+      "options": [
+        "S1",
+        "L4",
+        "L5",
+        "L3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Penurunan refleks Achilles + kelemahan plantarfleksi (sulit jinjit) adalah ciri khas kompresi radiks S1."
+    }
+  ]
+}

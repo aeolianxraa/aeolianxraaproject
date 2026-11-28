@@ -1,0 +1,84 @@
+{
+  "id": "neuro-14",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3A",
+  "icon": "💪",
+  "title": "Pleksopati Brakialis (Erb vs Klumpke)",
+  "subtitle": "Waiter's tip (C5–C6 Erb-Duchenne) vs Claw hand + Horner (C8–T1 Klumpke).",
+  "summary": "Cedera pleksus brakialis akibat distosia bahu saat persalinan atau trauma tarikan lengan.",
+  "clinical_pearls": [
+    {
+      "label": "Erb-Duchenne (C5–C6)",
+      "text": "Lesi pleksus ATAS (distosia bahu). Posisi khas: WAITER'S TIP (adduksi bahu, rotasi internal, pronasi lengan bawah). Refleks genggam (+)."
+    },
+    {
+      "label": "Klumpke Palsy (C8–T1)",
+      "text": "Lesi pleksus BAWAH (tarikan lengan ke atas). Posisi khas: CLAW HAND + refleks genggam (-) + sering disertai HORNER SYNDROME."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Tarikan Kepala-Bahu</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Distosia Bahu (C5–C6)</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Erb-Duchenne Palsy</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Waiter's Tip • Grasp (+)</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Tarikan Lengan Ke Atas</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Pleksus Bawah (C8–T1)</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Klumpke Palsy</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Claw Hand • Grasp (-) • Horner</text></g></svg>",
+  "sections": [
+    {
+      "icon": "⚖️",
+      "title": "Perbandingan Erb-Duchenne vs Klumpke Palsy",
+      "table": {
+        "headers": [
+          "Parameter",
+          "Erb-Duchenne Palsy",
+          "Klumpke Palsy"
+        ],
+        "rows": [
+          [
+            "Radiks Terkena",
+            "<strong>C5 – C6</strong> (Trunkus Superior)",
+            "<strong>C8 – T1</strong> (Trunkus Inferior)"
+          ],
+          [
+            "Posisi Khas",
+            "<strong>Waiter's tip</strong> (adduksi, endorotasi, pronasi)",
+            "<strong>Claw hand</strong> (kelemahan otot intrinsik tangan)"
+          ],
+          [
+            "Refleks Genggam (Grasp)",
+            "<strong>Positif (Utuh)</strong>",
+            "<strong>Negatif (Hilang)</strong>"
+          ],
+          [
+            "Horner Syndrome",
+            "Tidak ada",
+            "<strong>Sering positif</strong> (ptosis, miosis, anhidrosis)"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "Tanda Horner pada bayi baru lahir dengan kelemahan tangan → curiga avulsi radiks T1 (Klumpke)."
+  ],
+  "mnemonics": [
+    "<strong>Erb = Atas (C5–C6) = Waiter's Tip; Klumpke = Bawah (C8–T1) = Claw Hand + Horner.</strong>"
+  ],
+  "flashcards": [
+    {
+      "front": "Bayi lahir dengan distosia bahu, lengan kanan adduksi, rotasi internal, pronasi (waiter's tip), refleks genggam masih baik. Diagnosis & radiks?",
+      "back": "Erb-Duchenne Palsy — lesi radiks C5–C6."
+    },
+    {
+      "front": "Cedera pleksus brakialis C8–T1 dengan claw hand dan refleks genggam menghilang disebut?",
+      "back": "Klumpke Palsy (sering disertai Horner syndrome)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Bayi baru lahir pasca persalinan distosia bahu tampak lengan kanan menggantung, adduksi, rotasi internal, dan pronasi (waiter's tip), refleks Moro asimetris, refleks genggam (+). Radiks yang cedera?",
+      "options": [
+        "C5–C6 (Erb-Duchenne)",
+        "C7–C8",
+        "C8–T1 (Klumpke)",
+        "T1–T2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Waiter's tip posture dengan refleks genggam utuh pasca distosia bahu adalah gambaran khas Erb-Duchenne Palsy (C5–C6)."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "neuro-12",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3A",
+  "icon": "✋",
+  "title": "Neuropati Ekstremitas Atas (Radialis, Ulnaris, CTS)",
+  "subtitle": "Wrist drop, claw hand, ape hand, Tinel/Phalen sign, dan cedera N. Axillaris.",
+  "summary": "4 jebakan saraf ekstremitas atas yang WAJIB hafal di UKNPDPD: N. Axillaris, N. Radialis, N. Ulnaris, dan N. Medianus (CTS).",
+  "clinical_pearls": [
+    {
+      "label": "N. Radialis",
+      "text": "Fraktur midshaft humerus / Saturday night palsy → WRIST DROP (tidak bisa ekstensi pergelangan tangan)."
+    },
+    {
+      "label": "N. Ulnaris",
+      "text": "Fraktur epikondilus medial / Guyon canal → CLAW HAND (jari 4–5), Froment sign (+)."
+    },
+    {
+      "label": "N. Medianus (CTS)",
+      "text": "Kesemutan jari 1, 2, 3, & setengah jari 4; memburuk malam hari; Phalen (+) & Tinel (+); atrofi tenar (Ape hand)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Dislokasi Bahu</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">N. Axillaris → Deltoid Lemah</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#f59e0b\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Fraktur Humerus Tengah</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">N. Radialis → Wrist Drop</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Jari 4–5 + Claw Hand</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">N. Ulnaris → Froment (+)</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Jari 1–3,5 + Malam Hari</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">N. Medianus (CTS) → Phalen (+)</text></g></svg>",
+  "sections": [
+    {
+      "icon": "⚖️",
+      "title": "Tabel Cepat 4 Neuropati Ekstremitas Atas",
+      "table": {
+        "headers": [
+          "Nervus",
+          "Etiologi Klasik",
+          "Deformitas / Tes Khas"
+        ],
+        "rows": [
+          [
+            "<strong>N. Axillaris</strong>",
+            "Dislokasi bahu anterior / fraktur kolum humerus",
+            "Kelemahan abduksi bahu (deltoid), baal bahu lateral (<em>regimental badge</em>)"
+          ],
+          [
+            "<strong>N. Radialis</strong>",
+            "Fraktur 1/3 tengah humerus / <em>Saturday night palsy</em>",
+            "<strong>Wrist drop</strong> (tidak bisa dorsofleksi pergelangan)"
+          ],
+          [
+            "<strong>N. Ulnaris</strong>",
+            "Fraktur epikondilus medial / kompresi siku",
+            "<strong>Claw hand</strong> (jari 4–5), <strong>Froment sign (+)</strong>"
+          ],
+          [
+            "<strong>N. Medianus (CTS)</strong>",
+            "Gerakan berulang pergelangan, hamil, hipotiroid",
+            "Baal jari 1–3,5, <strong>Phalen & Tinel (+)</strong>, atrofi tenar (<em>Ape hand</em>)"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "Atrofi otot tenar berat pada CTS → indikasi rujuk bedah untuk <em>carpal tunnel release</em>."
+  ],
+  "mnemonics": [
+    "<strong>R-U-M:</strong> <strong>R</strong>adialis = Wrist drop; <strong>U</strong>lnaris = Claw hand; <strong>M</strong>edianus = CTS (Phalen/Tinel + Ape hand)."
+  ],
+  "flashcards": [
+    {
+      "front": "Pasien pasca fraktur 1/3 tengah humerus tidak mampu mengekstensikan pergelangan tangan (wrist drop). Saraf yang cedera?",
+      "back": "Nervus Radialis (berjalan di sulkus spiralis humerus)."
+    },
+    {
+      "front": "Tes provokasi khas untuk Carpal Tunnel Syndrome (N. Medianus)?",
+      "back": "Phalen test (fleksi pergelangan 60 detik), Tinel sign (ketuk terowongan karpal), dan Flick sign."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Perempuan 45 tahun penjahit mengeluh kesemutan di ibu jari, telunjuk, dan jari tengah kanan, memberat malam hari dan membaik saat dikibaskan. Tes Phalen (+). Saraf yang terjepit?",
+      "options": [
+        "Nervus Medianus",
+        "Nervus Ulnaris",
+        "Nervus Radialis",
+        "Nervus Axillaris"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kesemutan jari 1–3,5 + Flick sign + Phalen (+) adalah tanda klasik Carpal Tunnel Syndrome akibat kompresi Nervus Medianus."
+    }
+  ]
+}

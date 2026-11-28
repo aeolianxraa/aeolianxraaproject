@@ -1,7 +1,7 @@
 {
-  "version": "2026-11-28T13:55:25.607446Z",
+  "version": "2026-11-28T15:16:03.822249Z",
   "batchSize": 50,
-  "totalQuestions": 65,
+  "totalQuestions": 75,
   "stases": [
     {
       "name": "Psikiatri",
@@ -42,11 +42,11 @@
     {
       "name": "Anak",
       "slug": "anak",
-      "total": 3,
+      "total": 4,
       "batches": [
         {
           "index": 1,
-          "count": 3,
+          "count": 4,
           "path": "data/chunks/anak/batch-001.json"
         }
       ]
@@ -54,12 +54,17 @@
     {
       "name": "Neurologi",
       "slug": "neurologi",
-      "total": 50,
+      "total": 59,
       "batches": [
         {
           "index": 1,
           "count": 50,
           "path": "data/chunks/neurologi/batch-001.json"
+        },
+        {
+          "index": 2,
+          "count": 9,
+          "path": "data/chunks/neurologi/batch-002.json"
         }
       ]
     }

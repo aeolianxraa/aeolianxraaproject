@@ -1,0 +1,64 @@
+{
+  "id": "neuro-11",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3A",
+  "icon": "🔥",
+  "title": "Nyeri Neuropatik & Neuropati Diabetik",
+  "subtitle": "Beda nyeri nosiseptif vs neuropatik, pola glove & stocking, dan terapi Pregabalin/Gabapentin.",
+  "summary": "Nyeri akibat kerusakan sistem saraf somatosensorik (terbakar, tersetrum, kesemutan) yang sering muncul pada Diabetes Melitus tipe 2 kronis.",
+  "clinical_pearls": [
+    {
+      "label": "Nyeri Neuropatik",
+      "text": "Kualitas terbakar, tersengat listrik, kesemutan, alodinia (sentuhan ringan terasa nyeri), hiperalgesia."
+    },
+    {
+      "label": "Neuropati DM",
+      "text": "Pola simetris distal 'Glove and Stocking' (seperti memakai sarung tangan & kaus kaki)."
+    },
+    {
+      "label": "Obat Lini Pertama",
+      "text": "Pregabalin, Gabapentin, Duloxetin (SNRI), atau Amitriptilin (TCA) — BUKAN NSAID biasa!"
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Nyeri Terbakar / Kesemutan</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Cek Pola Glove & Stocking</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Konfirmasi Etiologi</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Cek GDS/HbA1c (DM)</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Terapi Lini 1</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Pregabalin / Gabapentin</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#38bdf8\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Alternatif / Kontrol</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Amitriptilin + Kontrol Gula</text></g></svg>",
+  "sections": [
+    {
+      "icon": "💊",
+      "title": "Pilihan Obat Nyeri Neuropatik",
+      "bullets": [
+        "<strong>Antikonvulsan (Lini 1):</strong> <strong>Gabapentin</strong> atau <strong>Pregabalin</strong> (pilihan utama karena efek samping lebih minimal pada lansia).",
+        "<strong>Antidepresan (Lini 1):</strong> <strong>Amitriptilin</strong> (TCA — hati-hati efek antikolinergik pada lansia) atau <strong>Duloxetin</strong> (SNRI).",
+        "<strong>Perawatan Kaki DM:</strong> Cek monofilamen 10 g rutin untuk mencegah ulkus diabetikum tanpa nyeri."
+      ]
+    }
+  ],
+  "red_flags": [
+    "Ulkus kaki tanpa rasa nyeri + infeksi cepat meluas → rujuk perawatan kaki diabetik segera."
+  ],
+  "mnemonics": [
+    "<strong>Glove & Stocking = Neuropati DM → Gabapentin / Pregabalin / Amitriptilin!</strong>"
+  ],
+  "flashcards": [
+    {
+      "front": "Pola distribusi sensorik khas pada Neuropati Diabetik?",
+      "back": "Glove and stocking (simetris di ujung kedua tangan dan kaki)."
+    },
+    {
+      "front": "Obat lini pertama untuk nyeri neuropatik diabetik?",
+      "back": "Pregabalin, Gabapentin, Duloxetin, atau Amitriptilin."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Laki-laki 55 tahun dengan DM tipe 2 10 tahun mengeluh kedua kaki dan tangan terasa kebas dan seperti terbakar (pola kaus kaki & sarung tangan). Terapi nyeri lini pertama?",
+      "options": [
+        "Gabapentin / Pregabalin",
+        "Ibuprofen 3x400 mg",
+        "Parasetamol 3x500 mg",
+        "Kolkisin"
+      ],
+      "answerIndex": 0,
+      "explanation": "Nyeri neuropatik diabetik (glove & stocking) diterapi dengan Gabapentin/Pregabalin, Duloxetin, atau Amitriptilin."
+    }
+  ]
+}

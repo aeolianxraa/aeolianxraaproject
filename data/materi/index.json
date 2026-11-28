@@ -105,6 +105,106 @@
           "path": "data/materi/neurologi/10-epilepsi-status-epileptikus.json",
           "flashcardCount": 3,
           "quizCount": 2
+        },
+        {
+          "id": "neuro-11",
+          "title": "Nyeri Neuropatik & Neuropati Diabetik",
+          "skdi": "SKDI 3A",
+          "icon": "🔥",
+          "subtitle": "Beda nyeri nosiseptif vs neuropatik, pola glove & stocking, dan terapi Pregabalin/Gabapentin.",
+          "path": "data/materi/neurologi/11-nyeri-neuropatik-dm.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-12",
+          "title": "Neuropati Ekstremitas Atas (Radialis, Ulnaris, CTS)",
+          "skdi": "SKDI 3A",
+          "icon": "✋",
+          "subtitle": "Wrist drop, claw hand, ape hand, Tinel/Phalen sign, dan cedera N. Axillaris.",
+          "path": "data/materi/neurologi/12-neuropati-ekstremitas-atas.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-13",
+          "title": "Neuropati Ekstremitas Bawah (TTS & Peroneus)",
+          "skdi": "SKDI 3A",
+          "icon": "🦶",
+          "subtitle": "Foot drop (N. Peroneus Komunis) vs Tarsal Tunnel Syndrome (N. Tibialis Posterior).",
+          "path": "data/materi/neurologi/13-neuropati-ekstremitas-bawah.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-14",
+          "title": "Pleksopati Brakialis (Erb vs Klumpke)",
+          "skdi": "SKDI 3A",
+          "icon": "💪",
+          "subtitle": "Waiter's tip (C5–C6 Erb-Duchenne) vs Claw hand + Horner (C8–T1 Klumpke).",
+          "path": "data/materi/neurologi/14-pleksopati-brakialis.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-15",
+          "title": "Radikulopati & Herniated Nucleus Pulposus (HNP)",
+          "skdi": "SKDI 3A",
+          "icon": "🦴",
+          "subtitle": "Lasegue/SLR, Bragard/Sicard, lokalisasi L4–L5–S1, dan kegawatdaruratan Cauda Equina.",
+          "path": "data/materi/neurologi/15-radikulopati-hnp.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-16",
+          "title": "Myasthenia Gravis (MG)",
+          "skdi": "SKDI 3A / 3B",
+          "icon": "👁️",
+          "subtitle": "Kelemahan fluktuatif memberat sore hari, ptosis, tes Wartenberg/Ice-pack, dan Piridostigmin.",
+          "path": "data/materi/neurologi/16-myasthenia-gravis.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-17",
+          "title": "Guillain-Barré Syndrome (GBS) & Poliomielitis",
+          "skdi": "SKDI 3A / 3B",
+          "icon": "🦵",
+          "subtitle": "Paralisis asenden simetris + disosiasi sitoalbuminemik (GBS) vs lumpuh layuh asimetris (Polio).",
+          "path": "data/materi/neurologi/17-gbs-poliomielitis.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-18",
+          "title": "ALS, Multiple Sclerosis & Syringomyelia",
+          "skdi": "SKDI 2",
+          "icon": "🧬",
+          "subtitle": "UMN+LMN tanpa sensorik (ALS), neuritis optik & Lhermitte (MS), dan cape-like loss (Syringomyelia).",
+          "path": "data/materi/neurologi/18-als-ms-syringomyelia.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-19",
+          "title": "Parkinson Disease & Gangguan Gerakan",
+          "skdi": "SKDI 3A / 2",
+          "icon": "🤝",
+          "subtitle": "TRAP (Resting tremor, Cogwheel rigidity, Bradikinesia), Levodopa+Carbidopa, & Triheksifenidil.",
+          "path": "data/materi/neurologi/19-parkinson-hiperkinetik.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-20",
+          "title": "Vertigo (BPPV vs Sentral) & Horner Syndrome",
+          "skdi": "SKDI 4A / 2",
+          "icon": "🌀",
+          "subtitle": "Dix-Hallpike, manuver Epley, Betahistin, beda vertigo perifer vs sentral, & Trias Horner.",
+          "path": "data/materi/neurologi/20-vertigo-bppv-horner.json",
+          "flashcardCount": 2,
+          "quizCount": 1
         }
       ]
     },
