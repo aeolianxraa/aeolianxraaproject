@@ -1,4 +1,4 @@
-import { firebaseConfig, isFirebaseConfigured } from './firebase-config.js';
+import { firebaseConfig, isFirebaseConfigured } from './firebase-config.js?v=24';
 import { sanitizeUserState } from './sync-logic.js';
 
 const FIREBASE_SDK_VERSION = '11.6.0';

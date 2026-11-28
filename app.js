@@ -1,5 +1,5 @@
-import { firebaseConfig } from './firebase-config.js';
-import { createFirebaseClient, formatAuthError } from './firebase-client.js';
+import { firebaseConfig } from './firebase-config.js?v=24';
+import { createFirebaseClient, formatAuthError } from './firebase-client.js?v=24';
 import {
   STORAGE_KEYS,
   normalizeStreak,
