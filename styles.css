@@ -2310,3 +2310,49 @@ input, textarea {
   font-size: 0.78rem;
   line-height: 1.45;
 }
+
+/* Full-screen Initial Welcome / Auth Gate Mode */
+.modal.auth-gate-mode {
+  background: rgba(8, 13, 26, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  z-index: 1200;
+}
+[data-theme="light"] .modal.auth-gate-mode {
+  background: rgba(241, 245, 249, 0.96);
+}
+.modal.auth-gate-mode #btnCloseAuth {
+  display: none;
+}
+
+/* Email Verification Panel */
+.auth-verify-card {
+  padding: 16px 14px;
+  border-radius: 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  text-align: center;
+  margin-bottom: 14px;
+}
+.auth-verify-icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+.auth-verify-card strong {
+  display: block;
+  font-size: 0.98rem;
+  margin-bottom: 6px;
+}
+.auth-verify-card p {
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0 0 8px;
+}
+.auth-verify-note {
+  font-size: 0.76rem !important;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: var(--accent-dim);
+  color: var(--accent) !important;
+}

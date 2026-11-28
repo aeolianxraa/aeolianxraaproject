@@ -1,5 +1,5 @@
 import { firebaseConfig } from './firebase-config.js?v=24';
-import { createFirebaseClient, formatAuthError } from './firebase-client.js?v=24';
+import { createFirebaseClient, formatAuthError } from './firebase-client.js?v=25';
 import {
   STORAGE_KEYS,
   normalizeStreak,
@@ -66,9 +66,34 @@ let pendingAuthRetryOnOnline = false;
 let syncStatus = 'idle'; // 'idle' | 'syncing' | 'synced' | 'offline' | 'error'
 let syncTimer = null;
 let activeAuthTab = 'login';
+let isAuthGateMode = false;
 let authQueue = Promise.resolve();
 let isHydratingBanks = false;
 let pendingHydration = false;
+
+const SESSION_GUEST_CHOSEN_KEY = 'ukmppd_guest_chosen';
+
+function hasChosenGuestInSession() {
+  try {
+    return typeof sessionStorage !== 'undefined' && sessionStorage.getItem(SESSION_GUEST_CHOSEN_KEY) === '1';
+  } catch (_) {
+    return false;
+  }
+}
+
+function markGuestChosenInSession() {
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.setItem(SESSION_GUEST_CHOSEN_KEY, '1');
+    }
+  } catch (_) {
+    // Abaikan jika sessionStorage tidak tersedia
+  }
+}
+
+function isUserVerified(user) {
+  return Boolean(user) && user.emailVerified !== false;
+}
 
 function isPlainObject(val) {
   return Boolean(val) && typeof val === 'object' && !Array.isArray(val);
@@ -1787,9 +1812,14 @@ function updateAuthUI() {
   const topBtn = $('btnAuthTop');
   const unconfiguredBox = $('authUnconfiguredBox');
   const loggedOutPanel = $('authLoggedOutPanel');
+  const verifyPanel = $('authVerifyPanel');
   const loggedInPanel = $('authLoggedInPanel');
   const userEmailEl = $('authUserEmail');
+  const verifyEmailEl = $('authVerifyEmail');
   const syncBadge = $('authSyncStatus');
+
+  const isUnverified = Boolean(currentUser && currentUser.emailVerified === false);
+  const isVerifiedSignedIn = isUserVerified(currentUser);
 
   if (unconfiguredBox) {
     unconfiguredBox.classList.toggle('hidden', configured);
@@ -1798,7 +1828,7 @@ function updateAuthUI() {
   const activeUid = localStorage.getItem(STORAGE_KEYS.ACTIVE_UID);
   if (topBtn) {
     topBtn.classList.remove('signed-in', 'sync-pending');
-    if (currentUser) {
+    if (isVerifiedSignedIn) {
       const label = currentUser.email ? currentUser.email.split('@')[0] : 'Akun';
       topBtn.textContent = `✓ ${label}`;
       topBtn.title = `Masuk sebagai ${currentUser.email || 'Pengguna'}`;
@@ -1806,6 +1836,10 @@ function updateAuthUI() {
       if (syncStatus === 'offline' || syncStatus === 'error' || needsInitialReconcile) {
         topBtn.classList.add('sync-pending');
       }
+    } else if (isUnverified) {
+      topBtn.textContent = '⚠️ Verifikasi';
+      topBtn.title = 'Email belum diverifikasi — klik untuk verifikasi';
+      topBtn.classList.add('sync-pending');
     } else if (!configured) {
       topBtn.textContent = '👤 Tamu';
       topBtn.title = 'Mode Tamu (Firebase belum dikonfigurasi)';
@@ -1820,9 +1854,14 @@ function updateAuthUI() {
   }
 
   if (loggedOutPanel) loggedOutPanel.classList.toggle('hidden', Boolean(currentUser));
-  if (loggedInPanel) loggedInPanel.classList.toggle('hidden', !currentUser);
+  if (verifyPanel) verifyPanel.classList.toggle('hidden', !isUnverified);
+  if (loggedInPanel) loggedInPanel.classList.toggle('hidden', !isVerifiedSignedIn);
 
-  if (currentUser && userEmailEl) {
+  if (isUnverified && verifyEmailEl) {
+    verifyEmailEl.textContent = currentUser.email || '-';
+  }
+
+  if (isVerifiedSignedIn && userEmailEl) {
     userEmailEl.textContent = currentUser.email || currentUser.uid;
   }
 
@@ -1847,25 +1886,37 @@ function updateAuthUI() {
   });
 }
 
-function openAuthModal() {
+function openAuthModal(opts = {}) {
   const modal = $('authModal');
   if (!modal) return;
-  showAuthFeedback('');
+  isAuthGateMode = Boolean(opts.gate);
+  modal.classList.toggle('auth-gate-mode', isAuthGateMode);
+  const titleEl = $('authModalTitle');
+  if (titleEl) {
+    titleEl.textContent = isAuthGateMode ? 'Selamat Datang di UKNPDPD Prep' : 'Akun & Sinkronisasi';
+  }
+  if (!opts.keepFeedback) {
+    showAuthFeedback('');
+  }
   updateAuthUI();
   modal.classList.remove('hidden');
 }
 
-function closeAuthModal() {
+function closeAuthModal(opts = {}) {
   const modal = $('authModal');
   if (!modal) return;
+  if (isAuthGateMode && !opts.force) return;
+  isAuthGateMode = false;
+  modal.classList.remove('auth-gate-mode');
   modal.classList.add('hidden');
 }
 
 function scheduleCloudSync(delayMs = 800) {
-  const hasActiveSession = Boolean(currentUser || localStorage.getItem(STORAGE_KEYS.ACTIVE_UID));
+  if (currentUser && currentUser.emailVerified === false) return;
+  const hasActiveSession = Boolean(isUserVerified(currentUser) || localStorage.getItem(STORAGE_KEYS.ACTIVE_UID));
   if (!hasActiveSession) return;
   localStorage.setItem(STORAGE_KEYS.DIRTY_SYNC, '1');
-  if (!currentUser || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
+  if (!isUserVerified(currentUser) || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
     syncStatus = (typeof navigator !== 'undefined' && navigator.onLine === false) ? 'offline' : 'error';
     updateAuthUI();
     return;
@@ -1877,7 +1928,7 @@ function scheduleCloudSync(delayMs = 800) {
 }
 
 async function flushCloudSync(opts = {}) {
-  if (!currentUser) return { ok: false, reason: 'signed-out' };
+  if (!isUserVerified(currentUser)) return { ok: false, reason: currentUser ? 'unverified' : 'signed-out' };
   if (syncTimer) {
     clearTimeout(syncTimer);
     syncTimer = null;
@@ -1935,6 +1986,18 @@ async function flushCloudSync(opts = {}) {
 
 function enqueueAuthSync(user, { notifyOnSuccess = false } = {}) {
   authQueue = authQueue.then(async () => {
+    if (user && user.emailVerified === false) {
+      currentUser = user;
+      hasCloudDoc = false;
+      needsInitialReconcile = false;
+      syncStatus = 'idle';
+      updateAuthUI();
+      if (notifyOnSuccess) {
+        showAuthFeedback('Akun dibuat! Cek inbox/spam email kamu dan klik tautan verifikasi untuk mengaktifkan sinkronisasi Cloud.', 'info');
+      }
+      return;
+    }
+
     const targetUid = user?.uid || null;
     const prevUidInMemory = currentUser?.uid || null;
     if (targetUid !== prevUidInMemory) {
@@ -1954,6 +2017,7 @@ function enqueueAuthSync(user, { notifyOnSuccess = false } = {}) {
         hasCloudDoc &&
         !isDirty
       ) {
+        if (isAuthGateMode) closeAuthModal({ force: true });
         if (notifyOnSuccess) {
           showAuthFeedback('Berhasil masuk! Data lokal dan cloud telah disinkronkan.', 'success');
         }
@@ -1977,6 +2041,9 @@ function enqueueAuthSync(user, { notifyOnSuccess = false } = {}) {
       syncStatus = user ? 'synced' : 'idle';
       applyUserStateToUi(res.state);
       updateAuthUI();
+      if (user && isAuthGateMode) {
+        closeAuthModal({ force: true });
+      }
       if (notifyOnSuccess && user) {
         showAuthFeedback('Berhasil masuk! Data lokal dan cloud telah disinkronkan.', 'success');
       }
@@ -2008,11 +2075,78 @@ function setFormBusy(form, busy, busyText) {
 }
 
 function initAuthAndSync() {
-  if ($('btnAuthTop')) $('btnAuthTop').onclick = openAuthModal;
-  if ($('btnCloseAuth')) $('btnCloseAuth').onclick = closeAuthModal;
+  if ($('btnAuthTop')) $('btnAuthTop').onclick = () => openAuthModal({ gate: false });
+  if ($('btnCloseAuth')) $('btnCloseAuth').onclick = () => closeAuthModal();
   if ($('authModal')) {
     $('authModal').onclick = (e) => {
-      if (e.target === $('authModal')) closeAuthModal();
+      if (e.target === $('authModal') && !isAuthGateMode) closeAuthModal();
+    };
+  }
+
+  if ($('btnAuthGuestContinue')) {
+    $('btnAuthGuestContinue').onclick = () => {
+      markGuestChosenInSession();
+      closeAuthModal({ force: true });
+    };
+  }
+
+  if ($('btnAuthCheckVerify')) {
+    $('btnAuthCheckVerify').onclick = async () => {
+      const btn = $('btnAuthCheckVerify');
+      btn.disabled = true;
+      showAuthFeedback('');
+      try {
+        const refreshed = await firebaseClient.reloadUser();
+        if (refreshed && refreshed.emailVerified) {
+          await enqueueAuthSync(refreshed, { notifyOnSuccess: true });
+        } else {
+          showAuthFeedback('Email masih belum terverifikasi. Pastikan kamu sudah mengklik tautan di inbox/spam lalu coba lagi.', 'error');
+        }
+      } catch (err) {
+        showAuthFeedback(formatAuthError(err), 'error');
+      } finally {
+        btn.disabled = false;
+      }
+    };
+  }
+
+  if ($('btnAuthResendVerify')) {
+    $('btnAuthResendVerify').onclick = async () => {
+      const btn = $('btnAuthResendVerify');
+      btn.disabled = true;
+      showAuthFeedback('');
+      try {
+        await firebaseClient.resendVerification();
+        showAuthFeedback('Email verifikasi baru telah dikirim! Periksa inbox atau folder spam kamu.', 'success');
+      } catch (err) {
+        showAuthFeedback(formatAuthError(err), 'error');
+      } finally {
+        btn.disabled = false;
+      }
+    };
+  }
+
+  if ($('btnAuthVerifyGuest')) {
+    $('btnAuthVerifyGuest').onclick = () => {
+      markGuestChosenInSession();
+      closeAuthModal({ force: true });
+    };
+  }
+
+  if ($('btnAuthVerifyLogout')) {
+    $('btnAuthVerifyLogout').onclick = async () => {
+      const btn = $('btnAuthVerifyLogout');
+      btn.disabled = true;
+      try {
+        await firebaseClient.logout();
+        await enqueueAuthSync(null);
+        switchAuthTab('register');
+        showAuthFeedback('Kamu keluar dari akun yang belum diverifikasi. Silakan daftar dengan email yang aktif.', 'info');
+      } catch (err) {
+        showAuthFeedback(formatAuthError(err), 'error');
+      } finally {
+        btn.disabled = false;
+      }
     };
   }
 
@@ -2178,6 +2312,14 @@ function initAuthAndSync() {
   });
 
   updateAuthUI();
+  if (
+    firebaseClient.isConfigured() &&
+    !currentUser &&
+    !localStorage.getItem(STORAGE_KEYS.ACTIVE_UID) &&
+    !hasChosenGuestInSession()
+  ) {
+    openAuthModal({ gate: true });
+  }
   attachAuthListener();
 }
 

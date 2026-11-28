@@ -58,8 +58,14 @@ export function formatAuthError(err) {
   if (code.includes('auth/requires-recent-login')) {
     return 'Demi keamanan, silakan keluar dan masuk kembali terlebih dahulu.';
   }
+  if (code.includes('auth/email-not-verified')) {
+    return 'Email belum diverifikasi. Klik tautan verifikasi di inbox atau folder spam email kamu.';
+  }
+  if (code.includes('auth/cooldown')) {
+    return err?.userMessage || 'Tunggu beberapa detik sebelum mencoba lagi.';
+  }
   if (code.includes('permission-denied')) {
-    return 'Akses ditolak oleh Firestore Security Rules. Pastikan firestore.rules sudah dipublikasikan.';
+    return 'Akses ditolak oleh Firestore Security Rules. Pastikan email sudah diverifikasi dan firestore.rules sudah dipublikasikan.';
   }
   return err?.userMessage || 'Terjadi gangguan autentikasi. Silakan coba lagi.';
 }
@@ -157,10 +163,13 @@ export function createFirebaseClient(options = {}) {
     return sdk.authMod.onAuthStateChanged(auth, callback);
   }
 
+  const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  let lastVerificationSentAt = 0;
+
   async function register(email, password) {
-    const cleanEmail = String(email || '').trim();
-    if (!cleanEmail) {
-      const err = new Error('Email wajib diisi.');
+    const cleanEmail = String(email || '').trim().toLowerCase();
+    if (!cleanEmail || !EMAIL_REGEX.test(cleanEmail)) {
+      const err = new Error('Format email tidak valid.');
       err.code = 'auth/invalid-email';
       throw err;
     }
@@ -171,11 +180,54 @@ export function createFirebaseClient(options = {}) {
     }
     const { authMod } = await requireReady();
     const cred = await authMod.createUserWithEmailAndPassword(auth, cleanEmail, password);
+    if (cred?.user && typeof authMod.sendEmailVerification === 'function') {
+      try {
+        await authMod.sendEmailVerification(cred.user);
+        lastVerificationSentAt = Date.now();
+      } catch (_) {
+        // Tetap lanjutkan; user bisa klik Kirim Ulang Verifikasi di UI
+      }
+    }
     return cred.user;
   }
 
+  async function resendVerification() {
+    const { authMod } = await requireReady();
+    const user = auth?.currentUser;
+    if (!user) {
+      const err = new Error('Tidak ada sesi akun aktif.');
+      err.code = 'auth/user-not-found';
+      throw err;
+    }
+    const now = Date.now();
+    const waitSec = Math.ceil((45000 - (now - lastVerificationSentAt)) / 1000);
+    if (lastVerificationSentAt > 0 && waitSec > 0) {
+      const err = new Error('Tunggu sebentar sebelum kirim ulang.');
+      err.code = 'auth/cooldown';
+      err.userMessage = `Tunggu ${waitSec} detik lagi sebelum mengirim ulang email verifikasi.`;
+      throw err;
+    }
+    if (typeof authMod.sendEmailVerification === 'function') {
+      await authMod.sendEmailVerification(user);
+      lastVerificationSentAt = Date.now();
+    }
+    return true;
+  }
+
+  async function reloadUser() {
+    const { authMod } = await requireReady();
+    const user = auth?.currentUser;
+    if (!user) return null;
+    if (typeof authMod.reload === 'function') {
+      await authMod.reload(user);
+    } else if (typeof user.reload === 'function') {
+      await user.reload();
+    }
+    return auth.currentUser;
+  }
+
   async function login(email, password) {
-    const cleanEmail = String(email || '').trim();
+    const cleanEmail = String(email || '').trim().toLowerCase();
     if (!cleanEmail) {
       const err = new Error('Email wajib diisi.');
       err.code = 'auth/invalid-email';
@@ -197,7 +249,7 @@ export function createFirebaseClient(options = {}) {
   }
 
   async function resetPassword(email) {
-    const cleanEmail = String(email || '').trim();
+    const cleanEmail = String(email || '').trim().toLowerCase();
     if (!cleanEmail) {
       const err = new Error('Email wajib diisi.');
       err.code = 'auth/invalid-email';
@@ -272,6 +324,8 @@ export function createFirebaseClient(options = {}) {
     login,
     logout,
     resetPassword,
+    resendVerification,
+    reloadUser,
     fetchUserProgress,
     saveUserProgress
   };

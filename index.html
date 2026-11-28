@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=22" />
+  <link rel="stylesheet" href="styles.css?v=25" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -482,6 +482,27 @@
           </p>
         </div>
 
+        <!-- PANEL VERIFIKASI EMAIL -->
+        <div id="authVerifyPanel" class="hidden">
+          <div class="auth-verify-card">
+            <div class="auth-verify-icon">📩</div>
+            <strong>Verifikasi Email Diperlukan</strong>
+            <p>
+              Kami telah mengirim tautan verifikasi ke <strong id="authVerifyEmail">-</strong>.
+              Buka inbox atau folder spam, klik tautan verifikasi, lalu tekan tombol di bawah agar sinkronisasi Cloud aktif.
+            </p>
+            <p class="auth-verify-note">
+              Perlindungan anti-spam: akun dengan email yang belum diverifikasi tidak dapat menyimpan data ke server.
+            </p>
+          </div>
+          <div class="auth-actions-stack">
+            <button id="btnAuthCheckVerify" type="button" class="btn-primary btn-full">✅ Saya Sudah Verifikasi (Cek Ulang)</button>
+            <button id="btnAuthResendVerify" type="button" class="btn-secondary btn-full">📩 Kirim Ulang Email Verifikasi</button>
+            <button id="btnAuthVerifyGuest" type="button" class="btn-secondary btn-full">Lanjut Mode Tamu Dulu</button>
+            <button id="btnAuthVerifyLogout" type="button" class="btn-secondary btn-full">Keluar / Ganti Email</button>
+          </div>
+        </div>
+
         <!-- PANEL LOGGED IN -->
         <div id="authLoggedInPanel" class="hidden">
           <div class="auth-profile-card">
@@ -503,6 +524,6 @@
     </div>
   </div>
 
-  <script type="module" src="app.js?v=24"></script>
+  <script type="module" src="app.js?v=25"></script>
 </body>
 </html>

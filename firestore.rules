@@ -1,0 +1,149 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Collection: users
+// Document ID: {userId} (must match Firebase Auth request.auth.uid)
+// Fields:
+//   - uid: string (required, immutable, == request.auth.uid, 1..128 chars)
+//   - email: string (required, <= 254 chars, valid email or empty string)
+//   - masteredIds: list (required, max 5000 question IDs)
+//   - masteredStaseMap: map (required, max 5000 entries mapping qId -> stase)
+//   - wrongIds: list (required, max 5000 question IDs)
+//   - savedIds: list (required, max 5000 question IDs)
+//   - streak: map (required, keys: ['count', 'lastDate']; count int 0..10000; lastDate YYYY-MM-DD or '')
+//   - theme: string (required, 'dark' or 'light')
+//   - createdAt: timestamp (required, immutable after create)
+//   - updatedAt: timestamp (required)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isEmailVerified() {
+      return isAuthenticated() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isVerifiedOwner(userId) {
+      return isOwner(userId) && isEmailVerified();
+    }
+
+    function uidUnchanged() {
+      return !('uid' in request.resource.data) ||
+        request.resource.data.uid == request.auth.uid;
+    }
+
+    function uidNotModified() {
+      return !('uid' in request.resource.data) ||
+        request.resource.data.uid == resource.data.uid;
+    }
+
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    function isValidEmail(email) {
+      return email is string &&
+        email.size() <= 254 &&
+        email.matches('^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$');
+    }
+
+    function isValidList(listVal, maxSize) {
+      return listVal is list && listVal.size() <= maxSize;
+    }
+
+    function isValidStreak(streak) {
+      return streak is map &&
+        streak.keys().hasAll(['count', 'lastDate']) &&
+        streak.keys().hasOnly(['count', 'lastDate']) &&
+        streak.count is int &&
+        streak.count >= 0 &&
+        streak.count <= 10000 &&
+        streak.lastDate is string &&
+        streak.lastDate.size() <= 10 &&
+        (streak.lastDate == '' || streak.lastDate.matches('^\\d{4}-\\d{2}-\\d{2}$'));
+    }
+
+    // ===============================================================
+    // Domain Validator (Enforced on BOTH create and update)
+    // ===============================================================
+
+    function isValidUserProgress(data) {
+      let allowedFields = [
+        'uid',
+        'email',
+        'masteredIds',
+        'masteredStaseMap',
+        'wrongIds',
+        'savedIds',
+        'streak',
+        'theme',
+        'createdAt',
+        'updatedAt'
+      ];
+
+      return hasRequiredFields(allowedFields) &&
+        hasOnlyAllowedFields(allowedFields) &&
+        data.uid is string &&
+        data.uid == request.auth.uid &&
+        data.uid.size() > 0 &&
+        data.uid.size() <= 128 &&
+        data.email is string &&
+        data.email.size() <= 254 &&
+        (data.email == '' || isValidEmail(data.email)) &&
+        isValidList(data.masteredIds, 5000) &&
+        data.masteredStaseMap is map &&
+        data.masteredStaseMap.size() <= 5000 &&
+        isValidList(data.wrongIds, 5000) &&
+        isValidList(data.savedIds, 5000) &&
+        isValidStreak(data.streak) &&
+        data.theme is string &&
+        data.theme in ['dark', 'light'] &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /users/{userId} {
+      allow read, delete: if isVerifiedOwner(userId);
+      allow create: if isVerifiedOwner(userId) &&
+        uidUnchanged() &&
+        isValidUserProgress(request.resource.data);
+      allow update: if isVerifiedOwner(userId) &&
+        uidNotModified() &&
+        areImmutableFieldsUnchanged(['uid', 'createdAt']) &&
+        isValidUserProgress(request.resource.data);
+    }
+
+    // Default deny for all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
