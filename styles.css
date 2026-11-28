@@ -1629,3 +1629,87 @@ input, textarea {
   background: rgba(8, 16, 30, 0.18);
   color: #08101e;
 }
+
+/* Dedicated Landing / Menu Utama View */
+.landing-hero {
+  margin-top: 12px;
+  margin-bottom: 24px;
+}
+.landing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.landing-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding: 22px 20px;
+  border-radius: 18px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  min-height: 210px;
+}
+.landing-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 14px 32px rgba(56, 189, 248, 0.16);
+}
+.landing-card-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.landing-card-icon {
+  font-size: 1.7rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.landing-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+.landing-badge-online {
+  background: rgba(45, 212, 191, 0.14);
+  color: var(--accent-2);
+}
+.landing-card h2 {
+  font-size: 1.18rem;
+  margin-bottom: 8px;
+}
+.landing-card p {
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.5;
+  flex: 1;
+  margin-bottom: 16px;
+}
+.landing-cta {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+@media (max-width: 600px) {
+  .landing-grid {
+    grid-template-columns: 1fr;
+  }
+  .landing-card {
+    min-height: auto;
+  }
+}

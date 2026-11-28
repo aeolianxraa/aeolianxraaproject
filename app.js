@@ -253,11 +253,12 @@ async function init() {
   }
 
   renderHome();
+  showView('viewLanding');
   bindEvents();
 }
 
 function showView(viewId) {
-  ['viewHome', 'viewQuiz', 'viewResult', 'viewMateriList', 'viewMateriDetail'].forEach((id) => {
+  ['viewLanding', 'viewHome', 'viewQuiz', 'viewResult', 'viewMateriList', 'viewMateriDetail'].forEach((id) => {
     const el = $(id);
     if (!el) return;
     const active = id === viewId;
@@ -773,13 +774,15 @@ function bindEvents() {
   };
 
   $('btnStart').onclick = () => startSession();
-  $('btnHome').onclick = renderHome;
+  $('btnHome').onclick = () => showView('viewLanding');
   $('btnBackHome').onclick = renderHome;
 
-  // Materi (Full Online)
+  // Landing / Menu Utama & Materi (Full Online)
+  if ($('btnLandingSoal')) $('btnLandingSoal').onclick = () => renderHome();
+  if ($('btnLandingMateri')) $('btnLandingMateri').onclick = () => openMateriList();
+  if ($('btnSoalBackLanding')) $('btnSoalBackLanding').onclick = () => showView('viewLanding');
   if ($('btnMateriTop')) $('btnMateriTop').onclick = () => openMateriList();
-  if ($('btnHubMateri')) $('btnHubMateri').onclick = () => openMateriList();
-  if ($('btnMateriBackHome')) $('btnMateriBackHome').onclick = renderHome;
+  if ($('btnMateriBackHome')) $('btnMateriBackHome').onclick = () => showView('viewLanding');
   if ($('btnMateriBackList')) $('btnMateriBackList').onclick = () => showView('viewMateriList');
   if ($('btnMateriRetry')) $('btnMateriRetry').onclick = () => openMateriList();
   if ($('materiSearchInput')) {
