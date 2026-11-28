@@ -848,7 +848,9 @@ function renderQuestion() {
   const imgWrap = $('qImageWrap');
   if (imgWrap) {
     if (q.image) {
-      imgWrap.innerHTML = `<img src="${q.image}" alt="Gambar penunjang soal" loading="lazy" onclick="window.open('${q.image}','_blank')" /><span class="q-image-caption">Klik gambar untuk memperbesar</span>`;
+      imgWrap.innerHTML = `<img src="${q.image}" alt="Gambar penunjang soal" loading="lazy" /><span class="q-image-caption">Klik gambar untuk memperbesar (tetap di halaman ini)</span>`;
+      const imgEl = imgWrap.querySelector('img');
+      if (imgEl) imgEl.onclick = () => openImageZoom(q.image, 'Gambar Penunjang Soal');
       imgWrap.classList.remove('hidden');
     } else {
       imgWrap.innerHTML = '';
@@ -1413,9 +1415,9 @@ function renderMateriDetail(data) {
     ? `<section class="materi-section-card materi-pane" data-pane="ringkasan">
          <div class="materi-section-label">🖼️ Ilustrasi &amp; Gambar Klinis</div>
          <div class="materi-gallery">
-           ${data.images.map((img) => `
+           ${data.images.map((img, i) => `
              <figure class="materi-figure">
-               <img src="${img.url}" alt="${img.caption || data.title}" loading="lazy" onclick="window.open('${img.url}','_blank')" />
+               <img src="${img.url}" alt="${img.caption || data.title}" loading="lazy" data-zoom-idx="${i}" />
                ${img.caption ? `<figcaption>${img.caption}</figcaption>` : ''}
              </figure>`).join('')}
          </div>
@@ -1516,6 +1518,13 @@ function renderMateriDetail(data) {
     <div class="materi-pane" data-pane="flashcard">${flashcardHtml}</div>
     <div class="materi-pane" data-pane="quiz">${quizHtml}</div>
   `;
+
+  container.querySelectorAll('.materi-figure img[data-zoom-idx]').forEach((imgEl) => {
+    imgEl.onclick = () => {
+      const item = data.images?.[Number(imgEl.dataset.zoomIdx)];
+      if (item) openImageZoom(item.url, item.caption || data.title);
+    };
+  });
 
   container.querySelectorAll('.materi-subtab').forEach((btn) => {
     btn.onclick = () => {
@@ -2525,6 +2534,31 @@ function initAuthAndSync() {
     openAuthModal({ gate: true });
   }
   attachAuthListener();
+}
+
+function openImageZoom(url, caption = '') {
+  const modal = $('imageZoomModal');
+  const img = $('imageZoomImg');
+  const cap = $('imageZoomCaption');
+  if (!modal || !img) return;
+  img.src = url;
+  if (cap) {
+    cap.textContent = caption;
+    cap.classList.toggle('hidden', !caption);
+  }
+  modal.classList.remove('hidden');
+}
+
+function closeImageZoom() {
+  const modal = $('imageZoomModal');
+  if (modal) modal.classList.add('hidden');
+}
+
+if ($('btnCloseImageZoom')) $('btnCloseImageZoom').onclick = closeImageZoom;
+if ($('imageZoomModal')) {
+  $('imageZoomModal').onclick = (e) => {
+    if (e.target === $('imageZoomModal')) closeImageZoom();
+  };
 }
 
 init();

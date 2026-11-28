@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=27" />
+  <link rel="stylesheet" href="styles.css?v=30" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -523,8 +523,16 @@
         </div>
       </div>
     </div>
+    <!-- IMAGE ZOOM LIGHTBOX MODAL (IN-PAGE, AMAN UNTUK ANTI-CHEAT MODE SERIUS) -->
+    <div id="imageZoomModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Perbesar Gambar">
+      <div class="image-zoom-content">
+        <button id="btnCloseImageZoom" class="btn-icon image-zoom-close" type="button" title="Tutup">✕</button>
+        <img id="imageZoomImg" src="" alt="Perbesar gambar medis" />
+        <p id="imageZoomCaption" class="image-zoom-caption hidden"></p>
+      </div>
+    </div>
   </div>
 
-  <script type="module" src="app.js?v=29"></script>
+  <script type="module" src="app.js?v=30"></script>
 </body>
 </html>
