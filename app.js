@@ -1355,13 +1355,31 @@ async function openMateriDetail(topicMeta) {
 
 function renderMateriDetail(data) {
   const container = $('materiDetailContent');
+  // Variasi tema warna otomatis berdasarkan ID topik (4 tema berbeda agar tidak monoton)
+  const idHash = String(data.id || data.title || '').split('').reduce((a, c) => a + c.charCodeAt(0), 0);
+  const themeIdx = idHash % 4;
+  container.className = `materi-detail-wrap materi-theme-${themeIdx}`;
+
   const pearlsHtml = (data.clinical_pearls || [])
     .map((p) => `<div class="materi-pearl-item"><strong>${p.label}</strong>${p.text}</div>`)
     .join('');
 
+  const imagesHtml = (data.images && data.images.length)
+    ? `<section class="materi-section-card materi-pane" data-pane="ringkasan">
+         <div class="materi-section-label">🖼️ Ilustrasi &amp; Gambar Klinis</div>
+         <div class="materi-gallery">
+           ${data.images.map((img) => `
+             <figure class="materi-figure">
+               <img src="${img.url}" alt="${img.caption || data.title}" loading="lazy" onclick="window.open('${img.url}','_blank')" />
+               ${img.caption ? `<figcaption>${img.caption}</figcaption>` : ''}
+             </figure>`).join('')}
+         </div>
+       </section>`
+    : '';
+
   const diagramHtml = data.diagram_svg
-    ? `<section class="materi-diagram-card">
-         <div class="materi-section-label">✨ Visual Alur &amp; Skema Cepat</div>
+    ? `<section class="materi-diagram-card materi-pane" data-pane="ringkasan">
+         <div class="materi-section-label">✨ Skema Alur Cepat</div>
          ${data.diagram_svg}
        </section>`
     : '';
@@ -1441,13 +1459,29 @@ function renderMateriDetail(data) {
       <p>${data.summary || ''}</p>
       ${pearlsHtml ? `<div class="materi-pearls-grid">${pearlsHtml}</div>` : ''}
     </section>
+    <div class="materi-subtabs" role="tablist">
+      <button type="button" class="materi-subtab active" data-mtab-view="all">Semua</button>
+      <button type="button" class="materi-subtab" data-mtab-view="ringkasan">📖 Ringkasan</button>
+      ${hasFlashcards ? '<button type="button" class="materi-subtab" data-mtab-view="flashcard">🃏 Flashcard</button>' : ''}
+      ${hasQuiz ? '<button type="button" class="materi-subtab" data-mtab-view="quiz">⚡ Quick Quiz</button>' : ''}
+    </div>
+    ${imagesHtml}
     ${diagramHtml}
-    ${sectionsHtml}
-    ${redFlagsHtml}
-    ${mnemonicsHtml}
-    ${flashcardHtml}
-    ${quizHtml}
+    <div class="materi-pane" data-pane="ringkasan">${sectionsHtml}${redFlagsHtml}${mnemonicsHtml}</div>
+    <div class="materi-pane" data-pane="flashcard">${flashcardHtml}</div>
+    <div class="materi-pane" data-pane="quiz">${quizHtml}</div>
   `;
+
+  container.querySelectorAll('.materi-subtab').forEach((btn) => {
+    btn.onclick = () => {
+      container.querySelectorAll('.materi-subtab').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      const view = btn.dataset.mtabView;
+      container.querySelectorAll('.materi-pane').forEach((pane) => {
+        pane.classList.toggle('hidden', view !== 'all' && pane.dataset.pane !== view);
+      });
+    };
+  });
 
   if (hasFlashcards) {
     let fcIdx = 0;
