@@ -1231,7 +1231,7 @@ async function openMateriList() {
   }
 
   try {
-    const res = await fetch('./data/materi/index.json', { cache: 'no-store' });
+    const res = await fetch(`./data/materi/index.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error('Gagal memuat daftar materi');
     materiIndex = await res.json();
     renderMateriList();

@@ -1,0 +1,113 @@
+{
+  "id": "int-geh-05",
+  "stase": "Interna",
+  "skdi": "SKDI 4A / 3A",
+  "icon": "🧬",
+  "title": "Hepatitis Viral (A, B, C) & Serologi Hep B",
+  "subtitle": "Cara cepat baca serologi Hepatitis B (Akut, Kronis, Window Period, Vaksinasi) & terapi.",
+  "summary": "Infeksi virus hepatotropik: Hepatitis A (fekal-oral, self-limiting), Hepatitis B (DNA virus, sering ditanyakan serologinya!), dan Hepatitis C (RNA virus, terapi DAA).",
+  "clinical_pearls": [
+    {
+      "label": "Hepatitis A (SKDI 4A)",
+      "text": "Fekal-oral, IgM anti-HAV (+), akut self-limiting (tidak pernah kronis). Terapi suportif."
+    },
+    {
+      "label": "Window Period Hep B",
+      "text": "HBsAg (-), Anti-HBs (-), HANYA IgM Anti-HBc (+)!!"
+    },
+    {
+      "label": "Riwayat Vaksinasi Hep B",
+      "text": "HANYA Anti-HBs (+) (HBsAg negatif, Anti-HBc negatif)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#f43f5e\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">HBsAg (+)</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Infeksi Aktif (Akut/Kronis)</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#f59e0b\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">IgM Anti-HBc (+)</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Fase Akut / Window Period</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">HBsAg >6 Bln + IgG HBc</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Hepatitis B Kronis</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Hanya Anti-HBs (+)</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Kebal dari Vaksinasi</text></g></svg>",
+  "sections": [
+    {
+      "icon": "🧪",
+      "title": "Tabel Serologi Hepatitis B (WAJIB HAFAL UKNPDPD!)",
+      "table": {
+        "headers": [
+          "Status",
+          "HBsAg",
+          "Anti-HBs",
+          "IgM Anti-HBc",
+          "IgG Anti-HBc"
+        ],
+        "rows": [
+          [
+            "Hepatitis B Akut",
+            "<strong>(+)</strong>",
+            "(-)",
+            "<strong>(+)</strong>",
+            "(-)"
+          ],
+          [
+            "<strong>Window Period</strong>",
+            "(-)",
+            "(-)",
+            "<strong>(+)</strong>",
+            "(-)"
+          ],
+          [
+            "Hepatitis B Kronis",
+            "<strong>(+) &gt;6 bln</strong>",
+            "(-)",
+            "(-)",
+            "<strong>(+)</strong>"
+          ],
+          [
+            "Sembuh (Imun Alami)",
+            "(-)",
+            "<strong>(+)</strong>",
+            "(-)",
+            "<strong>(+)</strong>"
+          ],
+          [
+            "<strong>Vaksinasi</strong>",
+            "(-)",
+            "<strong>(+)</strong>",
+            "(-)",
+            "(-)"
+          ]
+        ]
+      }
+    },
+    {
+      "icon": "💊",
+      "title": "Terapi & Pencegahan",
+      "bullets": [
+        "<strong>Hepatitis B Kronis:</strong> Antivirus <strong>Tenofovir (TDF)</strong> atau <strong>Entecavir</strong>. Bayi dari ibu HBsAg (+): beri <strong>HBIG + Vaksin Hep B</strong> dalam &lt;12 jam pasca lahir.",
+        "<strong>Hepatitis C:</strong> Skrining Anti-HCV → konfirmasi HCV-RNA → terapi kuratif <strong>DAA</strong> (misal Sofosbuvir + Velpatasvir)."
+      ]
+    }
+  ],
+  "red_flags": [
+    "Ikterus + ensefalopati hepatikum + INR ≥1,5 dalam <8 minggu pada pasien tanpa riwayat sirosis → <strong>Gagal Hati Akut (Fulminan)</strong>!"
+  ],
+  "mnemonics": [
+    "<strong>Vaksin = Cuma S (Anti-HBs saja); Sembuh alami = S + C (Anti-HBs + IgG Anti-HBc).</strong>"
+  ],
+  "flashcards": [
+    {
+      "front": "Hasil lab: HBsAg (-), Anti-HBs (+), Anti-HBc (-). Interpretasi?",
+      "back": "Imunitas akibat VAKSINASI Hepatitis B."
+    },
+    {
+      "front": "Hasil lab: HBsAg (-), Anti-HBs (-), IgM Anti-HBc (+). Interpretasi?",
+      "back": "Hepatitis B Akut fase WINDOW PERIOD."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Perempuan 30 tahun melakukan MCU: HBsAg (-), Anti-HBs (+), IgG Anti-HBc (+). Status imunologis pasien adalah?",
+      "options": [
+        "Sembuh dari infeksi Hepatitis B alami",
+        "Kebal akibat vaksinasi",
+        "Hepatitis B kronis",
+        "Window period"
+      ],
+      "answerIndex": 0,
+      "explanation": "Anti-HBs (+) menandakan kebal, dan IgG Anti-HBc (+) menandakan pernah terinfeksi virus alami (bukan vaksinasi)."
+    }
+  ]
+}

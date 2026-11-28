@@ -1,7 +1,7 @@
 {
-  "version": "2026-11-28T11:46:04.470Z",
+  "version": "2026-11-28T13:55:25.607446Z",
   "batchSize": 50,
-  "totalQuestions": 55,
+  "totalQuestions": 65,
   "stases": [
     {
       "name": "Psikiatri",
@@ -18,11 +18,11 @@
     {
       "name": "Interna",
       "slug": "interna",
-      "total": 1,
+      "total": 9,
       "batches": [
         {
           "index": 1,
-          "count": 1,
+          "count": 9,
           "path": "data/chunks/interna/batch-001.json"
         }
       ]
@@ -42,11 +42,11 @@
     {
       "name": "Anak",
       "slug": "anak",
-      "total": 1,
+      "total": 3,
       "batches": [
         {
           "index": 1,
-          "count": 1,
+          "count": 3,
           "path": "data/chunks/anak/batch-001.json"
         }
       ]

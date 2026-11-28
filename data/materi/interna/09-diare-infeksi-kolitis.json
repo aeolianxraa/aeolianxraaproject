@@ -1,0 +1,94 @@
+{
+  "id": "int-geh-09",
+  "stase": "Interna",
+  "skdi": "SKDI 4A",
+  "icon": "🦠",
+  "title": "Diare Infeksi, Disentri, Kolera & Kolitis Pseudomembran",
+  "subtitle": "E. histolytica vs Shigella, Vibrio cholerae, Botulisme, dan C. difficile pasca antibiotik.",
+  "summary": "Identifikasi cepat etiologi diare infeksi berdasarkan karakteristik feses, mikroskopik, dan antibiotik lini pertamanya (Kompetensi 4A!).",
+  "clinical_pearls": [
+    {
+      "label": "Disentri Amoeba",
+      "text": "BAB lendir-darah, bau busuk, trofozoit eritrofagositosis. Obat #1: Metronidazol 3x500 mg (7–10 hari)."
+    },
+    {
+      "label": "Kolera (V. cholerae)",
+      "text": "Diare profus seperti AIR CUCIAN BERAS (rice-water stool), dehidrasi berat. Obat #1: Doksisiklin 300 mg dosis tunggal (anak: Azitromisin)."
+    },
+    {
+      "label": "Kolitis Pseudomembran",
+      "text": "Diare berair + demam PASCA konsumsi antibiotik (klindamisin/sefalosporin) → C. difficile. Obat #1: Vankomisin oral / Metronidazol."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"42\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">BAB Lendir + Darah</text><text x=\"166\" y=\"66\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Amoeba (Metro) vs Shigella</text><text x=\"166\" y=\"84\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">(Cipro)</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"42\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Air Cucian Beras</text><text x=\"514\" y=\"66\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Kolera → Rehidrasi +</text><text x=\"514\" y=\"84\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Doksisiklin</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"170\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Pasca Antibiotik</text><text x=\"166\" y=\"194\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">C. difficile →</text><text x=\"166\" y=\"212\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Vanko/Metronidazol</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Makanan Kaleng + Ptosis</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Botulisme → Antitoksin + ABC</text></g></svg>",
+  "sections": [
+    {
+      "icon": "🧪",
+      "title": "Tabel Cepat Etiologi Diare Infeksi & Terapinya",
+      "table": {
+        "headers": [
+          "Penyakit / Kuman",
+          "Ciri Khas Feses / Klinis",
+          "Antibiotik Lini 1"
+        ],
+        "rows": [
+          [
+            "<strong>Disentri Amoeba</strong> (<em>E. histolytica</em>)",
+            "BAB lendir-darah, <strong>trofozoit menelan eritrosit</strong>",
+            "<strong>Metronidazol</strong> 3x500 mg (7–10 hari)"
+          ],
+          [
+            "<strong>Disentri Basiler</strong> (<em>Shigella</em>)",
+            "Demam tinggi, tenesmus hebat, feses sedikit-sedikit berdarah",
+            "<strong>Ciprofloksasin</strong> 2x500 mg (anak: Azitromisin/Seftriakson)"
+          ],
+          [
+            "<strong>Kolera</strong> (<em>V. cholerae</em>)",
+            "Diare masif <strong>air cucian beras</strong>, bau amis, batang koma",
+            "Rehidrasi + <strong>Doksisiklin</strong> 300 mg SD (anak/hamil: Azitromisin)"
+          ],
+          [
+            "<strong>Kolitis Pseudomembran</strong> (<em>C. difficile</em>)",
+            "Riwayat antibiotik (klindamisin), plak kuning di kolon",
+            "Hentikan AB lama + <strong>Vankomisin oral</strong> / Metronidazol"
+          ],
+          [
+            "<strong>Botulisme</strong> (<em>C. botulinum</em>)",
+            "Makanan kaleng kembung → paralisis <strong>desenden</strong> (ptosis, diplopia, sesak)",
+            "Stabilisasi napas + <strong>Antitoksin Botulinum</strong>"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "Prinsip utama SEMUA diare: <strong>Rehidrasi (Oralit / IVFD RL)</strong> lebih prioritas daripada antibiotik! Pada anak tambahkan <strong>Zinc 10–14 hari</strong>."
+  ],
+  "mnemonics": [
+    "<strong>C. difficile = Diare habis minum antibiotik</strong> → obati pakai <strong>Vankomisin oral / Metronidazol</strong>.",
+    "<strong>Botulisme = Kaleng kembung + Paralisis DESENDEN</strong> (berkebalikan dengan GBS yang asenden!)."
+  ],
+  "flashcards": [
+    {
+      "front": "Diare profus seperti air cucian beras pada dewasa. Etiologi dan antibiotik lini pertama?",
+      "back": "Vibrio cholerae — Rehidrasi agresif + Doksisiklin 300 mg dosis tunggal (ibu hamil/anak: Azitromisin)."
+    },
+    {
+      "front": "Pasien diare cair berat 1 minggu setelah minum Klindamisin. Diagnosis dan terapi?",
+      "back": "Kolitis Pseudomembran (Clostridioides difficile) — stop klindamisin + beri Vankomisin oral (atau Metronidazol)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Laki-laki 24 tahun BAB cair berlendir dan berdarah 5 hari. Pemeriksaan feses mikroskopik ditemukan trofozoit berinti satu berisi eritrosit. Terapi lini pertama?",
+      "options": [
+        "Metronidazol 3x500 mg selama 7–10 hari",
+        "Ciprofloksasin 2x500 mg",
+        "Doksisiklin 300 mg",
+        "Kotrimoksazol 2x960 mg"
+      ],
+      "answerIndex": 0,
+      "explanation": "Trofozoit dengan eritrofagositosis adalah gambaran patognomonis Entamoeba histolytica (Disentri Amoeba). Lini pertama: Metronidazol."
+    }
+  ]
+}
