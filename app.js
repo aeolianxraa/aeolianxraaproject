@@ -6,6 +6,9 @@ import {
   findMissingBankIds,
   hydrateBankFromPool,
   reconcileSessionOnAuth,
+  readLocalUserState,
+  writeLocalUserState,
+  mergeUserState,
   getUtcTodayStr
 } from './sync-logic.js';
 
@@ -64,6 +67,8 @@ let authListenerAttached = false;
 let authAttachInFlight = false;
 let pendingAuthRetryOnOnline = false;
 let syncStatus = 'idle'; // 'idle' | 'syncing' | 'synced' | 'offline' | 'error'
+let lastSyncErrorMsg = '';
+let lastCloudPullAt = 0;
 let syncTimer = null;
 let activeAuthTab = 'login';
 let isAuthGateMode = false;
@@ -510,6 +515,7 @@ function getSelectedStaseObj() {
 function refreshAppUI() {
   if ($('streakCount')) $('streakCount').textContent = loadStreak().count;
   renderHomeContent();
+  updateLandingDashboard();
 }
 
 function renderHome() {
@@ -1864,11 +1870,17 @@ function updateAuthUI() {
     topBtn.classList.remove('signed-in', 'sync-pending');
     if (isVerifiedSignedIn) {
       const label = currentUser.email ? currentUser.email.split('@')[0] : 'Akun';
-      topBtn.textContent = `✓ ${label}`;
-      topBtn.title = `Masuk sebagai ${currentUser.email || 'Pengguna'}`;
-      topBtn.classList.add('signed-in');
-      if (syncStatus === 'offline' || syncStatus === 'error' || needsInitialReconcile) {
+      if (syncStatus === 'error') {
+        topBtn.textContent = '⚠️ Gagal Sync';
+        topBtn.title = lastSyncErrorMsg || 'Sinkronisasi Cloud gagal — klik untuk lihat detail';
         topBtn.classList.add('sync-pending');
+      } else {
+        topBtn.textContent = `✓ ${label}`;
+        topBtn.title = `Masuk sebagai ${currentUser.email || 'Pengguna'}`;
+        topBtn.classList.add('signed-in');
+        if (syncStatus === 'offline' || needsInitialReconcile) {
+          topBtn.classList.add('sync-pending');
+        }
       }
     } else if (isUnverified) {
       topBtn.textContent = '⚠️ Verifikasi';
@@ -1908,7 +1920,9 @@ function updateAuthUI() {
       syncBadge.textContent = '📡 Offline (menunggu koneksi untuk sinkron)';
       syncBadge.classList.add('is-offline');
     } else if (syncStatus === 'error') {
-      syncBadge.textContent = '⚠️ Gagal sinkron — coba lagi';
+      syncBadge.textContent = lastSyncErrorMsg
+        ? `⚠️ Gagal sinkron: ${lastSyncErrorMsg}`
+        : '⚠️ Gagal sinkron — coba lagi';
       syncBadge.classList.add('is-error');
     } else {
       syncBadge.textContent = '● Tersinkronisasi dengan Cloud';
@@ -1930,7 +1944,7 @@ function openAuthModal(opts = {}) {
     titleEl.textContent = isAuthGateMode ? 'Selamat Datang di UKNPDPD Prep' : 'Akun & Sinkronisasi';
   }
   if (!opts.keepFeedback) {
-    showAuthFeedback('');
+    showAuthFeedback(syncStatus === 'error' && lastSyncErrorMsg ? lastSyncErrorMsg : '', syncStatus === 'error' ? 'error' : 'info');
   }
   updateAuthUI();
   modal.classList.remove('hidden');
@@ -1976,18 +1990,12 @@ async function flushCloudSync(opts = {}) {
     return { ok: false, reason: 'offline' };
   }
 
-  if (needsInitialReconcile) {
+  if (needsInitialReconcile || opts.manual) {
     syncStatus = 'syncing';
     updateAuthUI();
-    await enqueueAuthSync(currentUser, { notifyOnSuccess: false });
-    if (needsInitialReconcile) {
-      if (opts.manual) {
-        showAuthFeedback('Gagal menyinkronkan data dari server. Coba lagi.', 'error');
-      }
-      return { ok: false, reason: 'reconcile-failed' };
-    }
-    if (opts.manual) {
-      showAuthFeedback('Data akun berhasil digabungkan dan disinkronkan ke Firebase.', 'success');
+    await pullAndMergeCloudSync({ manual: Boolean(opts.manual) });
+    if (syncStatus === 'error') {
+      return { ok: false, reason: 'sync-failed' };
     }
     return { ok: true };
   }
@@ -2001,21 +2009,123 @@ async function flushCloudSync(opts = {}) {
       forceCreate: !hasCloudDoc
     });
     hasCloudDoc = true;
+    lastSyncErrorMsg = '';
+    lastCloudPullAt = Date.now();
     localStorage.removeItem(STORAGE_KEYS.DIRTY_SYNC);
     syncStatus = 'synced';
     updateAuthUI();
-    if (opts.manual) {
-      showAuthFeedback('Data akun berhasil disinkronkan ke Firebase.', 'success');
-    }
     return { ok: true };
   } catch (err) {
+    lastSyncErrorMsg = formatAuthError(err);
     syncStatus = 'error';
     updateAuthUI();
-    if (opts.manual) {
-      showAuthFeedback(formatAuthError(err), 'error');
-    }
     return { ok: false, error: err };
   }
+}
+
+function pullAndMergeCloudSync({ manual = false } = {}) {
+  authQueue = authQueue.then(async () => {
+    if (!isUserVerified(currentUser)) return;
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+      syncStatus = 'offline';
+      updateAuthUI();
+      if (manual) {
+        showAuthFeedback('Kamu sedang offline. Perubahan lokal akan disinkronkan otomatis saat online.', 'info');
+      }
+      return;
+    }
+
+    if (needsInitialReconcile) {
+      try {
+        const res = await reconcileSessionOnAuth({
+          user: currentUser,
+          storage: localStorage,
+          client: firebaseClient,
+          todayStr: getTodayStr()
+        });
+        hasCloudDoc = res.hasCloudDoc;
+        needsInitialReconcile = false;
+        lastSyncErrorMsg = '';
+        lastCloudPullAt = Date.now();
+        syncStatus = 'synced';
+        applyUserStateToUi(res.state);
+        updateAuthUI();
+        if (manual) {
+          showAuthFeedback('Data akun berhasil digabungkan dan disinkronkan dengan Cloud.', 'success');
+        }
+      } catch (err) {
+        lastSyncErrorMsg = formatAuthError(err);
+        syncStatus = typeof navigator !== 'undefined' && navigator.onLine === false ? 'offline' : 'error';
+        updateAuthUI();
+        if (manual) showAuthFeedback(lastSyncErrorMsg, 'error');
+      }
+      return;
+    }
+
+    syncStatus = 'syncing';
+    updateAuthUI();
+    try {
+      const uid = currentUser.uid;
+      const serverDoc = await firebaseClient.fetchUserProgress(uid);
+      if (currentUser?.uid !== uid) return;
+
+      const dirtySync = localStorage.getItem(STORAGE_KEYS.DIRTY_SYNC) === '1';
+      const themeTouched = localStorage.getItem(STORAGE_KEYS.THEME_TOUCHED) === '1';
+      const localSnapshot = readLocalUserState(localStorage, getTodayStr());
+      const { merged } = mergeUserState(localSnapshot, serverDoc, {
+        todayStr: getTodayStr(),
+        themeTouched
+      });
+
+      writeLocalUserState(localStorage, merged);
+      applyUserStateToUi(merged);
+
+      const serverJson = serverDoc
+        ? JSON.stringify({
+            m: serverDoc.masteredIds || [],
+            w: serverDoc.wrongIds || [],
+            s: serverDoc.savedIds || [],
+            c: serverDoc.streak?.count || 0,
+            d: serverDoc.streak?.lastDate || '',
+            t: serverDoc.theme || 'dark'
+          })
+        : '';
+      const mergedJson = JSON.stringify({
+        m: merged.masteredIds,
+        w: merged.wrongIds,
+        s: merged.savedIds,
+        c: merged.streak.count,
+        d: merged.streak.lastDate,
+        t: merged.theme
+      });
+
+      if (!serverDoc || dirtySync || serverJson !== mergedJson) {
+        await firebaseClient.saveUserProgress(uid, currentUser.email || '', merged, {
+          isNew: !serverDoc,
+          forceCreate: !serverDoc
+        });
+      }
+
+      hasCloudDoc = true;
+      lastSyncErrorMsg = '';
+      lastCloudPullAt = Date.now();
+      localStorage.removeItem(STORAGE_KEYS.DIRTY_SYNC);
+      localStorage.removeItem(STORAGE_KEYS.THEME_TOUCHED);
+      syncStatus = 'synced';
+      updateAuthUI();
+      if (manual) {
+        showAuthFeedback('Data akun berhasil digabungkan dan disinkronkan dengan Cloud.', 'success');
+      }
+    } catch (err) {
+      lastSyncErrorMsg = formatAuthError(err);
+      syncStatus = typeof navigator !== 'undefined' && navigator.onLine === false ? 'offline' : 'error';
+      updateAuthUI();
+      if (manual) {
+        showAuthFeedback(lastSyncErrorMsg, 'error');
+      }
+    }
+  });
+  return authQueue;
 }
 
 function enqueueAuthSync(user, { notifyOnSuccess = false } = {}) {
@@ -2072,6 +2182,8 @@ function enqueueAuthSync(user, { notifyOnSuccess = false } = {}) {
       currentUser = user || null;
       hasCloudDoc = res.hasCloudDoc;
       needsInitialReconcile = false;
+      lastSyncErrorMsg = '';
+      lastCloudPullAt = Date.now();
       syncStatus = user ? 'synced' : 'idle';
       applyUserStateToUi(res.state);
       updateAuthUI();
@@ -2086,9 +2198,10 @@ function enqueueAuthSync(user, { notifyOnSuccess = false } = {}) {
       if (user) {
         needsInitialReconcile = true;
       }
+      lastSyncErrorMsg = formatAuthError(err);
       syncStatus = typeof navigator !== 'undefined' && navigator.onLine === false ? 'offline' : 'error';
       updateAuthUI();
-      showAuthFeedback(formatAuthError(err), 'error');
+      showAuthFeedback(lastSyncErrorMsg, 'error');
     }
   });
   return authQueue;
@@ -2342,6 +2455,24 @@ function initAuthAndSync() {
     if (currentUser || localStorage.getItem(STORAGE_KEYS.ACTIVE_UID)) {
       syncStatus = 'offline';
       updateAuthUI();
+    }
+  });
+
+  // Flush pending progress saat pindah tab / tutup browser, dan tarik update Cloud saat kembali ke tab
+  document.addEventListener('visibilitychange', () => {
+    if (!isUserVerified(currentUser)) return;
+    if (document.hidden) {
+      if (syncTimer || localStorage.getItem(STORAGE_KEYS.DIRTY_SYNC) === '1') {
+        flushCloudSync();
+      }
+    } else if (!isSessionActive && navigator.onLine !== false && Date.now() - lastCloudPullAt > 15000) {
+      pullAndMergeCloudSync();
+    }
+  });
+
+  window.addEventListener('pagehide', () => {
+    if (isUserVerified(currentUser) && (syncTimer || localStorage.getItem(STORAGE_KEYS.DIRTY_SYNC) === '1')) {
+      flushCloudSync();
     }
   });
 
