@@ -2283,3 +2283,30 @@ input, textarea {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* Guest Continue & Warning inside Auth Modal */
+.auth-guest-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 10px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.auth-guest-divider::before,
+.auth-guest-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+.auth-guest-warn {
+  margin-top: 8px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background: var(--warn-dim);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: var(--text);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}

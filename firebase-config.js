@@ -9,12 +9,12 @@
  * tanpa memuat SDK Firebase dan tanpa error di browser.
  */
 export const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY',
-  authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
-  projectId: 'YOUR_PROJECT_ID',
-  storageBucket: 'YOUR_PROJECT_ID.firebasestorage.app',
-  messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-  appId: 'YOUR_APP_ID'
+  apiKey: 'AIzaSyDcfH5hOUe2vMsFeo5hcXeOb6Qd_AnBS7c',
+  authDomain: 'aeolian-med.firebaseapp.com',
+  projectId: 'aeolian-med',
+  storageBucket: 'aeolian-med.firebasestorage.app',
+  messagingSenderId: '651360277741',
+  appId: '1:651360277741:web:010ef9416fb7f3f31b28e4'
 };
 
 const PLACEHOLDER_RE = /^(YOUR_|REPLACE_|PASTE_|TODO|<|xxx)/i;

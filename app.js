@@ -993,6 +993,9 @@ function bindEvents() {
   if ($('btnMateriBackHome')) $('btnMateriBackHome').onclick = () => { updateLandingDashboard(); showView('viewLanding'); };
   if ($('btnMateriBackList')) $('btnMateriBackList').onclick = () => showView('viewMateriList');
   if ($('btnMateriRetry')) $('btnMateriRetry').onclick = () => openMateriList();
+  if ($('btnAuthGuestContinue')) $('btnAuthGuestContinue').onclick = () => {
+    if ($('authModal')) $('authModal').classList.add('hidden');
+  };
 
   // Quick Jump buttons on Landing
   if ($('btnQuickWrong')) $('btnQuickWrong').onclick = () => {

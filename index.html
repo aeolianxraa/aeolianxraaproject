@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=21" />
+  <link rel="stylesheet" href="styles.css?v=22" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -472,6 +472,14 @@
             <button id="btnAuthResetSubmit" type="submit" class="btn-primary btn-full">Kirim Link Reset Kata Sandi</button>
             <p class="auth-hint">Tautan untuk mengatur ulang kata sandi akan dikirim ke inbox atau folder spam email kamu.</p>
           </form>
+
+          <div class="auth-guest-divider"><span>atau</span></div>
+          <button id="btnAuthGuestContinue" type="button" class="btn-secondary btn-full">
+            Lanjut Tanpa Akun (Mode Tamu)
+          </button>
+          <p class="auth-guest-warn">
+            ⚠️ <strong>Peringatan:</strong> Tanpa login akun, progres belajar kamu <strong>tidak tersimpan ke Cloud</strong> dan akan hilang jika data browser dihapus atau ganti HP/perangkat.
+          </p>
         </div>
 
         <!-- PANEL LOGGED IN -->
@@ -495,6 +503,6 @@
     </div>
   </div>
 
-  <script type="module" src="app.js?v=21"></script>
+  <script type="module" src="app.js?v=22"></script>
 </body>
 </html>
