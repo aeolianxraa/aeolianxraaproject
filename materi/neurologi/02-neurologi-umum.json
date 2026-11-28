@@ -1,0 +1,121 @@
+{
+  "id": "neuro-02",
+  "stase": "Neurologi",
+  "skdi": "SKDI 4A",
+  "icon": "⚡",
+  "title": "Neurologi Umum: Nervus Kranial & UMN vs LMN",
+  "subtitle": "12 pasang Nervus Kranial, lokalisasi inti batang otak, dan beda lesi UMN vs LMN.",
+  "summary": "Fondasi pemeriksaan neurologis UKNPDPD: membedakan lesi Upper Motor Neuron (UMN) vs Lower Motor Neuron (LMN) serta fungsi 12 pasang nervus kranial.",
+  "clinical_pearls": [
+    {
+      "label": "UMN (Sentral)",
+      "text": "Spastik, hiperrefleksia, klonus (+), Babinski (+), atrofi minimal (disuse)."
+    },
+    {
+      "label": "LMN (Perifer)",
+      "text": "Flaksid, hipo/arefleksia, atrofi cepat, fasikulasi (+), Babinski (-)."
+    },
+    {
+      "label": "Rule of 4 Batang Otak",
+      "text": "N. I–II (serebrum), N. III–IV (Midbrain), N. V–VIII (Pons), N. IX–XII (Medula)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Korteks Motorik</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Traktus Kortikospinalis</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Lesi UMN</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Spastik • Babinski (+)</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Kornu Anterior</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Sinaps di Medula Spinalis</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Lesi LMN</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Flaksid • Atrofi • Fasikulasi</text></g></svg>",
+  "sections": [
+    {
+      "icon": "⚖️",
+      "title": "Perbandingan Lesi UMN vs LMN",
+      "table": {
+        "headers": [
+          "Parameter",
+          "UMN (Sentral)",
+          "LMN (Perifer)"
+        ],
+        "rows": [
+          [
+            "Tonus Otot",
+            "Hipertonus / Spastik",
+            "Hipotonus / Flaksid"
+          ],
+          [
+            "Refleks Fisiologis",
+            "Meningkat (Hiperrefleksia)",
+            "Menurun / Hilang (Arefleksia)"
+          ],
+          [
+            "Refleks Patologis (Babinski)",
+            "Positif (+)",
+            "Negatif (-)"
+          ],
+          [
+            "Atrofi & Fasikulasi",
+            "Tidak ada / minimal (disuse)",
+            "Atrofi nyata (+) & Fasikulasi (+)"
+          ],
+          [
+            "Contoh Penyakit",
+            "Stroke, Tumor otak, Mielitis",
+            "Bell's Palsy, GBS, Polio, HNP"
+          ]
+        ]
+      }
+    },
+    {
+      "icon": "🎯",
+      "title": "Nervus Kranial High-Yield yang Sering Keluar CBT",
+      "bullets": [
+        "<strong>N. III (Okulomotor):</strong> Ptosis, bola mata deviasi <em>down & out</em> (inferolateral), midriasis (parasimpatis). Ingat: semua otot ekstraokular KECUALI LR6 (N. VI) dan SO4 (N. IV).",
+        "<strong>N. V (Trigeminus):</strong> Sensorik wajah (V1 oftalmika, V2 maksila, V3 mandibula) + motorik otot pengunyahan (maseter, temporalis) + aferen refleks kornea.",
+        "<strong>N. VII (Fasialis):</strong> Motorik ekspresi wajah + pengecapan 2/3 anterior lidah (korda timpani) + eferen refleks kornea.",
+        "<strong>N. IX & X:</strong> Refleks muntah (aferen N. IX, eferen N. X). Lesi N. X → uvula deviasi ke sisi <strong>SEHAT</strong>.",
+        "<strong>N. XII (Hipoglosus):</strong> Motorik lidah. Lesi N. XII → lidah menjulur deviasi ke sisi <strong>LESI</strong> (<em>\"licks the lesion\"</em>)."
+      ]
+    }
+  ],
+  "red_flags": [
+    "Lesi N. III dengan pupil midriasis akut → curiga aneurisma a. komunikans posterior (PComA) atau herniasi unkus!",
+    "Kelemahan ascenden simetris LMN + arefleksia → curiga Guillain-Barré Syndrome (pantau otot napas)."
+  ],
+  "mnemonics": [
+    "<strong>Otot Bola Mata:</strong> <strong>LR6 SO4</strong> (Lateral Rectus = N. VI, Superior Oblique = N. IV, sisanya N. III).",
+    "<strong>Deviasi Lidah vs Uvula:</strong> Lidah (N. XII) menunjuk ke <strong>LESI</strong>; Uvula (N. X) tertarik ke sisi <strong>SEHAT</strong>."
+  ],
+  "flashcards": [
+    {
+      "front": "Pasien mengeluh diplopia saat melirik ke lateral kanan. Nervus kranial apa yang terganggu?",
+      "back": "N. VI (Abdusen) dekstra — mempersarafi m. rectus lateralis (LR6)."
+    },
+    {
+      "front": "Saat menjulurkan lidah, lidah berdeviasi ke kiri disertai atrofi hemilidah kiri. Letak lesi?",
+      "back": "Lesi N. XII (Hipoglosus) sinistra tipe LMN (\"licks the lesion\")."
+    },
+    {
+      "front": "Beda refleks kornea: nervus aferen dan eferennya apa?",
+      "back": "Aferen: N. V1 (Trigeminus cabang oftalmika). Eferen: N. VII (Fasialis — m. orbicularis oculi)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Pasien datang dengan kelemahan tungkai kanan, tonus meningkat, refleks patella +4, dan Babinski (+). Tipe lesi ini adalah?",
+      "options": [
+        "Upper Motor Neuron (UMN)",
+        "Lower Motor Neuron (LMN)",
+        "Neuromuscular Junction",
+        "Miopati primer"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hipertonus (spastik), hiperrefleksia, dan refleks patologis Babinski (+) adalah tanda klasik lesi UMN."
+    },
+    {
+      "question": "Pasien mengalami ptosis mata kanan, bola mata kanan tampak melirik ke bawah-luar, dan pupil kanan dilatasi. Nervus yang terkena?",
+      "options": [
+        "N. II dekstra",
+        "N. III dekstra",
+        "N. IV dekstra",
+        "N. VI dekstra"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lesi N. III menyebabkan ptosis (m. levator palpebrae), deviasi down & out (tarikan LR6 & SO4 yang utuh), serta midriasis."
+    }
+  ]
+}

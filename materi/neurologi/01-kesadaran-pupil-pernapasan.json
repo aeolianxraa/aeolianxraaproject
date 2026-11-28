@@ -1,0 +1,115 @@
+{
+  "id": "neuro-01",
+  "stase": "Neurologi",
+  "skdi": "SKDI 4A",
+  "icon": "🧠",
+  "title": "Tingkat Kesadaran, Pola Pupil & Pernapasan",
+  "subtitle": "GCS (E4V5M6), lokalisasi lesi batang otak lewat pola napas & pupil.",
+  "summary": "Penilaian cepat tingkat kesadaran kuantitatif (GCS) serta lokalisasi anatomis lesi koma melalui pola pernapasan abnormal dan ukuran/refleks pupil.",
+  "clinical_pearls": [
+    {
+      "label": "GCS Minimal–Maksimal",
+      "text": "3 (Koma/MBO) s.d. 15 (Compos Mentis). CKB: ≤8, CKS: 9–12, CKR: 13–15."
+    },
+    {
+      "label": "Pinpoint Pupil",
+      "text": "Lesi Pons (perdarahan pontin) atau intoksikasi opioid/organofosfat."
+    },
+    {
+      "label": "Midriasis Unilateral",
+      "text": "Herniasi unkus menekan N. III ipsilateral (kegawatdaruratan!)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"42\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Hemisfer Bilateral</text><text x=\"166\" y=\"66\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Cheyne-Stokes</text><text x=\"166\" y=\"84\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Pupil kecil reaktif</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"42\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Midbrain (Mesensefalon)</text><text x=\"514\" y=\"66\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Hiperventilasi</text><text x=\"514\" y=\"84\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Pupil midposition</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Pons</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Apneustik • Pinpoint pupil</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Medula Oblongata</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Ataksik (Biot) • Apnea</text></g></svg>",
+  "sections": [
+    {
+      "icon": "📊",
+      "title": "Skala Koma Glasgow (GCS) — E4 V5 M6",
+      "bullets": [
+        "<strong>Eye (1–4):</strong> 4 Spontan, 3 Dengan panggilan, 2 Dengan rangsang nyeri, 1 Tidak membuka mata.",
+        "<strong>Verbal (1–5):</strong> 5 Orientasi baik, 4 Bingung/disorientasi, 3 Kata-kata tidak sesuai, 2 Mengerang (incomprehensible), 1 Tidak ada suara.",
+        "<strong>Motorik (1–6):</strong> 6 Mengikuti perintah, 5 Melokalisasi nyeri, 4 Menarik diri (withdrawal), 3 Fleksi abnormal (dekortikasi), 2 Ekstensi abnormal (deserebrasi), 1 Tidak ada respon.",
+        "<strong>Ingat Intubasi:</strong> Jika GCS ≤ 8 → indikasi proteksi jalan napas (<em>\"GCS 8, intubate!\"</em>)."
+      ]
+    },
+    {
+      "icon": "🫁",
+      "title": "Tabel Lokalisasi Lesi: Pola Pernapasan & Pupil",
+      "table": {
+        "headers": [
+          "Letak Lesi",
+          "Pola Pernapasan",
+          "Pola Pupil"
+        ],
+        "rows": [
+          [
+            "Hemisfer Bilateral / Diensefalon",
+            "Cheyne-Stokes (crescendo-decrescendo + apnea)",
+            "Kecil (1–3 mm), reaktif cahaya"
+          ],
+          [
+            "Mesensefalon (Midbrain)",
+            "Central Neurogenic Hyperventilation (cepat & dalam)",
+            "Midposition (4–5 mm), non-reaktif"
+          ],
+          [
+            "Pons",
+            "Apneustik (inspirasi memanjang + pause)",
+            "Pinpoint (<1–2 mm), sangat kecil"
+          ],
+          [
+            "Medula Oblongata",
+            "Ataksik / Biot (ireguler kacau) → Apnea",
+            "Dilatasi / bervariasi, refleks hilang"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "Penurunan GCS ≥ 2 poin dalam waktu singkat → curiga perdarahan intrakranial / herniasi.",
+    "Anisokor akut (midriasis unilateral non-reaktif) → kompresi N. III akibat herniasi unkus."
+  ],
+  "mnemonics": [
+    "<strong>Pola Napas dari Atas ke Bawah (C-H-A-B):</strong> <em>Cheyne-Stokes</em> (Hemisfer) → <em>Hiperventilasi</em> (Midbrain) → <em>Apneustik</em> (Pons) → <em>Biot/Ataksik</em> (Medula).",
+    "<strong>Dekortikasi vs Deserebrasi:</strong> De<strong>KOR</strong>tikasi = fleksi ke <strong>KOR</strong> (jantung/dada, lesi di atas nukleus ruber). De<strong>SEREB</strong>rasi = ekstensi kaku (lesi batang otak/mesensefalon-pons)."
+  ],
+  "flashcards": [
+    {
+      "front": "Pasien koma dengan pola napas inspirasi memanjang lalu berhenti sejenak + pinpoint pupil. Letak lesi?",
+      "back": "PONS (Pola napas Apneustik + Pinpoint pupil)."
+    },
+    {
+      "front": "Skor GCS pasien: mata membuka dengan nyeri, suara mengerang, tangan fleksi abnormal ke dada.",
+      "back": "E2 V2 M3 = GCS 7 (Cedera Kepala Berat, indikasi intubasi)."
+    },
+    {
+      "front": "Pola napas crescendo-decrescendo diselingi periode apnea disebut apa dan letak lesinya?",
+      "back": "Cheyne-Stokes — lesi Hemisfer Bilateral / Diensefalon (juga bisa pada gagal jantung)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Laki-laki 60 tahun tidak sadar pasca jatuh. Napas cepat dan dalam terus-menerus, pupil 5 mm bilateral tidak bereaksi cahaya. Letak lesi paling mungkin?",
+      "options": [
+        "Hemisfer serebri bilateral",
+        "Mesensefalon (Midbrain)",
+        "Pons",
+        "Medula oblongata"
+      ],
+      "answerIndex": 1,
+      "explanation": "Central neurogenic hyperventilation + pupil midposition non-reaktif adalah ciri khas lesi mesensefalon (midbrain)."
+    },
+    {
+      "question": "Pasien trauma kepala membuka mata saat dipanggil, berbicara bingung, dan menepis tangan pemeriksa saat dirangsang nyeri. Berapa GCS pasien?",
+      "options": [
+        "E3 V4 M5 (GCS 12)",
+        "E3 V3 M5 (GCS 11)",
+        "E2 V4 M5 (GCS 11)",
+        "E3 V4 M4 (GCS 11)"
+      ],
+      "answerIndex": 0,
+      "explanation": "Membuka mata dipanggil = E3, berbicara bingung = V4, melokalisasi/menepis nyeri = M5 → total GCS 12 (Cedera Kepala Sedang)."
+    }
+  ]
+}

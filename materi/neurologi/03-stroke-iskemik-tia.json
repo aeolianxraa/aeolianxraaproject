@@ -1,0 +1,110 @@
+{
+  "id": "neuro-03",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3B",
+  "icon": "🩸",
+  "title": "Stroke Iskemik & TIA",
+  "subtitle": "Alur CT-Scan non-kontras, jendela emas trombolisis rtPA ≤4,5 jam, dan antiplatelet.",
+  "summary": "Defisit neurologis fokal akut akibat oklusi pembuluh darah otak (trombus/emboli). Kunci CBT: bedakan dari perdarahan dengan CT-Scan kepala non-kontras segera!",
+  "clinical_pearls": [
+    {
+      "label": "TIA",
+      "text": "Defisit neurologis fokal akut yang pulih sempurna <24 jam (biasanya <1 jam) tanpa infark di CT/MRI."
+    },
+    {
+      "label": "Golden Period rtPA",
+      "text": "Alteplase IV 0,9 mg/kgBB (maks 90 mg) dalam ≤4,5 jam sejak onset (Last Known Well)."
+    },
+    {
+      "label": "Target TD Iskemik",
+      "text": "Tunda antihipertensi kecuali TD ≥220/120 mmHg (atau ≥185/110 mmHg jika kandidat rtPA)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Defisit Fokal Akut</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Stabilisasi ABC + GDS</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">CT-Scan Non-Kontras</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Singkirkan Perdarahan</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Onset ≤4,5 Jam?</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Alteplase (rtPA) IV</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#38bdf8\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Onset >4,5 Jam</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Aspirin 160–325 mg</text></g></svg>",
+  "sections": [
+    {
+      "icon": "🧭",
+      "title": "Lokalisasi Arteri Serebri (Klasik CBT)",
+      "table": {
+        "headers": [
+          "Arteri",
+          "Gejala Klinis Patognomonis"
+        ],
+        "rows": [
+          [
+            "ACA (Anterior)",
+            "Hemiparesis/hipestesi <strong>tungkai > lengan</strong> kontralateral, inkontinensia urin, abulia"
+          ],
+          [
+            "MCA (Media)",
+            "Hemiparesis/hipestesi <strong>wajah & lengan > tungkai</strong> kontralateral, afasia (hemisfer dominan), hemineglect (non-dominan)"
+          ],
+          [
+            "PCA (Posterior)",
+            "Hemianopsia homonim kontralateral dengan <em>macular sparing</em>"
+          ],
+          [
+            "Vertebrobasilar",
+            "Vertigo, diplopia, disfagia, disartria, ataksia, <em>crossed hemiparesis</em>"
+          ]
+        ]
+      }
+    },
+    {
+      "icon": "💊",
+      "title": "Tatalaksana Akut Stroke Iskemik (PNPK Stroke)",
+      "bullets": [
+        "<strong>Langkah Pertama:</strong> Stabilisasi ABC, cek GDS (singkirkan hipoglikemia sebagai <em>stroke mimic</em>), lalu <strong>CT-Scan kepala non-kontras</strong> (baku emas awal membedakan iskemik vs hemoragik).",
+        "<strong>Trombolisis IV:</strong> Alteplase (rtPA) 0,9 mg/kgBB (10% bolus, 90% infus 60 menit) bila onset ≤4,5 jam dan tidak ada kontraindikasi. Syarat TD sebelum rtPA: <strong>&lt;185/110 mmHg</strong>.",
+        "<strong>Antiplatelet:</strong> Aspirin 160–325 mg dalam 24–48 jam (tunda 24 jam jika pasien mendapat rtPA). Pada minor stroke (NIHSS ≤3) / TIA risiko tinggi (ABCD2 ≥4): DAPT (Aspirin + Clopidogrel) selama 21 hari.",
+        "<strong>Manajemen TD (tanpa rtPA):</strong> Jangan turunkan TD secara agresif (<em>permissive hypertension</em>)! Turunkan maksimal 15% dalam 24 jam HANYA jika <strong>TD ≥220/120 mmHg</strong>."
+      ]
+    }
+  ],
+  "red_flags": [
+    "Jangan pernah berikan Aspirin atau rtPA sebelum CT-Scan non-kontras menyingkirkan perdarahan!",
+    "Kontraindikasi absolut rtPA: perdarahan intrakranial, riwayat stroke/trauma kepala berat <3 bulan, trombosit <100.000, INR >1,7."
+  ],
+  "mnemonics": [
+    "<strong>FAST Stroke:</strong> <strong>F</strong>ace drooping, <strong>A</strong>rm weakness, <strong>S</strong>peech difficulty, <strong>T</strong>ime to call/CT-Scan.",
+    "<strong>MCA vs ACA:</strong> <strong>M</strong>CA = <strong>M</strong>uka & lengan; <strong>A</strong>CA = <strong>A</strong>rea kaki (tungkai)."
+  ],
+  "flashcards": [
+    {
+      "front": "Pemeriksaan penunjang awal (gold standard emergensi) pada pasien curiga stroke akut?",
+      "back": "CT-Scan kepala NON-KONTRAS (cepat membedakan iskemik vs perdarahan)."
+    },
+    {
+      "front": "Kapan antihipertensi diberikan pada stroke iskemik akut yang TIDAK mendapat rtPA?",
+      "back": "Hanya jika TD ≥220/120 mmHg (turunkan maksimal 15% dalam 24 jam pertama)."
+    },
+    {
+      "front": "Hemiparesis lengan & wajah kanan + afasia motorik. Arteri mana yang tersumbat?",
+      "back": "Arteri Serebri Media (MCA) sinistra (hemisfer dominan)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Laki-laki 62 tahun mendadak lemah lengan dan wajah kanan serta pelo sejak 2 jam lalu. TD 170/100 mmHg. CT-Scan non-kontras tidak tampak perdarahan. Tatalaksana paling tepat?",
+      "options": [
+        "Alteplase (rtPA) IV",
+        "Nicardipin IV segera",
+        "Manitol 20% IV",
+        "Aspirin + Clopidogrel segera"
+      ],
+      "answerIndex": 0,
+      "explanation": "Onset 2 jam (≤4,5 jam), TD <185/110 mmHg, dan CT-Scan menyingkirkan perdarahan → kandidat kuat trombolisis Alteplase (rtPA) IV."
+    },
+    {
+      "question": "Pasien stroke iskemik onset 8 jam dengan TD 190/105 mmHg. Apa sikap terhadap tekanan darahnya?",
+      "options": [
+        "Turunkan segera ke <140/90 mmHg",
+        "Observasi saja (permissive hypertension)",
+        "Berikan kaptopril sublingual",
+        "Berikan furosemid IV"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tanpa rtPA, TD pada stroke iskemik akut tidak diturunkan kecuali ≥220/120 mmHg agar perfusi area penumbra tetap terjaga."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "neuro-07",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3B / 2",
+  "icon": "🦠",
+  "title": "Infeksi SSP: Meningitis, Ensefalitis & Abses Cerebri",
+  "subtitle": "Beda klinis, tabel analisis LCS (Bakteri/TB/Virus), dan ring-enhancing lesion.",
+  "summary": "Infeksi sistem saraf pusat yang mengancam nyawa. Kunci CBT: bedakan meningitis vs ensefalitis secara klinis, lalu baca hasil pungsi lumbal (LCS) dengan tepat!",
+  "clinical_pearls": [
+    {
+      "label": "Meningitis",
+      "text": "Trias: Demam + Nyeri kepala + Kaku kuduk (Kernig/Brudzinski +). Kesadaran awal relatif baik."
+    },
+    {
+      "label": "Ensefalitis",
+      "text": "Radang parenkim otak → PENURUNAN KESADARAN cepat, kejang, perubahan perilaku; kaku kuduk biasanya (-)."
+    },
+    {
+      "label": "Abses Cerebri",
+      "text": "Demam + nyeri kepala + defisit neurologis fokal + CT kontras: Ring-enhancing lesion (sering dari OMSK/sinusitis)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Demam + Gejala SSP</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Cek Kaku Kuduk & GCS</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Ada Defisit Fokal/TIK↑?</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">CT-Scan Dulu (Cek Abses)</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Pungsi Lumbal (LCS)</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Sel • Glukosa • Protein</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Terapi Empiris Cepat</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Seftriakson / Asiklovir / OAT</text></g></svg>",
+  "sections": [
+    {
+      "icon": "🧪",
+      "title": "Tabel Analisis LCS (WAJIB HAFAL UKNPDPD!)",
+      "table": {
+        "headers": [
+          "Parameter LCS",
+          "Bakterial",
+          "Tuberkulosis (TB)",
+          "Viral"
+        ],
+        "rows": [
+          [
+            "Warna / Kejernihan",
+            "Keruh / purulen",
+            "Xantokrom / berkabut (<em>cobweb</em>)",
+            "Jernih"
+          ],
+          [
+            "Dominasi Sel",
+            "<strong>PMN (Neutrofil)</strong> ↑↑↑",
+            "<strong>MN (Limfosit)</strong> ↑",
+            "<strong>MN (Limfosit)</strong> ↑"
+          ],
+          [
+            "Glukosa LCS",
+            "↓↓ Sangat rendah (&lt;40)",
+            "↓ Rendah",
+            "<strong>Normal</strong>"
+          ],
+          [
+            "Protein LCS",
+            "↑↑ Tinggi",
+            "↑↑↑ Sangat tinggi",
+            "Normal / sedikit ↑"
+          ]
+        ]
+      }
+    },
+    {
+      "icon": "💊",
+      "title": "Tatalaksana Lini Pertama",
+      "bullets": [
+        "<strong>Meningitis Bakterial:</strong> <strong>Seftriakson 2 g IV /12 jam</strong> (atau Sefotaksim) + Deksametason IV (diberikan sebelum/bersamaan antibiotik pertama). Neonatus/lansia tambahkan Ampisilin (cover <em>Listeria</em>).",
+        "<strong>Meningitis TB:</strong> OAT 4FDC (2RHZE / 7–10RH) + Deksametason tapering off.",
+        "<strong>Ensefalitis Viral (HSV):</strong> <strong>Asiklovir IV 10 mg/kgBB tiap 8 jam</strong> selama 14–21 hari.",
+        "<strong>Abses Cerebri:</strong> Seftriakson 2 g/12 jam + <strong>Metronidazol 500 mg/8 jam</strong> IV + konsultasi bedah saraf (drainase bila &gt;2,5 cm)."
+      ]
+    }
+  ],
+  "red_flags": [
+    "Lakukan CT-Scan kepala SEBELUM Pungsi Lumbal jika ada: papiledema, defisit neurologis fokal, kejang baru, atau imunokompromais!"
+  ],
+  "mnemonics": [
+    "<strong>LCS Cepat:</strong> <strong>B</strong>akteri = <strong>B</strong>anyak PMN & keruh; <strong>V</strong>irus = glukosa <strong>V</strong>alid (normal) & jernih; <strong>TB</strong> = <strong>T</strong>inggi sekali protein + MN + glukosa rendah."
+  ],
+  "flashcards": [
+    {
+      "front": "Hasil LCS: jernih, limfosit dominan, glukosa normal, protein sedikit meningkat. Etiologi?",
+      "back": "Meningitis Viral."
+    },
+    {
+      "front": "Pasien riwayat OMSK kronis datang dengan demam, hemiparesis, CT kontras tampak ring-enhancing lesion. Diagnosis & terapi empiris?",
+      "back": "Abses Cerebri — terapi empiris Seftriakson + Metronidazol IV."
+    },
+    {
+      "front": "Terapi definitif lini pertama untuk Ensefalitis HSV?",
+      "back": "Asiklovir IV 10 mg/kgBB tiap 8 jam selama 14–21 hari."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Anak 6 tahun demam tinggi 3 hari, nyeri kepala, muntah, kaku kuduk (+), Kernig (+). LCS keruh, leukosit 2.400/µL (PMN 90%), glukosa 22 mg/dL. Diagnosis paling tepat?",
+      "options": [
+        "Meningitis bakterial",
+        "Meningitis tuberkulosis",
+        "Meningitis viral",
+        "Ensefalitis viral"
+      ],
+      "answerIndex": 0,
+      "explanation": "LCS keruh, dominasi PMN, dan glukosa sangat rendah adalah gambaran klasik Meningitis Bakterial."
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "version": "2026-11-28",
+  "mode": "online-only",
+  "stases": [
+    {
+      "name": "Neurologi",
+      "slug": "neurologi",
+      "topics": [
+        {
+          "id": "neuro-01",
+          "title": "Tingkat Kesadaran, Pola Pupil & Pernapasan",
+          "skdi": "SKDI 4A",
+          "icon": "🧠",
+          "subtitle": "GCS (E4V5M6), lokalisasi lesi batang otak lewat pola napas & pupil.",
+          "path": "data/materi/neurologi/01-kesadaran-pupil-pernapasan.json",
+          "flashcardCount": 3,
+          "quizCount": 2
+        },
+        {
+          "id": "neuro-02",
+          "title": "Neurologi Umum: Nervus Kranial & UMN vs LMN",
+          "skdi": "SKDI 4A",
+          "icon": "⚡",
+          "subtitle": "12 pasang Nervus Kranial, lokalisasi inti batang otak, dan beda lesi UMN vs LMN.",
+          "path": "data/materi/neurologi/02-neurologi-umum.json",
+          "flashcardCount": 3,
+          "quizCount": 2
+        },
+        {
+          "id": "neuro-03",
+          "title": "Stroke Iskemik & TIA",
+          "skdi": "SKDI 3B",
+          "icon": "🩸",
+          "subtitle": "Alur CT-Scan non-kontras, jendela emas trombolisis rtPA ≤4,5 jam, dan antiplatelet.",
+          "path": "data/materi/neurologi/03-stroke-iskemik-tia.json",
+          "flashcardCount": 3,
+          "quizCount": 2
+        },
+        {
+          "id": "neuro-04",
+          "title": "Stroke Hemoragik (ICH & SAH)",
+          "skdi": "SKDI 3B",
+          "icon": "💥",
+          "subtitle": "Perdarahan intraserebral vs subaraknoid, thunderclap headache, target TD & nimodipin.",
+          "path": "data/materi/neurologi/04-stroke-hemoragik.json",
+          "flashcardCount": 3,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-05",
+          "title": "Peningkatan TIK & Herniasi Cerebri",
+          "skdi": "SKDI 3B",
+          "icon": "⚠️",
+          "subtitle": "Trias Cushing, doktrin Monro-Kellie, subtipe herniasi, dan terapi osmotik Manitol.",
+          "path": "data/materi/neurologi/05-tik-herniasi.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-06",
+          "title": "Gangguan Fungsi Luhur (Afasia) & Mati Batang Otak",
+          "skdi": "SKDI 3 / 2",
+          "icon": "🗣️",
+          "subtitle": "Cara cepat bedakan Afasia Broca, Wernicke, Konduksi, Global & kriteria klinis MBO.",
+          "path": "data/materi/neurologi/06-afasia-mbo.json",
+          "flashcardCount": 3,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-07",
+          "title": "Infeksi SSP: Meningitis, Ensefalitis & Abses Cerebri",
+          "skdi": "SKDI 3B / 2",
+          "icon": "🦠",
+          "subtitle": "Beda klinis, tabel analisis LCS (Bakteri/TB/Virus), dan ring-enhancing lesion.",
+          "path": "data/materi/neurologi/07-infeksi-ssp.json",
+          "flashcardCount": 3,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-08",
+          "title": "Nyeri Kepala Primer & Neuralgia Trigeminal",
+          "skdi": "SKDI 4A / 3A",
+          "icon": "🤕",
+          "subtitle": "Beda TTH, Migrain, Cluster Headache, dan Neuralgia Trigeminal + obat abortif & profilaksis.",
+          "path": "data/materi/neurologi/08-nyeri-kepala-trigeminal.json",
+          "flashcardCount": 3,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-09",
+          "title": "Bell's Palsy (Paralisis N. VII Perifer)",
+          "skdi": "SKDI 4A",
+          "icon": "😐",
+          "subtitle": "Beda parese N. VII Perifer vs Sentral, gejala khas, dan dosis Prednison <72 jam.",
+          "path": "data/materi/neurologi/09-bells-palsy.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "neuro-10",
+          "title": "Epilepsi & Status Epileptikus",
+          "skdi": "SKDI 3A / 3B",
+          "icon": "⚡",
+          "subtitle": "Klasifikasi bangkitan, OAE lini pertama per tipe, dan algoritma Status Epileptikus 0–30 menit.",
+          "path": "data/materi/neurologi/10-epilepsi-status-epileptikus.json",
+          "flashcardCount": 3,
+          "quizCount": 2
+        }
+      ]
+    },
+    {
+      "name": "Interna",
+      "slug": "interna",
+      "topics": [
+        {
+          "id": "int-geh-01",
+          "title": "Rongga Mulut, GERD & Akalasia",
+          "skdi": "SKDI 4A / 2",
+          "icon": "🔥",
+          "subtitle": "Kandidiasis oral, GERD-Q & PPI test, serta Akalasia (bird's beak sign).",
+          "path": "data/materi/interna/01-mulut-gerd-akalasia.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "int-geh-02",
+          "title": "Dispepsia, Ulkus Peptikum & Gastritis Erosiva",
+          "skdi": "SKDI 4A / 3A",
+          "icon": "🩺",
+          "subtitle": "Beda nyeri Ulkus Gaster vs Duodenum, tes H. pylori, dan regimen eradikasi.",
+          "path": "data/materi/interna/02-dispepsia-ulkus-peptikum.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "int-geh-03",
+          "title": "Perdarahan Saluran Cerna & Varises Esofagus",
+          "skdi": "SKDI 3B",
+          "icon": "🩸",
+          "subtitle": "SCBA vs SCBB (batas Ligamentum Treitz), Oktreotid, PPI IV, dan ligasi varises.",
+          "path": "data/materi/interna/03-perdarahan-sc-varises.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "int-geh-04",
+          "title": "IBS & IBD (Crohn vs Kolitis Ulseratif)",
+          "skdi": "SKDI 3A / 2",
+          "icon": "🌀",
+          "subtitle": "Kriteria Roma IV untuk IBS, serta beda patognomonis Crohn Disease vs Ulcerative Colitis.",
+          "path": "data/materi/interna/04-ibs-ibd.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "int-geh-05",
+          "title": "Hepatitis Viral (A, B, C) & Serologi Hep B",
+          "skdi": "SKDI 4A / 3A",
+          "icon": "🧬",
+          "subtitle": "Cara cepat baca serologi Hepatitis B (Akut, Kronis, Window Period, Vaksinasi) & terapi.",
+          "path": "data/materi/interna/05-hepatitis-viral.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "int-geh-06",
+          "title": "Sirosis Hepatis & NAFLD",
+          "skdi": "SKDI 2",
+          "icon": "🫀",
+          "subtitle": "Stigmata sirosis, asites & SBP, ensefalopati hepatikum (Laktulosa), dan fatty liver.",
+          "path": "data/materi/interna/06-sirosis-nafld.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "int-geh-07",
+          "title": "Kelainan Sistem Bilier (4 Penyakit Utama)",
+          "skdi": "SKDI 3B",
+          "icon": "💛",
+          "subtitle": "Beda Kolelitiasis, Kolesistitis (Murphy sign), Koledokolitiasis, dan Kolangitis (Trias Charcot).",
+          "path": "data/materi/interna/07-sistem-bilier.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "int-geh-08",
+          "title": "Pankreatitis Akut & Ca Kaput Pankreas",
+          "skdi": "SKDI 3B / 2",
+          "icon": "⚡",
+          "subtitle": "Nyeri epigastrium tembus punggung, Lipase >3x, Cullen/Grey-Turner, dan Courvoisier sign.",
+          "path": "data/materi/interna/08-pankreatitis-ca-pankreas.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "int-geh-09",
+          "title": "Diare Infeksi, Disentri, Kolera & Kolitis Pseudomembran",
+          "skdi": "SKDI 4A",
+          "icon": "🦠",
+          "subtitle": "E. histolytica vs Shigella, Vibrio cholerae, Botulisme, dan C. difficile pasca antibiotik.",
+          "path": "data/materi/interna/09-diare-infeksi-kolitis.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "int-geh-10",
+          "title": "Divertikulum Meckel, Divertikulitis & Ca Kolorektal",
+          "skdi": "SKDI 2",
+          "icon": "🎯",
+          "subtitle": "Rule of 2s Meckel, nyeri LLQ Divertikulitis, dan Apple-Core Sign pada Ca Kolorektal.",
+          "path": "data/materi/interna/10-meckel-divertikulitis-ca-kolorektal.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        }
+      ]
+    }
+  ]
+}
