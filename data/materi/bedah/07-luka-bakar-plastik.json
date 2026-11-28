@@ -1,0 +1,73 @@
+{
+  "id": "bed-07",
+  "stase": "Bedah",
+  "skdi": "SKDI 4A / 3B",
+  "icon": "🔥",
+  "title": "Luka Bakar, Cleft Lip/Palate & Fraktur Le Fort",
+  "subtitle": "Derajat luka bakar, Rule of 9s & ATLS 10th Ed, Rule of 10 labioplasti, dan Le Fort I–III.",
+  "summary": "Tiga topik utama Bedah Plastik UKNPDPD: kalkulasi cairan luka bakar, waktu operasi bibir sumbing, dan klasifikasi fraktur wajah Le Fort.",
+  "images": [
+    {
+      "url": "data/materi/images/bed-luka-bakar-rule9.svg",
+      "caption": "Rule of 9s Luka Bakar Dewasa & Rumus Cairan ATLS 10th Edition"
+    },
+    {
+      "url": "data/materi/images/bed-lefort.svg",
+      "caption": "Klasifikasi Fraktur Maksilofasial Le Fort I, II, dan III"
+    }
+  ],
+  "clinical_pearls": [
+    {
+      "label": "Derajat Luka Bakar",
+      "text": "I (merah, nyeri, tdk dihitung); IIA (bula, basah, sangat nyeri); IIB (pucat-merah); III (putih lilin, kering, TIDAK nyeri)."
+    },
+    {
+      "label": "Rule of 10 Labioplasti",
+      "text": "Usia ≥10 minggu, BB ≥10 pounds (~4,5 kg, BUKAN 10 kg!), Hb ≥10 g/dL, Leukosit <10.000/µL."
+    },
+    {
+      "label": "Le Fort I – II – III",
+      "text": "I = Floating jaw/palate; II = Pyramidal / Floating maxilla; III = Craniofacial disjunction (Floating face)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#f59e0b\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"42\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Hitung %TBSA</text><text x=\"166\" y=\"66\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Derajat II & III saja (Der. I</text><text x=\"166\" y=\"84\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">tidak)</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Rumus ATLS 10th Ed</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">2 mL × BB × %TBSA (Dewasa)</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"170\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Bagi 2 Waktu</text><text x=\"166\" y=\"194\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">50% di 8 jam I (kurangi jam</text><text x=\"166\" y=\"212\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">lalu)</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Pantau Resusitasi</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Target Urin 0,5 mL/kgBB/jam</text></g></svg>",
+  "sections": [
+    {
+      "icon": "👶",
+      "title": "Jadwal Operasi Cleft Lip & Palate",
+      "bullets": [
+        "<strong>Labioplasti (Bibir):</strong> Usia <strong>≥10 minggu (~3 bulan)</strong> saat memenuhi <em>Rule of 10</em>.",
+        "<strong>Palatoplasti (Langit-langit):</strong> Usia <strong>9–18 bulan</strong> (sebelum anak mulai belajar bicara agar tidak sengau)."
+      ]
+    }
+  ],
+  "red_flags": [
+    "Luka bakar sirkumferensial di dada (gangguan napas) atau ekstremitas (iskemia/sindrom kompartemen) → indikasi <strong>Eskarotomi</strong> segera!"
+  ],
+  "mnemonics": [
+    "<strong>Le Fort 1-2-3:</strong> <strong>1</strong> = Jaw, <strong>2</strong> = Maxilla (Piramid), <strong>3</strong> = Face (Terpisah dari tengkorak)."
+  ],
+  "flashcards": [
+    {
+      "front": "Berapa target urine output saat resusitasi cairan luka bakar pada orang dewasa?",
+      "back": "0,5 mL/kgBB/jam (pada anak <30 kg: 1 mL/kgBB/jam)."
+    },
+    {
+      "front": "Usia ideal tindakan Palatoplasti pada pasien palatoskizis?",
+      "back": "Usia 9–18 bulan (sebelum perkembangan bicara utama)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Pasien trauma wajah akibat KLL menunjukkan garis fraktur berbentuk piramid melalui tulang nasal dan dasar orbita (floating maxilla). Klasifikasi Le Fort?",
+      "options": [
+        "Le Fort II",
+        "Le Fort I",
+        "Le Fort III",
+        "Fraktur blow-out"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fraktur berbentuk piramid melalui os nasal dan dasar orbita (floating maxilla) adalah Le Fort II."
+    }
+  ]
+}

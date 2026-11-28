@@ -313,6 +313,82 @@
           "quizCount": 1
         }
       ]
+    },
+    {
+      "name": "Bedah",
+      "slug": "bedah",
+      "topics": [
+        {
+          "id": "bed-01",
+          "title": "Triase IGD, Primary Survey ATLS & Syok Hemoragik",
+          "skdi": "SKDI 3B / 4A",
+          "icon": "🚑",
+          "subtitle": "ABCDE ATLS, suara napas (gurgling/snoring/stridor), dan 4 kelas syok hemoragik.",
+          "path": "data/materi/bedah/01-triase-atls-syok.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "bed-02",
+          "title": "Sumbatan Benda Asing, Tetanus & Rabies",
+          "skdi": "SKDI 3B",
+          "icon": "💉",
+          "subtitle": "Algoritma tersedak sadar vs tidak sadar, profilaksis Tetanus (5 vs 10 thn), & cuci luka Rabies.",
+          "path": "data/materi/bedah/02-choking-tetanus-rabies.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "bed-03",
+          "title": "Trauma Toraks (Tension, Hemato, Flail, Tamponade)",
+          "skdi": "SKDI 3B",
+          "icon": "🫁",
+          "subtitle": "Cara cepat bedakan 4 kegawatdaruratan dada dari perkusi, JVP, dan gerak dinding dada.",
+          "path": "data/materi/bedah/03-trauma-toraks.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "bed-04",
+          "title": "Bedah Vaskular: PAD, Ulkus Kaki & Diseksi Aorta",
+          "skdi": "SKDI 2 / 3A",
+          "icon": "❤️",
+          "subtitle": "ABI & Rutherford PAD, beda Ulkus Arteri vs Vena, serta DeBakey & Stanford Diseksi Aorta.",
+          "path": "data/materi/bedah/04-vaskular-pad-diseksi.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "bed-05",
+          "title": "Urologi: Trauma Saluran Kemih & BPH",
+          "skdi": "SKDI 3B / 3A",
+          "icon": "🩺",
+          "subtitle": "Ruptur uretra (OUE bleeding → pungsi suprapubik), ruptur buli, dan terapi BPH (Tamsulosin).",
+          "path": "data/materi/bedah/05-urologi-trauma-bph.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "bed-06",
+          "title": "Torsio Testis, Priapismus, Kriptorkidismus & BSK",
+          "skdi": "SKDI 3B / 3A",
+          "icon": "⚡",
+          "subtitle": "Prehn/Kremaster, Priapismus Low vs High-Flow, waktu rujuk UDT, & ukuran terapi Batu Saluran Kemih.",
+          "path": "data/materi/bedah/06-skrotum-priapismus-bsk.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        },
+        {
+          "id": "bed-07",
+          "title": "Luka Bakar, Cleft Lip/Palate & Fraktur Le Fort",
+          "skdi": "SKDI 4A / 3B",
+          "icon": "🔥",
+          "subtitle": "Derajat luka bakar, Rule of 9s & ATLS 10th Ed, Rule of 10 labioplasti, dan Le Fort I–III.",
+          "path": "data/materi/bedah/07-luka-bakar-plastik.json",
+          "flashcardCount": 2,
+          "quizCount": 1
+        }
+      ]
     }
   ]
 }

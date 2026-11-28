@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="4 Kegawatdaruratan Trauma Toraks">
+  <rect width="720" height="260" rx="16" fill="#0f172a"/>
+  <text x="360" y="30" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="17" font-weight="800">4 Kegawatdaruratan Trauma Toraks (ATLS)</text>
+  <rect x="20" y="48" width="162" height="192" rx="12" fill="#1e293b" stroke="#f43f5e" stroke-width="1.8"/>
+  <text x="101" y="76" text-anchor="middle" fill="#f43f5e" font-family="sans-serif" font-size="13" font-weight="800">Tension</text>
+  <text x="101" y="94" text-anchor="middle" fill="#f43f5e" font-family="sans-serif" font-size="13" font-weight="800">Pneumothorax</text>
+  <text x="101" y="124" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Perkusi HIPERSONOR</text>
+  <text x="101" y="144" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Deviasi trakea</text>
+  <text x="101" y="164" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• JVP ↑ + Syok</text>
+  <text x="101" y="204" text-anchor="middle" fill="#f43f5e" font-family="sans-serif" font-size="11.5" font-weight="800">Needle Decompression</text>
+  <text x="101" y="222" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10.5">(ICS V / II) → WSD</text>
+
+  <rect x="194" y="48" width="162" height="192" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="275" y="84" text-anchor="middle" fill="#38bdf8" font-family="sans-serif" font-size="13" font-weight="800">Hematotoraks</text>
+  <text x="275" y="124" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Perkusi REDUP</text>
+  <text x="275" y="144" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Suara napas ↓</text>
+  <text x="275" y="164" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Syok hipovolemik</text>
+  <text x="275" y="204" text-anchor="middle" fill="#38bdf8" font-family="sans-serif" font-size="11.5" font-weight="800">Tube Thoracostomy</text>
+  <text x="275" y="222" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10.5">(WSD) / Torakotomi</text>
+
+  <rect x="368" y="48" width="162" height="192" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="449" y="84" text-anchor="middle" fill="#f59e0b" font-family="sans-serif" font-size="13" font-weight="800">Flail Chest</text>
+  <text x="449" y="124" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Fraktur ≥2–3 kosta</text>
+  <text x="449" y="144" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Gerak PARADOKSAL</text>
+  <text x="449" y="164" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Kontusio paru</text>
+  <text x="449" y="204" text-anchor="middle" fill="#f59e0b" font-family="sans-serif" font-size="11.5" font-weight="800">O2 + Analgesik Kuat</text>
+  <text x="449" y="222" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10.5">Ventilasi bila gagal napas</text>
+
+  <rect x="542" y="48" width="158" height="192" rx="12" fill="#1e293b" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="621" y="76" text-anchor="middle" fill="#a78bfa" font-family="sans-serif" font-size="13" font-weight="800">Tamponade</text>
+  <text x="621" y="94" text-anchor="middle" fill="#a78bfa" font-family="sans-serif" font-size="13" font-weight="800">Jantung</text>
+  <text x="621" y="124" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Trias Beck:</text>
+  <text x="621" y="144" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Hipotensi + JVP ↑</text>
+  <text x="621" y="164" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11">• Muffled heart sound</text>
+  <text x="621" y="204" text-anchor="middle" fill="#a78bfa" font-family="sans-serif" font-size="11.5" font-weight="800">Perikardiosentesis</text>
+  <text x="621" y="222" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10.5">Subxiphoid segera</text>
+</svg>

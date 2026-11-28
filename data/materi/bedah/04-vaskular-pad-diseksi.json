@@ -1,0 +1,87 @@
+{
+  "id": "bed-04",
+  "stase": "Bedah",
+  "skdi": "SKDI 2 / 3A",
+  "icon": "❤️",
+  "title": "Bedah Vaskular: PAD, Ulkus Kaki & Diseksi Aorta",
+  "subtitle": "ABI & Rutherford PAD, beda Ulkus Arteri vs Vena, serta DeBakey & Stanford Diseksi Aorta.",
+  "summary": "Kelainan pembuluh darah arteri & vena perifer hingga kegawatdaruratan aorta torakalis.",
+  "clinical_pearls": [
+    {
+      "label": "PAD (ABI < 0,9)",
+      "text": "Klaudikasio intermiten (nyeri jalan, lega istirahat). Rutherford 1–3 klaudikasio, 4 rest pain, 5–6 nekrosis."
+    },
+    {
+      "label": "Ulkus Arteri vs Vena",
+      "text": "Arteri: sangat nyeri, kering, dingin, punched-out. Vena: basah, hangat, maleolus medial, hiperpigmentasi."
+    },
+    {
+      "label": "Diseksi Aorta",
+      "text": "Nyeri dada seperti TERSAYAT PISAU tembus punggung + beda TD lengan kanan-kiri >20 mmHg. DeBakey III = Desendens (Stanford B)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Nyeri Jalan → Lega Istirahat</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Cek ABI (<0,9 = PAD)</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#f59e0b\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Ulkus Kering + Dingin</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Ulkus Arteri (Punched-out)</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Ulkus Basah + Maleolus</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Ulkus Vena (Kompresi)</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"170\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Nyeri Dada Tersayat</text><text x=\"514\" y=\"194\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Diseksi Aorta → Beta Blocker</text><text x=\"514\" y=\"212\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">IV</text></g></svg>",
+  "sections": [
+    {
+      "icon": "⚖️",
+      "title": "Klasifikasi Diseksi Aorta",
+      "table": {
+        "headers": [
+          "Lokasi Robekan",
+          "DeBakey",
+          "Stanford",
+          "Tatalaksana Utama"
+        ],
+        "rows": [
+          [
+            "Asendens + Desendens",
+            "Tipe I",
+            "<strong>Tipe A</strong>",
+            "Operasi Emergensi + kontrol HR/TD"
+          ],
+          [
+            "Asendens saja",
+            "Tipe II",
+            "<strong>Tipe A</strong>",
+            "Operasi Emergensi"
+          ],
+          [
+            "Desendens saja",
+            "<strong>Tipe III</strong>",
+            "<strong>Tipe B</strong>",
+            "Medikamentosa (Beta-blocker IV: Labetalol/Esmolol)"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "Pada Acute Limb Ischemia (6P: Pain, Pallor, Pulselessness, Paresthesia, Paralysis, Poikilothermia) → Heparin IV + rujuk revaskularisasi <6 jam!"
+  ],
+  "mnemonics": [
+    "<strong>Stanford A = Asendens (Operasi); Stanford B = Bukan Asendens (Beta-blocker).</strong>"
+  ],
+  "flashcards": [
+    {
+      "front": "Nilai Ankle-Brachial Index (ABI) normal dan batas diagnosis PAD?",
+      "back": "Normal: 0,9–1,3. PAD: < 0,9 (semakin rendah semakin berat; <0,4 iskemia kritis)."
+    },
+    {
+      "front": "Sebutkan 6P pada Acute Limb Ischemia!",
+      "back": "Pain, Pallor, Pulselessness, Paresthesia, Paralysis, Poikilothermia."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Pria 68 tahun nyeri dada mendadak seperti dirobek tembus ke punggung, TD lengan kanan 170/100 mmHg, lengan kiri 130/80 mmHg. Obat awal untuk menurunkan shear stress aorta?",
+      "options": [
+        "Beta-blocker IV (Labetalol/Esmolol)",
+        "Aspirin + Clopidogrel",
+        "Alteplase IV",
+        "Furosemid IV"
+      ],
+      "answerIndex": 0,
+      "explanation": "Diseksi aorta ditatalaksana awal dengan Beta-blocker IV untuk menurunkan denyut jantung (<60x/mnt) dan tekanan darah sistolik (100–120 mmHg). Antiplatelet/trombolisis dikontraindikasikan!"
+    }
+  ]
+}
