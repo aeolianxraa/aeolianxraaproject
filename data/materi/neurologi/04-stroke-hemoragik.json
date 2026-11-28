@@ -98,5 +98,11 @@
       "answerIndex": 1,
       "explanation": "Klinis thunderclap headache + kaku kuduk + hiperdens sisterna basalis = SAH. Nimodipin adalah obat lini pertama pencegah vasospasme serebral."
     }
+  ],
+  "images": [
+    {
+      "url": "data/materi/images/neuro-stroke-ct.svg",
+      "caption": "Perbandingan CT-Scan Kepala Non-Kontras: Stroke Iskemik vs ICH vs SAH"
+    }
   ]
 }

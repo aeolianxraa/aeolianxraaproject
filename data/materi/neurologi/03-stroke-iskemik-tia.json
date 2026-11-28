@@ -106,5 +106,11 @@
       "answerIndex": 1,
       "explanation": "Tanpa rtPA, TD pada stroke iskemik akut tidak diturunkan kecuali ≥220/120 mmHg agar perfusi area penumbra tetap terjaga."
     }
+  ],
+  "images": [
+    {
+      "url": "data/materi/images/neuro-stroke-ct.svg",
+      "caption": "Perbandingan CT-Scan Kepala Non-Kontras: Stroke Iskemik vs ICH vs SAH"
+    }
   ]
 }

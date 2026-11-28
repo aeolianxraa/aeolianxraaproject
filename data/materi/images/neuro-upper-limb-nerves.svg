@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" role="img" aria-label="3 Deformitas Tangan Neuropati Ekstremitas Atas">
+  <rect width="720" height="230" rx="16" fill="#0f172a"/>
+  <text x="360" y="30" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="17" font-weight="800">3 Deformitas Khas Neuropati Ekstremitas Atas</text>
+  <rect x="20" y="48" width="216" height="162" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="128" y="82" text-anchor="middle" fill="#f59e0b" font-family="sans-serif" font-size="15" font-weight="800">WRIST DROP</text>
+  <text x="128" y="110" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">Nervus Radialis</text>
+  <text x="128" y="138" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Fraktur 1/3 tengah humerus</text>
+  <text x="128" y="158" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Saturday night palsy</text>
+  <text x="128" y="186" text-anchor="middle" fill="#f59e0b" font-family="sans-serif" font-size="11.5" font-weight="700">Tidak bisa ekstensi tangan</text>
+
+  <rect x="252" y="48" width="216" height="162" rx="12" fill="#1e293b" stroke="#2dd4bf" stroke-width="1.8"/>
+  <text x="360" y="82" text-anchor="middle" fill="#2dd4bf" font-family="sans-serif" font-size="15" font-weight="800">CLAW HAND</text>
+  <text x="360" y="110" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">Nervus Ulnaris</text>
+  <text x="360" y="138" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Cubital / Guyon tunnel</text>
+  <text x="360" y="158" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Atrofi hipotenar, jari 4–5</text>
+  <text x="360" y="186" text-anchor="middle" fill="#2dd4bf" font-family="sans-serif" font-size="11.5" font-weight="700">Froment Sign (+)</text>
+
+  <rect x="484" y="48" width="216" height="162" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="592" y="82" text-anchor="middle" fill="#38bdf8" font-family="sans-serif" font-size="15" font-weight="800">APE HAND (CTS)</text>
+  <text x="592" y="110" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="700">Nervus Medianus</text>
+  <text x="592" y="138" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Kesemutan jari 1–3,5</text>
+  <text x="592" y="158" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Atrofi tenar, malam hari ↑</text>
+  <text x="592" y="186" text-anchor="middle" fill="#38bdf8" font-family="sans-serif" font-size="11.5" font-weight="700">Phalen &amp; Tinel (+)</text>
+</svg>

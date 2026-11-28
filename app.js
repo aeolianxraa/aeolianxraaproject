@@ -818,6 +818,17 @@ function renderQuestion() {
   $('qStase').textContent = q.stase;
   $('qVignette').innerHTML = highlightText(q.vignette, q.keywords);
 
+  const imgWrap = $('qImageWrap');
+  if (imgWrap) {
+    if (q.image) {
+      imgWrap.innerHTML = `<img src="${q.image}" alt="Gambar penunjang soal" loading="lazy" onclick="window.open('${q.image}','_blank')" /><span class="q-image-caption">Klik gambar untuk memperbesar</span>`;
+      imgWrap.classList.remove('hidden');
+    } else {
+      imgWrap.innerHTML = '';
+      imgWrap.classList.add('hidden');
+    }
+  }
+
   const showCombo = selectedMode === 'practice' && !isReviewing && comboCount >= 2;
   $('comboBadge').classList.toggle('hidden', !showCombo);
   if (showCombo) $('comboBadge').textContent = `🔥 ${comboCount} beruntun`;

@@ -84,5 +84,11 @@
       "answerIndex": 0,
       "explanation": "Kesemutan jari 1–3,5 + Flick sign + Phalen (+) adalah tanda klasik Carpal Tunnel Syndrome akibat kompresi Nervus Medianus."
     }
+  ],
+  "images": [
+    {
+      "url": "data/materi/images/neuro-upper-limb-nerves.svg",
+      "caption": "3 Deformitas Khas Neuropati Ekstremitas Atas: Wrist Drop, Claw Hand, Ape Hand"
+    }
   ]
 }

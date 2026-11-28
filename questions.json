@@ -119,7 +119,8 @@
     ],
     "answer": "C",
     "diagnosis": "STEMI Inferior",
-    "explanation": "Elevasi segmen ST di sadapan II, III, dan aVF menunjukkan infark miokard dinding inferior (umumnya akibat oklusi Right Coronary Artery / RCA)."
+    "explanation": "Elevasi segmen ST di sadapan II, III, dan aVF menunjukkan infark miokard dinding inferior (umumnya akibat oklusi Right Coronary Artery / RCA).",
+    "image": "images/int-001-ekg-stemi-inferior.svg"
   },
   {
     "id": "bed-001",
@@ -3534,7 +3535,7 @@
   {
     "id": "bed-006",
     "stase": "Bedah",
-    "vignette": "Seorang perempuan datang ke poli dengan keluhan luka di kaki sejak 2 bulan lalu yang belum membaik. Luka tidak terasa nyeri dan terkadang keluar nanah berbau busuk. Pasien memiliki riwayat DM tidak terkontrol sejak 6 bulan terakhir. Pemeriksaan GDS 400 mg/dL, dan foto X-ray pedis menunjukkan gambaran infeksi dalam/osteomielitis. Termasuk derajat berapakah kondisi pasien berdasarkan klasifikasi Wagner?",
+    "vignette": "Seorang perempuan datang ke poli dengan keluhan luka di kaki sejak 2 bulan lalu yang belum membaik. Luka tidak terasa nyeri dan terkadang keluar nanah berbau busuk. Pasien memiliki riwayat DM tidak terkontrol sejak 6 bulan terakhir. Pemeriksaan GDS 400 mg/dL, dan hasil foto X-ray pedis tampak pada gambar di bawah. Termasuk derajat berapakah kondisi pasien berdasarkan klasifikasi Wagner?",
     "keywords": [
       "luka di kaki",
       "keluar nanah berbau busuk",
@@ -3571,7 +3572,8 @@
     "answer": "B",
     "key_audit": "COCOK",
     "diagnosis": "Ulkus Diabetikum — Wagner Grade 3",
-    "explanation": "Klasifikasi Wagner untuk ulkus diabetikum: Grade 0 (kulit utuh risiko tinggi), Grade 1 (ulkus superfisial), Grade 2 (ulkus dalam hingga tendon/tulang tanpa infeksi dalam), Grade 3 (ulkus dalam dengan abses/osteomielitis), Grade 4 (gangren lokal/jari), Grade 5 (gangren seluruh kaki). Cara cepat hafal: Wagner 3 = Ada Infeksi Dalam (Abses/Osteomielitis)."
+    "explanation": "Klasifikasi Wagner untuk ulkus diabetikum: Grade 0 (kulit utuh risiko tinggi), Grade 1 (ulkus superfisial), Grade 2 (ulkus dalam hingga tendon/tulang tanpa infeksi dalam), Grade 3 (ulkus dalam dengan abses/osteomielitis), Grade 4 (gangren lokal/jari), Grade 5 (gangren seluruh kaki). Cara cepat hafal: Wagner 3 = Ada Infeksi Dalam (Abses/Osteomielitis).",
+    "image": "images/bed-006-xray.jpg"
   },
   {
     "id": "bed-007",

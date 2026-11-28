@@ -2424,3 +2424,24 @@ input, textarea {
   font-size: 0.78rem;
   color: var(--muted);
 }
+
+/* Quiz Question Image */
+.q-image-wrap {
+  margin: 14px 0 18px;
+  text-align: center;
+}
+.q-image-wrap img {
+  max-width: 100%;
+  max-height: 320px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: #0b1120;
+  cursor: zoom-in;
+  object-fit: contain;
+}
+.q-image-caption {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.76rem;
+  color: var(--muted);
+}

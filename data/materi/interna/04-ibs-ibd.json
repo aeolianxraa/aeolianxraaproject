@@ -90,5 +90,11 @@
       "answerIndex": 0,
       "explanation": "BAB berdarah kronis + lesi kontinu dari rektum + pseudopolip adalah ciri khas Kolitis Ulseratif."
     }
+  ],
+  "images": [
+    {
+      "url": "data/materi/images/geh-ibd-compare.svg",
+      "caption": "Perbandingan Patognomonis Crohn Disease vs Kolitis Ulseratif"
+    }
   ]
 }

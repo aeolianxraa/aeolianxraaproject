@@ -83,5 +83,11 @@
       "answerIndex": 0,
       "explanation": "Penurunan refleks Achilles + kelemahan plantarfleksi (sulit jinjit) adalah ciri khas kompresi radiks S1."
     }
+  ],
+  "images": [
+    {
+      "url": "data/materi/images/neuro-hnp-dermatome.svg",
+      "caption": "Peta Cepat Lokalisasi Radiks HNP Lumbal (L4, L5, S1)"
+    }
   ]
 }
