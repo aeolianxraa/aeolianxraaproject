@@ -1,0 +1,278 @@
+import { firebaseConfig, isFirebaseConfigured } from './firebase-config.js';
+import { sanitizeUserState } from './sync-logic.js';
+
+const FIREBASE_SDK_VERSION = '11.6.0';
+const FIREBASE_CDN_BASE = `https://www.gstatic.com/firebasejs/${FIREBASE_SDK_VERSION}`;
+
+async function defaultSdkLoader() {
+  const [appMod, authMod, fsMod] = await Promise.all([
+    import(`${FIREBASE_CDN_BASE}/firebase-app.js`),
+    import(`${FIREBASE_CDN_BASE}/firebase-auth.js`),
+    import(`${FIREBASE_CDN_BASE}/firebase-firestore.js`)
+  ]);
+  return { appMod, authMod, fsMod };
+}
+
+function defaultIsOnline() {
+  if (typeof navigator === 'undefined') return true;
+  return navigator.onLine !== false;
+}
+
+function isFileProtocol() {
+  return typeof window !== 'undefined' && window.location?.protocol === 'file:';
+}
+
+export function formatAuthError(err) {
+  const code = String(err?.code || err?.message || '').toLowerCase();
+
+  if (code.includes('auth/invalid-credential') || code.includes('auth/wrong-password') || code.includes('auth/user-not-found')) {
+    return 'Email atau kata sandi salah. Periksa kembali lalu coba lagi.';
+  }
+  if (code.includes('auth/email-already-in-use')) {
+    return 'Email ini sudah terdaftar. Silakan masuk atau gunakan menu Reset Sandi.';
+  }
+  if (code.includes('auth/weak-password')) {
+    return 'Kata sandi terlalu lemah. Gunakan minimal 6 karakter.';
+  }
+  if (code.includes('auth/invalid-email')) {
+    return 'Format alamat email tidak valid.';
+  }
+  if (code.includes('auth/missing-password')) {
+    return 'Kata sandi wajib diisi.';
+  }
+  if (code.includes('auth/too-many-requests')) {
+    return 'Terlalu banyak percobaan. Tunggu beberapa saat sebelum mencoba lagi.';
+  }
+  if (code.includes('auth/network-request-failed')) {
+    return 'Koneksi internet bermasalah. Pastikan kamu sedang online.';
+  }
+  if (code.includes('auth/unauthorized-domain')) {
+    return 'Domain aplikasi belum terdaftar di Firebase Authorized Domains. Cek FIREBASE_SETUP.md.';
+  }
+  if (code.includes('auth/operation-not-allowed')) {
+    return 'Login Email/Password belum diaktifkan di Firebase Authentication Console.';
+  }
+  if (code.includes('auth/user-disabled')) {
+    return 'Akun ini sedang dinonaktifkan oleh administrator.';
+  }
+  if (code.includes('auth/requires-recent-login')) {
+    return 'Demi keamanan, silakan keluar dan masuk kembali terlebih dahulu.';
+  }
+  if (code.includes('permission-denied')) {
+    return 'Akses ditolak oleh Firestore Security Rules. Pastikan firestore.rules sudah dipublikasikan.';
+  }
+  return err?.userMessage || 'Terjadi gangguan autentikasi. Silakan coba lagi.';
+}
+
+export function createFirebaseClient(options = {}) {
+  const config = options.config ?? firebaseConfig;
+  const sdkLoader = options.sdkLoader ?? defaultSdkLoader;
+  const isOnline = options.isOnline ?? defaultIsOnline;
+
+  let sdk = null;
+  let app = null;
+  let auth = null;
+  let db = null;
+  let initPromise = null;
+
+  function isConfigured() {
+    if (isFileProtocol()) return false;
+    return isFirebaseConfigured(config);
+  }
+
+  function isReady() {
+    return Boolean(sdk && app && auth && db);
+  }
+
+  async function init() {
+    if (!isConfigured()) {
+      return { ok: false, reason: 'unconfigured' };
+    }
+    if (isReady()) {
+      return { ok: true, auth, db };
+    }
+    if (initPromise) {
+      return initPromise;
+    }
+
+    initPromise = (async () => {
+      try {
+        sdk = await sdkLoader();
+        const { appMod, authMod, fsMod } = sdk;
+        const existingApps = typeof appMod.getApps === 'function' ? appMod.getApps() : [];
+        app = existingApps.length > 0 && typeof appMod.getApp === 'function'
+          ? appMod.getApp()
+          : appMod.initializeApp(config);
+        auth = authMod.getAuth(app);
+        db = fsMod.getFirestore(app);
+        return { ok: true, auth, db };
+      } catch (error) {
+        sdk = null;
+        app = null;
+        auth = null;
+        db = null;
+        return { ok: false, reason: 'init-failed', error };
+      } finally {
+        if (!isReady()) {
+          initPromise = null;
+        }
+      }
+    })();
+
+    return initPromise;
+  }
+
+  async function requireReady() {
+    if (!isConfigured()) {
+      const err = new Error('Firebase belum dikonfigurasi.');
+      err.userMessage = 'Layanan akun belum dikonfigurasi. Aplikasi tetap bisa dipakai dalam Mode Tamu.';
+      throw err;
+    }
+    const res = await init();
+    if (!res.ok) {
+      const err = res.error || new Error('Gagal menghubungkan ke layanan Firebase.');
+      if (!err.userMessage) {
+        err.userMessage = isOnline()
+          ? 'Gagal memuat layanan Firebase. Periksa koneksi atau konfigurasi.'
+          : 'Kamu sedang offline. Hubungkan internet untuk masuk atau mendaftar.';
+      }
+      throw err;
+    }
+    return sdk;
+  }
+
+  async function onAuthChange(callback, onInitError) {
+    if (typeof callback !== 'function') return () => {};
+    if (!isConfigured()) {
+      callback(null);
+      return () => {};
+    }
+    const res = await init();
+    if (!res.ok) {
+      if (typeof onInitError === 'function') {
+        onInitError(res);
+      }
+      return () => {};
+    }
+    return sdk.authMod.onAuthStateChanged(auth, callback);
+  }
+
+  async function register(email, password) {
+    const cleanEmail = String(email || '').trim();
+    if (!cleanEmail) {
+      const err = new Error('Email wajib diisi.');
+      err.code = 'auth/invalid-email';
+      throw err;
+    }
+    if (!password || String(password).length < 6) {
+      const err = new Error('Kata sandi minimal 6 karakter.');
+      err.code = 'auth/weak-password';
+      throw err;
+    }
+    const { authMod } = await requireReady();
+    const cred = await authMod.createUserWithEmailAndPassword(auth, cleanEmail, password);
+    return cred.user;
+  }
+
+  async function login(email, password) {
+    const cleanEmail = String(email || '').trim();
+    if (!cleanEmail) {
+      const err = new Error('Email wajib diisi.');
+      err.code = 'auth/invalid-email';
+      throw err;
+    }
+    if (!password) {
+      const err = new Error('Kata sandi wajib diisi.');
+      err.code = 'auth/missing-password';
+      throw err;
+    }
+    const { authMod } = await requireReady();
+    const cred = await authMod.signInWithEmailAndPassword(auth, cleanEmail, password);
+    return cred.user;
+  }
+
+  async function logout() {
+    if (!auth || !sdk) return;
+    await sdk.authMod.signOut(auth);
+  }
+
+  async function resetPassword(email) {
+    const cleanEmail = String(email || '').trim();
+    if (!cleanEmail) {
+      const err = new Error('Email wajib diisi.');
+      err.code = 'auth/invalid-email';
+      throw err;
+    }
+    const { authMod } = await requireReady();
+    await authMod.sendPasswordResetEmail(auth, cleanEmail);
+  }
+
+  async function fetchUserProgress(uid) {
+    if (!uid) return null;
+    const { fsMod } = await requireReady();
+    const ref = fsMod.doc(db, 'users', uid);
+    const snap = await fsMod.getDoc(ref);
+    if (!snap.exists()) return null;
+    return snap.data();
+  }
+
+  async function saveUserProgress(uid, email, state, saveOpts = {}) {
+    if (!uid) throw new Error('UID pengguna tidak ditemukan.');
+    const { fsMod } = await requireReady();
+    const clean = sanitizeUserState(state, 'dark');
+    const ref = fsMod.doc(db, 'users', uid);
+    const nowTs = fsMod.serverTimestamp();
+    const forceCreate = Boolean(saveOpts.forceCreate);
+
+    const basePayload = {
+      email: String(email || '').trim().slice(0, 254),
+      masteredIds: clean.masteredIds,
+      masteredStaseMap: clean.masteredStaseMap,
+      wrongIds: clean.wrongIds,
+      savedIds: clean.savedIds,
+      streak: {
+        count: clean.streak.count,
+        lastDate: clean.streak.lastDate
+      },
+      theme: clean.theme,
+      updatedAt: nowTs
+    };
+
+    if (forceCreate || typeof fsMod.updateDoc !== 'function') {
+      await fsMod.setDoc(ref, {
+        uid,
+        ...basePayload,
+        createdAt: saveOpts.existingCreatedAt || nowTs
+      });
+      return true;
+    }
+
+    try {
+      await fsMod.updateDoc(ref, basePayload);
+      return true;
+    } catch (err) {
+      if (String(err?.code || '').includes('not-found')) {
+        await fsMod.setDoc(ref, {
+          uid,
+          ...basePayload,
+          createdAt: saveOpts.existingCreatedAt || nowTs
+        });
+        return true;
+      }
+      throw err;
+    }
+  }
+
+  return {
+    isConfigured,
+    isReady,
+    init,
+    onAuthChange,
+    register,
+    login,
+    logout,
+    resetPassword,
+    fetchUserProgress,
+    saveUserProgress
+  };
+}

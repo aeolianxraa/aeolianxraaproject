@@ -273,13 +273,17 @@ async function hydrateMissingBanks() {
       pool = chunks.flat();
     }
     if (Array.isArray(pool) && pool.length > 0) {
-      if (missingWrong.length > 0) {
-        wrongBank = hydrateBankFromPool(missingWrong, pool, wrongBank);
+      const activeMissingWrong = findMissingBankIds([...wrongIds], wrongBank);
+      const activeMissingSaved = findMissingBankIds([...savedIds], savedBank);
+      if (activeMissingWrong.length > 0 || activeMissingSaved.length > 0) {
+        if (activeMissingWrong.length > 0) {
+          wrongBank = hydrateBankFromPool(activeMissingWrong, pool, wrongBank);
+        }
+        if (activeMissingSaved.length > 0) {
+          savedBank = hydrateBankFromPool(activeMissingSaved, pool, savedBank);
+        }
+        saveLocal({ skipSync: true });
       }
-      if (missingSaved.length > 0) {
-        savedBank = hydrateBankFromPool(missingSaved, pool, savedBank);
-      }
-      saveLocal({ skipSync: true });
     }
   } finally {
     isHydratingBanks = false;
