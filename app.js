@@ -8,6 +8,7 @@ const VIRTUAL_SESSION_URL = './data/chunks/_active-session.json';
 const STORAGE_WRONG = 'ukmppd_wrong_ids';
 const STORAGE_SAVED = 'ukmppd_saved_ids';
 const STORAGE_MASTERED = 'ukmppd_mastered_ids';
+const STORAGE_MASTERED_STASE = 'ukmppd_mastered_stase';
 const STORAGE_WRONG_BANK = 'ukmppd_wrong_bank';
 const STORAGE_SAVED_BANK = 'ukmppd_saved_bank';
 const STORAGE_STREAK = 'ukmppd_streak_data';
@@ -15,7 +16,9 @@ const STORAGE_THEME = 'ukmppd_theme';
 const STORAGE_CACHED_LABEL = 'ukmppd_cached_label';
 
 const TRYOUT_TARGET = 100;
-const SERIOUS_TARGET = 150;
+const SERIOUS_TARGET = 120;
+const SERIOUS_DURATION_SECONDS = 120 * 60; // 120 menit
+const SERIOUS_MAX_HIGHLIGHT = 5;
 const MAX_CHEAT_STRIKES = 3;
 
 let manifest = null;
@@ -38,15 +41,18 @@ let flagged = new Set();
 let wrongIds = new Set(JSON.parse(localStorage.getItem(STORAGE_WRONG) || '[]'));
 let savedIds = new Set(JSON.parse(localStorage.getItem(STORAGE_SAVED) || '[]'));
 let masteredIds = new Set(JSON.parse(localStorage.getItem(STORAGE_MASTERED) || '[]'));
+let masteredStaseMap = JSON.parse(localStorage.getItem(STORAGE_MASTERED_STASE) || '{}');
 let wrongBank = JSON.parse(localStorage.getItem(STORAGE_WRONG_BANK) || '{}');
 let savedBank = JSON.parse(localStorage.getItem(STORAGE_SAVED_BANK) || '{}');
 
 let timerInterval = null;
 let secondsLeft = 0;
 
-// Anti-cheat state (Mode Serius)
+// Anti-cheat, pause & highlight quota state (Mode Serius)
 let cheatStrikes = 0;
 let lastCheatTime = 0;
+let isPaused = false;
+let seriousHighlightedIds = new Set();
 
 const $ = (id) => document.getElementById(id);
 
@@ -101,6 +107,7 @@ function saveLocal() {
   localStorage.setItem(STORAGE_WRONG, JSON.stringify([...wrongIds]));
   localStorage.setItem(STORAGE_SAVED, JSON.stringify([...savedIds]));
   localStorage.setItem(STORAGE_MASTERED, JSON.stringify([...masteredIds]));
+  localStorage.setItem(STORAGE_MASTERED_STASE, JSON.stringify(masteredStaseMap));
   try {
     localStorage.setItem(STORAGE_WRONG_BANK, JSON.stringify(wrongBank));
     localStorage.setItem(STORAGE_SAVED_BANK, JSON.stringify(savedBank));
@@ -267,6 +274,10 @@ function showView(viewId) {
     clearInterval(timerInterval);
     $('timerBadge').classList.add('hidden');
     $('cheatBadge').classList.add('hidden');
+    $('btnPause').classList.add('hidden');
+    $('pauseModal').classList.add('hidden');
+    $('viewQuiz').classList.remove('quiz-blurred');
+    isPaused = false;
     isSessionActive = false;
   }
 }
@@ -287,6 +298,33 @@ function renderHome() {
   $('masterySub').textContent = `${masteredCount} dari ${totalQ} soal dikuasai`;
   $('masteryPct').textContent = `${pct}%`;
   $('masteryBar').style.width = `${pct}%`;
+
+  // Per-stase mastery progress
+  const smList = $('staseMasteryList');
+  if (smList) {
+    smList.innerHTML = '';
+    const countByStase = {};
+    Object.values(masteredStaseMap).forEach((staseName) => {
+      countByStase[staseName] = (countByStase[staseName] || 0) + 1;
+    });
+    (manifest?.stases || []).forEach((s) => {
+      const done = Math.min(s.total, countByStase[s.name] || 0);
+      const sPct = s.total > 0 ? Math.round((done / s.total) * 100) : 0;
+      const card = document.createElement('div');
+      card.className = 'sm-item';
+      card.innerHTML = `
+        <div class="sm-top">
+          <span class="sm-name" title="${s.name}">${s.name}</span>
+          <span class="sm-pct">${sPct}%</span>
+        </div>
+        <div class="progress-track progress-thin">
+          <div class="progress-fill" style="width: ${sPct}%"></div>
+        </div>
+        <div class="sm-sub">${done}/${s.total} soal</div>
+      `;
+      smList.appendChild(card);
+    });
+  }
 
   const isPractice = selectedMode === 'practice';
   $('staseSection').classList.toggle('hidden', !isPractice);
@@ -363,7 +401,7 @@ function renderHome() {
     const actualCount = Math.min(target, totalQ);
     const modeLabel = selectedMode === 'serious' ? 'Mode Serius (Anti-Cheat)' : 'Tryout CBT';
     $('tryoutInfoText').textContent = selectedMode === 'serious'
-      ? `🛡️ Mengambil ${actualCount} soal acak lintas stase (${actualCount} menit). Dilarang berpindah tab/keluar layar — 3x pelanggaran langsung membatalkan sesi.`
+      ? `🛡️ Mengambil ${actualCount} soal acak lintas stase (batas waktu 120 menit). Dilarang berpindah tab/keluar layar — 3x pelanggaran langsung membatalkan sesi.`
       : `⏱️ Mengambil ${actualCount} soal acak lintas stase (${actualCount} menit). Soal diunduh sekali untuk sesi ini lalu bisa dikerjakan offline.`;
     $('btnStart').textContent = actualCount > 0
       ? `Mulai ${modeLabel} (${actualCount} Soal) →`
@@ -440,13 +478,18 @@ async function startSession(overrideBatch = null) {
   comboCount = 0;
   cheatStrikes = 0;
   lastCheatTime = 0;
+  isPaused = false;
+  seriousHighlightedIds = new Set();
 
   if (selectedMode === 'cbt' || selectedMode === 'serious') {
-    secondsLeft = sessionQuestions.length * 60; // 1 menit per soal
+    secondsLeft = selectedMode === 'serious'
+      ? SERIOUS_DURATION_SECONDS
+      : sessionQuestions.length * 60;
     updateTimerDisplay();
     $('timerBadge').classList.remove('hidden');
     clearInterval(timerInterval);
     timerInterval = setInterval(() => {
+      if (isPaused) return;
       secondsLeft--;
       updateTimerDisplay();
       if (secondsLeft <= 0) {
@@ -458,8 +501,10 @@ async function startSession(overrideBatch = null) {
   if (selectedMode === 'serious') {
     $('cheatBadge').textContent = `🛡️ 0/${MAX_CHEAT_STRIKES}`;
     $('cheatBadge').classList.remove('hidden');
+    $('btnPause').classList.remove('hidden');
   } else {
     $('cheatBadge').classList.add('hidden');
+    $('btnPause').classList.add('hidden');
   }
 
   showView('viewQuiz');
@@ -516,7 +561,10 @@ function renderQuestion() {
   const userAns = answers[q.id];
   const reveal = isReviewing || (selectedMode === 'practice' && Boolean(userAns));
 
-  if (reveal && selectedMode === 'practice' && userAns) {
+  const isSeriousActive = selectedMode === 'serious' && !isReviewing;
+  if (isSeriousActive) {
+    showHighlight = seriousHighlightedIds.has(q.id);
+  } else if (reveal && selectedMode === 'practice' && userAns) {
     showHighlight = true;
   }
 
@@ -531,6 +579,16 @@ function renderQuestion() {
   const showCombo = selectedMode === 'practice' && !isReviewing && comboCount >= 2;
   $('comboBadge').classList.toggle('hidden', !showCombo);
   if (showCombo) $('comboBadge').textContent = `🔥 ${comboCount} beruntun`;
+
+  if (isSeriousActive) {
+    const remainingHl = Math.max(0, SERIOUS_MAX_HIGHLIGHT - seriousHighlightedIds.size);
+    $('btnHighlight').textContent = `✦ Highlight (${remainingHl}/${SERIOUS_MAX_HIGHLIGHT})`;
+    $('btnHighlight').disabled = !showHighlight && remainingHl === 0;
+  } else {
+    $('btnHighlight').textContent = '✦ Highlight';
+    $('btnHighlight').disabled = false;
+  }
+  $('btnPause').classList.toggle('hidden', !isSeriousActive);
 
   $('btnHighlight').classList.toggle('active', showHighlight);
   $('btnFlag').classList.toggle('warn-active', flagged.has(q.id));
@@ -589,11 +647,13 @@ function selectOption(q, key) {
     wrongIds.delete(q.id);
     delete wrongBank[q.id];
     masteredIds.add(q.id);
+    masteredStaseMap[q.id] = q.stase || 'Umum';
     comboCount++;
   } else {
     wrongIds.add(q.id);
     wrongBank[q.id] = q;
     masteredIds.delete(q.id);
+    delete masteredStaseMap[q.id];
     comboCount = 0;
   }
   saveLocal();
@@ -612,10 +672,12 @@ function finishSession(opts = {}) {
       wrongIds.delete(q.id);
       delete wrongBank[q.id];
       masteredIds.add(q.id);
+      masteredStaseMap[q.id] = q.stase || 'Umum';
     } else if (answers[q.id]) {
       wrongIds.add(q.id);
       wrongBank[q.id] = q;
       masteredIds.delete(q.id);
+      delete masteredStaseMap[q.id];
     }
   });
   saveLocal();
@@ -745,8 +807,37 @@ function bindEvents() {
   };
 
   $('btnHighlight').onclick = () => {
-    showHighlight = !showHighlight;
+    const q = sessionQuestions[currentIndex];
+    if (!q) return;
+    if (selectedMode === 'serious' && !isReviewing) {
+      if (seriousHighlightedIds.has(q.id)) {
+        showHighlight = !showHighlight;
+      } else if (seriousHighlightedIds.size < SERIOUS_MAX_HIGHLIGHT) {
+        seriousHighlightedIds.add(q.id);
+        showHighlight = true;
+      } else {
+        return;
+      }
+    } else {
+      showHighlight = !showHighlight;
+    }
     renderQuestion();
+  };
+
+  $('btnPause').onclick = () => {
+    if (!isSessionActive || isReviewing || selectedMode !== 'serious') return;
+    isPaused = true;
+    const m = String(Math.floor(Math.max(0, secondsLeft) / 60)).padStart(2, '0');
+    const s = String(Math.max(0, secondsLeft) % 60).padStart(2, '0');
+    $('pauseTimerText').textContent = `Sisa waktu: ${m}:${s}`;
+    $('viewQuiz').classList.add('quiz-blurred');
+    $('pauseModal').classList.remove('hidden');
+  };
+
+  $('btnResume').onclick = () => {
+    isPaused = false;
+    $('viewQuiz').classList.remove('quiz-blurred');
+    $('pauseModal').classList.add('hidden');
   };
 
   $('btnFlag').onclick = () => {
@@ -779,9 +870,22 @@ function bindEvents() {
 
   // Anti-cheat listeners (Mode Serius)
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) handleCheatViolation();
+    if (document.hidden) {
+      handleCheatViolation();
+    } else if (!$('cheatModal').classList.contains('hidden')) {
+      // Putar ulang animasi shake saat user kembali ke tab
+      const modalBox = $('cheatModal').querySelector('.cheat-modal-content');
+      if (modalBox) {
+        modalBox.style.animation = 'none';
+        void modalBox.offsetWidth;
+        modalBox.style.animation = '';
+      }
+    }
   });
   window.addEventListener('blur', () => {
+    handleCheatViolation();
+  });
+  window.addEventListener('pagehide', () => {
     handleCheatViolation();
   });
 
@@ -789,6 +893,7 @@ function bindEvents() {
   document.addEventListener('keydown', (e) => {
     if ($('viewQuiz').classList.contains('hidden')) return;
     if (!$('cheatModal').classList.contains('hidden')) return;
+    if (!$('pauseModal').classList.contains('hidden')) return;
     if (!$('navModal').classList.contains('hidden')) {
       if (e.key === 'Escape') $('navModal').classList.add('hidden');
       return;

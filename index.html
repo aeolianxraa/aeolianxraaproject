@@ -55,6 +55,7 @@
         <div class="progress-track">
           <div class="progress-fill" id="masteryBar" style="width: 0%"></div>
         </div>
+        <div id="staseMasteryList" class="stase-mastery-grid"></div>
       </section>
 
       <section class="stats-row">
@@ -96,9 +97,9 @@
             <button class="mode-card mode-card-serious" data-mode="serious">
               <div class="mode-head">
                 <span class="mode-emoji">🛡️</span>
-                <strong>Mode Serius (150)</strong>
+                <strong>Mode Serius (120)</strong>
               </div>
-              <span>150 soal acak + Anti-Cheat. Pindah tab 3x = sesi langsung batal!</span>
+              <span>120 soal acak • 120 menit + Anti-Cheat. Pindah tab 3x = sesi langsung batal!</span>
             </button>
           </div>
         </div>
@@ -140,6 +141,7 @@
         <span id="cheatBadge" class="badge badge-cheat hidden" title="Pelanggaran pindah tab (Mode Serius)">🛡️ 0/3</span>
         <span id="comboBadge" class="badge badge-combo hidden">🔥 2 beruntun</span>
         <div class="quiz-tools">
+          <button id="btnPause" class="btn-chip hidden" title="Jeda ujian sementara">⏸ Pause</button>
           <button id="btnHighlight" class="btn-chip" title="Sorot kata kunci klinis (H)">✦ Highlight</button>
           <button id="btnFlag" class="btn-chip" title="Tandai ragu-ragu (F)">⚑ Ragu</button>
           <button id="btnBookmark" class="btn-chip" title="Simpan soal">★</button>
@@ -213,6 +215,21 @@
         </div>
       </section>
     </main>
+
+    <!-- PAUSE OVERLAY MODAL (MODE SERIUS) -->
+    <div id="pauseModal" class="modal pause-modal hidden">
+      <div class="modal-content pause-modal-content">
+        <div class="pause-icon" aria-hidden="true">⏸️</div>
+        <div class="pause-pill">UJIAN DIJEDA</div>
+        <h3 class="pause-title">Mode Serius Sedang Pause</h3>
+        <p class="pause-timer" id="pauseTimerText">Sisa waktu: 120:00</p>
+        <div class="pause-warning-box">
+          🛡️ <strong>Anti-Cheat Tetap Aktif!</strong><br />
+          Dilarang pindah tab, minimize, atau membuka aplikasi lain saat pause. Pelanggaran tetap dihitung (maks 3x).
+        </div>
+        <button id="btnResume" class="btn-primary btn-full btn-lg">▶ Lanjutkan Ujian</button>
+      </div>
+    </div>
 
     <!-- ANTI-CHEAT WARNING MODAL -->
     <div id="cheatModal" class="modal cheat-modal hidden">
