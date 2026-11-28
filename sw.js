@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'uknpdpd-shell-v19';
+const SHELL_CACHE = 'uknpdpd-shell-v21';
 const ACTIVE_BATCH_CACHE = 'uknpdpd-active-batch';
 
 const SHELL_ASSETS = [
@@ -6,6 +6,9 @@ const SHELL_ASSETS = [
   './index.html',
   './styles.css',
   './app.js',
+  './firebase-config.js',
+  './sync-logic.js',
+  './firebase-client.js',
   './manifest.json',
   './icon.svg'
 ];
@@ -31,7 +34,10 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
+  // Jangan pernah mencegat request non-GET atau cross-origin (Firebase Auth/Firestore/CDN/Audius)
+  if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin) return;
 
   // Fitur Materi: FULL ONLINE (network-only, 0 byte cache di penyimpanan HP)
   if (url.pathname.includes('/data/materi/')) {
@@ -58,7 +64,7 @@ self.addEventListener('fetch', (event) => {
           caches.open(SHELL_CACHE).then((cache) => cache.put(event.request, clone));
           return res;
         })
-        .catch(() => caches.match(event.request))
+        .catch(() => caches.match(event.request, { ignoreSearch: true }))
     );
     return;
   }
@@ -67,12 +73,12 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(event.request)
       .then((res) => {
-        if (event.request.method === 'GET' && url.origin === self.location.origin) {
+        if (res && res.ok) {
           const clone = res.clone();
           caches.open(SHELL_CACHE).then((cache) => cache.put(event.request, clone));
         }
         return res;
       })
-      .catch(() => caches.match(event.request))
+      .catch(() => caches.match(event.request, { ignoreSearch: true }))
   );
 });

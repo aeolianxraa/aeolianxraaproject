@@ -1,0 +1,99 @@
+{
+  "id": "int-geh-07",
+  "stase": "Interna",
+  "skdi": "SKDI 3B",
+  "icon": "💛",
+  "title": "Kelainan Sistem Bilier (4 Penyakit Utama)",
+  "subtitle": "Beda Kolelitiasis, Kolesistitis (Murphy sign), Koledokolitiasis, dan Kolangitis (Trias Charcot).",
+  "summary": "4 penyakit batu empedu yang paling sering keluar di UKNPDPD — cukup cek 3 hal: Nyeri RUQ, Demam/Murphy sign, dan Ikterus!",
+  "clinical_pearls": [
+    {
+      "label": "Kolelitiasis",
+      "text": "Kolik bilier RUQ pasca makan berlemak, TANPA demam, TANPA ikterus, Murphy (-)."
+    },
+    {
+      "label": "Kolesistitis Akut",
+      "text": "Nyeri RUQ menetap + DEMAM + MURPHY SIGN (+), ikterus minimal/(-)."
+    },
+    {
+      "label": "Kolangitis Akut",
+      "text": "TRIAS CHARCOT: Demam + Ikterus + Nyeri RUQ (+ Hipotensi & Penurunan kesadaran = Pentad Reynolds!)."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><line x1=\"318\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><path d=\"M 514 109 L 514 124 L 166 124 L 166 136\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><line x1=\"318\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"18\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#38bdf8\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"#38bdf8\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">1</text><text x=\"172\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Batu di Kandung Empedu</text><text x=\"166\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Kolelitiasis (Nyeri saja)</text></g><g class=\"\"><rect x=\"366\" y=\"14\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f59e0b\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"36\" r=\"10\" fill=\"#f59e0b\"/><text x=\"388\" y=\"40\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">2</text><text x=\"520\" y=\"48\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Radang + Murphy (+)</text><text x=\"514\" y=\"74\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Kolesistitis (+ Demam)</text></g><g class=\"\"><rect x=\"18\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#2dd4bf\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"164\" r=\"10\" fill=\"#2dd4bf\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">3</text><text x=\"172\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Batu di Duktus Koledokus</text><text x=\"166\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Koledokolitiasis (+ Ikterus)</text></g><g class=\"svg-pulse\"><rect x=\"366\" y=\"142\" width=\"296\" height=\"92\" rx=\"14\" fill=\"rgba(56,189,248,0.08)\" stroke=\"#f43f5e\" stroke-width=\"2\"/><circle cx=\"388\" cy=\"164\" r=\"10\" fill=\"#f43f5e\"/><text x=\"388\" y=\"168\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"800\">4</text><text x=\"520\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13.5\" font-weight=\"700\">Infeksi Duktus (Charcot)</text><text x=\"514\" y=\"202\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"12\">Kolangitis (Emergensi!)</text></g></svg>",
+  "sections": [
+    {
+      "icon": "⚖️",
+      "title": "Matriks Cepat 4 Penyakit Bilier",
+      "table": {
+        "headers": [
+          "Penyakit",
+          "Nyeri RUQ",
+          "Demam / Murphy",
+          "Ikterus",
+          "Tatalaksana Utama"
+        ],
+        "rows": [
+          [
+            "<strong>Kolelitiasis</strong>",
+            "✅ Kolik (habis lemak)",
+            "❌",
+            "❌",
+            "Analgesik + Kolesistektomi elektif"
+          ],
+          [
+            "<strong>Kolesistitis Akut</strong>",
+            "✅ Menetap",
+            "✅ <strong>Murphy (+)</strong>",
+            "❌ / ringan",
+            "Puasa, IVFD, Antibiotik + Kolesistektomi"
+          ],
+          [
+            "<strong>Koledokolitiasis</strong>",
+            "✅",
+            "❌",
+            "✅ <strong>Ikterus (+)</strong>",
+            "<strong>ERCP</strong> ekstraksi batu"
+          ],
+          [
+            "<strong>Kolangitis Akut</strong>",
+            "✅",
+            "✅ Demam tinggi",
+            "✅ <strong>Ikterus (+)</strong>",
+            "Antibiotik IV + <strong>ERCP dekompresi segera</strong>"
+          ]
+        ]
+      }
+    }
+  ],
+  "red_flags": [
+    "<strong>Pentad Reynolds</strong> (Trias Charcot + Syok/Hipotensi + Penurunan kesadaran) = Kolangitis Supuratif Akut → resusitasi + antibiotik IV + dekompresi bilier (ERCP) emergensi!"
+  ],
+  "mnemonics": [
+    "<strong>Faktor Risiko Batu Empedu = 4F:</strong> <strong>F</strong>emale, <strong>F</strong>orty, <strong>F</strong>at, <strong>F</strong>ertile.",
+    "<strong>Kolangitis = CHARCOT</strong> (Demam, Ikterus, Nyeri RUQ)."
+  ],
+  "flashcards": [
+    {
+      "front": "Sebutkan 3 komponen Trias Charcot dan 2 tambahan pada Pentad Reynolds!",
+      "back": "Trias Charcot: Demam + Ikterus + Nyeri RUQ. Pentad Reynolds: + Hipotensi (syok) + Penurunan kesadaran."
+    },
+    {
+      "front": "Perempuan 45 tahun obesitas nyeri perut kanan atas pasca makan gulai, demam 38,5°C, Murphy sign (+), tidak kuning. Diagnosis?",
+      "back": "Kolesistitis Akut."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Perempuan 50 tahun datang dengan demam tinggi menggigil, nyeri perut kanan atas, dan mata kuning sejak 2 hari. TD 85/50 mmHg, pasien tampak bingung. Diagnosis paling tepat?",
+      "options": [
+        "Kolangitis akut (Pentad Reynolds)",
+        "Kolesistitis akut",
+        "Kolelitiasis",
+        "Koledokolitiasis"
+      ],
+      "answerIndex": 0,
+      "explanation": "Demam + nyeri RUQ + ikterus (Trias Charcot) disertai hipotensi & penurunan kesadaran = Pentad Reynolds pada Kolangitis Akut berat."
+    }
+  ]
+}

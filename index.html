@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=21" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -32,6 +32,7 @@
         </span>
         <span id="timerBadge" class="badge badge-timer hidden">00:00</span>
         <button id="btnNavGrid" class="btn-icon hidden" title="Daftar Soal">⊞</button>
+        <button id="btnAuthTop" class="btn-chip btn-auth-top" type="button" title="Akun &amp; Sinkronisasi Cloud">👤 Masuk</button>
         <button id="musicFab" class="btn-icon" title="Backsound Fokus Belajar" aria-label="Backsound Belajar">🎵</button>
         <button id="btnTheme" class="btn-icon" title="Ganti Tema Terang/Gelap" aria-label="Ganti Tema">☀</button>
       </div>
@@ -65,6 +66,41 @@
           <p>Catatan ringkas per penyakit, diagram alur visual, tabel perbandingan cepat, flip flashcard, dan latihan cepat.</p>
           <span class="landing-cta">Buka Materi →</span>
         </button>
+      </section>
+
+      <!-- Live Ringkasan Progres di Menu Utama -->
+      <section class="landing-stats-strip" aria-label="Ringkasan Progres">
+        <div class="lstat-item">
+          <span class="lstat-label">Bank Soal</span>
+          <strong class="lstat-val" id="landStatTotal">0</strong>
+          <small>soal siap latihan</small>
+        </div>
+        <div class="lstat-item">
+          <span class="lstat-label">Penguasaan</span>
+          <strong class="lstat-val text-gradient" id="landStatPct">0%</strong>
+          <div class="lstat-bar"><div id="landStatBar" style="width:0%"></div></div>
+        </div>
+        <div class="lstat-item">
+          <span class="lstat-label">Materi</span>
+          <strong class="lstat-val" id="landStatMateri">20</strong>
+          <small>modul ringkas</small>
+        </div>
+        <div class="lstat-item">
+          <span class="lstat-label">Pernah Salah</span>
+          <strong class="lstat-val" id="landStatWrong">0</strong>
+          <small>perlu diulang</small>
+        </div>
+      </section>
+
+      <!-- Akses Cepat -->
+      <section class="landing-quick-wrap">
+        <div class="landing-quick-title">Akses Cepat</div>
+        <div class="landing-quick-row">
+          <button class="quick-pill" id="btnQuickWrong" type="button">🎯 Latih Pernah Salah</button>
+          <button class="quick-pill" id="btnQuickSaved" type="button">★ Buka Bookmark</button>
+          <button class="quick-pill" id="btnQuickNeuro" type="button">🧠 Materi Neurologi</button>
+          <button class="quick-pill" id="btnQuickInterna" type="button">🩺 Materi Interna</button>
+        </div>
       </section>
     </main>
 
@@ -372,8 +408,93 @@
         </div>
       </div>
     </aside>
+    <!-- AUTH & CLOUD SYNC MODAL -->
+    <div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+      <div class="modal-content auth-modal-content">
+        <div class="modal-header">
+          <div class="auth-modal-heading">
+            <strong id="authModalTitle">Akun &amp; Sinkronisasi</strong>
+            <span class="auth-modal-sub">Opsional • Mode Tamu tetap bisa dipakai penuh</span>
+          </div>
+          <button id="btnCloseAuth" class="btn-icon" type="button" title="Tutup">✕</button>
+        </div>
+
+        <div id="authUnconfiguredBox" class="auth-notice hidden">
+          <strong>Mode Tamu Aktif (Firebase Belum Dikonfigurasi)</strong>
+          <p>Progresmu tetap tersimpan lokal di browser ini. Untuk mengaktifkan login &amp; sinkronisasi lintas perangkat, isi <code>firebaseConfig</code> di <code>firebase-config.js</code> sesuai panduan <code>FIREBASE_SETUP.md</code>.</p>
+        </div>
+
+        <div id="authFeedback" class="auth-feedback hidden" role="status" aria-live="polite"></div>
+
+        <!-- PANEL LOGGED OUT -->
+        <div id="authLoggedOutPanel">
+          <div class="auth-tabs" role="tablist">
+            <button type="button" class="auth-tab active" data-auth-tab="login">Masuk</button>
+            <button type="button" class="auth-tab" data-auth-tab="register">Daftar</button>
+            <button type="button" class="auth-tab" data-auth-tab="reset">Reset Sandi</button>
+          </div>
+
+          <form id="authLoginForm" class="auth-form" data-auth-panel="login">
+            <label class="auth-field">
+              <span>Email</span>
+              <input id="authLoginEmail" class="auth-input" type="email" placeholder="nama@email.com" autocomplete="email" required />
+            </label>
+            <label class="auth-field">
+              <span>Kata Sandi</span>
+              <input id="authLoginPassword" class="auth-input" type="password" placeholder="Masukkan kata sandi" autocomplete="current-password" required />
+            </label>
+            <button id="btnAuthLoginSubmit" type="submit" class="btn-primary btn-full">Masuk &amp; Sinkronkan</button>
+            <p class="auth-hint">Progres lokal di browser (soal dikuasai, pernah salah, bookmark, streak, tema) akan digabungkan ke akunmu tanpa menghapus data yang sudah ada di server.</p>
+          </form>
+
+          <form id="authRegisterForm" class="auth-form hidden" data-auth-panel="register">
+            <label class="auth-field">
+              <span>Email</span>
+              <input id="authRegisterEmail" class="auth-input" type="email" placeholder="nama@email.com" autocomplete="email" required />
+            </label>
+            <label class="auth-field">
+              <span>Kata Sandi (min. 6 karakter)</span>
+              <input id="authRegisterPassword" class="auth-input" type="password" placeholder="Minimal 6 karakter" minlength="6" autocomplete="new-password" required />
+            </label>
+            <label class="auth-field">
+              <span>Konfirmasi Kata Sandi</span>
+              <input id="authRegisterConfirm" class="auth-input" type="password" placeholder="Ulangi kata sandi" minlength="6" autocomplete="new-password" required />
+            </label>
+            <button id="btnAuthRegisterSubmit" type="submit" class="btn-primary btn-full">Daftar &amp; Simpan Progres</button>
+            <p class="auth-hint">Semua progres belajar kamu saat ini di Mode Tamu akan langsung tersimpan ke akun baru ini.</p>
+          </form>
+
+          <form id="authResetForm" class="auth-form hidden" data-auth-panel="reset">
+            <label class="auth-field">
+              <span>Email Terdaftar</span>
+              <input id="authResetEmail" class="auth-input" type="email" placeholder="nama@email.com" autocomplete="email" required />
+            </label>
+            <button id="btnAuthResetSubmit" type="submit" class="btn-primary btn-full">Kirim Link Reset Kata Sandi</button>
+            <p class="auth-hint">Tautan untuk mengatur ulang kata sandi akan dikirim ke inbox atau folder spam email kamu.</p>
+          </form>
+        </div>
+
+        <!-- PANEL LOGGED IN -->
+        <div id="authLoggedInPanel" class="hidden">
+          <div class="auth-profile-card">
+            <div class="auth-profile-avatar">👤</div>
+            <div class="auth-profile-meta">
+              <strong id="authUserEmail">-</strong>
+              <span id="authSyncStatus" class="auth-sync-badge">● Tersinkronisasi</span>
+            </div>
+          </div>
+          <p class="auth-hint" style="margin-bottom:14px;">
+            Soal dikuasai, riwayat pernah salah, bookmark, streak harian, dan tema otomatis disinkronkan ke akun ini.
+          </p>
+          <div class="auth-actions-stack">
+            <button id="btnSyncNow" type="button" class="btn-primary btn-full">🔄 Sinkronkan Sekarang</button>
+            <button id="btnAuthLogout" type="button" class="btn-secondary btn-full">Keluar</button>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 
-  <script src="app.js?v=19"></script>
+  <script type="module" src="app.js?v=21"></script>
 </body>
 </html>

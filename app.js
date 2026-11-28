@@ -1,3 +1,14 @@
+import { firebaseConfig } from './firebase-config.js';
+import { createFirebaseClient, formatAuthError } from './firebase-client.js';
+import {
+  STORAGE_KEYS,
+  normalizeStreak,
+  findMissingBankIds,
+  hydrateBankFromPool,
+  reconcileSessionOnAuth,
+  getUtcTodayStr
+} from './sync-logic.js';
+
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
@@ -5,15 +16,15 @@ if ('serviceWorker' in navigator) {
 const ACTIVE_BATCH_CACHE = 'uknpdpd-active-batch';
 const VIRTUAL_SESSION_URL = './data/chunks/_active-session.json';
 
-const STORAGE_WRONG = 'ukmppd_wrong_ids';
-const STORAGE_SAVED = 'ukmppd_saved_ids';
-const STORAGE_MASTERED = 'ukmppd_mastered_ids';
-const STORAGE_MASTERED_STASE = 'ukmppd_mastered_stase';
-const STORAGE_WRONG_BANK = 'ukmppd_wrong_bank';
-const STORAGE_SAVED_BANK = 'ukmppd_saved_bank';
-const STORAGE_STREAK = 'ukmppd_streak_data';
-const STORAGE_THEME = 'ukmppd_theme';
-const STORAGE_CACHED_LABEL = 'ukmppd_cached_label';
+const STORAGE_WRONG = STORAGE_KEYS.WRONG;
+const STORAGE_SAVED = STORAGE_KEYS.SAVED;
+const STORAGE_MASTERED = STORAGE_KEYS.MASTERED;
+const STORAGE_MASTERED_STASE = STORAGE_KEYS.MASTERED_STASE;
+const STORAGE_WRONG_BANK = STORAGE_KEYS.WRONG_BANK;
+const STORAGE_SAVED_BANK = STORAGE_KEYS.SAVED_BANK;
+const STORAGE_STREAK = STORAGE_KEYS.STREAK;
+const STORAGE_THEME = STORAGE_KEYS.THEME;
+const STORAGE_CACHED_LABEL = STORAGE_KEYS.CACHED_LABEL;
 
 const TRYOUT_TARGET = 100;
 const SERIOUS_TARGET = 120;
@@ -38,12 +49,61 @@ let comboCount = 0;
 
 let answers = {}; // { qId: 'A' }
 let flagged = new Set();
-let wrongIds = new Set(JSON.parse(localStorage.getItem(STORAGE_WRONG) || '[]'));
-let savedIds = new Set(JSON.parse(localStorage.getItem(STORAGE_SAVED) || '[]'));
-let masteredIds = new Set(JSON.parse(localStorage.getItem(STORAGE_MASTERED) || '[]'));
-let masteredStaseMap = JSON.parse(localStorage.getItem(STORAGE_MASTERED_STASE) || '{}');
-let wrongBank = JSON.parse(localStorage.getItem(STORAGE_WRONG_BANK) || '{}');
-let savedBank = JSON.parse(localStorage.getItem(STORAGE_SAVED_BANK) || '{}');
+let wrongIds = new Set();
+let savedIds = new Set();
+let masteredIds = new Set();
+let masteredStaseMap = {};
+let wrongBank = {};
+let savedBank = {};
+
+const firebaseClient = createFirebaseClient({ config: firebaseConfig });
+let currentUser = null;
+let hasCloudDoc = false;
+let needsInitialReconcile = false;
+let authListenerAttached = false;
+let authAttachInFlight = false;
+let pendingAuthRetryOnOnline = false;
+let syncStatus = 'idle'; // 'idle' | 'syncing' | 'synced' | 'offline' | 'error'
+let syncTimer = null;
+let activeAuthTab = 'login';
+let authQueue = Promise.resolve();
+let isHydratingBanks = false;
+let pendingHydration = false;
+
+function isPlainObject(val) {
+  return Boolean(val) && typeof val === 'object' && !Array.isArray(val);
+}
+
+function safeJsonParse(raw, fallback) {
+  if (typeof raw !== 'string' || !raw) return fallback;
+  try {
+    return JSON.parse(raw);
+  } catch (_) {
+    return fallback;
+  }
+}
+
+function safeJsonStringArray(raw) {
+  const parsed = safeJsonParse(raw, []);
+  if (!Array.isArray(parsed)) return [];
+  return parsed.filter((item) => typeof item === 'string' && item.trim());
+}
+
+function safeJsonObject(raw) {
+  const parsed = safeJsonParse(raw, {});
+  return isPlainObject(parsed) ? parsed : {};
+}
+
+function loadStateFromLocal() {
+  wrongIds = new Set(safeJsonStringArray(localStorage.getItem(STORAGE_WRONG)));
+  savedIds = new Set(safeJsonStringArray(localStorage.getItem(STORAGE_SAVED)));
+  masteredIds = new Set(safeJsonStringArray(localStorage.getItem(STORAGE_MASTERED)));
+  masteredStaseMap = safeJsonObject(localStorage.getItem(STORAGE_MASTERED_STASE));
+  wrongBank = safeJsonObject(localStorage.getItem(STORAGE_WRONG_BANK));
+  savedBank = safeJsonObject(localStorage.getItem(STORAGE_SAVED_BANK));
+}
+
+loadStateFromLocal();
 
 let timerInterval = null;
 let secondsLeft = 0;
@@ -58,40 +118,48 @@ const $ = (id) => document.getElementById(id);
 
 function initTheme() {
   const saved = localStorage.getItem(STORAGE_THEME) || 'dark';
-  applyTheme(saved);
+  applyTheme(saved, { markTouched: false, skipSync: true });
 }
 
-function applyTheme(theme) {
-  document.documentElement.setAttribute('data-theme', theme);
-  localStorage.setItem(STORAGE_THEME, theme);
-  $('btnTheme').textContent = theme === 'dark' ? '☀' : '☾';
+function applyTheme(theme, opts = {}) {
+  const { markTouched = false, skipSync = false } = opts;
+  const validTheme = theme === 'light' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', validTheme);
+  localStorage.setItem(STORAGE_THEME, validTheme);
+  if (markTouched && !currentUser) {
+    localStorage.setItem(STORAGE_KEYS.THEME_TOUCHED, '1');
+  }
+  if ($('btnTheme')) {
+    $('btnTheme').textContent = validTheme === 'dark' ? '☀' : '☾';
+  }
   const metaTheme = document.querySelector('meta[name="theme-color"]');
-  if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#080d1a' : '#f1f5f9');
+  if (metaTheme) metaTheme.setAttribute('content', validTheme === 'dark' ? '#080d1a' : '#f1f5f9');
+  if (!skipSync) {
+    scheduleCloudSync();
+  }
 }
 
 function getTodayStr() {
-  return new Date().toISOString().slice(0, 10);
+  return getUtcTodayStr();
 }
 
 function loadStreak() {
-  const data = JSON.parse(localStorage.getItem(STORAGE_STREAK) || '{"count":0,"lastDate":""}');
-  const today = getTodayStr();
-  const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
-  if (data.lastDate && data.lastDate !== today && data.lastDate !== yesterday) {
-    data.count = 0;
-  }
-  return data;
+  const raw = safeJsonParse(localStorage.getItem(STORAGE_STREAK), { count: 0, lastDate: '' });
+  return normalizeStreak(isPlainObject(raw) ? raw : { count: 0, lastDate: '' }, getTodayStr());
 }
 
 function recordStudyActivity() {
   const data = loadStreak();
   const today = getTodayStr();
+  let changed = false;
   if (data.lastDate !== today) {
     data.count = (data.count || 0) + 1;
     data.lastDate = today;
     localStorage.setItem(STORAGE_STREAK, JSON.stringify(data));
+    changed = true;
   }
-  $('streakCount').textContent = data.count;
+  if ($('streakCount')) $('streakCount').textContent = data.count;
+  if (changed) scheduleCloudSync();
 }
 
 function shuffleArray(arr) {
@@ -103,7 +171,7 @@ function shuffleArray(arr) {
   return copy;
 }
 
-function saveLocal() {
+function saveLocal(opts = {}) {
   localStorage.setItem(STORAGE_WRONG, JSON.stringify([...wrongIds]));
   localStorage.setItem(STORAGE_SAVED, JSON.stringify([...savedIds]));
   localStorage.setItem(STORAGE_MASTERED, JSON.stringify([...masteredIds]));
@@ -113,6 +181,113 @@ function saveLocal() {
     localStorage.setItem(STORAGE_SAVED_BANK, JSON.stringify(savedBank));
   } catch (_) {
     // Abaikan jika storage penuh
+  }
+  if (!opts.skipSync) {
+    scheduleCloudSync();
+  }
+}
+
+function getCurrentUserStateSnapshot() {
+  return {
+    masteredIds: [...masteredIds],
+    masteredStaseMap: { ...masteredStaseMap },
+    wrongIds: [...wrongIds],
+    savedIds: [...savedIds],
+    streak: loadStreak(),
+    theme: localStorage.getItem(STORAGE_THEME) === 'light' ? 'light' : 'dark'
+  };
+}
+
+function applyUserStateToUi(state) {
+  const safeState = isPlainObject(state) ? state : {};
+  const nextWrong = new Set(Array.isArray(safeState.wrongIds) ? safeState.wrongIds : []);
+  const nextSaved = new Set(Array.isArray(safeState.savedIds) ? safeState.savedIds : []);
+  const nextMastered = new Set(Array.isArray(safeState.masteredIds) ? safeState.masteredIds : []);
+  const nextMap = isPlainObject(safeState.masteredStaseMap) ? { ...safeState.masteredStaseMap } : {};
+
+  const nextWrongBank = {};
+  for (const id of nextWrong) {
+    if (isPlainObject(wrongBank) && wrongBank[id]) nextWrongBank[id] = wrongBank[id];
+  }
+  const nextSavedBank = {};
+  for (const id of nextSaved) {
+    if (isPlainObject(savedBank) && savedBank[id]) nextSavedBank[id] = savedBank[id];
+  }
+
+  wrongIds = nextWrong;
+  savedIds = nextSaved;
+  masteredIds = nextMastered;
+  masteredStaseMap = nextMap;
+  wrongBank = nextWrongBank;
+  savedBank = nextSavedBank;
+
+  const nextStreak = isPlainObject(safeState.streak) ? safeState.streak : { count: 0, lastDate: '' };
+  localStorage.setItem(STORAGE_STREAK, JSON.stringify(nextStreak));
+  applyTheme(safeState.theme || 'dark', { markTouched: false, skipSync: true });
+  saveLocal({ skipSync: true });
+  refreshAppUI();
+  hydrateMissingBanks();
+}
+
+async function hydrateMissingBanks() {
+  if (isHydratingBanks) {
+    pendingHydration = true;
+    return;
+  }
+  const missingWrong = findMissingBankIds([...wrongIds], wrongBank);
+  const missingSaved = findMissingBankIds([...savedIds], savedBank);
+  if (missingWrong.length === 0 && missingSaved.length === 0) return;
+
+  isHydratingBanks = true;
+  refreshAppUI();
+  try {
+    let pool = Array.isArray(fallbackQuestions) ? fallbackQuestions : null;
+    if (!pool) {
+      try {
+        const res = await fetch('./questions.json');
+        if (res.ok) {
+          pool = await res.json();
+          fallbackQuestions = pool;
+        }
+      } catch (_) {
+        // Fallback ke chunk manifest jika questions.json tidak tersedia
+      }
+    }
+    if (!pool && manifest?.stases?.length) {
+      const paths = [];
+      manifest.stases.forEach((s) => {
+        (s.batches || []).forEach((b) => {
+          if (b.path) paths.push(b.path);
+        });
+      });
+      const chunks = await Promise.all(
+        paths.map(async (p) => {
+          try {
+            const r = await fetch('./' + p.replace(/^\.\//, ''));
+            return r.ok ? await r.json() : [];
+          } catch (_) {
+            return [];
+          }
+        })
+      );
+      pool = chunks.flat();
+    }
+    if (Array.isArray(pool) && pool.length > 0) {
+      if (missingWrong.length > 0) {
+        wrongBank = hydrateBankFromPool(missingWrong, pool, wrongBank);
+      }
+      if (missingSaved.length > 0) {
+        savedBank = hydrateBankFromPool(missingSaved, pool, savedBank);
+      }
+      saveLocal({ skipSync: true });
+    }
+  } finally {
+    isHydratingBanks = false;
+    refreshAppUI();
+    if (pendingHydration) {
+      pendingHydration = false;
+      await hydrateMissingBanks();
+    }
   }
 }
 
@@ -252,9 +427,21 @@ async function init() {
     selectedStase = 'Pernah Salah';
   }
 
-  renderHome();
+  renderHomeContent();
+  updateLandingDashboard();
   showView('viewLanding');
   bindEvents();
+  initAuthAndSync();
+  hydrateMissingBanks();
+}
+
+function updateLandingDashboard() {
+  const totalQ = manifest ? manifest.totalQuestions : 0;
+  const pct = totalQ > 0 ? Math.round((masteredIds.size / totalQ) * 100) : 0;
+  if ($('landStatTotal')) $('landStatTotal').textContent = totalQ;
+  if ($('landStatPct')) $('landStatPct').textContent = `${pct}%`;
+  if ($('landStatBar')) $('landStatBar').style.width = `${pct}%`;
+  if ($('landStatWrong')) $('landStatWrong').textContent = wrongIds.size;
 }
 
 function showView(viewId) {
@@ -273,6 +460,8 @@ function showView(viewId) {
   $('btnNavGrid').classList.toggle('hidden', !inQuiz);
   $('streakPill').classList.toggle('hidden', inQuiz);
   if ($('btnMateriTop')) $('btnMateriTop').classList.toggle('hidden', inQuiz);
+  if ($('btnAuthTop')) $('btnAuthTop').classList.toggle('hidden', inQuiz);
+  if (inQuiz && $('authModal')) $('authModal').classList.add('hidden');
   if (!inQuiz) {
     clearInterval(timerInterval);
     $('timerBadge').classList.add('hidden');
@@ -289,7 +478,17 @@ function getSelectedStaseObj() {
   return manifest?.stases?.find((s) => s.name === selectedStase) || null;
 }
 
+function refreshAppUI() {
+  if ($('streakCount')) $('streakCount').textContent = loadStreak().count;
+  renderHomeContent();
+}
+
 function renderHome() {
+  renderHomeContent();
+  showView('viewHome');
+}
+
+function renderHomeContent() {
   const totalQ = manifest?.totalQuestions || 0;
   $('statTotal').textContent = totalQ;
   $('statWrong').textContent = wrongIds.size;
@@ -307,8 +506,10 @@ function renderHome() {
   if (smList) {
     smList.innerHTML = '';
     const countByStase = {};
-    Object.values(masteredStaseMap).forEach((staseName) => {
-      countByStase[staseName] = (countByStase[staseName] || 0) + 1;
+    Object.values(isPlainObject(masteredStaseMap) ? masteredStaseMap : {}).forEach((staseName) => {
+      if (typeof staseName === 'string' && staseName) {
+        countByStase[staseName] = (countByStase[staseName] || 0) + 1;
+      }
     });
     (manifest?.stases || []).forEach((s) => {
       const done = Math.min(s.total, countByStase[s.name] || 0);
@@ -339,8 +540,8 @@ function renderHome() {
 
     const items = [
       ...(manifest?.stases || []).map((s) => ({ name: s.name, count: s.total })),
-      { name: 'Pernah Salah', count: Object.keys(wrongBank).length || wrongIds.size },
-      { name: 'Bookmark', count: Object.keys(savedBank).length || savedIds.size }
+      { name: 'Pernah Salah', count: Object.keys(isPlainObject(wrongBank) ? wrongBank : {}).length || wrongIds.size },
+      { name: 'Bookmark', count: Object.keys(isPlainObject(savedBank) ? savedBank : {}).length || savedIds.size }
     ];
 
     items.forEach((item) => {
@@ -391,11 +592,16 @@ function renderHome() {
     } else {
       $('batchSection').classList.add('hidden');
       const count = selectedStase === 'Pernah Salah'
-        ? Object.keys(wrongBank).length
-        : Object.keys(savedBank).length;
-      $('btnStart').textContent = count > 0
-        ? `Mulai Latihan ${selectedStase} (${count} Soal) →`
-        : `Belum Ada Soal di ${selectedStase}`;
+        ? Object.keys(isPlainObject(wrongBank) ? wrongBank : {}).length
+        : Object.keys(isPlainObject(savedBank) ? savedBank : {}).length;
+      const expectedCount = selectedStase === 'Pernah Salah' ? wrongIds.size : savedIds.size;
+      if (isHydratingBanks && count === 0 && expectedCount > 0) {
+        $('btnStart').textContent = 'Memuat soal tersimpan...';
+      } else {
+        $('btnStart').textContent = count > 0
+          ? `Mulai Latihan ${selectedStase} (${count} Soal) →`
+          : `Belum Ada Soal di ${selectedStase}`;
+      }
       $('btnStart').disabled = count === 0;
     }
   } else {
@@ -411,8 +617,6 @@ function renderHome() {
       : 'Bank Soal Masih Kosong';
     $('btnStart').disabled = actualCount === 0;
   }
-
-  showView('viewHome');
 }
 
 async function startSession(overrideBatch = null) {
@@ -770,7 +974,7 @@ function bindEvents() {
 
   $('btnTheme').onclick = () => {
     const current = document.documentElement.getAttribute('data-theme') || 'dark';
-    applyTheme(current === 'dark' ? 'light' : 'dark');
+    applyTheme(current === 'dark' ? 'light' : 'dark', { markTouched: true });
   };
 
   $('btnStart').onclick = () => startSession();
@@ -780,11 +984,31 @@ function bindEvents() {
   // Landing / Menu Utama & Materi (Full Online)
   if ($('btnLandingSoal')) $('btnLandingSoal').onclick = () => renderHome();
   if ($('btnLandingMateri')) $('btnLandingMateri').onclick = () => openMateriList();
-  if ($('btnSoalBackLanding')) $('btnSoalBackLanding').onclick = () => showView('viewLanding');
+  if ($('btnSoalBackLanding')) $('btnSoalBackLanding').onclick = () => { updateLandingDashboard(); showView('viewLanding'); };
   if ($('btnMateriTop')) $('btnMateriTop').onclick = () => openMateriList();
-  if ($('btnMateriBackHome')) $('btnMateriBackHome').onclick = () => showView('viewLanding');
+  if ($('btnMateriBackHome')) $('btnMateriBackHome').onclick = () => { updateLandingDashboard(); showView('viewLanding'); };
   if ($('btnMateriBackList')) $('btnMateriBackList').onclick = () => showView('viewMateriList');
   if ($('btnMateriRetry')) $('btnMateriRetry').onclick = () => openMateriList();
+
+  // Quick Jump buttons on Landing
+  if ($('btnQuickWrong')) $('btnQuickWrong').onclick = () => {
+    selectedMode = 'practice';
+    selectedStase = 'Pernah Salah';
+    renderHome();
+  };
+  if ($('btnQuickSaved')) $('btnQuickSaved').onclick = () => {
+    selectedMode = 'practice';
+    selectedStase = 'Bookmark';
+    renderHome();
+  };
+  if ($('btnQuickNeuro')) $('btnQuickNeuro').onclick = () => {
+    selectedMateriStase = 'Neurologi';
+    openMateriList();
+  };
+  if ($('btnQuickInterna')) $('btnQuickInterna').onclick = () => {
+    selectedMateriStase = 'Interna';
+    openMateriList();
+  };
   if ($('materiSearchInput')) {
     $('materiSearchInput').oninput = () => renderMateriList();
     $('materiSearchInput').onkeydown = (e) => {
@@ -925,6 +1149,10 @@ function bindEvents() {
 
   // Keyboard shortcuts in quiz view
   document.addEventListener('keydown', (e) => {
+    if ($('authModal') && !$('authModal').classList.contains('hidden')) {
+      if (e.key === 'Escape') closeAuthModal();
+      return;
+    }
     if ($('viewQuiz').classList.contains('hidden')) return;
     if (!$('cheatModal').classList.contains('hidden')) return;
     if (!$('pauseModal').classList.contains('hidden')) return;
@@ -1069,8 +1297,9 @@ async function openMateriDetail(topicMeta) {
         <div class="materi-offline-icon">📡</div>
         <h3>Koneksi Internet Terputus</h3>
         <p>Materi ini bersifat Full Online agar tidak memenuhi penyimpanan HP.</p>
-        <button class="btn-primary" onclick="openMateriList()">Kembali ke Daftar</button>
+        <button class="btn-primary js-back-materi" type="button">Kembali ke Daftar</button>
       </div>`;
+    container.querySelector('.js-back-materi')?.addEventListener('click', () => openMateriList());
     return;
   }
 
@@ -1086,8 +1315,9 @@ async function openMateriDetail(topicMeta) {
         <div class="materi-offline-icon">⚠️</div>
         <h3>Gagal Memuat Materi</h3>
         <p>Pastikan koneksi internet aktif lalu coba lagi.</p>
-        <button class="btn-primary" onclick="openMateriList()">Kembali ke Daftar</button>
+        <button class="btn-primary js-back-materi" type="button">Kembali ke Daftar</button>
       </div>`;
+    container.querySelector('.js-back-materi')?.addEventListener('click', () => openMateriList());
   }
 }
 
@@ -1518,5 +1748,430 @@ function renderMateriDetail(data) {
     }
   };
 })();
+
+// =========================================================
+// AUTENTIKASI FIREBASE (OPSIONAL) & SINKRONISASI CLOUD
+// =========================================================
+function showAuthFeedback(message, type = 'info') {
+  const box = $('authFeedback');
+  if (!box) return;
+  if (!message) {
+    box.textContent = '';
+    box.className = 'auth-feedback hidden';
+    return;
+  }
+  box.textContent = message;
+  box.className = `auth-feedback is-${type}`;
+}
+
+function switchAuthTab(tabName) {
+  activeAuthTab = tabName;
+  document.querySelectorAll('.auth-tab').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.authTab === tabName);
+  });
+  document.querySelectorAll('[data-auth-panel]').forEach((panel) => {
+    panel.classList.toggle('hidden', panel.dataset.authPanel !== tabName);
+  });
+  showAuthFeedback('');
+}
+
+function updateAuthUI() {
+  const configured = firebaseClient.isConfigured();
+  const topBtn = $('btnAuthTop');
+  const unconfiguredBox = $('authUnconfiguredBox');
+  const loggedOutPanel = $('authLoggedOutPanel');
+  const loggedInPanel = $('authLoggedInPanel');
+  const userEmailEl = $('authUserEmail');
+  const syncBadge = $('authSyncStatus');
+
+  if (unconfiguredBox) {
+    unconfiguredBox.classList.toggle('hidden', configured);
+  }
+
+  const activeUid = localStorage.getItem(STORAGE_KEYS.ACTIVE_UID);
+  if (topBtn) {
+    topBtn.classList.remove('signed-in', 'sync-pending');
+    if (currentUser) {
+      const label = currentUser.email ? currentUser.email.split('@')[0] : 'Akun';
+      topBtn.textContent = `✓ ${label}`;
+      topBtn.title = `Masuk sebagai ${currentUser.email || 'Pengguna'}`;
+      topBtn.classList.add('signed-in');
+      if (syncStatus === 'offline' || syncStatus === 'error' || needsInitialReconcile) {
+        topBtn.classList.add('sync-pending');
+      }
+    } else if (!configured) {
+      topBtn.textContent = '👤 Tamu';
+      topBtn.title = 'Mode Tamu (Firebase belum dikonfigurasi)';
+    } else if (activeUid && (syncStatus === 'offline' || syncStatus === 'error')) {
+      topBtn.textContent = syncStatus === 'offline' ? '📡 Offline' : '⚠️ Akun';
+      topBtn.title = 'Sesi lokal tersimpan — menunggu koneksi untuk sinkronisasi';
+      topBtn.classList.add('signed-in', 'sync-pending');
+    } else {
+      topBtn.textContent = '👤 Masuk';
+      topBtn.title = 'Masuk / Daftar untuk Sinkronisasi Cloud';
+    }
+  }
+
+  if (loggedOutPanel) loggedOutPanel.classList.toggle('hidden', Boolean(currentUser));
+  if (loggedInPanel) loggedInPanel.classList.toggle('hidden', !currentUser);
+
+  if (currentUser && userEmailEl) {
+    userEmailEl.textContent = currentUser.email || currentUser.uid;
+  }
+
+  if (syncBadge) {
+    syncBadge.className = 'auth-sync-badge';
+    if (syncStatus === 'syncing') {
+      syncBadge.textContent = '⏳ Menyinkronkan...';
+      syncBadge.classList.add('is-syncing');
+    } else if (syncStatus === 'offline') {
+      syncBadge.textContent = '📡 Offline (menunggu koneksi untuk sinkron)';
+      syncBadge.classList.add('is-offline');
+    } else if (syncStatus === 'error') {
+      syncBadge.textContent = '⚠️ Gagal sinkron — coba lagi';
+      syncBadge.classList.add('is-error');
+    } else {
+      syncBadge.textContent = '● Tersinkronisasi dengan Cloud';
+    }
+  }
+
+  ['btnAuthLoginSubmit', 'btnAuthRegisterSubmit', 'btnAuthResetSubmit'].forEach((id) => {
+    if ($(id)) $(id).disabled = !configured;
+  });
+}
+
+function openAuthModal() {
+  const modal = $('authModal');
+  if (!modal) return;
+  showAuthFeedback('');
+  updateAuthUI();
+  modal.classList.remove('hidden');
+}
+
+function closeAuthModal() {
+  const modal = $('authModal');
+  if (!modal) return;
+  modal.classList.add('hidden');
+}
+
+function scheduleCloudSync(delayMs = 800) {
+  const hasActiveSession = Boolean(currentUser || localStorage.getItem(STORAGE_KEYS.ACTIVE_UID));
+  if (!hasActiveSession) return;
+  localStorage.setItem(STORAGE_KEYS.DIRTY_SYNC, '1');
+  if (!currentUser || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
+    syncStatus = (typeof navigator !== 'undefined' && navigator.onLine === false) ? 'offline' : 'error';
+    updateAuthUI();
+    return;
+  }
+  if (syncTimer) clearTimeout(syncTimer);
+  syncTimer = setTimeout(() => {
+    flushCloudSync();
+  }, delayMs);
+}
+
+async function flushCloudSync(opts = {}) {
+  if (!currentUser) return { ok: false, reason: 'signed-out' };
+  if (syncTimer) {
+    clearTimeout(syncTimer);
+    syncTimer = null;
+  }
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    syncStatus = 'offline';
+    updateAuthUI();
+    if (opts.manual) {
+      showAuthFeedback('Kamu sedang offline. Perubahan lokal akan disinkronkan otomatis saat online.', 'info');
+    }
+    return { ok: false, reason: 'offline' };
+  }
+
+  if (needsInitialReconcile) {
+    syncStatus = 'syncing';
+    updateAuthUI();
+    await enqueueAuthSync(currentUser, { notifyOnSuccess: false });
+    if (needsInitialReconcile) {
+      if (opts.manual) {
+        showAuthFeedback('Gagal menyinkronkan data dari server. Coba lagi.', 'error');
+      }
+      return { ok: false, reason: 'reconcile-failed' };
+    }
+    if (opts.manual) {
+      showAuthFeedback('Data akun berhasil digabungkan dan disinkronkan ke Firebase.', 'success');
+    }
+    return { ok: true };
+  }
+
+  syncStatus = 'syncing';
+  updateAuthUI();
+  try {
+    const snapshot = getCurrentUserStateSnapshot();
+    await firebaseClient.saveUserProgress(currentUser.uid, currentUser.email || '', snapshot, {
+      isNew: !hasCloudDoc,
+      forceCreate: !hasCloudDoc
+    });
+    hasCloudDoc = true;
+    localStorage.removeItem(STORAGE_KEYS.DIRTY_SYNC);
+    syncStatus = 'synced';
+    updateAuthUI();
+    if (opts.manual) {
+      showAuthFeedback('Data akun berhasil disinkronkan ke Firebase.', 'success');
+    }
+    return { ok: true };
+  } catch (err) {
+    syncStatus = 'error';
+    updateAuthUI();
+    if (opts.manual) {
+      showAuthFeedback(formatAuthError(err), 'error');
+    }
+    return { ok: false, error: err };
+  }
+}
+
+function enqueueAuthSync(user, { notifyOnSuccess = false } = {}) {
+  authQueue = authQueue.then(async () => {
+    const targetUid = user?.uid || null;
+    const prevUidInMemory = currentUser?.uid || null;
+    if (targetUid !== prevUidInMemory) {
+      hasCloudDoc = false;
+      needsInitialReconcile = Boolean(targetUid);
+    }
+
+    try {
+      const activeUid = localStorage.getItem(STORAGE_KEYS.ACTIVE_UID);
+      const isDirty = localStorage.getItem(STORAGE_KEYS.DIRTY_SYNC) === '1';
+
+      if (
+        targetUid &&
+        currentUser?.uid === targetUid &&
+        activeUid === targetUid &&
+        !needsInitialReconcile &&
+        hasCloudDoc &&
+        !isDirty
+      ) {
+        if (notifyOnSuccess) {
+          showAuthFeedback('Berhasil masuk! Data lokal dan cloud telah disinkronkan.', 'success');
+        }
+        return;
+      }
+      if (!targetUid && !currentUser && !activeUid) {
+        needsInitialReconcile = false;
+        updateAuthUI();
+        return;
+      }
+
+      const res = await reconcileSessionOnAuth({
+        user,
+        storage: localStorage,
+        client: firebaseClient,
+        todayStr: getTodayStr()
+      });
+      currentUser = user || null;
+      hasCloudDoc = res.hasCloudDoc;
+      needsInitialReconcile = false;
+      syncStatus = user ? 'synced' : 'idle';
+      applyUserStateToUi(res.state);
+      updateAuthUI();
+      if (notifyOnSuccess && user) {
+        showAuthFeedback('Berhasil masuk! Data lokal dan cloud telah disinkronkan.', 'success');
+      }
+    } catch (err) {
+      currentUser = user || null;
+      if (user) {
+        needsInitialReconcile = true;
+      }
+      syncStatus = typeof navigator !== 'undefined' && navigator.onLine === false ? 'offline' : 'error';
+      updateAuthUI();
+      showAuthFeedback(formatAuthError(err), 'error');
+    }
+  });
+  return authQueue;
+}
+
+function setFormBusy(form, busy, busyText) {
+  if (!form) return;
+  const submitBtn = form.querySelector('button[type="submit"]');
+  if (!submitBtn) return;
+  if (busy) {
+    submitBtn.dataset.prevText = submitBtn.textContent;
+    submitBtn.textContent = busyText;
+    submitBtn.disabled = true;
+  } else {
+    submitBtn.textContent = submitBtn.dataset.prevText || submitBtn.textContent;
+    submitBtn.disabled = !firebaseClient.isConfigured();
+  }
+}
+
+function initAuthAndSync() {
+  if ($('btnAuthTop')) $('btnAuthTop').onclick = openAuthModal;
+  if ($('btnCloseAuth')) $('btnCloseAuth').onclick = closeAuthModal;
+  if ($('authModal')) {
+    $('authModal').onclick = (e) => {
+      if (e.target === $('authModal')) closeAuthModal();
+    };
+  }
+
+  document.querySelectorAll('.auth-tab').forEach((tab) => {
+    tab.onclick = () => switchAuthTab(tab.dataset.authTab);
+  });
+
+  if ($('authLoginForm')) {
+    $('authLoginForm').onsubmit = async (e) => {
+      e.preventDefault();
+      showAuthFeedback('');
+      const email = ($('authLoginEmail')?.value || '').trim();
+      const password = $('authLoginPassword')?.value || '';
+      setFormBusy($('authLoginForm'), true, 'Memproses...');
+      try {
+        const user = await firebaseClient.login(email, password);
+        await enqueueAuthSync(user, { notifyOnSuccess: true });
+        $('authLoginPassword').value = '';
+      } catch (err) {
+        showAuthFeedback(formatAuthError(err), 'error');
+      } finally {
+        setFormBusy($('authLoginForm'), false);
+      }
+    };
+  }
+
+  if ($('authRegisterForm')) {
+    $('authRegisterForm').onsubmit = async (e) => {
+      e.preventDefault();
+      showAuthFeedback('');
+      const email = ($('authRegisterEmail')?.value || '').trim();
+      const password = $('authRegisterPassword')?.value || '';
+      const confirm = $('authRegisterConfirm')?.value || '';
+      if (password.length < 6) {
+        showAuthFeedback('Kata sandi minimal 6 karakter.', 'error');
+        return;
+      }
+      if (password !== confirm) {
+        showAuthFeedback('Konfirmasi kata sandi tidak cocok.', 'error');
+        return;
+      }
+      setFormBusy($('authRegisterForm'), true, 'Mendaftarkan...');
+      try {
+        const user = await firebaseClient.register(email, password);
+        await enqueueAuthSync(user, { notifyOnSuccess: true });
+        $('authRegisterPassword').value = '';
+        $('authRegisterConfirm').value = '';
+      } catch (err) {
+        showAuthFeedback(formatAuthError(err), 'error');
+      } finally {
+        setFormBusy($('authRegisterForm'), false);
+      }
+    };
+  }
+
+  if ($('authResetForm')) {
+    $('authResetForm').onsubmit = async (e) => {
+      e.preventDefault();
+      showAuthFeedback('');
+      const email = ($('authResetEmail')?.value || '').trim();
+      setFormBusy($('authResetForm'), true, 'Mengirim...');
+      try {
+        await firebaseClient.resetPassword(email);
+        showAuthFeedback(`Link reset kata sandi telah dikirim ke ${email}. Periksa inbox atau folder spam.`, 'success');
+      } catch (err) {
+        showAuthFeedback(formatAuthError(err), 'error');
+      } finally {
+        setFormBusy($('authResetForm'), false);
+      }
+    };
+  }
+
+  if ($('btnSyncNow')) {
+    $('btnSyncNow').onclick = () => flushCloudSync({ manual: true });
+  }
+
+  if ($('btnAuthLogout')) {
+    $('btnAuthLogout').onclick = async () => {
+      const btn = $('btnAuthLogout');
+      btn.disabled = true;
+      try {
+        if (currentUser && localStorage.getItem(STORAGE_KEYS.DIRTY_SYNC) === '1' && navigator.onLine !== false) {
+          await flushCloudSync();
+        }
+        await firebaseClient.logout();
+        await enqueueAuthSync(null);
+        switchAuthTab('login');
+        showAuthFeedback('Kamu telah keluar. Mode Tamu aktif kembali.', 'info');
+      } catch (err) {
+        showAuthFeedback(formatAuthError(err), 'error');
+      } finally {
+        btn.disabled = false;
+      }
+    };
+  }
+
+  function handleAuthInitError() {
+    authListenerAttached = false;
+    authAttachInFlight = false;
+    const activeUid = localStorage.getItem(STORAGE_KEYS.ACTIVE_UID);
+    if (activeUid) {
+      needsInitialReconcile = true;
+      syncStatus = typeof navigator !== 'undefined' && navigator.onLine === false ? 'offline' : 'error';
+    } else {
+      syncStatus = 'idle';
+    }
+    updateAuthUI();
+    if (pendingAuthRetryOnOnline) {
+      pendingAuthRetryOnOnline = false;
+      return attachAuthListener();
+    }
+    return Promise.resolve();
+  }
+
+  async function attachAuthListener() {
+    if (authListenerAttached || authAttachInFlight) return;
+    authAttachInFlight = true;
+    authListenerAttached = true;
+    let retryPromise = null;
+    try {
+      await firebaseClient.onAuthChange(
+        (user) => {
+          enqueueAuthSync(user);
+        },
+        (errRes) => {
+          retryPromise = handleAuthInitError(errRes);
+        }
+      );
+    } catch (err) {
+      retryPromise = handleAuthInitError(err);
+    } finally {
+      if (!retryPromise) {
+        authAttachInFlight = false;
+        pendingAuthRetryOnOnline = false;
+      }
+    }
+    if (retryPromise) {
+      await retryPromise;
+    }
+  }
+
+  window.addEventListener('online', async () => {
+    if (firebaseClient.isConfigured()) {
+      if (authAttachInFlight) {
+        pendingAuthRetryOnOnline = true;
+      } else if (!authListenerAttached) {
+        await attachAuthListener();
+      }
+    }
+    if (currentUser && (needsInitialReconcile || localStorage.getItem(STORAGE_KEYS.DIRTY_SYNC) === '1')) {
+      flushCloudSync();
+    } else if (currentUser) {
+      syncStatus = 'synced';
+      updateAuthUI();
+    }
+  });
+
+  window.addEventListener('offline', () => {
+    if (currentUser || localStorage.getItem(STORAGE_KEYS.ACTIVE_UID)) {
+      syncStatus = 'offline';
+      updateAuthUI();
+    }
+  });
+
+  updateAuthUI();
+  attachAuthListener();
+}
 
 init();

@@ -1,17 +1,67 @@
 {
-  "name": "UKNPDPD Prep — Bank Soal & CBT",
-  "short_name": "UKNPDPD Prep",
-  "description": "Aplikasi PWA latihan soal & tryout CBT kedokteran UKNPDPD dengan highlight kata kunci dan pembahasan.",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0b1120",
-  "theme_color": "#0f172a",
-  "icons": [
+  "version": "2026-11-28T13:55:25.607446Z",
+  "batchSize": 50,
+  "totalQuestions": 65,
+  "stases": [
     {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "name": "Psikiatri",
+      "slug": "psikiatri",
+      "total": 2,
+      "batches": [
+        {
+          "index": 1,
+          "count": 2,
+          "path": "data/chunks/psikiatri/batch-001.json"
+        }
+      ]
+    },
+    {
+      "name": "Interna",
+      "slug": "interna",
+      "total": 9,
+      "batches": [
+        {
+          "index": 1,
+          "count": 9,
+          "path": "data/chunks/interna/batch-001.json"
+        }
+      ]
+    },
+    {
+      "name": "Bedah",
+      "slug": "bedah",
+      "total": 1,
+      "batches": [
+        {
+          "index": 1,
+          "count": 1,
+          "path": "data/chunks/bedah/batch-001.json"
+        }
+      ]
+    },
+    {
+      "name": "Anak",
+      "slug": "anak",
+      "total": 3,
+      "batches": [
+        {
+          "index": 1,
+          "count": 3,
+          "path": "data/chunks/anak/batch-001.json"
+        }
+      ]
+    },
+    {
+      "name": "Neurologi",
+      "slug": "neurologi",
+      "total": 50,
+      "batches": [
+        {
+          "index": 1,
+          "count": 50,
+          "path": "data/chunks/neurologi/batch-001.json"
+        }
+      ]
     }
   ]
 }
