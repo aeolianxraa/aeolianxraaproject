@@ -1,0 +1,106 @@
+[
+  {
+    "id": "psi-001",
+    "stase": "Psikiatri",
+    "vignette": "Seorang pria 28 tahun datang ke poli dengan keluhan sulit tidur, mimpi buruk berulang, dan mudah kaget sejak 6 minggu terakhir. Keluhan muncul setelah ia mengalami kecelakaan lalu lintas berat 2 bulan lalu. Sejak itu, ia selalu menghindari melewati jalan raya tempat kejadian. Tanda vital dalam batas normal. Terapi farmakologis lini pertama yang paling tepat untuk pasien ini adalah?",
+    "keywords": [
+      "mimpi buruk berulang",
+      "mudah kaget sejak 6 minggu terakhir",
+      "kecelakaan lalu lintas berat 2 bulan lalu",
+      "menghindari melewati jalan raya"
+    ],
+    "options": [
+      { "key": "A", "text": "Haloperidol", "note": "Antipsikotik tipikal, bukan lini pertama PTSD." },
+      { "key": "B", "text": "Sertraline", "note": "SSRI — terapi farmakologis lini pertama untuk PTSD." },
+      { "key": "C", "text": "Lithium", "note": "Mood stabilizer, untuk gangguan bipolar." },
+      { "key": "D", "text": "Trihexyphenidyl", "note": "Antikolinergik, untuk efek samping ekstrapiramidal." },
+      { "key": "E", "text": "Alprazolam jangka panjang", "note": "Benzodiazepin tidak direkomendasikan sebagai terapi utama PTSD." }
+    ],
+    "answer": "B",
+    "diagnosis": "Gangguan Stres Pascatrauma (PTSD)",
+    "explanation": "Gejala intrusi (mimpi buruk), penghindaran (avoidance), dan hiperarousal berlangsung lebih dari 1 bulan pasca kejadian traumatis mengarah ke PTSD. Lini pertama farmakoterapi adalah golongan SSRI seperti Sertraline atau Fluoxetine."
+  },
+  {
+    "id": "psi-002",
+    "stase": "Psikiatri",
+    "vignette": "Seorang wanita 22 tahun datang ke poliklinik karena sering mencuci tangan berulang kali hingga kulit tangannya kering dan lecet sejak 4 bulan terakhir. Ia merasa pikirannya selalu dipenuhi rasa takut terkontaminasi kuman setiap kali menyentuh gagang pintu, dan mencuci tangan berkali-kali adalah satu-satunya cara meredakan kecemasannya. Diagnosis yang paling sesuai adalah?",
+    "keywords": [
+      "mencuci tangan berulang kali",
+      "4 bulan terakhir",
+      "rasa takut terkontaminasi kuman",
+      "meredakan kecemasannya"
+    ],
+    "options": [
+      { "key": "A", "text": "Gangguan cemas menyeluruh", "note": "Kecemasan mengambang bebas terhadap banyak hal, bukan kompulsi spesifik." },
+      { "key": "B", "text": "Fobia spesifik", "note": "Ketakutan irasional terhadap objek/situasi tertentu tanpa ritual kompulsif." },
+      { "key": "C", "text": "Gangguan obsesif-kompulsif (OCD)", "note": "Tepat: terdapat pikiran obsesif (kontaminasi) dan perilaku kompulsif (cuci tangan berulang)." },
+      { "key": "D", "text": "Gangguan waham menetap", "note": "Pasien OCD umumnya masih memiliki tilikan bahwa pikirannya berlebihan." },
+      { "key": "E", "text": "Episode depresif berat", "note": "Tidak ada gejala utama afek depresif, anhedonia, dan anergia." }
+    ],
+    "answer": "C",
+    "diagnosis": "Gangguan Obsesif-Kompulsif (OCD)",
+    "explanation": "Kombinasi pikiran intrusif berulang (obsesi) yang memicu kecemasan dan perilaku repetitif (kompulsi) untuk menurunkan kecemasan tersebut merupakan ciri khas OCD."
+  },
+  {
+    "id": "int-001",
+    "stase": "Interna",
+    "vignette": "Seorang laki-laki 56 tahun datang ke IGD dengan nyeri dada kiri seperti tertindih beban berat sejak 2 jam lalu, menjalar ke rahang dan lengan kiri, disertai keringat dingin. Tekanan darah 140/90 mmHg, nadi 98x/menit. EKG menunjukkan elevasi segmen ST pada sadapan II, III, dan aVF. Lokasi infark yang paling tepat adalah?",
+    "keywords": [
+      "nyeri dada kiri seperti tertindih beban berat",
+      "keringat dingin",
+      "elevasi segmen ST pada sadapan II, III, dan aVF"
+    ],
+    "options": [
+      { "key": "A", "text": "STEMI Anterior", "note": "Elevasi ST pada V1–V4." },
+      { "key": "B", "text": "STEMI Lateral", "note": "Elevasi ST pada I, aVL, V5–V6." },
+      { "key": "C", "text": "STEMI Inferior", "note": "Tepat: sadapan II, III, dan aVF merepresentasikan dinding inferior." },
+      { "key": "D", "text": "STEMI Septal", "note": "Elevasi ST pada V1–V2." },
+      { "key": "E", "text": "NSTEMI", "note": "Tidak disertai elevasi segmen ST persisten." }
+    ],
+    "answer": "C",
+    "diagnosis": "STEMI Inferior",
+    "explanation": "Elevasi segmen ST di sadapan II, III, dan aVF menunjukkan infark miokard dinding inferior (umumnya akibat oklusi Right Coronary Artery / RCA)."
+  },
+  {
+    "id": "bed-001",
+    "stase": "Bedah",
+    "vignette": "Seorang pria 24 tahun datang ke IGD dengan nyeri perut kanan bawah sejak 1 hari lalu. Awalnya nyeri dirasakan di sekitar pusar, kemudian berpindah ke kanan bawah disertai mual dan demam 38,2°C. Pada pemeriksaan fisik ditemukan nyeri tekan titik McBurney dan tanda Rovsing positif. Pemeriksaan fisik tambahan yang khas untuk mendukung diagnosis adalah?",
+    "keywords": [
+      "nyeri perut kanan bawah",
+      "awalnya nyeri dirasakan di sekitar pusar",
+      "nyeri tekan titik McBurney",
+      "tanda Rovsing positif"
+    ],
+    "options": [
+      { "key": "A", "text": "Murphy sign", "note": "Khas untuk kolesistitis akut (kuadran kanan atas)." },
+      { "key": "B", "text": "Psoas sign", "note": "Tepat: iritasi m. iliopsoas pada apendisitis retrosekal." },
+      { "key": "C", "text": "Cullen sign", "note": "Ekimosis periumbilikal pada pankreatitis hemoragik / ruptur KET." },
+      { "key": "D", "text": "Courvoisier sign", "note": "Kandung empedu teraba tidak nyeri + ikterus (karsinoma kaput pankreas)." },
+      { "key": "E", "text": "Chvostek sign", "note": "Tanda hipokalsemia." }
+    ],
+    "answer": "B",
+    "diagnosis": "Apendisitis Akut",
+    "explanation": "Nyeri migrasi dari periumbilikal ke fossa iliaka kanan, demam, nyeri tekan McBurney, dan Rovsing sign positif khas untuk apendisitis akut. Tanda tambahan lain meliputi Psoas sign dan Obturator sign."
+  },
+  {
+    "id": "ank-001",
+    "stase": "Anak",
+    "vignette": "Seorang anak laki-laki usia 3 tahun dibawa ibunya ke IGD karena batuk menggonggong (barking cough), suara serak, dan terdengar stridor inspiratorik saat istirahat sejak malam ini. Sebelumnya anak mengalami pilek ringan selama 2 hari. Suhu 37,8°C. Diagnosis yang paling mungkin adalah?",
+    "keywords": [
+      "batuk menggonggong (barking cough)",
+      "suara serak",
+      "stridor inspiratorik",
+      "pilek ringan selama 2 hari"
+    ],
+    "options": [
+      { "key": "A", "text": "Bronkiolitis akut", "note": "Khas mengi (wheezing) pada bayi < 2 tahun akibat RSV." },
+      { "key": "B", "text": "Epiglotitis akut", "note": "Demam tinggi mendadak, drooling, posisi tripod, tanpa batuk menggonggong." },
+      { "key": "C", "text": "Croup (Laringotrakeobronkitis akut)", "note": "Tepat: trias batuk menggonggong, suara serak, dan stridor inspiratorik." },
+      { "key": "D", "text": "Asma bronkial", "note": "Sesak berulang dengan mengi ekspiratorik." },
+      { "key": "E", "text": "Pneumonia lobaris", "note": "Demam tinggi, takipnea, ronki basah halus." }
+    ],
+    "answer": "C",
+    "diagnosis": "Croup (Laringotrakeobronkitis Akut)",
+    "explanation": "Croup umumnya disebabkan virus Parainfluenza dan ditandai oleh batuk menggonggong (barking cough), suara serak, dan stridor inspiratorik. Tatalaksana utama mencakup kortikosteroid (deksametason) dan epinefrin nebulisasi bila sedang-berat."
+  }
+]
