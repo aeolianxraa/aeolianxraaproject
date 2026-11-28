@@ -26,6 +26,7 @@
         <span class="brand-text">UKNPDPD <strong>Prep</strong></span>
       </div>
       <div class="topbar-actions">
+        <button id="btnMateriTop" class="btn-chip btn-materi-top" title="Buka Materi High-Yield (Full Online)">📖 Materi</button>
         <span id="streakPill" class="badge badge-streak" title="Streak belajar harian">
           🔥 <span id="streakCount">0</span> hari
         </span>
@@ -125,6 +126,46 @@
           Mulai Sesi →
         </button>
       </section>
+
+      <!-- Materi High-Yield Banner -->
+      <section class="materi-entry-card" id="btnOpenMateriHome" role="button" tabindex="0">
+        <div class="materi-entry-left">
+          <div class="materi-entry-pill">🌐 Full Online • 0 MB Cache HP</div>
+          <h3>📖 Materi High-Yield &amp; Flashcard</h3>
+          <p>Ringkasan cepat hafal, diagram alur animasi, trias klasik, flip flashcard, dan quick question per penyakit.</p>
+        </div>
+        <div class="materi-entry-arrow">→</div>
+      </section>
+    </main>
+
+    <!-- MATERI LIST VIEW -->
+    <main id="viewMateriList" class="view hidden">
+      <div class="materi-topbar">
+        <button id="btnMateriBackHome" class="btn-secondary btn-sm">← Beranda</button>
+        <span class="badge badge-online">🌐 Full Online</span>
+      </div>
+      <section class="materi-hero">
+        <h2>📖 Materi High-Yield UKNPDPD</h2>
+        <p class="subtitle">Dipisah per penyakit &amp; dimuat langsung dari internet agar penyimpanan HP tetap lega.</p>
+      </section>
+      <div id="materiStaseChips" class="chip-group" style="margin-bottom: 16px;"></div>
+      <div id="materiOfflineBox" class="materi-offline-box hidden">
+        <div class="materi-offline-icon">📡</div>
+        <h3>Fitur Materi Memerlukan Koneksi Internet</h3>
+        <p>Materi tidak disimpan di penyimpanan HP agar memori tetap ringan. Aktifkan internet lalu coba lagi.</p>
+        <button id="btnMateriRetry" class="btn-primary">Coba Lagi</button>
+      </div>
+      <div id="materiTopicGrid" class="materi-topic-grid"></div>
+    </main>
+
+    <!-- MATERI DETAIL VIEW -->
+    <main id="viewMateriDetail" class="view hidden">
+      <div class="materi-topbar">
+        <button id="btnMateriBackList" class="btn-secondary btn-sm">← Daftar Topik</button>
+        <span id="materiDetailSkdi" class="badge badge-accent">SKDI 4A</span>
+      </div>
+
+      <article id="materiDetailContent" class="materi-detail-wrap"></article>
     </main>
 
     <!-- QUIZ VIEW -->

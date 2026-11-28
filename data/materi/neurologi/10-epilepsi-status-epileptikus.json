@@ -1,0 +1,115 @@
+{
+  "id": "neuro-10",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3A / 3B",
+  "icon": "⚡",
+  "title": "Epilepsi & Status Epileptikus",
+  "subtitle": "Klasifikasi bangkitan, OAE lini pertama per tipe, dan algoritma Status Epileptikus 0–30 menit.",
+  "summary": "Diagnosis epilepsi (≥2 kejang tanpa provokasi >24 jam), pemilihan Obat Anti-Epilepsi (OAE) sesuai tipe bangkitan, serta penanganan darurat Status Epileptikus.",
+  "clinical_pearls": [
+    {
+      "label": "Kejang Absans (Petit Mal)",
+      "text": "Bengong mendadak beberapa detik, EEG: 3 Hz spike-and-wave. Obat #1: Etosuksimid / Asam Valproat."
+    },
+    {
+      "label": "Status Epileptikus",
+      "text": "Kejang berlangsung ≥5 menit ATAU ≥2 kejang tanpa pulih kesadaran di antaranya."
+    },
+    {
+      "label": "Lini 1 Status Epileptikus",
+      "text": "Benzodiazepin: Diazepam IV 10 mg (atau rektal jika belum ada akses IV) / Lorazepam IV."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><g class=\"\"><rect x=\"17.6\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#38bdf8\" stroke-width=\"1.8\"/><text x=\"91.6\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">0–5 Menit</text><text x=\"91.6\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">ABC • O2 • Cek GDS</text></g><line x1=\"168.6\" y1=\"59.0\" x2=\"178.2\" y2=\"59.0\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"183.2\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/><text x=\"257.2\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">5–10 Menit (Lini 1)</text><text x=\"257.2\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Diazepam IV / Rektal</text></g><line x1=\"334.2\" y1=\"59.0\" x2=\"343.8\" y2=\"59.0\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"348.8\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#f43f5e\" stroke-width=\"1.8\"/><text x=\"422.8\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">10–20 Menit (Lini 2)</text><text x=\"422.8\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Fenitoin / Fenobarbital IV</text></g><line x1=\"499.8\" y1=\"59.0\" x2=\"509.4\" y2=\"59.0\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"svg-pulse\"><rect x=\"514.4\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#f43f5e\" stroke-width=\"1.8\"/><text x=\"588.4\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">>30 Menit (Refrakter)</text><text x=\"588.4\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">ICU • Midazolam / Propofol</text></g></svg>",
+  "sections": [
+    {
+      "icon": "💊",
+      "title": "Pemilihan OAE Lini Pertama Berdasarkan Tipe Bangkitan",
+      "table": {
+        "headers": [
+          "Tipe Bangkitan",
+          "Ciri Khas",
+          "OAE Lini Pertama"
+        ],
+        "rows": [
+          [
+            "Umum Tonik-Klonik",
+            "Kaku seluruh tubuh lalu kelojotan + tidak sadar",
+            "<strong>Asam Valproat</strong> (broad-spectrum), Fenitoin, Lamotrigin"
+          ],
+          [
+            "Absans (Lena)",
+            "Bengong mendadak 5–15 detik, lalu normal; EEG 3 Hz spike-wave",
+            "<strong>Etosuksimid</strong> atau <strong>Asam Valproat</strong> (hindari Karbamazepin!)"
+          ],
+          [
+            "Fokal (Parsial)",
+            "Kedutan 1 sisi / aura, sadar (fokal sadar) atau bengong (fokal terganggu)",
+            "<strong>Karbamazepin</strong>, Levetirasetam, Lamotrigin"
+          ],
+          [
+            "Mioklonik (JME)",
+            "Sentakan otot singkat mendadak (sering pagi hari)",
+            "<strong>Asam Valproat</strong>, Levetirasetam"
+          ]
+        ]
+      }
+    },
+    {
+      "icon": "🚨",
+      "title": "Algoritma Status Epileptikus (SKDI 3B)",
+      "bullets": [
+        "<strong>0–5 Menit (Stabilisasi):</strong> Amankan jalan napas (ABC), oksigen, pasang akses IV, cek GDS (bila hipoglikemia beri D40% IV; pada alkoholik beri Tiamin 100 mg IV dulu!).",
+        "<strong>5–10 Menit (Lini 1 — Benzodiazepin):</strong> <strong>Diazepam IV 10 mg</strong> (anak: 0,2–0,5 mg/kgBB IV, atau rektal 5 mg jika BB &lt;12 kg / 10 mg jika BB ≥12 kg). Dapat diulang 1x setelah 5 menit.",
+        "<strong>10–20 Menit (Lini 2):</strong> Jika masih kejang → <strong>Fenitoin IV 15–20 mg/kgBB</strong> (loading dose, encerkan dalam NaCl 0,9%, maks 50 mg/menit) atau Asam Valproat IV / Levetirasetam IV / Fenobarbital IV.",
+        "<strong>&gt;30 Menit (Refrakter):</strong> Rujuk ICU untuk anestesi umum (infus kontinu Midazolam atau Propofol)."
+      ]
+    }
+  ],
+  "red_flags": [
+    "<strong>Hindari Asam Valproat pada wanita hamil</strong> (risiko tinggi defek tuba neuralis/spina bifida) — pilih Lamotrigin atau Levetirasetam!",
+    "Karbamazepin & Fenitoin dapat <strong>memperburuk</strong> kejang Absans dan Mioklonik!"
+  ],
+  "mnemonics": [
+    "<strong>Status Epileptikus:</strong> <strong>D</strong>iazepam (5 mnt) → <strong>F</strong>enitoin (15 mnt) → <strong>I</strong>CU/Midazolam (30 mnt).",
+    "<strong>Absans = Eto / Valproat</strong> (3 Hz spike-and-wave)."
+  ],
+  "flashcards": [
+    {
+      "front": "Gambaran EEG patognomonis pada Kejang Absans Tipikal dan obat pilihannya?",
+      "back": "EEG: 3 Hz spike-and-wave generalisata. Obat lini pertama: Etosuksimid atau Asam Valproat."
+    },
+    {
+      "front": "Pasien kejang terus-menerus 10 menit, sudah diberi Diazepam IV 2x tapi masih kejang. Obat lini kedua?",
+      "back": "Fenitoin IV 15–20 mg/kgBB (atau Fenobarbital / Asam Valproat / Levetirasetam IV)."
+    },
+    {
+      "front": "OAE yang aman untuk ibu hamil dengan epilepsi?",
+      "back": "Lamotrigin atau Levetirasetam (HINDARI Asam Valproat karena teratogenik / neural tube defect)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Anak 8 tahun sering tiba-tiba bengong 10 detik di kelas lalu langsung melanjutkan menulis tanpa bingung. EEG menunjukkan 3 Hz spike-and-wave. Terapi lini pertama?",
+      "options": [
+        "Karbamazepin",
+        "Fenitoin",
+        "Etosuksimid",
+        "Diazepam oral"
+      ],
+      "answerIndex": 2,
+      "explanation": "Klinis bengong mendadak singkat tanpa fase post-iktal + EEG 3 Hz spike-and-wave = Kejang Absans Tipikal. Terapi lini pertama adalah Etosuksimid (atau Asam Valproat)."
+    },
+    {
+      "question": "Pasien dewasa dibawa ke IGD dalam keadaan kejang tonik-klonik sejak 15 menit lalu, belum terpasang infus. Tindakan farmakologis paling cepat?",
+      "options": [
+        "Fenitoin oral",
+        "Diazepam rektal 10 mg / Midazolam IM",
+        "Asam Valproat oral",
+        "Fenobarbital oral"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bila akses IV belum terpasang pada status epileptikus, berikan benzodiazepin jalur non-IV segera (Diazepam rektal atau Midazolam IM/bukal) sambil memasang akses IV."
+    }
+  ]
+}

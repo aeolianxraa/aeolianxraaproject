@@ -1,0 +1,102 @@
+{
+  "id": "neuro-04",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3B",
+  "icon": "💥",
+  "title": "Stroke Hemoragik (ICH & SAH)",
+  "subtitle": "Perdarahan intraserebral vs subaraknoid, thunderclap headache, target TD & nimodipin.",
+  "summary": "Perdarahan intrakranial non-traumatik: ICH (sering akibat hipertensi kronis) dan SAH (ruptur aneurisma Berry). Tampil dengan nyeri kepala hebat, muntah proyektil, dan penurunan kesadaran.",
+  "clinical_pearls": [
+    {
+      "label": "ICH (Intraserebral)",
+      "text": "Hipertensi berat, onset saat aktivitas, muntah proyektil, lesi hiperdens parenkim (putamen/talamus/pons)."
+    },
+    {
+      "label": "SAH (Subaraknoid)",
+      "text": "Thunderclap headache (nyeri kepala terhebat seumur hidup), kaku kuduk (+), tanda bintang (star sign) di sisterna basalis."
+    },
+    {
+      "label": "Cegah Vasospasme SAH",
+      "text": "Nimodipin oral 60 mg tiap 4 jam selama 21 hari."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><g class=\"\"><rect x=\"17.6\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#f43f5e\" stroke-width=\"1.8\"/><text x=\"91.6\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">Nyeri Kepala Hebat</text><text x=\"91.6\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Muntah • Penurunan Kesadaran</text></g><line x1=\"168.6\" y1=\"59.0\" x2=\"178.2\" y2=\"59.0\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"183.2\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/><text x=\"257.2\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">CT-Scan Non-Kontras</text><text x=\"257.2\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Hiperdens Parenkim / Sisterna</text></g><line x1=\"334.2\" y1=\"59.0\" x2=\"343.8\" y2=\"59.0\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"348.8\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#38bdf8\" stroke-width=\"1.8\"/><text x=\"422.8\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">ICH: Target TD</text><text x=\"422.8\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Turunkan TDS ke ~140 mmHg</text></g><line x1=\"499.8\" y1=\"59.0\" x2=\"509.4\" y2=\"59.0\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"svg-pulse\"><rect x=\"514.4\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#2dd4bf\" stroke-width=\"1.8\"/><text x=\"588.4\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">SAH: Anti-Vasospasme</text><text x=\"588.4\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Nimodipin + Rujuk Bedah Saraf</text></g></svg>",
+  "sections": [
+    {
+      "icon": "⚖️",
+      "title": "Perbandingan ICH vs SAH",
+      "table": {
+        "headers": [
+          "Aspek",
+          "ICH (Intraserebral)",
+          "SAH (Subaraknoid)"
+        ],
+        "rows": [
+          [
+            "Etiologi Utama",
+            "Hipertensi kronis (ruptur a. lentikulostriata)",
+            "Ruptur aneurisma sakular (Berry) di sirkulus Willisi"
+          ],
+          [
+            "Gejala Khas",
+            "Defisit fokal cepat + penurunan kesadaran + muntah",
+            "<em>Thunderclap headache</em> + kaku kuduk (+), sering tanpa defisit fokal awal"
+          ],
+          [
+            "CT-Scan Non-Kontras",
+            "Lesi hiperdens di parenkim otak (ganglia basalis/talamus)",
+            "Hiperdens di ruang subaraknoid / sisterna basalis (<em>Star Sign</em>)"
+          ],
+          [
+            "Tatalaksana Khusus",
+            "Turunkan TD (Nicardipin IV, target TDS 140 mmHg) + atasi TIK",
+            "<strong>Nimodipin 60 mg/4 jam</strong> (cegah vasospasme) + clipping/coiling"
+          ]
+        ]
+      }
+    },
+    {
+      "icon": "🧮",
+      "title": "Skor Klinis (Bila Belum Ada CT-Scan)",
+      "bullets": [
+        "<strong>Algoritma Stroke Gajah Mada (ASGM):</strong> Cek 3 tanda (Penurunan kesadaran, Nyeri kepala, Babinski). Jika ketiganya (+) atau (kesadaran + nyeri kepala) (+) → <strong>Stroke Hemoragik</strong>. Jika ketiganya (-) atau hanya Babinski (+) → <strong>Stroke Iskemik</strong>.",
+        "<strong>Skor Siriraj:</strong> &gt; +1 = Hemoragik; &lt; -1 = Iskemik; -1 s.d. +1 = meragukan (wajib CT-Scan).",
+        "<strong>LP pada SAH:</strong> Hanya jika CT-Scan normal namun klinis SAH sangat kuat → ditemukan <strong>xantokromia</strong> (cairan kekuningan akibat pemecahan RBC)."
+      ]
+    }
+  ],
+  "red_flags": [
+    "Jangan berikan antiplatelet/antikoagulan pada kecurigaan stroke hemoragik!",
+    "Peningkatan TIK berat (Trias Cushing / herniasi) → elevasi kepala 30° + Manitol 20% IV + rujuk kraniotomi evakuasi."
+  ],
+  "mnemonics": [
+    "<strong>SAH = S-A-H:</strong> <strong>S</strong>tar sign di CT, <strong>A</strong>neurisma Berry, <strong>H</strong>eadache terhebat (Thunderclap) → obatnya <strong>Nimodipin</strong>."
+  ],
+  "flashcards": [
+    {
+      "front": "Obat spesifik untuk mencegah vasospasme serebral pada Subarachnoid Hemorrhage (SAH)?",
+      "back": "Nimodipin (CCB dihidropiridin oral 60 mg tiap 4 jam selama 21 hari)."
+    },
+    {
+      "front": "Gambaran CT-Scan non-kontras pada SAH?",
+      "back": "Hiperdensitas mengisi sisterna basalis dan sulkus serebri (gambaran Star Sign / bintang)."
+    },
+    {
+      "front": "Target tekanan darah sistolik pada Stroke Hemoragik (ICH) akut?",
+      "back": "Turunkan secara terkontrol ke sekitar 140 mmHg (menggunakan Nicardipin IV)."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Perempuan 48 tahun tiba-tiba mengeluh nyeri kepala terhebat seumur hidup saat mengejan, muntah, kaku kuduk (+). CT-Scan: hiperdens di sisterna basalis. Obat utama untuk mencegah komplikasi vasospasme?",
+      "options": [
+        "Alteplase IV",
+        "Nimodipin oral",
+        "Aspirin 325 mg",
+        "Amlodipin oral"
+      ],
+      "answerIndex": 1,
+      "explanation": "Klinis thunderclap headache + kaku kuduk + hiperdens sisterna basalis = SAH. Nimodipin adalah obat lini pertama pencegah vasospasme serebral."
+    }
+  ]
+}

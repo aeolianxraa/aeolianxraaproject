@@ -1039,3 +1039,462 @@ body {
   color: var(--muted);
   margin-top: 4px;
 }
+
+/* =========================================================
+   MATERI HIGH-YIELD (FULL ONLINE, FLASHCARD & QUICK QUIZ)
+   ========================================================= */
+.btn-materi-top {
+  background: var(--accent-dim);
+  color: var(--accent);
+  border-color: rgba(56, 189, 248, 0.3);
+  font-weight: 700;
+}
+.btn-materi-top:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.materi-entry-card {
+  margin-top: 18px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.13), rgba(45, 212, 191, 0.1));
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.materi-entry-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 26px rgba(56, 189, 248, 0.16);
+}
+.materi-entry-pill {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-2);
+  background: rgba(45, 212, 191, 0.14);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+.materi-entry-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+.materi-entry-card p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.materi-entry-arrow {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.materi-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.btn-sm {
+  padding: 7px 14px;
+  font-size: 0.84rem;
+}
+.badge-online {
+  background: rgba(45, 212, 191, 0.14);
+  color: var(--accent-2);
+  border: 1px solid rgba(45, 212, 191, 0.3);
+}
+.materi-hero {
+  margin-bottom: 18px;
+}
+.materi-hero h2 {
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+
+.materi-offline-box {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  padding: 32px 20px;
+  text-align: center;
+}
+.materi-offline-icon {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+.materi-offline-box h3 {
+  margin-bottom: 6px;
+}
+.materi-offline-box p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.materi-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 14px;
+}
+.materi-topic-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.materi-topic-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+.materi-topic-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.materi-topic-icon {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+.materi-topic-skdi {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--accent-dim);
+  color: var(--accent);
+  white-space: nowrap;
+}
+.materi-topic-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.materi-topic-sub {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.45;
+  flex: 1;
+}
+.materi-topic-meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.76rem;
+  color: var(--muted);
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+/* Detail View */
+.materi-detail-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  animation: fadeUp 0.28s ease-out;
+}
+.materi-header-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+.materi-header-card h1 {
+  font-size: 1.45rem;
+  line-height: 1.3;
+  margin: 6px 0 8px;
+}
+.materi-header-card p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.materi-pearls-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+.materi-pearl-item {
+  background: var(--surface-2);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.84rem;
+}
+.materi-pearl-item strong {
+  display: block;
+  color: var(--accent);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 2px;
+}
+
+/* Animated SVG Diagram Container */
+.materi-diagram-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  overflow-x: auto;
+}
+.materi-section-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-2);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.materi-diagram-svg {
+  width: 100%;
+  min-width: 300px;
+  height: auto;
+  display: block;
+}
+@keyframes svgDashFlow {
+  to { stroke-dashoffset: -24; }
+}
+@keyframes svgPulseNode {
+  0%, 100% { opacity: 0.92; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.025); }
+}
+.svg-flow-line {
+  stroke-dasharray: 6 6;
+  animation: svgDashFlow 1.4s linear infinite;
+}
+.svg-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: svgPulseNode 2.6s ease-in-out infinite;
+}
+
+/* Content Sections */
+.materi-section-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+.materi-section-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.materi-bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.materi-bullets li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+.materi-bullets li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+/* Responsive Comparison Table */
+.materi-table-wrap {
+  overflow-x: auto;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.materi-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+.materi-table th,
+.materi-table td {
+  padding: 9px 11px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.materi-table th {
+  background: var(--surface-2);
+  color: var(--accent);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.materi-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Red Flags & Mnemonics */
+.materi-redflag-box {
+  background: var(--danger-dim);
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+.materi-redflag-box h3 {
+  color: var(--danger);
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+.materi-mnemonic-box {
+  background: var(--warn-dim);
+  border: 1px solid rgba(245, 158, 11, 0.38);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+.materi-mnemonic-box h3 {
+  color: var(--warn);
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+/* 3D Flip Flashcard */
+.flashcard-stage {
+  perspective: 1000px;
+  margin: 12px 0;
+}
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  min-height: 180px;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+.flashcard-inner.flipped {
+  transform: rotateY(180deg);
+}
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 1px solid var(--border-strong);
+}
+.flashcard-front {
+  background: linear-gradient(145deg, var(--surface-2), var(--surface-solid));
+}
+.flashcard-back {
+  background: linear-gradient(145deg, rgba(34, 197, 94, 0.14), var(--surface-solid));
+  border-color: rgba(34, 197, 94, 0.4);
+  transform: rotateY(180deg);
+}
+.flashcard-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.flashcard-back .flashcard-tag {
+  color: var(--success);
+}
+.flashcard-text {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.flashcard-hint {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.flashcard-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+.flashcard-counter {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+/* Quick Question inside Materi */
+.mq-item {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-top: 12px;
+}
+.mq-stem {
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+.mq-opts {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.mq-opt-btn {
+  text-align: left;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.86rem;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.mq-opt-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+.mq-opt-btn.correct {
+  border-color: var(--success);
+  background: var(--success-dim);
+  font-weight: 700;
+}
+.mq-opt-btn.wrong {
+  border-color: var(--danger);
+  background: var(--danger-dim);
+}
+.mq-explain {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: var(--accent-dim);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}

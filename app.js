@@ -257,8 +257,9 @@ async function init() {
 }
 
 function showView(viewId) {
-  ['viewHome', 'viewQuiz', 'viewResult'].forEach((id) => {
+  ['viewHome', 'viewQuiz', 'viewResult', 'viewMateriList', 'viewMateriDetail'].forEach((id) => {
     const el = $(id);
+    if (!el) return;
     const active = id === viewId;
     el.classList.toggle('hidden', !active);
     if (active) {
@@ -270,6 +271,7 @@ function showView(viewId) {
   const inQuiz = viewId === 'viewQuiz';
   $('btnNavGrid').classList.toggle('hidden', !inQuiz);
   $('streakPill').classList.toggle('hidden', inQuiz);
+  if ($('btnMateriTop')) $('btnMateriTop').classList.toggle('hidden', inQuiz);
   if (!inQuiz) {
     clearInterval(timerInterval);
     $('timerBadge').classList.add('hidden');
@@ -774,6 +776,13 @@ function bindEvents() {
   $('btnHome').onclick = renderHome;
   $('btnBackHome').onclick = renderHome;
 
+  // Materi High-Yield (Full Online)
+  if ($('btnMateriTop')) $('btnMateriTop').onclick = () => openMateriList();
+  if ($('btnOpenMateriHome')) $('btnOpenMateriHome').onclick = () => openMateriList();
+  if ($('btnMateriBackHome')) $('btnMateriBackHome').onclick = renderHome;
+  if ($('btnMateriBackList')) $('btnMateriBackList').onclick = () => showView('viewMateriList');
+  if ($('btnMateriRetry')) $('btnMateriRetry').onclick = () => openMateriList();
+
   $('btnNextBatch').onclick = () => {
     if (!activeBatchMeta) return;
     selectedBatchIndex = activeBatchMeta.batchIndex + 1;
@@ -912,6 +921,269 @@ function bindEvents() {
       $('btnFlag').click();
     }
   });
+}
+
+// =========================================================
+// MATERI HIGH-YIELD (FULL ONLINE, LAZY LOAD, 0 MB CACHE HP)
+// =========================================================
+let materiIndex = null;
+let selectedMateriStase = 'Semua';
+
+async function openMateriList() {
+  showView('viewMateriList');
+  const grid = $('materiTopicGrid');
+  const offlineBox = $('materiOfflineBox');
+  const chipsWrap = $('materiStaseChips');
+
+  offlineBox.classList.add('hidden');
+  grid.innerHTML = '<div class="materi-offline-box"><p>Memuat daftar materi secara online...</p></div>';
+
+  if (!navigator.onLine) {
+    grid.innerHTML = '';
+    chipsWrap.innerHTML = '';
+    offlineBox.classList.remove('hidden');
+    return;
+  }
+
+  try {
+    const res = await fetch('./data/materi/index.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error('Gagal memuat daftar materi');
+    materiIndex = await res.json();
+    renderMateriList();
+  } catch (_) {
+    grid.innerHTML = '';
+    chipsWrap.innerHTML = '';
+    offlineBox.classList.remove('hidden');
+  }
+}
+
+function renderMateriList() {
+  if (!materiIndex) return;
+  const chipsWrap = $('materiStaseChips');
+  const grid = $('materiTopicGrid');
+
+  const staseNames = ['Semua', ...materiIndex.stases.map((s) => s.name)];
+  if (!staseNames.includes(selectedMateriStase)) selectedMateriStase = 'Semua';
+
+  chipsWrap.innerHTML = '';
+  staseNames.forEach((name) => {
+    const btn = document.createElement('button');
+    btn.className = 'chip' + (selectedMateriStase === name ? ' active' : '');
+    btn.textContent = name;
+    btn.onclick = () => {
+      selectedMateriStase = name;
+      renderMateriList();
+    };
+    chipsWrap.appendChild(btn);
+  });
+
+  const topics = [];
+  materiIndex.stases.forEach((stase) => {
+    if (selectedMateriStase === 'Semua' || selectedMateriStase === stase.name) {
+      stase.topics.forEach((t) => topics.push({ ...t, staseName: stase.name }));
+    }
+  });
+
+  grid.innerHTML = '';
+  topics.forEach((topic) => {
+    const card = document.createElement('div');
+    card.className = 'materi-topic-card';
+    card.innerHTML = `
+      <div class="materi-topic-head">
+        <span class="materi-topic-icon">${topic.icon || '📘'}</span>
+        <span class="materi-topic-skdi">${topic.skdi || 'SKDI'}</span>
+      </div>
+      <div class="materi-topic-title">${topic.title}</div>
+      <div class="materi-topic-sub">${topic.subtitle || ''}</div>
+      <div class="materi-topic-meta">
+        <span>📂 ${topic.staseName}</span>
+        <span>🃏 ${topic.flashcardCount || 0} Flashcard</span>
+        <span>⚡ ${topic.quizCount || 0} Quick Q</span>
+      </div>
+    `;
+    card.onclick = () => openMateriDetail(topic);
+    grid.appendChild(card);
+  });
+}
+
+async function openMateriDetail(topicMeta) {
+  showView('viewMateriDetail');
+  const container = $('materiDetailContent');
+  $('materiDetailSkdi').textContent = topicMeta.skdi || 'High-Yield';
+  container.innerHTML = '<div class="materi-offline-box"><p>Mengunduh materi dari internet...</p></div>';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  if (!navigator.onLine) {
+    container.innerHTML = `
+      <div class="materi-offline-box">
+        <div class="materi-offline-icon">📡</div>
+        <h3>Koneksi Internet Terputus</h3>
+        <p>Materi ini bersifat Full Online agar tidak memenuhi penyimpanan HP.</p>
+        <button class="btn-primary" onclick="openMateriList()">Kembali ke Daftar</button>
+      </div>`;
+    return;
+  }
+
+  try {
+    const res = await fetch('./' + topicMeta.path.replace(/^\.\//, ''), { cache: 'no-store' });
+    if (!res.ok) throw new Error('Gagal mengunduh materi');
+    const data = await res.json();
+    renderMateriDetail(data);
+    recordStudyActivity();
+  } catch (_) {
+    container.innerHTML = `
+      <div class="materi-offline-box">
+        <div class="materi-offline-icon">⚠️</div>
+        <h3>Gagal Memuat Materi</h3>
+        <p>Pastikan koneksi internet aktif lalu coba lagi.</p>
+        <button class="btn-primary" onclick="openMateriList()">Kembali ke Daftar</button>
+      </div>`;
+  }
+}
+
+function renderMateriDetail(data) {
+  const container = $('materiDetailContent');
+  const pearlsHtml = (data.clinical_pearls || [])
+    .map((p) => `<div class="materi-pearl-item"><strong>${p.label}</strong>${p.text}</div>`)
+    .join('');
+
+  const diagramHtml = data.diagram_svg
+    ? `<section class="materi-diagram-card">
+         <div class="materi-section-label">✨ Visual Alur &amp; Skema Cepat</div>
+         ${data.diagram_svg}
+       </section>`
+    : '';
+
+  const sectionsHtml = (data.sections || [])
+    .map((sec) => {
+      const bullets = (sec.bullets || []).map((b) => `<li>${b}</li>`).join('');
+      let tableHtml = '';
+      if (sec.table && sec.table.headers && sec.table.rows) {
+        const ths = sec.table.headers.map((h) => `<th>${h}</th>`).join('');
+        const trs = sec.table.rows
+          .map((row) => `<tr>${row.map((cell) => `<td>${cell}</td>`).join('')}</tr>`)
+          .join('');
+        tableHtml = `<div class="materi-table-wrap"><table class="materi-table"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`;
+      }
+      return `
+        <section class="materi-section-card">
+          <h3>${sec.icon || '📌'} ${sec.title}</h3>
+          ${bullets ? `<ul class="materi-bullets">${bullets}</ul>` : ''}
+          ${tableHtml}
+        </section>`;
+    })
+    .join('');
+
+  const redFlagsHtml = (data.red_flags && data.red_flags.length)
+    ? `<section class="materi-redflag-box">
+         <h3>🚨 Red Flags / Kapan Harus Rujuk Cepat</h3>
+         <ul class="materi-bullets">${data.red_flags.map((r) => `<li>${r}</li>`).join('')}</ul>
+       </section>`
+    : '';
+
+  const mnemonicsHtml = (data.mnemonics && data.mnemonics.length)
+    ? `<section class="materi-mnemonic-box">
+         <h3>🧠 Jembatan Keledai (Cara Cepat Hafal)</h3>
+         <ul class="materi-bullets">${data.mnemonics.map((m) => `<li>${m}</li>`).join('')}</ul>
+       </section>`
+    : '';
+
+  const hasFlashcards = data.flashcards && data.flashcards.length > 0;
+  const flashcardHtml = hasFlashcards
+    ? `<section class="materi-section-card">
+         <div class="materi-section-label">🃏 Flip Flashcard (Tap kartu untuk balik jawaban)</div>
+         <div class="flashcard-stage">
+           <div class="flashcard-inner" id="fcInner">
+             <div class="flashcard-face flashcard-front">
+               <span class="flashcard-tag">PERTANYAAN / KATA KUNCI</span>
+               <div class="flashcard-text" id="fcFrontText"></div>
+               <span class="flashcard-hint">👆 Tap kartu untuk lihat jawaban</span>
+             </div>
+             <div class="flashcard-face flashcard-back">
+               <span class="flashcard-tag">JAWABAN CEPAT</span>
+               <div class="flashcard-text" id="fcBackText"></div>
+               <span class="flashcard-hint">👆 Tap lagi untuk kembali</span>
+             </div>
+           </div>
+         </div>
+         <div class="flashcard-controls">
+           <button class="btn-secondary btn-sm" id="fcPrev">← Sebelumnya</button>
+           <span class="flashcard-counter" id="fcCounter">1 / ${data.flashcards.length}</span>
+           <button class="btn-primary btn-sm" id="fcNext">Berikutnya →</button>
+         </div>
+       </section>`
+    : '';
+
+  const hasQuiz = data.quick_questions && data.quick_questions.length > 0;
+  const quizHtml = hasQuiz
+    ? `<section class="materi-section-card">
+         <div class="materi-section-label">⚡ Quick Question (Tes Hafalan Instan)</div>
+         <div id="materiQuickQuizWrap"></div>
+       </section>`
+    : '';
+
+  container.innerHTML = `
+    <section class="materi-header-card">
+      <div class="materi-entry-pill">${data.stase || 'Neurologi'} • ${data.skdi || ''}</div>
+      <h1>${data.icon || '📘'} ${data.title}</h1>
+      <p>${data.summary || ''}</p>
+      ${pearlsHtml ? `<div class="materi-pearls-grid">${pearlsHtml}</div>` : ''}
+    </section>
+    ${diagramHtml}
+    ${sectionsHtml}
+    ${redFlagsHtml}
+    ${mnemonicsHtml}
+    ${flashcardHtml}
+    ${quizHtml}
+  `;
+
+  if (hasFlashcards) {
+    let fcIdx = 0;
+    const renderFc = () => {
+      const card = data.flashcards[fcIdx];
+      $('fcInner').classList.remove('flipped');
+      $('fcFrontText').textContent = card.front;
+      $('fcBackText').textContent = card.back;
+      $('fcCounter').textContent = `${fcIdx + 1} / ${data.flashcards.length}`;
+      $('fcPrev').disabled = fcIdx === 0;
+      $('fcNext').disabled = fcIdx === data.flashcards.length - 1;
+    };
+    $('fcInner').onclick = () => $('fcInner').classList.toggle('flipped');
+    $('fcPrev').onclick = () => { if (fcIdx > 0) { fcIdx--; renderFc(); } };
+    $('fcNext').onclick = () => { if (fcIdx < data.flashcards.length - 1) { fcIdx++; renderFc(); } };
+    renderFc();
+  }
+
+  if (hasQuiz) {
+    const qWrap = $('materiQuickQuizWrap');
+    data.quick_questions.forEach((qq, idx) => {
+      const item = document.createElement('div');
+      item.className = 'mq-item';
+      item.innerHTML = `
+        <div class="mq-stem">${idx + 1}. ${qq.question}</div>
+        <div class="mq-opts"></div>
+        <div class="mq-explain hidden"></div>
+      `;
+      const optsWrap = item.querySelector('.mq-opts');
+      const expWrap = item.querySelector('.mq-explain');
+      qq.options.forEach((optText, optIdx) => {
+        const btn = document.createElement('button');
+        btn.className = 'mq-opt-btn';
+        btn.textContent = `${String.fromCharCode(65 + optIdx)}. ${optText}`;
+        btn.onclick = () => {
+          optsWrap.querySelectorAll('button').forEach((b, i) => {
+            b.disabled = true;
+            if (i === qq.answerIndex) b.classList.add('correct');
+            else if (i === optIdx && i !== qq.answerIndex) b.classList.add('wrong');
+          });
+          expWrap.innerHTML = `<strong>${optIdx === qq.answerIndex ? '✅ Tepat!' : '❌ Kurang tepat.'}</strong> ${qq.explanation}`;
+          expWrap.classList.remove('hidden');
+        };
+        optsWrap.appendChild(btn);
+      });
+      qWrap.appendChild(item);
+    });
+  }
 }
 
 init();

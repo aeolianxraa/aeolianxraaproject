@@ -1,0 +1,97 @@
+{
+  "id": "neuro-05",
+  "stase": "Neurologi",
+  "skdi": "SKDI 3B",
+  "icon": "⚠️",
+  "title": "Peningkatan TIK & Herniasi Cerebri",
+  "subtitle": "Trias Cushing, doktrin Monro-Kellie, subtipe herniasi, dan terapi osmotik Manitol.",
+  "summary": "Peningkatan tekanan intrakranial (>20 mmHg) yang mengancam perfusi otak dan memicu pergeseran jaringan otak (herniasi) yang fatal.",
+  "clinical_pearls": [
+    {
+      "label": "Trias Cushing",
+      "text": "Hipertensi (tekanan nadi melebar) + Bradikardia + Pernapasan ireguler."
+    },
+    {
+      "label": "Herniasi Unkus",
+      "text": "Midriasis unilateral ipsilateral (kompresi N. III) + hemiparesis kontralateral + koma."
+    },
+    {
+      "label": "Terapi Osmotik",
+      "text": "Manitol 20% dosis 0,5–1 g/kgBB IV bolus cepat (dalam 20–30 menit) + elevasi kepala 30°."
+    }
+  ],
+  "diagram_svg": "<svg class=\"materi-diagram-svg\" viewBox=\"0 0 680 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#38bdf8\"/></marker></defs><g class=\"\"><rect x=\"17.6\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/><text x=\"91.6\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">Massa / Edema Otak</text><text x=\"91.6\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">TIK > 20 mmHg</text></g><line x1=\"168.6\" y1=\"59.0\" x2=\"178.2\" y2=\"59.0\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"183.2\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#f43f5e\" stroke-width=\"1.8\"/><text x=\"257.2\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">Trias Cushing</text><text x=\"257.2\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">TD ↑ • Nadi ↓ • Napas Ireguler</text></g><line x1=\"334.2\" y1=\"59.0\" x2=\"343.8\" y2=\"59.0\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"\"><rect x=\"348.8\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#f43f5e\" stroke-width=\"1.8\"/><text x=\"422.8\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">Herniasi Cerebri</text><text x=\"422.8\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Unkus (N.III) / Tonsilar</text></g><line x1=\"499.8\" y1=\"59.0\" x2=\"509.4\" y2=\"59.0\" stroke=\"#38bdf8\" stroke-width=\"2.2\" class=\"svg-flow-line\" marker-end=\"url(#arr)\"/><g class=\"svg-pulse\"><rect x=\"514.4\" y=\"18\" width=\"148\" height=\"82\" rx=\"12\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#2dd4bf\" stroke-width=\"1.8\"/><text x=\"588.4\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\" font-weight=\"700\">Tatalaksana Awal</text><text x=\"588.4\" y=\"74\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Head-up 30° + Manitol 20%</text></g></svg>",
+  "sections": [
+    {
+      "icon": "🧭",
+      "title": "Subtipe Herniasi Cerebri",
+      "table": {
+        "headers": [
+          "Subtipe Herniasi",
+          "Struktur Tertekan",
+          "Gejala Klinis Khas"
+        ],
+        "rows": [
+          [
+            "Subfalcine (Cingulate)",
+            "Girus singuli di bawah falx cerebri",
+            "Kompresi ACA → kelemahan tungkai, hidrosefalus"
+          ],
+          [
+            "Uncal (Transtentorial Lateral)",
+            "N. III ipsilateral & pedunkulus serebri",
+            "<strong>Midriasis unilateral non-reaktif</strong> + hemiparesis kontralateral"
+          ],
+          [
+            "Sentral (Transtentorial)",
+            "Diensefalon & batang otak turun vertikal",
+            "Penurunan kesadaran progresif, Cheyne-Stokes, pupil kecil → midposition"
+          ],
+          [
+            "Tonsilar (Foramen Magnum)",
+            "Medula oblongata",
+            "<strong>Henti napas & henti jantung mendadak</strong> (paling fatal)"
+          ]
+        ]
+      }
+    },
+    {
+      "icon": "💉",
+      "title": "Tatalaksana Peningkatan TIK Akut",
+      "bullets": [
+        "<strong>Posisi:</strong> Elevasi kepala (<em>head-up</em>) 30° posisi netral (memperlancar drainase vena jugularis).",
+        "<strong>Terapi Osmotik:</strong> <strong>Manitol 20%</strong> 0,5–1 g/kgBB IV (diulang 0,25–0,5 g/kgBB tiap 4–6 jam; pantau osmolalitas serum &lt;320 mOsm/L) atau NaCl 3% hipertonik.",
+        "<strong>Kortikosteroid (Deksametason):</strong> HANYA efektif untuk edema vasogenik akibat <strong>tumor otak / abses</strong> (TIDAK untuk trauma kepala atau stroke!)."
+      ]
+    }
+  ],
+  "red_flags": [
+    "Jangan lakukan Pungsi Lumbal (LP) bila ada tanda peningkatan TIK / papiledema → risiko herniasi tonsilar fatal!"
+  ],
+  "mnemonics": [
+    "<strong>Trias Cushing (Hi-Bra-Ir):</strong> <strong>Hi</strong>pertensi, <strong>Bra</strong>dikardia, Napas <strong>Ir</strong>eguler."
+  ],
+  "flashcards": [
+    {
+      "front": "Sebutkan 3 komponen Trias Cushing pada peningkatan TIK!",
+      "back": "1) Hipertensi (tekanan nadi melebar), 2) Bradikardia, 3) Pola pernapasan ireguler."
+    },
+    {
+      "front": "Dosis awal Manitol 20% untuk menurunkan TIK akut?",
+      "back": "0,5–1 g/kgBB IV habis dalam 20–30 menit, disertai posisi head-up 30°."
+    }
+  ],
+  "quick_questions": [
+    {
+      "question": "Pasien trauma kepala GCS 6, TD 190/100 mmHg, nadi 48x/menit, napas ireguler, pupil kanan 6 mm non-reaktif. Tatalaksana farmakologis segera?",
+      "options": [
+        "Deksametason 10 mg IV",
+        "Manitol 20% IV + head-up 30°",
+        "Furosemid 40 mg IV",
+        "Asetazolamid oral"
+      ],
+      "answerIndex": 1,
+      "explanation": "Trias Cushing + anisokor (herniasi unkus) akibat trauma → elevasi kepala 30° dan Manitol 20% IV. Deksametason dikontraindikasikan pada edema trauma."
+    }
+  ]
+}

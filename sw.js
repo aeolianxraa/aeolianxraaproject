@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'uknpdpd-shell-v7';
+const SHELL_CACHE = 'uknpdpd-shell-v8';
 const ACTIVE_BATCH_CACHE = 'uknpdpd-active-batch';
 
 const SHELL_ASSETS = [
@@ -32,6 +32,12 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
+
+  // Fitur Materi: FULL ONLINE (network-only, 0 byte cache di penyimpanan HP)
+  if (url.pathname.includes('/data/materi/')) {
+    event.respondWith(fetch(event.request));
+    return;
+  }
 
   // Chunk soal dikelola manual oleh app.js (on-demand + hapus batch lama)
   if (url.pathname.includes('/data/chunks/')) {
