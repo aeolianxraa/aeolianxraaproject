@@ -111,5 +111,11 @@
       "answerIndex": 0,
       "explanation": "Membuka mata dipanggil = E3, berbicara bingung = V4, melokalisasi/menepis nyeri = M5 → total GCS 12 (Cedera Kepala Sedang)."
     }
+  ],
+  "images": [
+    {
+      "url": "data/materi/images/neuro-pupil-lesi.svg",
+      "caption": "Pola Pupil Berdasarkan Letak Lesi Batang Otak (Klik untuk perbesar)"
+    }
   ]
 }

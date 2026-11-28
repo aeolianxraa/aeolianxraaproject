@@ -95,5 +95,11 @@
       "answerIndex": 0,
       "explanation": "Demam + nyeri RUQ + ikterus (Trias Charcot) disertai hipotensi & penurunan kesadaran = Pentad Reynolds pada Kolangitis Akut berat."
     }
+  ],
+  "images": [
+    {
+      "url": "data/materi/images/geh-biliary-tree.svg",
+      "caption": "Peta Anatomi 4 Kelainan Sistem Bilier: Kolelitiasis, Kolesistitis, Koledokolitiasis, Kolangitis"
+    }
   ]
 }

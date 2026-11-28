@@ -94,5 +94,11 @@
       "answerIndex": 1,
       "explanation": "Lagoftalmos + hilangnya kerutan dahi unilateral akut = Bell's Palsy (N. VII perifer). Lini pertama adalah Prednison dalam <72 jam + proteksi kornea."
     }
+  ],
+  "images": [
+    {
+      "url": "data/materi/images/neuro-bells-palsy.svg",
+      "caption": "Perbandingan Klinis Parese N. VII Perifer (Bell's Palsy) vs Sentral (Stroke)"
+    }
   ]
 }
