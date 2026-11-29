@@ -751,7 +751,7 @@
     ],
     "answer": "D",
     "diagnosis": "Seftazidim",
-    "explanation": "1. Pilihan A: Seftriakson o Alasan salah: Seftriakson adalah antibiotik yang digunakan untuk infeksi bakteri, seperti meningitis bakteri, bukan untuk infeksi virus HSV. 2. Pilihan B: Metronidazole o Alasan salah: Metronidazole efektif terhadap infeksi bakteri anaerob dan beberapa protozoa, tetapi tidak efektif melawan virus seperti HSV. 3. Pilihan C: Sefiksim o Alasan salah: Sefiksim adalah antibiotik yang digunakan untuk infeksi bakteri, khususnya pada infeksi saluran kemih dan pernapasan, bukan untuk infeksi virus. 4. Pilihan D: Seftazidim o Alasan salah: Seftazidim adalah antibiotik yang terutama digunakan untuk infeksi bakteri gram-negatif, bukan untuk infeksi virus HSV. 5. Pilihan E: Asiklovir o Alasan benar: Asiklovir adalah antivirus yang efektif untuk infeksi HSV dan merupakan terapi kausatif pilihan pada ensefalitis herpes."
+    "explanation": "Jawaban yang tepat adalah D (Seftazidim). Alasan salah: Seftazidim adalah antibiotik yang terutama digunakan untuk infeksi bakteri gram-negatif, bukan untuk infeksi virus HSV."
   },
   {
     "id": "neu-071",
@@ -787,7 +787,7 @@
     ],
     "answer": "C",
     "diagnosis": "Dementia vaskular",
-    "explanation": "1. Pilihan A: Demensia Alzheimer o Alasan salah: Demensia Alzheimer umumnya tidak disertai dengan gejala neurologis fokal, seperti kelemahan anggota gerak atau wajah asimetris. Alzheimer lebih cenderung terkait dengan gangguan memori progresif tanpa gejala vaskular. 2. Pilihan B: Demensia Lewy bodies o Alasan salah: Demensia Lewy bodies biasanya melibatkan gejala seperti halusinasi visual, fluktuasi kognitif, dan gejala parkinsonisme (tremor, kekakuan). Tidak ada indikasi gejala ini pada kasus ini. 3. Pilihan C: Dementia vaskular o Alasan benar: Demensia vaskular adalah diagnosis yang paling mungkin karena adanya faktor risiko vaskular (hipertensi, diabetes), gejala demensia, dan tanda-tanda neurologis fokal yang mendukung gangguan vaskular di otak. 4."
+    "explanation": "Jawaban yang tepat adalah C (Dementia vaskular). Demensia vaskular adalah diagnosis yang paling mungkin karena adanya faktor risiko vaskular (hipertensi, diabetes), gejala demensia, dan tanda-tanda neurologis fokal yang mendukung gangguan vaskular di otak."
   },
   {
     "id": "neu-072",
@@ -823,7 +823,7 @@
     ],
     "answer": "A",
     "diagnosis": "Metotreksat",
-    "explanation": "1. Pilihan A: Metotreksat o Alasan salah: Metotreksat adalah obat imunosupresif yang digunakan untuk penyakit autoimun seperti rheumatoid arthritis, bukan untuk sindrom terowongan karpal. 2. Pilihan B: Prednison o Alasan benar: Prednison adalah kortikosteroid yang dapat membantu mengurangi peradangan di area terowongan karpal, sehingga mengurangi kompresi saraf medianus dan meredakan gejala. 3. Pilihan C: Asam valproat o Alasan salah: Asam valproat adalah antikonvulsan yang digunakan untuk mengobati epilepsi atau gangguan suasana hati tertentu, bukan untuk sindrom terowongan karpal. 4. Pilihan D: Fenitoin o Alasan salah: Fenitoin adalah antikonvulsan yang digunakan untuk kejang, bukan untuk sindrom terowongan karpal. 5."
+    "explanation": "Jawaban yang tepat adalah A (Metotreksat). Alasan salah: Metotreksat adalah obat imunosupresif yang digunakan untuk penyakit autoimun seperti rheumatoid arthritis, bukan untuk sindrom terowongan karpal."
   },
   {
     "id": "neu-073",
@@ -859,7 +859,7 @@
     ],
     "answer": "C",
     "diagnosis": "Myasthenia gravis",
-    "explanation": "1. Pilihan A: Lambert-Eaton syndrome o Alasan salah: Lambert-Eaton syndrome juga melibatkan kelemahan otot, tetapi kelemahan biasanya membaik dengan aktivitas, berbeda dengan myasthenia gravis yang kelemahannya memburuk dengan aktivitas. Lambert- Eaton juga sering dikaitkan dengan neoplasma, terutama kanker paru-paru sel kecil. 2. Pilihan B: Timoma o Alasan salah: Timoma bukanlah diagnosis utama, tetapi timoma sering berhubungan dengan myasthenia gravis. Namun, timoma sendiri adalah tumor pada kelenjar timus dan tidak menyebabkan gejala kelemahan otot secara langsung. 3. Pilihan C: Myasthenia gravis o Alasan benar: Myasthenia gravis adalah diagnosis yang paling mungkin berdasarkan kelemahan otot yang memburuk dengan aktivitas dan ptosis bilateral yang cepat muncul saat pasien diminta melihat ke atas. Ini adalah gejala khas dari myasthenia gravis. 4."
+    "explanation": "Jawaban yang tepat adalah C (Myasthenia gravis). Myasthenia gravis adalah diagnosis yang paling mungkin berdasarkan kelemahan otot yang memburuk dengan aktivitas dan ptosis bilateral yang cepat muncul saat pasien diminta melihat ke atas. Ini adalah gejala khas dari myasthenia gravis."
   },
   {
     "id": "neu-074",
@@ -895,7 +895,7 @@
     ],
     "answer": "A",
     "diagnosis": "Parkinson’s disease",
-    "explanation": "1. Pilihan A: Parkinson’s disease o Alasan benar: Gejala seperti bicara yang lambat, kesulitan dalam mengekspresikan wajah, dan wajah tampak kurang berekspresi sangat khas untuk penyakit Parkinson. 2. Pilihan B: Neuralgia trigeminal o Alasan salah: Neuralgia trigeminal menyebabkan nyeri wajah yang sangat tajam dan intens di area distribusi saraf trigeminal, tetapi tidak menyebabkan bicara lambat atau berkurangnya ekspresi wajah. 3. Pilihan C: Skizofrenia katatonik o Alasan salah: Skizofrenia katatonik dapat menyebabkan perilaku diam dan kurang responsif, tetapi tidak khas dengan gejala motorik lambat dan kurangnya ekspresi wajah seperti pada Parkinson. 4. Pilihan D: Stroke hemoragik o Alasan salah: Stroke hemoragik biasanya menyebabkan gejala neurologis fokal yang lebih tiba-tiba dan dapat berupa kelemahan atau defisit neurologis lainnya. Gejala pada Tn."
+    "explanation": "Jawaban yang tepat adalah A (Parkinson’s disease). Gejala seperti bicara yang lambat, kesulitan dalam mengekspresikan wajah, dan wajah tampak kurang berekspresi sangat khas untuk penyakit Parkinson."
   },
   {
     "id": "neu-075",
@@ -931,7 +931,7 @@
     ],
     "answer": "C",
     "diagnosis": "Teratoma",
-    "explanation": "1. Pilihan A: Rachischisis o Alasan salah: Rachischisis adalah bentuk spina bifida yang parah di mana tulang belakang dan tabung saraf tetap terbuka sepenuhnya, dan biasanya menyebabkan kelainan neurologis yang berat. Dalam kasus ini, pemeriksaan neurologis normal. 2. Pilihan B: Syringomyelia o Alasan salah: Syringomyelia adalah kondisi di mana terdapat kista berisi cairan (syrinx) dalam medula spinalis, yang biasanya menyebabkan defisit neurologis. Ini tidak sesuai dengan temuan massa kistik eksternal pada punggung bayi. 3. Pilihan C: Teratoma o Alasan salah: Teratoma adalah tumor yang terdiri dari beberapa jenis jaringan dan biasanya teraba lebih solid daripada kistik. Teratoma juga jarang membesar dengan menangis atau peningkatan tekanan. 4."
+    "explanation": "Jawaban yang tepat adalah C (Teratoma). Alasan salah: Teratoma adalah tumor yang terdiri dari beberapa jenis jaringan dan biasanya teraba lebih solid daripada kistik. Teratoma juga jarang membesar dengan menangis atau peningkatan tekanan."
   },
   {
     "id": "neu-076",
@@ -967,7 +967,7 @@
     ],
     "answer": "C",
     "diagnosis": "Diazepam",
-    "explanation": "1. Pilihan A: Fenitoin o Alasan salah: Fenitoin efektif untuk mengontrol kejang tonik-klonik, tetapi tidak efektif untuk absence seizure dan bahkan bisa memperburuk tipe kejang ini. 2. Pilihan B: Fenobarbital o Alasan salah: Fenobarbital digunakan untuk kejang umum, tetapi tidak dianggap sebagai pilihan utama untuk absence seizure, dan dapat memiliki efek sedatif yang tidak diinginkan pada anak-anak. 3. Pilihan C: Diazepam o Alasan salah: Diazepam digunakan dalam pengobatan kejang akut, bukan sebagai terapi jangka panjang untuk mengontrol kejang absence. Diazepam lebih bersifat sedatif dan tidak efektif untuk tipe kejang ini. 4. Pilihan D: Asam valproat o Alasan benar: Asam valproat adalah salah satu obat lini pertama yang efektif untuk mengobati absence seizure dan membantu mencegah episode kejang berulang. 5. Pilihan E: SSRI o Alasan salah: SSRI (Selective Serotonin Reuptake Inhibitor)"
+    "explanation": "Jawaban yang tepat adalah C (Diazepam). Alasan salah: Diazepam digunakan dalam pengobatan kejang akut, bukan sebagai terapi jangka panjang untuk mengontrol kejang absence. Diazepam lebih bersifat sedatif dan tidak efektif untuk tipe kejang ini."
   },
   {
     "id": "neu-077",
@@ -1003,7 +1003,7 @@
     ],
     "answer": "D",
     "diagnosis": "Verapamil",
-    "explanation": "1. Pilihan A: Gabapentin o Alasan salah: Gabapentin adalah obat antikonvulsan dan digunakan dalam tata laksana nyeri neuropatik atau sebagai pencegahan pada beberapa jenis sakit kepala, tetapi bukan pilihan utama untuk mengatasi serangan akut cluster headache. 2. Pilihan B: Pregabalin o Alasan salah: Pregabalin, seperti gabapentin, digunakan untuk nyeri neuropatik dan gangguan kecemasan. Ini bukan obat pilihan untuk mengatasi serangan akut cluster headache. 3. Pilihan C: Amitriptilin o Alasan salah: Amitriptilin adalah antidepresan trisiklik yang lebih sering digunakan untuk pencegahan sakit kepala jenis migren atau nyeri kronis, bukan untuk mengatasi serangan akut cluster headache. 4. Pilihan D: Verapamil o Alasan salah: Verapamil adalah obat yang sering digunakan sebagai profilaksis untuk cluster headache, tetapi bukan untuk mengatasi serangan akut. 5."
+    "explanation": "Jawaban yang tepat adalah D (Verapamil). Alasan salah: Verapamil adalah obat yang sering digunakan sebagai profilaksis untuk cluster headache, tetapi bukan untuk mengatasi serangan akut."
   },
   {
     "id": "neu-078",
@@ -1039,7 +1039,7 @@
     ],
     "answer": "C",
     "diagnosis": "Palsy N. peroneus",
-    "explanation": "1. Pilihan A: Palsy N. femoralis o Alasan salah: Saraf femoralis menginervasi otot-otot di paha anterior dan berperan dalam fleksi pinggul serta ekstensi lutut. Palsy N. femoralis tidak akan menyebabkan kelemahan dorsofleksi atau gangguan sensorik di dorsum pedis. 2. Pilihan B: Palsy N. obturator o Alasan salah: Saraf obturator menginervasi otot-otot adduktor di paha dan bertanggung jawab atas adduksi paha. Palsy saraf ini tidak akan menyebabkan kelemahan dorsofleksi atau gangguan sensorik di area punggung kaki. 3. Pilihan C: Palsy N. peroneus o Alasan benar: Saraf peroneus menginervasi otot-otot yang berfungsi untuk dorsofleksi kaki dan bertanggung jawab atas sensasi di area dorsum pedis. Cedera saraf ini dapat menyebabkan kelemahan dorsofleksi dan hilangnya sensasi di area tersebut, yang sesuai dengan gejala pasien. 4."
+    "explanation": "Jawaban yang tepat adalah C (Palsy N. peroneus). Saraf peroneus menginervasi otot-otot yang berfungsi untuk dorsofleksi kaki dan bertanggung jawab atas sensasi di area dorsum pedis."
   },
   {
     "id": "neu-079",
@@ -1075,7 +1075,7 @@
     ],
     "answer": "C",
     "diagnosis": "Neuralgia trigeminal",
-    "explanation": "1. Pilihan A: Gangguan TMJ (Temporomandibular Joint) o Alasan salah: Gangguan TMJ dapat menyebabkan nyeri wajah atau rahang, tetapi biasanya berupa nyeri tumpul atau kekakuan yang berhubungan dengan pergerakan rahang, bukan rasa tersetrum singkat yang dipicu oleh aktivitas seperti pada neuralgia trigeminal. 2. Pilihan B: Cluster headache o Alasan salah: Cluster headache adalah jenis sakit kepala yang ditandai dengan nyeri hebat, biasanya di sekitar mata, disertai gejala otonomik seperti mata merah dan berair, tetapi tidak menimbulkan nyeri seperti tersetrum pada wajah. 3. Pilihan C: Neuralgia trigeminal o Alasan benar: Neuralgia trigeminal adalah diagnosis yang paling sesuai karena gejalanya khas berupa nyeri tersetrum yang berlangsung singkat dan sering kali dipicu oleh aktivitas seperti mengunyah atau menyikat gigi. 4."
+    "explanation": "Jawaban yang tepat adalah C (Neuralgia trigeminal). Neuralgia trigeminal adalah diagnosis yang paling sesuai karena gejalanya khas berupa nyeri tersetrum yang berlangsung singkat dan sering kali dipicu oleh aktivitas seperti mengunyah atau menyikat gigi."
   },
   {
     "id": "neu-080",
@@ -1111,7 +1111,7 @@
     ],
     "answer": "B",
     "diagnosis": "HTIG",
-    "explanation": "1. Pilihan A: ATS (Anti Tetanus Serum) o Alasan salah: ATS adalah imunoglobulin yang diberikan pada individu yang tidak kebal terhadap tetanus setelah terpapar luka berisiko. ATS bukan pencegahan jangka panjang dan tidak diberikan pada ibu hamil untuk melindungi bayi. 2. Pilihan B: HTIG (Human Tetanus Immunoglobulin) o Alasan salah: HTIG diberikan untuk profilaksis setelah terpapar luka yang berisiko, bukan sebagai pencegahan jangka panjang pada ibu hamil. 3. Pilihan C: TT (Tetanus Toxoid) o Alasan benar: Tetanus Toxoid adalah vaksin yang diberikan pada ibu hamil atau wanita usia subur untuk mencegah tetanus neonatorum pada bayi dengan membentuk kekebalan jangka panjang pada ibu, yang kemudian diteruskan ke bayi. 4."
+    "explanation": "Jawaban yang tepat adalah B (HTIG). Alasan salah: HTIG diberikan untuk profilaksis setelah terpapar luka yang berisiko, bukan sebagai pencegahan jangka panjang pada ibu hamil."
   },
   {
     "id": "neu-081",

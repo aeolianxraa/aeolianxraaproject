@@ -573,7 +573,7 @@
     ],
     "answer": "D",
     "diagnosis": "Merujuk pasien ke dokter yang lebih kompeten",
-    "explanation": "1. Pilihan A: Melakukan pemeriksaan penunjang dan menangani pasien sendiri o Alasan salah: Meskipun pemeriksaan penunjang dapat membantu, menangani pasien tanpa pengetahuan dan keahlian yang cukup untuk kelainan jantung kompleks dapat berisiko dan berpotensi membahayakan pasien. 2. Pilihan B: Konsultasi dokter spesialis melalui telepon/email o Alasan kurang tepat: Konsultasi dengan spesialis memang bermanfaat, namun dalam kasus yang kompleks, sebaiknya pasien dirujuk langsung untuk pemeriksaan dan evaluasi lebih lanjut oleh spesialis yang memiliki peralatan dan keahlian yang diperlukan. 3. Pilihan C: Memberikan obat hipertensi dan obat jantung sambil observasi o Alasan salah: Memberikan pengobatan tanpa pemahaman mendalam mengenai kondisi jantung yang kompleks dapat membahayakan pasien, terutama jika pengobatan yang diberikan tidak sesuai. 4."
+    "explanation": "Jawaban yang tepat adalah D (Merujuk pasien ke dokter yang lebih kompeten). Merujuk pasien adalah langkah paling tepat dalam situasi ini, karena memastikan pasien mendapatkan penanganan dari ahli yang berkompeten dalam menangani kelainan jantung kompleks."
   },
   {
     "id": "ikm-017",
@@ -609,7 +609,7 @@
     ],
     "answer": "A",
     "diagnosis": "UKM primer",
-    "explanation": "1. Pilihan A: UKM primer o Alasan benar: UKM primer bertujuan untuk pencegahan awal terhadap penyebaran penyakit, seperti kegiatan pemberantasan sarang nyamuk untuk mencegah DBD. 2. Pilihan B: UKM sekunder o Alasan salah: UKM sekunder lebih fokus pada deteksi dini dan pengobatan segera untuk mencegah komplikasi, seperti pemeriksaan kesehatan untuk menemukan kasus DBD lebih awal. 3. Pilihan C: UKM tersier o Alasan salah: UKM tersier fokus pada rehabilitasi dan pencegahan kecacatan bagi individu yang sudah terkena penyakit. 4. Pilihan D: UKP primer o Alasan salah: UKP (Upaya Kesehatan Perorangan) primer lebih fokus pada pencegahan di tingkat individu, seperti pemberian imunisasi pada anak untuk mencegah penyakit tertentu. 5. Pilihan E: UKP sekunder o Alasan salah: UKP sekunder fokus pada deteksi dini dan pengobatan penyakit pada individu, misalnya pemeriksaan kesehatan perorangan."
+    "explanation": "Jawaban yang tepat adalah A (UKM primer). UKM primer bertujuan untuk pencegahan awal terhadap penyebaran penyakit, seperti kegiatan pemberantasan sarang nyamuk untuk mencegah DBD."
   },
   {
     "id": "ikm-018",
@@ -645,7 +645,7 @@
     ],
     "answer": "B",
     "diagnosis": "Evaluasi penyebab",
-    "explanation": "1. Pilihan A: Perencanaan o Alasan salah: Perencanaan adalah langkah yang penting, tetapi sebaiknya dilakukan setelah penyebab rendahnya capaian dievaluasi. Evaluasi penyebab akan memberikan dasar bagi perencanaan yang lebih efektif. 2. Pilihan B: Evaluasi penyebab o Alasan benar: Evaluasi penyebab merupakan langkah awal untuk memahami akar permasalahan dari rendahnya capaian SPM. Dengan mengetahui penyebab, kepala Puskesmas dapat menentukan langkah perbaikan yang tepat. 3. Pilihan C: Penilaian kinerja o Alasan salah: Penilaian kinerja memang penting, tetapi penilaian kinerja tanpa memahami penyebab rendahnya capaian tidak akan memberikan solusi konkret untuk meningkatkan SPM. 4. Pilihan D: Penilaian output o Alasan salah: Penilaian output bisa dilakukan sebagai bagian dari evaluasi menyeluruh, tetapi langkah pertama yang lebih utama adalah memahami penyebab masalah. 5."
+    "explanation": "Jawaban yang tepat adalah B (Evaluasi penyebab). Evaluasi penyebab merupakan langkah awal untuk memahami akar permasalahan dari rendahnya capaian SPM. Dengan mengetahui penyebab, kepala Puskesmas dapat menentukan langkah perbaikan yang tepat."
   },
   {
     "id": "ikm-019",
@@ -681,7 +681,7 @@
     ],
     "answer": "B",
     "diagnosis": "Specific protection",
-    "explanation": "1. Pilihan A: Health promotion o Alasan salah: Health promotion adalah upaya untuk meningkatkan kesehatan secara umum, seperti edukasi kesehatan dan peningkatan gaya hidup sehat, yang tidak spesifik untuk mencegah penyakit tertentu. 2. Pilihan B: Specific protection o Alasan benar: Specific protection melibatkan tindakan pencegahan yang ditujukan untuk melindungi seseorang dari penyakit tertentu, seperti vaksinasi meningitis untuk mencegah infeksi selama perjalanan ke daerah endemik. 3. Pilihan C: Early diagnosis o Alasan salah: Early diagnosis bertujuan untuk mendeteksi penyakit pada tahap awal melalui skrining atau pemeriksaan awal, bukan sebagai tindakan pencegahan primer. 4. Pilihan D: Prompt treatment o Alasan salah: Prompt treatment adalah penanganan cepat terhadap penyakit yang sudah terdiagnosis, bukan tindakan pencegahan. 5."
+    "explanation": "Jawaban yang tepat adalah B (Specific protection). Specific protection melibatkan tindakan pencegahan yang ditujukan untuk melindungi seseorang dari penyakit tertentu, seperti vaksinasi meningitis untuk mencegah infeksi selama perjalanan ke daerah endemik."
   },
   {
     "id": "ikm-020",
@@ -717,7 +717,7 @@
     ],
     "answer": "A",
     "diagnosis": "Alloanamnesis dan periksa apakah sesuai dengan indikasi medis",
-    "explanation": "1. Pilihan A: Alloanamnesis dan periksa apakah sesuai dengan indikasi medis o Alasan benar: Alloanamnesis adalah langkah yang tepat untuk memperoleh informasi kondisi anak melalui orang lain (dalam hal ini, ayahnya) ketika pasien tidak hadir. Berdasarkan hasil alloanamnesis, dokter bisa menentukan apakah ada indikasi medis yang sesuai untuk pemberian surat sakit. 2. Pilihan B: Memberikan surat sakit kepada ayahnya o Alasan kurang tepat: Memberikan surat sakit langsung tanpa melakukan alloanamnesis atau mempertimbangkan indikasi medis tidak sesuai dengan prosedur yang benar. 3. Pilihan C: Tidak memberi surat sakit kepada ayahnya o Alasan kurang tepat: Langsung menolak pemberian surat tanpa melakukan alloanamnesis atau mempertimbangkan kondisi anak juga tidak sesuai dengan prosedur. 4."
+    "explanation": "Jawaban yang tepat adalah A (Alloanamnesis dan periksa apakah sesuai dengan indikasi medis). Alloanamnesis adalah langkah yang tepat untuk memperoleh informasi kondisi anak melalui orang lain (dalam hal ini, ayahnya) ketika pasien tidak hadir."
   },
   {
     "id": "ikm-021",
@@ -753,7 +753,7 @@
     ],
     "answer": "A",
     "diagnosis": "Care provider",
-    "explanation": "1. Pilihan A: Care provider o Alasan salah: Care provider mengacu pada kemampuan dokter untuk memberikan perawatan langsung kepada pasien. Dalam kasus ini, fokusnya adalah pada edukasi masyarakat, bukan pada perawatan langsung. 2. Pilihan B: Communicator o Alasan benar: Communicator adalah ciri yang sesuai karena dokter berperan dalam menyampaikan informasi kesehatan secara efektif, yang kemudian memotivasi perubahan perilaku masyarakat terkait PHBS. 3. Pilihan C: Community leader o Alasan kurang tepat: Community leader mencakup peran dokter dalam memimpin dan berinovasi untuk kesejahteraan masyarakat, tetapi dalam kasus ini, peran utama yang ditonjolkan adalah komunikasi dan edukasi, bukan kepemimpinan dalam konteks kebijakan atau program. 4. Pilihan D: Manager o Alasan salah: Manager berhubungan dengan kemampuan dokter dalam mengatur sumber daya kesehatan dan manajemen layanan."
+    "explanation": "Jawaban yang tepat adalah A (Care provider). Alasan salah: Care provider mengacu pada kemampuan dokter untuk memberikan perawatan langsung kepada pasien. Dalam kasus ini, fokusnya adalah pada edukasi masyarakat, bukan pada perawatan langsung."
   },
   {
     "id": "ikm-022",
@@ -789,7 +789,7 @@
     ],
     "answer": "A",
     "diagnosis": "Kader posyandu",
-    "explanation": "1. Pilihan A: Kader posyandu o Alasan benar: Kader posyandu memiliki peran penting dalam memantau kesehatan balita di tingkat desa. Sebagai sasaran sekunder, mereka dapat menyebarkan informasi mengenai stunting kepada para ibu dan membantu implementasi program pencegahan stunting. 2. Pilihan B: Ibu PKK o Alasan kurang tepat: Ibu PKK bisa menjadi sasaran sekunder, namun peran mereka dalam pemantauan langsung kesehatan balita tidak seintensif kader posyandu. PKK lebih berfokus pada kegiatan pemberdayaan keluarga secara umum. 3. Pilihan C: Tokoh masyarakat o Alasan kurang tepat: Tokoh masyarakat bisa membantu dalam aspek advokasi dan dukungan sosial, tetapi mereka tidak terlibat langsung dalam pemantauan kesehatan balita sehari-hari. 4."
+    "explanation": "Jawaban yang tepat adalah A (Kader posyandu). Kader posyandu memiliki peran penting dalam memantau kesehatan balita di tingkat desa. Sebagai sasaran sekunder, mereka dapat menyebarkan informasi mengenai stunting kepada para ibu dan membantu implementasi program pencegahan stunting."
   },
   {
     "id": "ikm-023",
@@ -825,7 +825,7 @@
     ],
     "answer": "A",
     "diagnosis": "Nominal",
-    "explanation": "1. Pilihan A: Nominal o Alasan salah: Variabel nominal adalah variabel kategori tanpa urutan, seperti jenis kelamin atau golongan darah. Karena variabel ini memiliki tingkatan (meningkat atau menurun), maka ini bukan variabel nominal. 2. Pilihan B: Ordinal o Alasan benar: Variabel ordinal memiliki urutan atau tingkatan, seperti \"meningkat\" dan \"menurun.\" Ini sesuai dengan tipe data yang digunakan dalam penelitian ini, di mana hanya ada kategori yang menunjukkan urutan tanpa nilai kuantitatif tertentu. 3. Pilihan C: Interval o Alasan salah: Variabel interval memiliki nilai kuantitatif dengan jarak yang sama antar nilai, tetapi tanpa titik nol absolut (contoh: suhu dalam Celcius). Kadar glukosa darah dalam kategori \"meningkat\" atau \"menurun\" tidak memenuhi kriteria ini. 4."
+    "explanation": "Jawaban yang tepat adalah A (Nominal). Alasan salah: Variabel nominal adalah variabel kategori tanpa urutan, seperti jenis kelamin atau golongan darah. Karena variabel ini memiliki tingkatan (meningkat atau menurun), maka ini bukan variabel nominal."
   },
   {
     "id": "ikm-024",
@@ -861,7 +861,7 @@
     ],
     "answer": "B",
     "diagnosis": "Friedman",
-    "explanation": "1. Pilihan A: Wilcoxon o Alasan salah: Uji Wilcoxon digunakan untuk data berpasangan dan berskala ordinal atau interval dalam distribusi non-parametrik, bukan untuk variabel kategori seperti dalam kasus ini. 2. Pilihan B: Friedman o Alasan salah: Uji Friedman adalah uji non-parametrik yang digunakan untuk data berpasangan dalam lebih dari dua kondisi. Ini tidak sesuai karena kasus ini melibatkan dua variabel kategori. 3. Pilihan C: Chi-square o Alasan benar: Uji Chi-square adalah uji yang paling tepat untuk melihat hubungan antara dua variabel kategori (seperti pemakaian masker dan infeksi COVID-19 dengan kategori Ya/Tidak). 4. Pilihan D: T tes independen o Alasan salah: T tes independen digunakan untuk membandingkan rata-rata dua kelompok pada variabel kontinu. Dalam kasus ini, variabelnya adalah kategori, bukan variabel kontinu. 5."
+    "explanation": "Jawaban yang tepat adalah B (Friedman). Alasan salah: Uji Friedman adalah uji non-parametrik yang digunakan untuk data berpasangan dalam lebih dari dua kondisi. Ini tidak sesuai karena kasus ini melibatkan dua variabel kategori."
   },
   {
     "id": "ikm-025",
@@ -897,7 +897,7 @@
     ],
     "answer": "A",
     "diagnosis": "Endemi",
-    "explanation": "1. Pilihan A: Endemi o Alasan benar: Endemi mengacu pada penyakit yang terus ada di suatu wilayah tertentu dengan angka kejadian yang stabil dari tahun ke tahun. Ini sesuai dengan situasi filariasis di beberapa daerah di Indonesia. 2. Pilihan B: Epidemi o Alasan salah: Epidemi mengacu pada peningkatan jumlah kasus penyakit secara signifikan di suatu wilayah dalam waktu singkat. Dalam kasus ini, insidensi dan prevalensi filariasis relatif stabil, tidak menunjukkan peningkatan yang tiba-tiba. 3. Pilihan C: Sporadis o Alasan salah: Penyakit sporadis adalah penyakit yang muncul secara acak atau jarang, tanpa pola yang konsisten. Filariasis yang konsisten di suatu wilayah tertentu tidak sesuai dengan definisi sporadis. 4. Pilihan D: Pandemi o Alasan salah: Pandemi mengacu pada wabah penyakit yang menyebar luas ke banyak negara atau benua."
+    "explanation": "Jawaban yang tepat adalah A (Endemi). Endemi mengacu pada penyakit yang terus ada di suatu wilayah tertentu dengan angka kejadian yang stabil dari tahun ke tahun. Ini sesuai dengan situasi filariasis di beberapa daerah di Indonesia."
   },
   {
     "id": "ikm-026",
@@ -933,7 +933,7 @@
     ],
     "answer": "B",
     "diagnosis": "1000/800.000",
-    "explanation": "1. Pilihan A: Eksperimental o Alasan salah: Penelitian eksperimental biasanya melibatkan kontrol langsung dari peneliti terhadap intervensi yang diberikan. Dalam kasus ini, suplementasi besi diberikan oleh Dinas Kesehatan sebagai bagian dari program pemerintah, sehingga peneliti tidak memiliki kontrol penuh terhadap intervensi. 2. Pilihan B: Cohort prospektif o Alasan benar: Dalam cohort prospektif, peneliti mengikuti kelompok yang terpapar (menerima suplemen besi) dari waktu ke waktu untuk melihat efek pada outcome (perubahan kadar Hb). Ini sesuai dengan desain penelitian pada kasus ini. 3. Pilihan C: Cohort retrospektif o Alasan salah: Cohort retrospektif menilai data dari kejadian yang sudah terjadi di masa lalu. Dalam kasus ini, peneliti mengikuti subjek secara prospektif (ke depan) dan mengukur kadar Hb setelah paparan suplemen. 4."
+    "explanation": "Jawaban yang tepat adalah B (1000/800.000). Dalam cohort prospektif, peneliti mengikuti kelompok yang terpapar (menerima suplemen besi) dari waktu ke waktu untuk melihat efek pada outcome (perubahan kadar Hb). Ini sesuai dengan desain penelitian pada kasus ini."
   },
   {
     "id": "ikm-027",
@@ -969,7 +969,7 @@
     ],
     "answer": "B",
     "diagnosis": "Luka listrik",
-    "explanation": "1. Pilihan A: Luka petir o Alasan kurang tepat: Luka petir juga merupakan bentuk luka listrik, tetapi biasanya disertai pola yang lebih menyebar (seperti pola \"ferning\" atau \"Lichtenberg figures\") dan tidak terbatas pada luka kecil seperti yang dijelaskan dalam soal. 2. Pilihan B: Luka listrik o Alasan benar: Luka listrik pada jari menunjukkan adanya kontak dengan arus listrik, yang sering menghasilkan luka bakar lokal pada titik masuk dan keluar arus. Deskripsi lesi ini konsisten dengan luka listrik. 3. Pilihan C: Luka bakar o Alasan salah: Luka bakar akibat api atau panas langsung biasanya tidak memiliki tepi kecoklatan dan bagian dalam yang keputihan seperti yang khas ditemukan pada luka listrik. 4. Pilihan D: Luka dingin o Alasan salah: Luka dingin (frostbite) biasanya berwarna merah atau kehitaman dan tidak memiliki ciri khas seperti luka akibat arus listrik. 5."
+    "explanation": "Jawaban yang tepat adalah B (Luka listrik). Luka listrik pada jari menunjukkan adanya kontak dengan arus listrik, yang sering menghasilkan luka bakar lokal pada titik masuk dan keluar arus. Deskripsi lesi ini konsisten dengan luka listrik."
   },
   {
     "id": "ikm-028",
@@ -1005,7 +1005,7 @@
     ],
     "answer": "E",
     "diagnosis": "Janin non-viabel Jawaban yang paling tepat berdasarkan pemeriksaa",
-    "explanation": "1. Pilihan A: Janin lahir hidup o Alasan salah: Pada usia kehamilan 16 minggu, janin belum cukup berkembang untuk hidup di luar rahim. Tidak ada tanda yang menunjukkan bahwa janin ini sempat hidup di luar rahim. 2. Pilihan B: Janin tidak bisa bernapas saat lahir o Alasan kurang tepat: Pada usia kehamilan 16 minggu, janin memang belum memiliki kapasitas paru-paru yang cukup untuk bernapas. Namun, pernyataan ini kurang tepat dalam konteks penentuan viabilitas dan kematian. 3. Pilihan C: Janin digugurkan ibunya o Alasan salah: Tidak ada informasi yang menyimpulkan bahwa janin ini digugurkan secara aktif oleh ibunya. Hal ini hanya spekulatif tanpa bukti yang mendukung. 4. Pilihan D: Janin lahir mati o Alasan kurang tepat: Istilah \"lahir mati\" umumnya digunakan untuk janin yang cukup besar atau cukup usia untuk hidup di luar rahim tetapi tidak bernyawa saat dilahirkan."
+    "explanation": "Jawaban yang tepat adalah E (Janin non-viabel). Pada usia kehamilan 16 minggu, janin ini masih non-viabel, artinya belum dapat bertahan hidup di luar rahim, terlepas dari kondisi atau upaya resusitasi apa pun."
   },
   {
     "id": "ikm-029",
@@ -1041,7 +1041,7 @@
     ],
     "answer": "D",
     "diagnosis": "Meminta ayahnya untuk datang bersama dengan dia",
-    "explanation": "1. Pilihan A: Menjelaskan penyakit ayahnya secara umum o Alasan kurang tepat: Menjelaskan penyakit secara umum tanpa persetujuan pasien tetap melanggar prinsip kerahasiaan medis. 2. Pilihan B: Menolak menjelaskan karena kerahasiaan medis o Alasan kurang tepat: Sementara menolak menjelaskan adalah langkah yang melindungi kerahasiaan, ini bisa mengakibatkan kesalahpahaman. Lebih baik memberikan solusi agar pasien dapat hadir untuk persetujuan. 3. Pilihan C: Meminta penjelasan dari ayahnya o Alasan salah: Meminta penjelasan dari pasien (ayah) mungkin tidak relevan di sini karena pasien tidak hadir. Yang lebih baik adalah mengatur pertemuan di mana pasien hadir langsung. 4."
+    "explanation": "Jawaban yang tepat adalah D (Meminta ayahnya untuk datang bersama dengan dia). Meminta pasien untuk datang bersama keluarganya adalah cara yang bijaksana untuk memastikan persetujuan langsung dari pasien, sehingga kerahasiaan medis tetap terjaga."
   },
   {
     "id": "ikm-030",
@@ -1077,7 +1077,7 @@
     ],
     "answer": "B",
     "diagnosis": "Istri korban KDRT yang tidak ingin suaminya ditangkap",
-    "explanation": "1. Pilihan A: Etika o Alasan kurang tepat: Meskipun tindakan ini juga melanggar prinsip etika kedokteran (seperti prinsip beneficence dan duty of care), yang utama adalah aspek disiplin karena ada kelalaian dalam pelaksanaan tugas profesi. 2. Pilihan B: Disiplin o Alasan benar: Ini adalah pelanggaran disiplin, karena Dokter Gillian mengabaikan tugasnya untuk memeriksa pasien secara langsung. Sebagai dokter jaga, ia memiliki tanggung jawab untuk memberikan penanganan langsung, terutama pada kasus darurat. 3. Pilihan C: Pidana o Alasan salah: Tidak ada indikasi pelanggaran pidana dalam kasus ini, karena meskipun dokter lalai, ini lebih berkaitan dengan disiplin dan tanggung jawab profesi daripada pelanggaran hukum pidana. 4."
+    "explanation": "Jawaban yang tepat adalah B (Istri korban KDRT yang tidak ingin suaminya ditangkap). Ini adalah pelanggaran disiplin, karena Dokter Gillian mengabaikan tugasnya untuk memeriksa pasien secara langsung. Sebagai dokter jaga, ia memiliki tanggung jawab untuk memberikan penanganan langsung, terutama pada kasus darurat."
   },
   {
     "id": "ikm-031",
@@ -1113,7 +1113,7 @@
     ],
     "answer": "A",
     "diagnosis": "Luka iris",
-    "explanation": "1. Pilihan A: Luka iris o Alasan benar: Luka iris memiliki tepi yang tajam dan rapi, yang konsisten dengan gambaran luka pada foto. Luka ini biasanya disebabkan oleh benda tajam yang memotong secara bersih. 2. Pilihan B: Luka robek o Alasan salah: Luka robek (laceration) umumnya memiliki tepi yang tidak rata dan tidak teratur, sering disertai dengan jaringan yang terkoyak di sekitar luka, yang tidak terlihat pada gambar ini. 3. Pilihan C: Luka tusuk o Alasan salah: Luka tusuk biasanya lebih dalam daripada lebar, dengan luka masuk kecil. Luka pada gambar ini lebih menyerupai luka sayatan, bukan luka tusuk. 4. Pilihan D: Luka bacok o Alasan salah: Luka bacok memiliki tepi yang tajam tetapi sering kali lebih dalam dan lebih besar, dengan kerusakan jaringan yang lebih luas, terutama jika disebabkan oleh benda berat dan tajam. 5.",
+    "explanation": "Jawaban yang tepat adalah A (Luka iris). Luka iris memiliki tepi yang tajam dan rapi, yang konsisten dengan gambaran luka pada foto. Luka ini biasanya disebabkan oleh benda tajam yang memotong secara bersih.",
     "image": "images/feb24-p112-1.jpg"
   },
   {

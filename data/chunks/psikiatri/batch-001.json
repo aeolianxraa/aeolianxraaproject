@@ -835,7 +835,7 @@
     ],
     "answer": "A",
     "diagnosis": "Aripiprazole",
-    "explanation": "1. Pilihan A: Aripiprazole o Alasan kurang tepat: Aripiprazole adalah antipsikotik atipikal yang kadang digunakan dalam gangguan mood atau psikosis, tetapi bukan pilihan pertama untuk trikotilomania. 2. Pilihan B: Fluoxetine o Alasan benar: Fluoxetine, sebagai SSRI, efektif untuk mengurangi perilaku kompulsif dalam gangguan spektrum obsesif-kompulsif seperti trikotilomania. 3. Pilihan C: Haloperidol o Alasan salah: Haloperidol adalah antipsikotik tipikal yang biasanya digunakan untuk skizofrenia atau gangguan psikotik, bukan untuk trikotilomania. 4. Pilihan D: Olanzapine o Alasan kurang tepat: Olanzapine adalah antipsikotik atipikal yang bisa digunakan sebagai tambahan dalam beberapa gangguan kompulsif, tetapi bukan pilihan utama. 5. Pilihan E: Lithium o Alasan salah: Lithium adalah penstabil mood yang biasanya digunakan untuk gangguan bipolar, bukan untuk trikotilomania."
+    "explanation": "Jawaban yang tepat adalah A (Aripiprazole). Alasan kurang tepat: Aripiprazole adalah antipsikotik atipikal yang kadang digunakan dalam gangguan mood atau psikosis, tetapi bukan pilihan pertama untuk trikotilomania."
   },
   {
     "id": "psi-024",
@@ -871,7 +871,7 @@
     ],
     "answer": "A",
     "diagnosis": "Alprazolam 1x0,5 mg",
-    "explanation": "1. Pilihan A: Alprazolam 1x0,5 mg o Alasan benar: Alprazolam adalah benzodiazepine yang efektif untuk mengatasi kecemasan akut atau situasional, seperti kecemasan menjelang acara penting. Dosis ini memberikan efek menenangkan dengan cepat. 2. Pilihan B: Fluoksetin 1x20 mg o Alasan salah: Fluoxetine adalah antidepresan SSRI yang membutuhkan waktu beberapa minggu untuk menunjukkan efeknya, sehingga tidak efektif untuk kecemasan situasional yang membutuhkan penanganan cepat. 3. Pilihan C: Amitriptilin 1x10 mg o Alasan salah: Amitriptilin adalah antidepresan trisiklik yang juga membutuhkan waktu untuk bekerja dan tidak diindikasikan untuk kecemasan akut. 4. Pilihan D: Isocarboxazid 1x20 mg o Alasan salah: Isocarboxazid adalah inhibitor MAO yang tidak cocok untuk pengobatan kecemasan akut dan memiliki profil efek samping yang kurang sesuai untuk penggunaan jangka pendek. 5."
+    "explanation": "Jawaban yang tepat adalah A (Alprazolam 1x0,5 mg). Alprazolam adalah benzodiazepine yang efektif untuk mengatasi kecemasan akut atau situasional, seperti kecemasan menjelang acara penting. Dosis ini memberikan efek menenangkan dengan cepat."
   },
   {
     "id": "psi-025",
@@ -907,7 +907,7 @@
     ],
     "answer": "C",
     "diagnosis": "Gangguan hipersomnia non-organik",
-    "explanation": "1. Pilihan A: Insomnia tipe late o Alasan salah: Insomnia tipe late atau insomnia terminal biasanya melibatkan kesulitan tidur kembali setelah terbangun di pagi hari yang terlalu dini. Tn. Fair tidak mengalami gangguan tidur seperti ini. 2. Pilihan B: Gangguan tidur jaga o Alasan salah: Gangguan tidur jaga sering terjadi pada orang yang bekerja shift malam atau memiliki jadwal kerja yang mengganggu ritme sirkadian, yang tidak sesuai dengan situasi Tn. Fair. 3. Pilihan C: Gangguan hipersomnia non-organik o Alasan benar: Hipersomnia non-organik sesuai dengan gejala Tn. Fair, di mana dia mengalami kantuk berlebihan meskipun tidurnya cukup. 4. Pilihan D: Gangguan narkolepsi o Alasan salah: Narkolepsi ditandai dengan serangan tidur mendadak, katapleksi (kelemahan otot mendadak), dan sering kali halusinasi saat tidur atau bangun. Tidak ada indikasi gejala tersebut pada Tn. Fair. 5."
+    "explanation": "Jawaban yang tepat adalah C (Gangguan hipersomnia non-organik). Hipersomnia non-organik sesuai dengan gejala Tn. Fair, di mana dia mengalami kantuk berlebihan meskipun tidurnya cukup."
   },
   {
     "id": "psi-026",
@@ -943,7 +943,7 @@
     ],
     "answer": "B",
     "diagnosis": "Pemeriksaan feses",
-    "explanation": "1. Pilihan A: Pemeriksaan darah lengkap o Alasan salah: Pemeriksaan darah lengkap bisa memberikan informasi umum tentang status kesehatan, seperti infeksi atau anemia, tetapi tidak spesifik untuk mendeteksi keberadaan obat-obatan atau zat toksik. 2. Pilihan B: Pemeriksaan feses o Alasan salah: Pemeriksaan feses tidak relevan dalam konteks ini karena tidak dapat mendeteksi obat-obatan atau zat yang disalahgunakan dalam kasus overdosis atau penyalahgunaan narkotika. 3. Pilihan C: Pemeriksaan urin o Alasan benar: Pemeriksaan urin adalah metode standar untuk deteksi toksikologi pada kasus penyalahgunaan obat atau overdosis, karena dapat mendeteksi opioid dan zat lain yang mungkin menyebabkan gejala yang dialami Tn. Haju. 4."
+    "explanation": "Jawaban yang tepat adalah B (Pemeriksaan feses). Alasan salah: Pemeriksaan feses tidak relevan dalam konteks ini karena tidak dapat mendeteksi obat-obatan atau zat yang disalahgunakan dalam kasus overdosis atau penyalahgunaan narkotika."
   },
   {
     "id": "psi-027",
@@ -979,7 +979,7 @@
     ],
     "answer": "A",
     "diagnosis": "Autisme",
-    "explanation": "1. Pilihan A: Autisme o Alasan benar: Gejala yang dialami An. Maria, seperti perilaku yang menunjukkan adanya gangguan interaksi sosial, perilaku berulang, dan kesulitan dalam melakukan kontak mata, sesuai dengan gangguan spektrum autisme. 2. Pilihan B: ADHD o Alasan salah: ADHD ditandai dengan gejala seperti ketidakmampuan untuk fokus, hiperaktivitas, dan impulsivitas. Anak dengan ADHD umumnya tidak menunjukkan isolasi sosial atau kesulitan kontak mata yang ekstrem seperti pada autisme. 3. Pilihan C: Retardasi mental o Alasan salah: Retardasi mental (disabilitas intelektual) melibatkan keterlambatan perkembangan intelektual dan adaptasi sosial. Namun, gejala spesifik seperti kesulitan dalam interaksi sosial atau perilaku berulang tidak terlalu menonjol seperti pada autisme. 4."
+    "explanation": "Jawaban yang tepat adalah A (Autisme). Gejala yang dialami An. Maria, seperti perilaku yang menunjukkan adanya gangguan interaksi sosial, perilaku berulang, dan kesulitan dalam melakukan kontak mata, sesuai dengan gangguan spektrum autisme."
   },
   {
     "id": "psi-028",
@@ -1015,7 +1015,7 @@
     ],
     "answer": "A",
     "diagnosis": "Gangguan waham menetap",
-    "explanation": "1. Pilihan A: Gangguan waham menetap o Alasan benar: Gangguan waham menetap sesuai dengan gejala waham yang dialami Ny. Turnitin, yaitu ketakutan bahwa tetangganya akan mencelakainya, tanpa adanya gejala psikotik lain seperti halusinasi atau disorganisasi pikiran. 2. Pilihan B: Skizoafektif o Alasan salah: Gangguan skizoafektif melibatkan gejala psikotik bersama dengan gangguan suasana hati (afektif) yang signifikan, seperti mania atau depresi. Tidak ada indikasi gangguan afektif pada kasus ini. 3. Pilihan C: Skizofrenia paranoid o Alasan kurang tepat: Skizofrenia paranoid ditandai oleh waham paranoid yang biasanya disertai dengan halusinasi atau gejala psikotik lainnya. Pada kasus ini, tidak ada bukti halusinasi atau disorganisasi pikiran, sehingga lebih cocok dengan gangguan waham menetap. 4."
+    "explanation": "Jawaban yang tepat adalah A (Gangguan waham menetap). Gangguan waham menetap sesuai dengan gejala waham yang dialami Ny. Turnitin, yaitu ketakutan bahwa tetangganya akan mencelakainya, tanpa adanya gejala psikotik lain seperti halusinasi atau disorganisasi pikiran."
   },
   {
     "id": "psi-029",
@@ -1051,7 +1051,7 @@
     ],
     "answer": "B",
     "diagnosis": "Dispareunia non-organik",
-    "explanation": "1. Pilihan A: Vaginismus o Alasan salah: Vaginismus adalah kontraksi involunter otot-otot di sekitar vagina yang membuat penetrasi sulit atau tidak mungkin dilakukan. Namun, dalam kasus ini, pasien mengeluhkan nyeri tetapi tidak adanya indikasi kontraksi otot yang membuat penetrasi tidak mungkin. 2. Pilihan B: Dispareunia non-organik o Alasan benar: Dispareunia non-organik sesuai dengan keluhan nyeri saat berhubungan seksual tanpa ditemukan kelainan fisik setelah pemeriksaan. Ini menunjukkan kemungkinan penyebab psikologis atau non-organik. 3. Pilihan C: Nymphomania o Alasan salah: Nymphomania adalah dorongan seksual berlebihan pada wanita, bukan keluhan nyeri saat berhubungan seksual. 4. Pilihan D: Satyriasis o Alasan salah: Satyriasis adalah dorongan seksual berlebihan pada pria, sehingga tidak relevan dengan kasus ini. 5."
+    "explanation": "Jawaban yang tepat adalah B (Dispareunia non-organik). Dispareunia non-organik sesuai dengan keluhan nyeri saat berhubungan seksual tanpa ditemukan kelainan fisik setelah pemeriksaan. Ini menunjukkan kemungkinan penyebab psikologis atau non-organik."
   },
   {
     "id": "psi-030",
