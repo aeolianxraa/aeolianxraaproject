@@ -468,21 +468,26 @@ input, textarea {
 .font-size-group {
   display: inline-flex;
   align-items: center;
-  gap: 3px;
+  gap: 2px;
   padding: 2px;
-  border-radius: 10px;
+  border-radius: 999px;
   background: var(--surface-2);
   border: 1px solid var(--border);
 }
 
 .font-size-btn {
-  padding: 4px 8px;
-  font-size: 0.76rem;
+  padding: 4px 7px;
   font-weight: 700;
+  line-height: 1;
   border: none;
   background: transparent;
-  min-width: 30px;
+  min-width: 24px;
+  justify-content: center;
 }
+
+.font-size-btn[data-font="sm"] { font-size: 0.68rem; }
+.font-size-btn[data-font="md"] { font-size: 0.84rem; }
+.font-size-btn[data-font="lg"] { font-size: 1.02rem; }
 
 .font-size-btn.active {
   background: var(--accent);
