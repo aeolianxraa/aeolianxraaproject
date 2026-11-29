@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=50" />
+  <link rel="stylesheet" href="styles.css?v=51" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -322,26 +322,32 @@
           </footer>
         </div>
 
-        <aside class="quiz-sidebar" aria-label="Navigasi Soal">
-          <div class="sidebar-nav-title">NAVIGASI SOAL</div>
-          <div class="nav-legend">
-            <span><i class="dot dot-answered"></i> Dijawab</span>
-            <span><i class="dot dot-flagged"></i> Ragu</span>
-            <span><i class="dot dot-empty"></i> Kosong</span>
-          </div>
-          <div id="sidebarNavGrid" class="nav-grid sidebar-nav-grid"></div>
-          <div class="nav-summary-row">
-            <div class="nav-sum-item nav-sum-answered">
-              <strong id="sideStatAnswered">0</strong>
-              <span>DIJAWAB</span>
+        <aside class="quiz-sidebar" id="quizSidebar" aria-label="Navigasi Soal">
+          <button type="button" class="sidebar-nav-toggle" id="btnToggleSidebarNav" aria-expanded="true">
+            <span class="sidebar-nav-title">NAVIGASI SOAL</span>
+            <span class="sidebar-nav-mini" id="sideNavMini">0/0</span>
+            <span class="sidebar-nav-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="sidebar-nav-body" id="sidebarNavBody">
+            <div class="nav-legend">
+              <span><i class="dot dot-answered"></i> Dijawab</span>
+              <span><i class="dot dot-flagged"></i> Ragu</span>
+              <span><i class="dot dot-empty"></i> Kosong</span>
             </div>
-            <div class="nav-sum-item nav-sum-flagged">
-              <strong id="sideStatFlagged">0</strong>
-              <span>RAGU-RAGU</span>
-            </div>
-            <div class="nav-sum-item nav-sum-empty">
-              <strong id="sideStatEmpty">0</strong>
-              <span>BELUM</span>
+            <div id="sidebarNavGrid" class="nav-grid sidebar-nav-grid"></div>
+            <div class="nav-summary-row">
+              <div class="nav-sum-item nav-sum-answered">
+                <strong id="sideStatAnswered">0</strong>
+                <span>DIJAWAB</span>
+              </div>
+              <div class="nav-sum-item nav-sum-flagged">
+                <strong id="sideStatFlagged">0</strong>
+                <span>RAGU-RAGU</span>
+              </div>
+              <div class="nav-sum-item nav-sum-empty">
+                <strong id="sideStatEmpty">0</strong>
+                <span>BELUM</span>
+              </div>
             </div>
           </div>
         </aside>
@@ -574,6 +580,6 @@
     </div>
   </div>
 
-  <script type="module" src="app.js?v=50"></script>
+  <script type="module" src="app.js?v=51"></script>
 </body>
 </html>

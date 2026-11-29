@@ -304,6 +304,17 @@ function initQuizFontSize() {
       updateAutoNextBtn();
     };
   }
+  const sidebar = $('quizSidebar');
+  const toggleBtn = $('btnToggleSidebarNav');
+  if (sidebar && toggleBtn) {
+    const isMobile = window.matchMedia('(max-width: 899px)').matches;
+    sidebar.classList.toggle('collapsed', isMobile);
+    toggleBtn.setAttribute('aria-expanded', isMobile ? 'false' : 'true');
+    toggleBtn.onclick = () => {
+      const collapsed = sidebar.classList.toggle('collapsed');
+      toggleBtn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+    };
+  }
 }
 
 function renderSidebarNav() {
@@ -336,6 +347,7 @@ function renderSidebarNav() {
   if ($('sideStatAnswered')) $('sideStatAnswered').textContent = answeredCount;
   if ($('sideStatFlagged')) $('sideStatFlagged').textContent = flaggedCount;
   if ($('sideStatEmpty')) $('sideStatEmpty').textContent = emptyCount;
+  if ($('sideNavMini')) $('sideNavMini').textContent = `${answeredCount}/${sessionQuestions.length}`;
 }
 
 function applyTheme(theme, opts = {}) {
