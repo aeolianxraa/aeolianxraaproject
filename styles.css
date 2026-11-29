@@ -460,8 +460,44 @@ input, textarea {
 .quiz-tools {
   margin-left: auto;
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 6px;
 }
+
+.font-size-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.font-size-btn {
+  padding: 4px 8px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  border: none;
+  background: transparent;
+  min-width: 30px;
+}
+
+.font-size-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+#viewQuiz[data-quiz-font="md"] .vignette { font-size: 1.16rem; line-height: 1.82; }
+#viewQuiz[data-quiz-font="md"] .option-btn { font-size: 1.05rem; line-height: 1.55; }
+#viewQuiz[data-quiz-font="md"] .exp-text { font-size: 1.06rem; line-height: 1.72; }
+#viewQuiz[data-quiz-font="md"] .exp-notes { font-size: 0.96rem; line-height: 1.6; }
+
+#viewQuiz[data-quiz-font="lg"] .vignette { font-size: 1.32rem; line-height: 1.85; }
+#viewQuiz[data-quiz-font="lg"] .option-btn { font-size: 1.18rem; line-height: 1.58; }
+#viewQuiz[data-quiz-font="lg"] .exp-text { font-size: 1.18rem; line-height: 1.76; }
+#viewQuiz[data-quiz-font="lg"] .exp-notes { font-size: 1.06rem; line-height: 1.65; }
 
 .vignette {
   font-size: 1.02rem;

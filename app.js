@@ -261,6 +261,29 @@ const $ = (id) => document.getElementById(id);
 function initTheme() {
   const saved = localStorage.getItem(STORAGE_THEME) || 'dark';
   applyTheme(saved, { markTouched: false, skipSync: true });
+  initQuizFontSize();
+}
+
+const STORAGE_QUIZ_FONT = 'uknpdpd_quiz_font_size';
+
+function applyQuizFontSize(size) {
+  const valid = ['sm', 'md', 'lg'].includes(size) ? size : 'sm';
+  const quizView = $('viewQuiz');
+  if (quizView) quizView.setAttribute('data-quiz-font', valid);
+  localStorage.setItem(STORAGE_QUIZ_FONT, valid);
+  document.querySelectorAll('.font-size-btn').forEach((btn) => {
+    const isActive = btn.dataset.font === valid;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+  });
+}
+
+function initQuizFontSize() {
+  const saved = localStorage.getItem(STORAGE_QUIZ_FONT) || 'sm';
+  applyQuizFontSize(saved);
+  document.querySelectorAll('.font-size-btn').forEach((btn) => {
+    btn.onclick = () => applyQuizFontSize(btn.dataset.font);
+  });
 }
 
 function applyTheme(theme, opts = {}) {
