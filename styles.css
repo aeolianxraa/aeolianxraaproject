@@ -530,6 +530,87 @@ input, textarea {
   line-height: 1.78;
   margin-bottom: 20px;
   color: var(--text);
+  background: var(--surface-2);
+  border-left: 3.5px solid var(--accent);
+  padding: 14px 16px;
+  border-radius: 12px;
+}
+
+.quiz-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.quiz-main {
+  min-width: 0;
+}
+
+.quiz-sidebar {
+  display: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px;
+  position: sticky;
+  top: 78px;
+  box-shadow: var(--shadow);
+}
+
+.sidebar-nav-title {
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.sidebar-nav-grid {
+  grid-template-columns: repeat(5, 1fr);
+  max-height: 52vh;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.nav-summary-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.nav-sum-item strong {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.nav-sum-item span {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.nav-sum-answered strong { color: var(--success); }
+.nav-sum-flagged strong { color: var(--warn); }
+.nav-sum-empty strong { color: var(--muted); }
+
+@media (min-width: 900px) {
+  .app-shell:has(#viewQuiz:not(.hidden)) {
+    max-width: 1080px;
+  }
+  .quiz-layout {
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+  .quiz-sidebar {
+    display: block;
+  }
 }
 
 .kw-mark {
@@ -642,8 +723,27 @@ input, textarea {
 .quiz-footer {
   display: flex;
   justify-content: space-between;
-  gap: 10px;
+  align-items: center;
+  gap: 8px;
   margin-top: 12px;
+}
+
+.quiz-footer button {
+  white-space: nowrap;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 11px 12px;
+  font-size: 0.86rem;
+}
+
+@media (max-width: 520px) {
+  .quiz-footer {
+    gap: 6px;
+  }
+  .quiz-footer button {
+    padding: 10px 8px;
+    font-size: 0.78rem;
+  }
 }
 
 /* Result */

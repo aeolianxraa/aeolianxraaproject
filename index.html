@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=47" />
+  <link rel="stylesheet" href="styles.css?v=48" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -278,45 +278,74 @@
         </div>
       </div>
 
-      <div class="quiz-meta">
-        <span id="qCounter" class="badge">Soal 1 / 50</span>
-        <span id="qStase" class="badge badge-accent">Psikiatri</span>
-        <span id="cheatBadge" class="badge badge-cheat hidden" title="Pelanggaran pindah tab (Mode Serius)">🛡️ 0/3</span>
-        <span id="comboBadge" class="badge badge-combo hidden">🔥 2 beruntun</span>
-        <div class="quiz-tools">
-          <div class="font-size-group" id="quizFontControls" role="group" aria-label="Ukuran huruf soal">
-            <button type="button" class="btn-chip font-size-btn" data-font="sm" title="Ukuran Huruf Normal">A</button>
-            <button type="button" class="btn-chip font-size-btn" data-font="md" title="Ukuran Huruf Besar">A</button>
-            <button type="button" class="btn-chip font-size-btn" data-font="lg" title="Ukuran Huruf Ekstra Besar">A</button>
+      <div class="quiz-layout">
+        <div class="quiz-main">
+          <div class="quiz-meta">
+            <span id="qCounter" class="badge">Soal 1 / 50</span>
+            <span id="qStase" class="badge badge-accent">Psikiatri</span>
+            <span id="cheatBadge" class="badge badge-cheat hidden" title="Pelanggaran pindah tab (Mode Serius)">🛡️ 0/3</span>
+            <span id="comboBadge" class="badge badge-combo hidden">🔥 2 beruntun</span>
+            <div class="quiz-tools">
+              <div class="font-size-group" id="quizFontControls" role="group" aria-label="Ukuran huruf soal">
+                <button type="button" class="btn-chip font-size-btn" data-font="sm" title="Ukuran Huruf Normal">A</button>
+                <button type="button" class="btn-chip font-size-btn" data-font="md" title="Ukuran Huruf Besar">A</button>
+                <button type="button" class="btn-chip font-size-btn" data-font="lg" title="Ukuran Huruf Ekstra Besar">A</button>
+              </div>
+              <button id="btnAutoNext" class="btn-chip" title="Otomatis pindah ke soal berikutnya setelah menjawab (CBT/Serius)">▷ Auto</button>
+              <button id="btnPause" class="btn-chip hidden" title="Jeda ujian sementara">⏸ Pause</button>
+              <button id="btnHighlight" class="btn-chip" title="Sorot kata kunci klinis (H)">✦ Highlight</button>
+              <button id="btnFlag" class="btn-chip" title="Tandai ragu-ragu (F)">⚑ Ragu</button>
+              <button id="btnBookmark" class="btn-chip" title="Simpan soal">★</button>
+            </div>
           </div>
-          <button id="btnPause" class="btn-chip hidden" title="Jeda ujian sementara">⏸ Pause</button>
-          <button id="btnHighlight" class="btn-chip" title="Sorot kata kunci klinis (H)">✦ Highlight</button>
-          <button id="btnFlag" class="btn-chip" title="Tandai ragu-ragu (F)">⚑ Ragu</button>
-          <button id="btnBookmark" class="btn-chip" title="Simpan soal">★</button>
+
+          <article class="question-card" id="questionCard">
+            <p id="qVignette" class="vignette"></p>
+            <div id="qImageWrap" class="q-image-wrap hidden"></div>
+            <div id="qOptions" class="options-list"></div>
+          </article>
+
+          <section id="explanationBox" class="explanation-card hidden">
+            <div class="exp-header">
+              <span class="badge badge-success" id="expDx">Diagnosis</span>
+            </div>
+            <p id="expText" class="exp-text"></p>
+            <div class="exp-divider"></div>
+            <div class="exp-notes-title">Analisis Opsi Jawaban</div>
+            <ul id="expNotes" class="exp-notes"></ul>
+          </section>
+
+          <footer class="quiz-footer">
+            <button id="btnPrev" class="btn-secondary">← Sebelumnya</button>
+            <button id="btnFinish" class="btn-danger hidden">Kumpulkan ✓</button>
+            <button id="btnNext" class="btn-primary">Berikutnya →</button>
+          </footer>
         </div>
+
+        <aside class="quiz-sidebar" aria-label="Navigasi Soal">
+          <div class="sidebar-nav-title">NAVIGASI SOAL</div>
+          <div class="nav-legend">
+            <span><i class="dot dot-answered"></i> Dijawab</span>
+            <span><i class="dot dot-flagged"></i> Ragu</span>
+            <span><i class="dot dot-empty"></i> Kosong</span>
+          </div>
+          <div id="sidebarNavGrid" class="nav-grid sidebar-nav-grid"></div>
+          <div class="nav-summary-row">
+            <div class="nav-sum-item nav-sum-answered">
+              <strong id="sideStatAnswered">0</strong>
+              <span>DIJAWAB</span>
+            </div>
+            <div class="nav-sum-item nav-sum-flagged">
+              <strong id="sideStatFlagged">0</strong>
+              <span>RAGU-RAGU</span>
+            </div>
+            <div class="nav-sum-item nav-sum-empty">
+              <strong id="sideStatEmpty">0</strong>
+              <span>BELUM</span>
+            </div>
+          </div>
+        </aside>
       </div>
-
-      <article class="question-card" id="questionCard">
-        <p id="qVignette" class="vignette"></p>
-        <div id="qImageWrap" class="q-image-wrap hidden"></div>
-        <div id="qOptions" class="options-list"></div>
-      </article>
-
-      <section id="explanationBox" class="explanation-card hidden">
-        <div class="exp-header">
-          <span class="badge badge-success" id="expDx">Diagnosis</span>
-        </div>
-        <p id="expText" class="exp-text"></p>
-        <div class="exp-divider"></div>
-        <div class="exp-notes-title">Analisis Opsi Jawaban</div>
-        <ul id="expNotes" class="exp-notes"></ul>
-      </section>
-
-      <footer class="quiz-footer">
-        <button id="btnPrev" class="btn-secondary">← Sebelumnya</button>
-        <button id="btnFinish" class="btn-danger hidden">Selesai &amp; Nilai</button>
-        <button id="btnNext" class="btn-primary">Berikutnya →</button>
-      </footer>
     </main>
 
     <!-- RESULT VIEW -->
@@ -545,6 +574,6 @@
     </div>
   </div>
 
-  <script type="module" src="app.js?v=47"></script>
+  <script type="module" src="app.js?v=48"></script>
 </body>
 </html>

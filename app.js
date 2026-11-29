@@ -265,6 +265,18 @@ function initTheme() {
 }
 
 const STORAGE_QUIZ_FONT = 'uknpdpd_quiz_font_size';
+const STORAGE_AUTO_NEXT = 'uknpdpd_auto_next';
+let autoNextEnabled = localStorage.getItem(STORAGE_AUTO_NEXT) === '1';
+let autoNextTimer = null;
+
+function updateAutoNextBtn() {
+  const btn = $('btnAutoNext');
+  if (!btn) return;
+  const isPractice = selectedMode === 'practice';
+  btn.classList.toggle('hidden', isPractice || isReviewing);
+  btn.classList.toggle('active', autoNextEnabled);
+  btn.textContent = autoNextEnabled ? '▷ Auto ON' : '▷ Auto OFF';
+}
 
 function applyQuizFontSize(size) {
   const valid = ['sm', 'md', 'lg'].includes(size) ? size : 'sm';
@@ -284,6 +296,46 @@ function initQuizFontSize() {
   document.querySelectorAll('.font-size-btn').forEach((btn) => {
     btn.onclick = () => applyQuizFontSize(btn.dataset.font);
   });
+  const autoBtn = $('btnAutoNext');
+  if (autoBtn) {
+    autoBtn.onclick = () => {
+      autoNextEnabled = !autoNextEnabled;
+      localStorage.setItem(STORAGE_AUTO_NEXT, autoNextEnabled ? '1' : '0');
+      updateAutoNextBtn();
+    };
+  }
+}
+
+function renderSidebarNav() {
+  const grid = $('sidebarNavGrid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  let answeredCount = 0;
+  let flaggedCount = 0;
+  sessionQuestions.forEach((q, idx) => {
+    const isAns = Boolean(answers[q.id]);
+    const isFlag = flagged.has(q.id);
+    if (isAns) answeredCount++;
+    if (isFlag) flaggedCount++;
+    const cell = document.createElement('button');
+    cell.type = 'button';
+    cell.className = 'nav-cell';
+    if (idx === currentIndex) cell.classList.add('current');
+    if (isFlag) cell.classList.add('flagged');
+    else if (isAns) cell.classList.add('answered');
+    cell.textContent = idx + 1;
+    cell.onclick = () => {
+      clearTimeout(autoNextTimer);
+      currentIndex = idx;
+      showHighlight = isReviewing;
+      renderQuestion();
+    };
+    grid.appendChild(cell);
+  });
+  const emptyCount = Math.max(0, sessionQuestions.length - answeredCount);
+  if ($('sideStatAnswered')) $('sideStatAnswered').textContent = answeredCount;
+  if ($('sideStatFlagged')) $('sideStatFlagged').textContent = flaggedCount;
+  if ($('sideStatEmpty')) $('sideStatEmpty').textContent = emptyCount;
 }
 
 function applyTheme(theme, opts = {}) {
@@ -1078,6 +1130,8 @@ function renderQuestion() {
   const isLast = currentIndex === sessionQuestions.length - 1;
   $('btnNext').classList.toggle('hidden', isLast);
   $('btnFinish').classList.toggle('hidden', isReviewing || (!isLast && selectedMode === 'practice'));
+  updateAutoNextBtn();
+  renderSidebarNav();
 }
 
 function selectOption(q, key) {
@@ -1102,6 +1156,17 @@ function selectOption(q, key) {
   }
   saveLocal();
   renderQuestion();
+
+  if (autoNextEnabled && selectedMode !== 'practice' && !isReviewing && currentIndex < sessionQuestions.length - 1) {
+    clearTimeout(autoNextTimer);
+    autoNextTimer = setTimeout(() => {
+      if (isSessionActive && !isReviewing && currentIndex < sessionQuestions.length - 1) {
+        currentIndex++;
+        showHighlight = false;
+        renderQuestion();
+      }
+    }, 280);
+  }
 }
 
 function finishSession(opts = {}) {
