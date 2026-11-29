@@ -652,6 +652,20 @@ input, textarea {
 .nav-sum-flagged strong { color: var(--warn); }
 .nav-sum-empty strong { color: var(--muted); }
 
+.nav-cell.nav-correct {
+  background: rgba(16, 185, 129, 0.22);
+  border-color: var(--success);
+  color: var(--success);
+  font-weight: 700;
+}
+
+.nav-cell.nav-wrong {
+  background: rgba(239, 68, 68, 0.2);
+  border-color: var(--danger);
+  color: var(--danger);
+  font-weight: 700;
+}
+
 @media (max-width: 899px) {
   .quiz-sidebar {
     position: fixed;

@@ -323,8 +323,10 @@ function renderSidebarNav() {
   grid.innerHTML = '';
   let answeredCount = 0;
   let flaggedCount = 0;
+  const showResultColors = selectedMode === 'practice' || isReviewing;
   sessionQuestions.forEach((q, idx) => {
-    const isAns = Boolean(answers[q.id]);
+    const userAns = answers[q.id];
+    const isAns = Boolean(userAns);
     const isFlag = flagged.has(q.id);
     if (isAns) answeredCount++;
     if (isFlag) flaggedCount++;
@@ -332,8 +334,13 @@ function renderSidebarNav() {
     cell.type = 'button';
     cell.className = 'nav-cell';
     if (idx === currentIndex) cell.classList.add('current');
-    if (isFlag) cell.classList.add('flagged');
-    else if (isAns) cell.classList.add('answered');
+    if (showResultColors && isAns) {
+      cell.classList.add(userAns === q.answer ? 'nav-correct' : 'nav-wrong');
+    } else if (isFlag) {
+      cell.classList.add('flagged');
+    } else if (isAns) {
+      cell.classList.add('answered');
+    }
     cell.textContent = idx + 1;
     cell.onclick = () => {
       clearTimeout(autoNextTimer);
@@ -1318,12 +1325,19 @@ function finishSession(opts = {}) {
 function openNavModal() {
   const grid = $('navGrid');
   grid.innerHTML = '';
+  const showResultColors = selectedMode === 'practice' || isReviewing;
   sessionQuestions.forEach((q, idx) => {
+    const userAns = answers[q.id];
     const cell = document.createElement('button');
     cell.className = 'nav-cell';
     if (idx === currentIndex) cell.classList.add('current');
-    if (flagged.has(q.id)) cell.classList.add('flagged');
-    else if (answers[q.id]) cell.classList.add('answered');
+    if (showResultColors && userAns) {
+      cell.classList.add(userAns === q.answer ? 'nav-correct' : 'nav-wrong');
+    } else if (flagged.has(q.id)) {
+      cell.classList.add('flagged');
+    } else if (userAns) {
+      cell.classList.add('answered');
+    }
     cell.textContent = idx + 1;
     cell.onclick = () => {
       currentIndex = idx;
