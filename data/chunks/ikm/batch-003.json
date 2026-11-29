@@ -258,5 +258,42 @@
     "diagnosis": "Menolak sampai SIP diterbitkan",
     "explanation": "Berdasarkan Pasal 263 UU No. 17 Tahun 2023 tentang Kesehatan, setiap tenaga medis yang akan memberikan pelayanan kesehatan wajib memiliki SIP. SIP merupakan bukti tertulis yang memberikan kewenangan untuk menjalankan praktik, diterbitkan oleh pemerintah daerah kabupaten/kota tempat tenaga medis menjalankan praktiknya. Pasal 264 UU yang sama menegaskan bahwa syarat untuk memperoleh SIP adalah memiliki STR dan tempat praktik. Artinya, STR merupakan prasyarat administratif untuk mengajukan SIP, bukan pengganti SIP itu sendiri. Kewenangan untuk melakukan praktik kedokteran baru melekat pada dokter sejak SIP diterbitkan. Pasal 312 huruf c UU No. 17 Tahun 2023 secara tegas melarang setiap orang melakukan praktik sebagai tenaga medis tanpa memiliki STR dan/atau SIP. Pelanggaran terhadap ketentuan ini dikenai sanksi administratif berupa denda (Pasal 313), dan dalam konteks UU sebelumnya (Pasal 76 UU No. 29 Tahun 2004) bahkan diancam pidana penjara paling lama 3 tahun atau denda paling banyak Rp100.000.000. Tidak ada pengecualian untuk penugasan sementara atau SIP yang sedang dalam proses.",
     "pearl": "Berdasarkan Pasal 263 UU No."
+  },
+  {
+    "stase": "IKM",
+    "topic": "Forensik Kekerasan Seksual",
+    "vignette": "Seorang perempuan, usia 27 tahun, dibawa polisi ke IGD untuk pembuatan Visum et Repertum atas dugaan tindak pidana pemerkosaan. Pada pemeriksaan ginekologi ditemukan robekan himen sampai dasar disertai eritema dan perdarahan ringan pada arah jam 5 dan 10, serta robekan himen lama yang tidak eritematosa dan tidak sampai dasar pada arah jam 1. Selain itu, ditemukan 6 buah luka lecet berbentuk bulan sabit pada paha bagian dalam. Bagaimana kesimpulan pemeriksaan luka yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luka lama dengan tanda kekerasan",
+        "note": "Mengabaikan adanya robekan himen baru yang eritematosa di jam 5 dan 10."
+      },
+      {
+        "key": "B",
+        "text": "Luka lama tanpa tanda kekerasan",
+        "note": "Tidak sesuai karena ada luka baru dan luka lecet bulan sabit (bekas kuku) di paha dalam."
+      },
+      {
+        "key": "C",
+        "text": "Luka baru dengan tanda kekerasan",
+        "note": "Mengabaikan adanya robekan lama yang tidak eritematosa pada arah jam 1."
+      },
+      {
+        "key": "D",
+        "text": "Luka lama dan luka baru dengan tanda kekerasan",
+        "note": "Tepat: robekan jam 5 & 10 (eritema/berdarah) = luka baru; robekan jam 1 (tidak eritema) = luka lama; lecet bulan sabit paha dalam = tanda kekerasan."
+      },
+      {
+        "key": "E",
+        "text": "Luka baru tanpa tanda kekerasan",
+        "note": "Salah karena jelas terdapat tanda kekerasan berupa luka lecet bulan sabit di paha dalam."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Robekan Himen Lama dan Baru dengan Tanda Kekerasan",
+    "explanation": "Dalam forensik klinik kekerasan seksual, robekan himen dengan tepi hiperemis/eritema dan/atau perdarahan menandakan luka baru (<7 hari), sedangkan robekan dengan tepi pucat/tidak eritematosa dan sudah menyembuh menandakan luka lama. Luka lecet berbentuk bulan sabit (crescent mark) di paha dalam merupakan tanda khas kekerasan fisik akibat cengkeraman kuku.",
+    "pearl": "Robekan himen eritema = luka baru; tidak eritema = luka lama; lecet bulan sabit paha dalam = tanda kekerasan.",
+    "id": "ikm-108"
   }
 ]

@@ -368,5 +368,43 @@
     "diagnosis": "Membedakan injeksi konjungtiva dari injeksi siliar",
     "explanation": "Pada kasus mata merah dengan injeksi difus, uji fenilefrin (blanching test) dilakukan untuk membedakan injeksi konjungtiva dari injeksi siliar. Fenilefrin merupakan agonis alfa-1 adrenergik yang menyebabkan vasokonstriksi pembuluh darah superfisial konjungtiva. Jika injeksi menghilang setelah pemberian fenilefrin, hal ini menunjukkan injeksi konjungtiva yang berasal dari arteri konjungtivalis posterior, yaitu pembuluh superfisial yang mengarahkan pada diagnosis konjungtivitis. Jika injeksi menetap, hal ini menunjukkan injeksi siliar yang berasal dari arteri siliaris anterior, yaitu pembuluh profunda yang mengarahkan pada patologi lebih dalam seperti uveitis anterior, keratitis, atau glaukoma akut.",
     "pearl": "Pada kasus mata merah dengan injeksi difus, uji fenilefrin (blanching test) dilakukan untuk membedakan injeksi konjungtiva dari injeksi siliar."
+  },
+  {
+    "stase": "Mata",
+    "topic": "Konjungtivitis Vernal",
+    "image": "images/fr25-konj-vernal.jpg",
+    "vignette": "Seorang anak laki-laki, usia 9 tahun, dibawa ibunya ke puskesmas dengan keluhan kedua mata sangat gatal, merah, dan berair sejak 2 minggu terakhir. Keluhan serupa sering berulang terutama saat cuaca panas dan berdebu. Pasien memiliki riwayat rinitis alergi. Pada pemeriksaan oftalmologi didapatkan visus ODS 6/6, sekret mukoid kental, dan saat eversi palpebra superior tampak gambaran seperti pada gambar berikut. Apakah tata laksana farmakologis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetes mata kloramfenikol 0,5%",
+        "note": "Antibiotik untuk konjungtivitis bakteri (sekret mukopurulen, tidak dominan gatal/cobblestone)."
+      },
+      {
+        "key": "B",
+        "text": "Salep mata asiklovir 3%",
+        "note": "Antiviral untuk keratitis herpes simpleks dengan lesi dendritik kornea."
+      },
+      {
+        "key": "C",
+        "text": "Tetes mata natamisin 5%",
+        "note": "Antijamur untuk keratitis jamur pasca trauma tumbuhan."
+      },
+      {
+        "key": "D",
+        "text": "Mast cell stabilizer disertai kortikosteroid topikal jangka pendek",
+        "note": "Tepat: terapi lini utama konjungtivitis vernal adalah mast cell stabilizer (natrium kromoglikat/olopatadin) ditambah kortikosteroid topikal jangka pendek saat eksaserbasi berat."
+      },
+      {
+        "key": "E",
+        "text": "Tetes mata pilokarpin 2%",
+        "note": "Miotikum untuk glaukoma sudut tertutup akut, bukan alergi konjungtiva."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Konjungtivitis Vernal",
+    "explanation": "Gambaran giant papillae (cobblestone appearance) pada konjungtiva tarsalis superior disertai mata gatal hebat bilateral yang rekuren pada anak dengan riwayat atopi merupakan tanda patognomonik konjungtivitis vernal. Tata laksana meliputi hindari alergen, kompres dingin, mast cell stabilizer sebagai terapi pemeliharaan, serta kortikosteroid topikal jangka pendek pada fase berat.",
+    "pearl": "Anak + atopi + gatal hebat bilateral + cobblestone tarsus superior → Konjungtivitis Vernal → Mast cell stabilizer + KS topikal jangka pendek.",
+    "id": "mat-061"
   }
 ]

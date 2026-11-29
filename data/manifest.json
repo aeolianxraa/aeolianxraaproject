@@ -1,12 +1,12 @@
 {
-  "version": "2026.11.29-aug26",
+  "version": "2026.11.29-fr-nov25",
   "batchSize": 50,
-  "totalQuestions": 760,
+  "totalQuestions": 780,
   "stases": [
     {
       "name": "Psikiatri",
       "slug": "psikiatri",
-      "total": 57,
+      "total": 59,
       "batches": [
         {
           "index": 1,
@@ -15,7 +15,7 @@
         },
         {
           "index": 2,
-          "count": 7,
+          "count": 9,
           "path": "data/chunks/psikiatri/batch-002.json"
         }
       ]
@@ -23,7 +23,7 @@
     {
       "name": "Interna",
       "slug": "interna",
-      "total": 170,
+      "total": 175,
       "batches": [
         {
           "index": 1,
@@ -42,7 +42,7 @@
         },
         {
           "index": 4,
-          "count": 20,
+          "count": 25,
           "path": "data/chunks/interna/batch-004.json"
         }
       ]
@@ -50,7 +50,7 @@
     {
       "name": "Bedah",
       "slug": "bedah",
-      "total": 57,
+      "total": 58,
       "batches": [
         {
           "index": 1,
@@ -59,7 +59,7 @@
         },
         {
           "index": 2,
-          "count": 7,
+          "count": 8,
           "path": "data/chunks/bedah/batch-002.json"
         }
       ]
@@ -67,11 +67,11 @@
     {
       "name": "Anak",
       "slug": "anak",
-      "total": 36,
+      "total": 39,
       "batches": [
         {
           "index": 1,
-          "count": 36,
+          "count": 39,
           "path": "data/chunks/anak/batch-001.json"
         }
       ]
@@ -79,7 +79,7 @@
     {
       "name": "Neurologi",
       "slug": "neurologi",
-      "total": 104,
+      "total": 106,
       "batches": [
         {
           "index": 1,
@@ -93,7 +93,7 @@
         },
         {
           "index": 3,
-          "count": 4,
+          "count": 6,
           "path": "data/chunks/neurologi/batch-003.json"
         }
       ]
@@ -101,7 +101,7 @@
     {
       "name": "Kulit",
       "slug": "kulit",
-      "total": 66,
+      "total": 70,
       "batches": [
         {
           "index": 1,
@@ -110,7 +110,7 @@
         },
         {
           "index": 2,
-          "count": 16,
+          "count": 20,
           "path": "data/chunks/kulit/batch-002.json"
         }
       ]
@@ -118,7 +118,7 @@
     {
       "name": "IKM",
       "slug": "ikm",
-      "total": 107,
+      "total": 108,
       "batches": [
         {
           "index": 1,
@@ -132,7 +132,7 @@
         },
         {
           "index": 3,
-          "count": 7,
+          "count": 8,
           "path": "data/chunks/ikm/batch-003.json"
         }
       ]
@@ -140,7 +140,7 @@
     {
       "name": "Mata",
       "slug": "mata",
-      "total": 60,
+      "total": 61,
       "batches": [
         {
           "index": 1,
@@ -149,7 +149,7 @@
         },
         {
           "index": 2,
-          "count": 10,
+          "count": 11,
           "path": "data/chunks/mata/batch-002.json"
         }
       ]
@@ -174,11 +174,11 @@
     {
       "name": "Obgyn",
       "slug": "obgyn",
-      "total": 31,
+      "total": 32,
       "batches": [
         {
           "index": 1,
-          "count": 31,
+          "count": 32,
           "path": "data/chunks/obgyn/batch-001.json"
         }
       ]

@@ -590,5 +590,157 @@
     "diagnosis": "Angina Ludwig",
     "explanation": "Pasien pada kasus ini memiliki gambaran Angina Ludwig, yaitu selulitis bilateral yang progresif cepat pada spasia submandibula, sublingua, dan submental. Kondisi ini paling sering disebabkan oleh penyebaran infeksi odontogenik dari gigi molar rahang bawah yang berlubang. Manifestasi klinis pada pasien ini terjadi akibat akumulasi pus dan edema hebat pada ruang-ruang fasial leher dalam: • Pembengkakan bilateral dengan konsistensi woody hardness terjadi karena infiltrasi selulitis yang padat pada jaringan ikat tanpa pembentukan abses fluktuatif pada fase awal. • Lidah terangkat ke atas dan terdorong ke depan disebabkan oleh pembengkakan spasia sublingua yang mendesak dasar mulut, sehingga berisiko menimbulkan sumbatan jalan napas. • Trismus dan odynophagia terjadi akibat keterlibatan spasia mastikator dan inflamasi hebat pada otot-otot sekitar pharynx.",
     "pearl": "Pasien pada kasus ini memiliki gambaran Angina Ludwig, yaitu selulitis bilateral yang progresif cepat pada spasia submandibula, sublingua, dan submental."
+  },
+  {
+    "stase": "Kulit",
+    "topic": "Xanthelasma / Xanthoma",
+    "image": "images/fr25-xanthelasma.jpg",
+    "vignette": "Seorang perempuan, usia 49 tahun, datang ke klinik dengan keluhan muncul plak kekuningan lunak di kedua kelopak mata bagian dalam sejak 1 tahun terakhir. Lesi tidak nyeri dan tidak gatal. Pasien memiliki riwayat hiperkolesterolemia dengan kadar LDL 210 mg/dL. Status lokalis tampak seperti pada gambar berikut. Apakah diagnosis yang paling mungkin pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hiperplasia sebasea",
+        "note": "Papul kekuningan dengan umbilikasi sentral biasanya di dahi/pipi, tidak khas simetris di kantus medial."
+      },
+      {
+        "key": "B",
+        "text": "Nevus sebaseus",
+        "note": "Plak kongenital kekuningan tanpa rambut yang khas di kulit kepala."
+      },
+      {
+        "key": "C",
+        "text": "Siringoma",
+        "note": "Papul multipel kecil sewarna kulit/kekuningan di kelopak mata bawah, bukan plak kuning datar terkait dislipidemia."
+      },
+      {
+        "key": "D",
+        "text": "Xanthoma (Xanthelasma palpebrarum)",
+        "note": "Tepat: plak kekuningan simetris di kantus medial palpebra akibat deposit lipid (sel busa/foam cells) di dermis, berkaitan erat dengan hiperkolesterolemia."
+      },
+      {
+        "key": "E",
+        "text": "Milia",
+        "note": "Kista keratin kecil putih mutiara berdiameter 1–2 mm, bukan plak kekuningan."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Xanthelasma Palpebrarum (Xanthoma)",
+    "explanation": "Xanthelasma palpebrarum merupakan bentuk tersering dari xanthoma kutaneus berupa plak kekuningan berbatas tegas dan simetris di area kantus medial palpebra akibat akumulasi makrofag berisi lipid (foam cells) di dermis superfisial. Kondisi ini sering berkaitan dengan hiperkolesterolemia/dislipidemia.",
+    "pearl": "Plak kekuningan lunak simetris di kantus medial kelopak mata + hiperkolesterolemia → Xanthelasma (Xanthoma).",
+    "id": "kul-067"
+  },
+  {
+    "stase": "Kulit",
+    "topic": "Dermatitis Popok Iritan",
+    "image": "images/fr25-diaper-dermatitis.jpg",
+    "vignette": "Seorang bayi perempuan, usia 7 bulan, dibawa ibunya ke puskesmas karena ruam kemerahan di area bokong dan sekitar genital sejak 4 hari yang lalu. Ibu mengaku jarang mengganti popok sekali pakai pada malam hari. Pada pemeriksaan fisik tampak plak eritematosa pada area cembung yang berkontak dengan popok dengan lipatan kulit (inguinal) relatif bebas lesi, seperti tampak pada gambar berikut. Apakah diagnosis yang paling mungkin?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dermatitis popok iritan",
+        "note": "Tepat: eritema pada area kontak popok yang cembung dan menyisakan lipatan kulit (sparing of skin folds) akibat iritasi urin/feses."
+      },
+      {
+        "key": "B",
+        "text": "Kandidiasis intertriginosa",
+        "note": "Khas mengenai lipatan kulit (inguinal) dengan plak merah terang dan lesi satelit papulopustular."
+      },
+      {
+        "key": "C",
+        "text": "Dermatitis seboroik infantil",
+        "note": "Plak eritematosa dengan skuama berminyak kekuningan di lipatan dan kulit kepala (cradle cap)."
+      },
+      {
+        "key": "D",
+        "text": "Psoriasis inversa",
+        "note": "Plak merah mengilap berbatas tegas terutama di dalam lipatan kulit."
+      },
+      {
+        "key": "E",
+        "text": "Impetigo bulosa",
+        "note": "Bula kendur berisi cairan yang pecah meninggalkan kolaret."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Dermatitis Popok Iritan",
+    "explanation": "Dermatitis popok iritan (irritant diaper dermatitis) disebabkan kontak berkepanjangan dengan urin dan feses pada popok yang lembap. Ciri khasnya adalah distribusi eritema berbentuk huruf W/U pada area cembung dengan lipatan kulit (skin folds) yang relatif terhindar — berbeda dari kandidiasis popok yang mengenai lipatan dan memiliki lesi satelit.",
+    "pearl": "Ruam popok + lipatan kulit bebas (sparing folds) → Dermatitis popok iritan (jaga kering + zinc oxide). Bila kena lipatan + lesi satelit → Kandida.",
+    "id": "kul-068"
+  },
+  {
+    "stase": "Kulit",
+    "topic": "Albinisme Okulokutaneus",
+    "image": "images/fr25-albinism.jpg",
+    "vignette": "Seorang anak perempuan, usia 4 tahun, dibawa orang tuanya ke poliklinik karena kulit dan rambut tampak putih pucat sejak lahir, serta mata sering menyipit bila terkena cahaya terang (fotofobia). Kedua orang tua memiliki warna kulit normal. Pemeriksaan fisik menunjukkan hipopigmentasi generalisata pada kulit, rambut, alis, dan iris kebiruan disertai nistagmus ringan, seperti tampak pada gambar berikut. Apakah kelainan genetik/patofisiologi utama pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Defisiensi enzim tirosinase dalam sintesis melanin (Albinisme okulokutaneus)",
+        "note": "Tepat: kelainan autosomal resesif akibat gangguan produksi melanin (sering defisiensi tirosinase) dengan jumlah melanosit normal."
+      },
+      {
+        "key": "B",
+        "text": "Destruksi autoimun melanosit kulit (Vitiligo)",
+        "note": "Depigmentasi didapat berupa makula/patch berbatas tegas, bukan generalisata sejak lahir dengan fotofobia/nistagmus."
+      },
+      {
+        "key": "C",
+        "text": "Defisiensi protein berat (Kwashiorkor)",
+        "note": "Rambut jagung (flag sign) didapat disertai edema pitting dan hepatomegali."
+      },
+      {
+        "key": "D",
+        "text": "Infeksi jamur superfisial (Pitiriasis versikolor)",
+        "note": "Makula hipopigmentasi berskuama halus lokal, bukan kelainan kongenital mata dan rambut."
+      },
+      {
+        "key": "E",
+        "text": "Defisiensi tirosin akibat malabsorpsi",
+        "note": "Albinisme disebabkan mutasi genetik enzim sintesis melanin, bukan malabsorpsi nutrisi."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Albinisme Okulokutaneus",
+    "explanation": "Albinisme okulokutaneus (OCA) adalah kelainan genetik autosomal resesif akibat penurunan atau tidak adanya sintesis melanin (tersering karena mutasi gen tirosinase/TYR) meskipun jumlah melanosit normal. Manifestasinya meliputi hipopigmentasi kulit dan rambut generalisata sejak lahir, fotofobia, penurunan tajam penglihatan, dan nistagmus.",
+    "pearl": "Hipopigmentasi kulit + rambut putih sejak lahir + fotofobia/nistagmus → Albinisme okulokutaneus (autosomal resesif, defisiensi tirosinase).",
+    "id": "kul-069"
+  },
+  {
+    "stase": "Kulit",
+    "topic": "Onikomikosis (Tinea Unguium)",
+    "image": "images/fr25-onikomikosis.jpg",
+    "vignette": "Seorang laki-laki, usia 46 tahun, datang ke puskesmas dengan keluhan kuku jari telunjuk dan jari tengah tangan kanannya menebal, rapuh, dan berubah warna menjadi kuning kehijauan sejak 6 bulan terakhir. Pasien bekerja sebagai petani yang tangannya sering basah. Status lokalis tampak seperti pada gambar berikut. Apakah pemeriksaan penunjang awal yang paling tepat untuk menegakkan diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kerokan kuku dengan pemeriksaan KOH 20%",
+        "note": "Tepat: pemeriksaan KOH 20% pada kerokan subungual/lempeng kuku adalah penunjang awal standar untuk menemukan hifa bersepta pada onikomikosis."
+      },
+      {
+        "key": "B",
+        "text": "Tes Tzanck",
+        "note": "Digunakan untuk infeksi virus herpes (sel datia berinti banyak)."
+      },
+      {
+        "key": "C",
+        "text": "Pewarnaan Ziehl-Neelsen",
+        "note": "Digunakan untuk mendeteksi bakteri tahan asam (Mycobacterium)."
+      },
+      {
+        "key": "D",
+        "text": "Lampu Wood",
+        "note": "Membantu pada eritrasma/pitiriasis versikolor/tinea kapitis, bukan penunjang utama onikomikosis."
+      },
+      {
+        "key": "E",
+        "text": "Patch test (uji tempel)",
+        "note": "Digunakan untuk menegakkan dermatitis kontak alergi."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Onikomikosis (Tinea Unguium)",
+    "explanation": "Onikomikosis (tinea unguium) adalah infeksi jamur pada lempeng kuku yang ditandai diskolorasi kekuningan/kecokelatan, hiperkeratosis subungual, dan onikolisis/kuku rapuh. Pemeriksaan penunjang awal adalah kerokan kuku dengan KOH 20% (konsentrasi lebih tinggi dari kulit karena keratin kuku lebih tebal) untuk melihat hifa panjang bersepta. Terapi lini pertama adalah terbinafin oral.",
+    "pearl": "Kuku menebal, kuning, rapuh → Onikomikosis → Kerokan kuku KOH 20% → Terapi: Terbinafin oral.",
+    "id": "kul-070"
   }
 ]

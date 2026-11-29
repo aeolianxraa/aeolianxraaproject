@@ -1325,5 +1325,117 @@
     "explanation": "Pasien ini menunjukkan gejala anemia, sklera ikterik ringan, dan glossitis dengan gambaran makrositik serta neutrofil hipersegmen, yang merupakan gambaran dari anemia megaloblastik akibat defisiensi vitamin B12. Kondisi ini terjadi karena pasien mendapat ASI eksklusif dari ibu yang merupakan seorang vegetarian tanpa konsumsi lauk pauk sumber hewani yang mengandung kobalamin. Defisiensi vitamin B12 mengganggu sintesis DNA yang berdampak pada sel-sel dengan laju replikasi tinggi. Manifestasi klinis dan laboratorium pada pasien ini terjadi akibat gangguan sintesis DNA dan hematopoiesis tidak efektif: • Glossitis terjadi karena gangguan regenerasi sel epitel mukosa lidah yang cepat membelah, menyebabkan atrofi papila lidah sehingga tampak licin dan kemerahan. • Sklera ikterik ringan, peningkatan bilirubin indirek, dan peningkatan LDH merupakan konsekuensi dari hemolisis intramedular akibat destruksi prekursor eritrosit yang abnormal di sumsum tulang. • Makro-ovalosit dan neutrofil hipersegmen pada apusan darah tepi terbentuk akibat asinkronisasi maturasi inti dan sitoplasma sel darah selama proses hematopoiesis. Pengukuran kadar vitamin B12 serum merupakan modalitas terbaik untuk mengonfirmasi etiologi defisiensi kobalamin pada kasus ini.",
     "pearl": "Pasien ini menunjukkan gejala anemia, sklera ikterik ringan, dan glossitis dengan gambaran makrositik serta neutrofil hipersegmen, yang merupakan gambaran dari anemia megaloblastik akibat defisiensi vitamin B12.",
     "image": "images/aug26-p285-1.jpg"
+  },
+  {
+    "stase": "Anak",
+    "topic": "Henoch-Schönlein Purpura (IgA Vasculitis)",
+    "image": "images/fr25-hsp-purpura.jpg",
+    "vignette": "Seorang anak laki-laki, usia 4 tahun, dibawa orang tuanya ke IGD karena muncul bintik-bintik merah keunguan pada kedua tungkai bawah sejak 3 hari yang lalu disertai nyeri perut hilang timbul dan nyeri sendi pergelangan kaki. Hasil laboratorium menunjukkan trombosit 300.000/µL dan biopsi kulit menunjukkan deposit IgA pada dinding pembuluh darah kecil. Gambaran klinis tampak seperti pada gambar berikut. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Henoch-Schönlein Purpura (Vaskulitis IgA)",
+        "note": "Tepat: palpable purpura simetris di ekstremitas bawah + nyeri perut + artralgia + trombosit normal + deposit IgA."
+      },
+      {
+        "key": "B",
+        "text": "Eritema multiforme",
+        "note": "Khas berupa lesi target (iris lesion), bukan palpable purpura dengan deposit IgA."
+      },
+      {
+        "key": "C",
+        "text": "Immune Thrombocytopenic Purpura (ITP)",
+        "note": "ITP wajib disertai trombositopenia berat (<100.000/µL), sedangkan trombosit pasien normal."
+      },
+      {
+        "key": "D",
+        "text": "Penyakit Kawasaki",
+        "note": "Demam ≥5 hari, konjungtivitis bilateral non-eksudatif, strawberry tongue, limfadenopati servikal."
+      },
+      {
+        "key": "E",
+        "text": "Meningokoksemia",
+        "note": "Disertai demam tinggi, tanda sepsis/syok berat, dan purpura fulminans progresif cepat."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Henoch-Schönlein Purpura (IgA Vasculitis)",
+    "explanation": "Henoch-Schönlein Purpura (HSP) atau vaskulitis IgA adalah vaskulitis pembuluh darah kecil tersering pada anak dengan tetrad klasik: palpable purpura (tanpa trombositopenia) di ekstremitas bawah/bokong, artralgia/artritis, nyeri perut, dan gangguan ginjal. Trombosit yang normal (300.000/µL) membedakannya secara tegas dari ITP.",
+    "pearl": "Anak + palpable purpura tungkai bawah + nyeri perut + trombosit NORMAL + deposit IgA → Henoch-Schönlein Purpura (HSP).",
+    "id": "ank-009"
+  },
+  {
+    "stase": "Anak",
+    "topic": "Defisiensi Vitamin A (Xeroftalmia)",
+    "vignette": "Seorang anak laki-laki, usia 3 tahun, dibawa ibunya ke puskesmas dengan keluhan penglihatan menurun terutama saat sore/malam hari sejak 1 bulan terakhir. Pasien tampak kurus dengan rambut tipis kemerahan seperti rambut jagung. Pada pemeriksaan mata ditemukan bercak keputihan berbusa berbentuk segitiga pada konjungtiva bulbi lateral (Bitot spot positif). Bagaimana jadwal pemberian Vitamin A dosis tinggi yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vitamin A dosis tinggi sekali setiap minggu selama 1 bulan",
+        "note": "Bukan protokol terapi xeroftalmia WHO/Kemenkes."
+      },
+      {
+        "key": "B",
+        "text": "Vitamin A dosis tinggi rutin setiap bulan Februari dan Agustus",
+        "note": "Ini adalah jadwal suplementasi profilaksis rutin, bukan terapi xeroftalmia aktif."
+      },
+      {
+        "key": "C",
+        "text": "Vitamin A 200.000 IU pada hari ke-1, hari ke-2, dan hari ke-14",
+        "note": "Tepat: protokol terapi xeroftalmia pada anak usia >12 bulan adalah 200.000 IU (kapsul merah) pada hari ke-1, ke-2, dan 2 minggu kemudian (hari ke-14/15)."
+      },
+      {
+        "key": "D",
+        "text": "Vitamin A 100.000 IU dosis tunggal",
+        "note": "Dosis 100.000 IU (kapsul biru) untuk usia 6–11 bulan, dan terapi xeroftalmia butuh 3 dosis."
+      },
+      {
+        "key": "E",
+        "text": "Vitamin A dosis rendah setiap hari selama 6 bulan",
+        "note": "Tidak cukup cepat untuk mencegah kebutaan permanen pada xeroftalmia."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Xeroftalmia (Defisiensi Vitamin A)",
+    "explanation": "Bitot spot (X1B) dan rabun senja (XN) pada anak gizi buruk merupakan tanda xeroftalmia akibat defisiensi vitamin A. Sesuai pedoman Kemenkes/WHO, terapi xeroftalmia diberikan 3 kali: hari ke-1, hari ke-2, dan 2 minggu kemudian (hari ke-14/15) dengan dosis sesuai usia (<6 bln: 50.000 IU; 6–11 bln: 100.000 IU; ≥12 bln: 200.000 IU).",
+    "pearl": "Bitot spot / Xeroftalmia → Vitamin A dosis tinggi 3×: Hari ke-1, Hari ke-2, dan Hari ke-14 (≥12 bln = 200.000 IU).",
+    "id": "ank-010"
+  },
+  {
+    "stase": "Anak",
+    "topic": "Penyakit Celiac",
+    "vignette": "Seorang anak laki-laki, usia 1 tahun, dibawa ibunya ke poliklinik karena sering mengalami diare kronik, perut kembung, dan berat badan sulit naik sejak mulai diberikan makanan pendamping berupa biskuit gandum dan bubur sereal 3 bulan terakhir. Pada pemeriksaan fisik didapatkan abdomen supel dengan bising usus meningkat. Apakah tata laksana non-farmakologis utama pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diet bebas laktosa",
+        "note": "Terapi untuk intoleransi laktosa (diare asam setelah konsumsi susu sapi/produk susu)."
+      },
+      {
+        "key": "B",
+        "text": "Diet rendah serat",
+        "note": "Bukan terapi kausatif untuk enteropati akibat gandum."
+      },
+      {
+        "key": "C",
+        "text": "Diet bebas gluten (gluten-free diet)",
+        "note": "Tepat: penyakit celiac adalah enteropati autoimun yang dipicu gluten (gandum, jelai, gandum hitam); terapi utamanya adalah diet bebas gluten seumur hidup."
+      },
+      {
+        "key": "D",
+        "text": "Diet rendah histamin",
+        "note": "Bukan tata laksana penyakit celiac."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian susu formula terhidrolisis ekstensif",
+        "note": "Terapi untuk alergi protein susu sapi, bukan penyakit celiac akibat gandum."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Penyakit Celiac (Celiac Disease)",
+    "explanation": "Penyakit celiac adalah enteropati autoimun pada individu yang rentan secara genetik akibat konsumsi gluten (protein pada gandum/wheat, barley, rye) yang menyebabkan atrofi vili usus dan malabsorpsi. Gejala muncul saat MPASI berbasis gandum dimulai. Tata laksana utama dan definitif adalah diet bebas gluten (gluten-free diet) secara ketat.",
+    "pearl": "Bayi/anak diare kronik + gagal tumbuh setelah makan biskuit/produk gandum → Penyakit Celiac → Diet bebas gluten.",
+    "id": "ank-011"
   }
 ]

@@ -1133,5 +1133,42 @@
     "diagnosis": "Kehamilan ektopik",
     "explanation": "Pasien menunjukkan gambaran salpingitis yang belum ditangani tuntas. Inflamasi kronik pada tuba menyebabkan kerusakan mukosa, perlengketan intraluminal, dan gangguan motilitas silia tuba. Akibatnya, ovum yang telah dibuahi tidak dapat ditranspor ke kavum uteri dan berimplantasi di dalam tuba, sehingga terjadi kehamilan ektopik. Salpingitis, terutama yang disebabkan oleh Chlamydia trachomatis dan Neisseria gonorrhoeae- , merupakan salah satu faktor risiko utama kehamilan ektopik. Infeksi ini memicu respons inflamasi kronis yang menyebabkan kerusakan silia epitel tuba, pembentukan jaringan parut (fibrosis), dan perlengketan intraluminal, sehingga menghambat transportasi embrio menuju kavum uteri. Semakin berat kerusakan tuba dan semakin sering episode infeksi berulang, semakin tinggi risiko implantasi ektopik pada kehamilan berikutnya.",
     "pearl": "Pasien menunjukkan gambaran salpingitis yang belum ditangani tuntas."
+  },
+  {
+    "stase": "Obgyn",
+    "topic": "Polihidramnion",
+    "vignette": "Seorang perempuan, usia 30 tahun, G2P1A0 usia kehamilan 32 minggu datang ke poliklinik kandungan dengan keluhan perut terasa sangat besar dan agak sesak. Pada pemeriksaan Leopold bagian janin sulit diraba dengan jelas dan tinggi fundus uteri 36 cm (lebih besar dari usia kehamilan). Pemeriksaan USG menunjukkan Amniotic Fluid Index (AFI) 32 cm. Parameter apakah yang menjadi dasar utama penegakan diagnosis polihidramnion pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amniotic Fluid Index (AFI)",
+        "note": "Tepat: diagnosis objektif polihidramnion ditegakkan secara USG dengan AFI >24–25 cm atau Single Deepest Pocket (SDP) >8 cm."
+      },
+      {
+        "key": "B",
+        "text": "Denyut jantung janin (DJJ)",
+        "note": "Menilai kesejahteraan janin, bukan volume cairan ketuban."
+      },
+      {
+        "key": "C",
+        "text": "Usia kehamilan",
+        "note": "Hanya sebagai pembanding ukuran fundus, bukan kriteria diagnostik volume ketuban."
+      },
+      {
+        "key": "D",
+        "text": "Tinggi fundus uteri (TFU)",
+        "note": "TFU lebih besar dari usia kehamilan hanya merupakan tanda klinis kecurigaan (bisa juga makrosomia/gemeli), bukan penentu definitif."
+      },
+      {
+        "key": "E",
+        "text": "Taksiran berat janin (TBJ)",
+        "note": "Menilai pertumbuhan janin, bukan jumlah cairan amnion."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Polihidramnion",
+    "explanation": "Polihidramnion adalah akumulasi cairan amnion berlebihan yang ditegakkan secara objektif melalui ultrasonografi dengan kriteria Amniotic Fluid Index (AFI) >24–25 cm atau Single Deepest Pocket (SDP) ≥8 cm. TFU yang lebih besar dari usia kehamilan dan bagian janin sulit diraba hanyalah kecurigaan klinis awal.",
+    "pearl": "Diagnosis objektif Polihidramnion via USG: AFI >24–25 cm atau SDP ≥8 cm.",
+    "id": "obg-032"
   }
 ]

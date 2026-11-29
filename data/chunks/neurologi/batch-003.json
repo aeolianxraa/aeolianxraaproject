@@ -147,5 +147,80 @@
     "diagnosis": "Ensefalitis virus",
     "explanation": "Pasien menunjukkan gambaran ensefalitis virus, ditandai dengan penurunan kesadaran (GCS 12), kejang, dan demam tanpa tanda rangsang meningeal. Ensefalitis merupakan inflamasi parenkim otak yang manifestasi utamanya berupa gangguan fungsi serebral (penurunan kesadaran, kejang, perubahan perilaku), berbeda dengan meningitis yang didominasi tanda iritasi meningeal seperti kaku kuduk dan tanda Kernig/Brudzinski positif. Profil cairan serebrospinal mendukung etiologi virus. Cairan jernih dengan pleositosis dominan limfosit, protein yang meningkat ringan, dan glukosa normal merupakan gambaran khas infeksi virus pada susunan saraf pusat. Pada infeksi bakteri, cairan serebrospinal umumnya keruh dengan dominan neutrofil, protein yang sangat tinggi, dan glukosa rendah.",
     "pearl": "Pasien menunjukkan gambaran ensefalitis virus, ditandai dengan penurunan kesadaran (GCS 12), kejang, dan demam tanpa tanda rangsang meningeal."
+  },
+  {
+    "stase": "Neurologi",
+    "topic": "Metastasis Tumor Serebri",
+    "image": "images/fr25-brain-metastasis.jpg",
+    "vignette": "Seorang perempuan, usia 54 tahun, dibawa keluarga ke IGD karena penurunan kesadaran dan kelemahan anggota gerak sisi kiri yang memberat sejak 1 minggu terakhir. Pasien memiliki riwayat benjolan pada payudara kanan sejak 2 tahun yang membesar, berulkus, dan mengeluarkan cairan berbau busuk namun tidak pernah diobati, disertai penurunan berat badan drastis. Tanda vital dalam batas normal. Pada pemeriksaan neurologis ditemukan hemiparesis sinistra. Hasil MRI kepala tampak seperti pada gambar berikut. Apakah diagnosis yang paling mungkin pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Toksoplasmosis serebri",
+        "note": "Biasanya pada pasien HIV/AIDS dengan CD4 <100 dan lesi cincin multipel di ganglia basalis."
+      },
+      {
+        "key": "B",
+        "text": "Tuberkuloma serebri",
+        "note": "Sering disertai riwayat TB paru/kontak TB dan demam subfebris kronik."
+      },
+      {
+        "key": "C",
+        "text": "Metastasis tumor serebri",
+        "note": "Tepat: massa intrakranial dengan edema vasogenik luas pada pasien dengan keganasan primer payudara (karsinoma mammae) lanjut."
+      },
+      {
+        "key": "D",
+        "text": "Adenoma hipofisis",
+        "note": "Berlokasi di sella tursika dan khas menimbulkan hemianopia bitemporal."
+      },
+      {
+        "key": "E",
+        "text": "Meningioma",
+        "note": "Tumor ekstra-aksial berbasis dura (dural tail sign) yang tumbuh lambat tanpa kaitan langsung dengan ulkus payudara ganas."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Metastasis Tumor Serebri ec Karsinoma Mammae",
+    "explanation": "Adanya massa intrakranial menyangat kontras dengan edema vasogenik luas di sekitarnya pada pasien perempuan dengan keganasan primer payudara yang tidak diterapi (benjolan berulkus bau busuk + penurunan berat badan) sangat mengarah pada metastasis tumor serebri. Karsinoma mammae merupakan salah satu tumor primer tersering yang bermetastasis ke otak.",
+    "pearl": "Keganasan primer lanjut (payudara/paru) + defisit neurologis fokal + massa intrakranial dengan edema vasogenik → Metastasis tumor serebri.",
+    "id": "neu-105"
+  },
+  {
+    "stase": "Neurologi",
+    "topic": "Tarsal Tunnel Syndrome",
+    "vignette": "Seorang laki-laki, usia 45 tahun, datang ke poliklinik dengan keluhan nyeri seperti terbakar dan kebas pada telapak kaki serta jari-jari kaki ke-1 hingga ke-3 sisi kanan sejak 2 bulan terakhir. Keluhan memberat saat berdiri lama atau berjalan jauh. Pada pemeriksaan fisik didapatkan Tinel sign positif saat mengetuk daerah posterior malleolus medialis. Nervus manakah yang mengalami kompresi pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nervus tibialis posterior",
+        "note": "Tepat: kompresi N. tibialis posterior di dalam terowongan tarsal (posterior malleolus medialis) menyebabkan Tarsal Tunnel Syndrome."
+      },
+      {
+        "key": "B",
+        "text": "Nervus peroneus komunis",
+        "note": "Kompresi di kaput fibula menyebabkan foot drop (kelemahan dorsofleksi)."
+      },
+      {
+        "key": "C",
+        "text": "Nervus peroneus superfisialis",
+        "note": "Memberikan sensasi pada dorsum kaki, bukan telapak kaki."
+      },
+      {
+        "key": "D",
+        "text": "Nervus suralis",
+        "note": "Memberikan sensasi pada sisi lateral kaki."
+      },
+      {
+        "key": "E",
+        "text": "Nervus femoralis",
+        "note": "Menginervasi otot kuadriseps femoris di paha anterior."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Tarsal Tunnel Syndrome (Kompresi N. Tibialis Posterior)",
+    "explanation": "Tarsal Tunnel Syndrome merupakan neuropati jebakan pada nervus tibialis posterior saat melintasi terowongan tarsal di belakang malleolus medialis. Gejalanya berupa nyeri terbakar, parestesia, dan kebas pada telapak kaki serta jari-jari medial (1–3) disertai Tinel sign positif di posterior malleolus medialis.",
+    "pearl": "Kebas/nyeri terbakar telapak kaki + Tinel sign (+) di belakang malleolus medialis → Tarsal Tunnel Syndrome → N. tibialis posterior.",
+    "id": "neu-106"
   }
 ]

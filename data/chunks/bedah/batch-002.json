@@ -261,5 +261,43 @@
     "diagnosis": "Dokter melanggar ketentuan RS tentang verifikasi identitas ganda, namun tetap mengutamakan keselamatan pasien",
     "explanation": "Dokter pada kasus ini melakukan tindakan yang bermanfaat bagi pasien dengan memasang kateter untuk mengatasi retensi urin akut. Namun, dokter melanggar prosedur tetap RS tentang verifikasi identitas ganda meskipun hasilnya menguntungkan pasien. Dalam kerangka patient safety, verifikasi identitas ganda merupakan bagian dari Sasaran Keselamatan Pasien (SKP) pertama yang wajib dilakukan sebelum setiap tindakan, tanpa pengecualian. Verifikasi identitas ganda dilakukan dengan mencocokkan minimal dua identitas pasien, misalnya nama lengkap dan tanggal lahir atau nomor rekam medis, yang dikonfirmasi langsung dari pasien atau gelang identitas. Mengenali pasien bukanlah pengganti prosedur ini, karena sistem verifikasi dirancang untuk mencegah kesalahan sistemik yang tetap dapat terjadi meskipun petugas merasa yakin akan identitas pasien.",
     "pearl": "Dokter pada kasus ini melakukan tindakan yang bermanfaat bagi pasien dengan memasang kateter untuk mengatasi retensi urin akut."
+  },
+  {
+    "stase": "Bedah",
+    "topic": "Limfedema",
+    "image": "images/fr25-limfedema.jpg",
+    "vignette": "Seorang perempuan, usia 56 tahun, datang ke poliklinik dengan keluhan pembengkakan progresif pada tungkai kiri sejak 1 tahun terakhir. Pasien memiliki riwayat operasi diseksi kelenjar getah bening dan kemoterapi untuk karsinoma serviks 2 tahun yang lalu. Pada pemeriksaan fisik didapatkan edema non-pitting keras pada tungkai kiri dengan Stemmer sign (+), seperti tampak pada gambar berikut. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Limfedema sekunder",
+        "note": "Tepat: edema kronik non-pitting unilateral dengan Stemmer sign (+) pasca diseksi KGB/kemoterapi keganasan."
+      },
+      {
+        "key": "B",
+        "text": "Limfadenitis akut",
+        "note": "Ditandai pembesaran KGB nyeri, merah, hangat, dan demam akut."
+      },
+      {
+        "key": "C",
+        "text": "Chronic venous insufficiency (CVI)",
+        "note": "Khas edema pitting membaik dengan elevasi, hiperpigmentasi hemosiderin, dan varises; Stemmer sign (-)."
+      },
+      {
+        "key": "D",
+        "text": "Deep vein thrombosis (DVT)",
+        "note": "Edema unilateral akut disertai nyeri betis, hangat, dan Homans sign (+)."
+      },
+      {
+        "key": "E",
+        "text": "Selulitis",
+        "note": "Infeksi kulit akut dengan eritema batas tidak tegas, nyeri tekan, hangat, dan demam."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Limfedema Sekunder",
+    "explanation": "Limfedema sekunder terjadi akibat obstruksi atau kerusakan aliran limfatik (sering pasca diseksi KGB, radioterapi, atau filariasis). Tanda klinis patognomoniknya adalah Stemmer sign positif (kulit di pangkal jari kaki kedua tidak dapat dicubit/diangkat karena fibrosis dan penebalan dermis).",
+    "pearl": "Tungkai bengkak kronik unilateral + riwayat operasi KGB/keganasan + Stemmer sign (+) → Limfedema.",
+    "id": "bed-058"
   }
 ]

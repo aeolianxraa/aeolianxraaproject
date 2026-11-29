@@ -743,5 +743,194 @@
     "explanation": "Pasien menunjukkan gambaran takikardia supraventrikular (SVT), ditandai oleh takikardia kompleks sempit (QRS kurang dari 0,12 detik) yang reguler dengan laju ventrikel di atas 150 kali/menit dan tanpa gelombang P yang dapat diidentifikasi. Langkah pertama dalam tata laksana SVT menurut algoritma ACLS adalah menilai stabilitas hemodinamik pasien. Pada kasus ini pasien stabil secara hemodinamik, ditunjukkan oleh tekanan darah tinggi, kesadaran penuh, tanpa tanda syok. Pada SVT stabil dengan kompleks sempit reguler, tata laksana awal yang direkomendasikan AHA adalah manuver vagal sebelum terapi farmakologis. Manuver Valsava dilakukan dengan meminta pasien mengejan (seperti saat mengejan BAB) selama 15 detik dalam posisi semi-rekumben, kemudian segera diposisikan terlentang dengan tungkai diangkat 45 derajat selama 15 detik (modified Valsalva). Teknik ini meningkatkan tonus parasimpatis melalui stimulasi baroreseptor sehingga memperlambat konduksi nodus AV dan dapat memutus sirkuit re-entry yang mendasari SVT. Apabila dua kali percobaan manuver vagal gagal mengonversi irama, langkah berikutnya adalah pemberian adenosin 6 mg IV bolus cepat diikuti flush NaCl 0,9% 20 mL. Jika dosis pertama tidak efektif, adenosin 12 mg dapat diulang satu kali.",
     "pearl": "Pasien menunjukkan gambaran takikardia supraventrikular (SVT), ditandai oleh takikardia kompleks sempit (QRS kurang dari 0,12 detik) yang reguler dengan laju ventrikel di atas 150 kali/menit dan tanpa gelombang P yang dapat diidentifikasi.",
     "image": "images/aug26-p304-1.jpg"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Malaria Falciparum",
+    "image": "images/fr25-malaria-falciparum.jpg",
+    "vignette": "Seorang laki-laki, usia 32 tahun, datang ke puskesmas dengan keluhan demam tinggi disertai menggigil dan berkeringat sejak 4 hari yang lalu. Pasien baru saja pulang bertugas dari daerah endemis di Kalimantan 1 minggu sebelumnya. Pada pemeriksaan apusan darah tepi dengan pewarnaan Giemsa ditemukan gambaran seperti pada gambar berikut. Apakah etiologi yang paling tepat pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Plasmodium vivax",
+        "note": "Eritrosit membesar dengan titik Schüffner dan trofozoit amoeboid, gametosit berbentuk bulat."
+      },
+      {
+        "key": "B",
+        "text": "Plasmodium falciparum",
+        "note": "Tepat: tampak gametosit berbentuk bulan sabit/pisang (banana/crescent-shaped) yang patognomonik untuk P. falciparum."
+      },
+      {
+        "key": "C",
+        "text": "Plasmodium ovale",
+        "note": "Eritrosit membesar, oval, berfimbria dengan titik James/Schüffner."
+      },
+      {
+        "key": "D",
+        "text": "Plasmodium malariae",
+        "note": "Khas ditemukan trofozoit berbentuk pita (band form) dan skizon roset."
+      },
+      {
+        "key": "E",
+        "text": "Plasmodium knowlesi",
+        "note": "Morfologi mirip P. malariae dan P. falciparum dengan siklus demam 24 jam (quotidian)."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Malaria Falciparum",
+    "explanation": "Pada apusan darah tepi tampak jelas gametosit berbentuk bulan sabit atau pisang (crescent/banana-shaped), yang merupakan gambaran patognomonik Plasmodium falciparum. Terapi lini pertama malaria falciparum tanpa komplikasi di Indonesia adalah DHP (Dihidroartemisinin-Piperakuin) selama 3 hari ditambah Primakuin dosis tunggal pada hari ke-1.",
+    "pearl": "Gametosit bentuk pisang/bulan sabit (banana-shaped) → Plasmodium falciparum → DHP 3 hari + Primakuin 1 hari.",
+    "id": "int-174"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Taeniasis Saginata",
+    "image": "images/fr25-taenia-saginata.jpg",
+    "vignette": "Seorang laki-laki, usia 34 tahun, datang ke puskesmas dengan keluhan nyeri perut ringan, mual, dan merasa ada potongan pipih putih bergerak keluar bersama fesesnya sejak 1 minggu terakhir. Pasien mengaku gemar mengonsumsi daging sapi setengah matang. Pada pemeriksaan mikroskopis segmen proglotid gravid ditemukan gambaran seperti pada gambar berikut (cabang uterus lateral >15 buah). Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Taeniasis saginata",
+        "note": "Tepat: riwayat konsumsi daging sapi kurang matang dengan proglotid gravid bercabang uterus lateral >15 (15–30 cabang)."
+      },
+      {
+        "key": "B",
+        "text": "Taeniasis solium",
+        "note": "Ditularkan melalui daging babi kurang matang; proglotid gravid hanya memiliki 7–13 cabang uterus lateral."
+      },
+      {
+        "key": "C",
+        "text": "Askariasis",
+        "note": "Cacing gilig (Nematoda) berbentuk silindris, tidak bersegmen/proglotid."
+      },
+      {
+        "key": "D",
+        "text": "Skistosomiasis",
+        "note": "Trematoda darah yang ditularkan melalui penetrasi serkaria di air tawar."
+      },
+      {
+        "key": "E",
+        "text": "Diphyllobothriasis",
+        "note": "Ditularkan melalui ikan air tawar mentah; uterus berbentuk roset di tengah."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Taeniasis Saginata",
+    "explanation": "Taenia saginata (cacing pita sapi) ditularkan melalui konsumsi daging sapi kurang matang yang mengandung sistiserkus bovis. Ciri khas proglotid gravid T. saginata adalah memiliki percabangan uterus lateral lebih dari 15 cabang (15–30 cabang), berbeda dengan T. solium (7–13 cabang). Terapi pilihan adalah Prazikuantel dosis tunggal.",
+    "pearl": "Daging sapi setengah matang + proglotid gravid >15 cabang uterus → Taeniasis saginata → Prazikuantel.",
+    "id": "int-175"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Fenomena Raynaud",
+    "image": "images/fr25-raynaud.jpg",
+    "vignette": "Seorang perempuan, usia 31 tahun, datang ke poliklinik dengan keluhan jari-jari kedua tangan sering berubah warna menjadi pucat lalu kebiruan disertai rasa baal dan nyeri saat berada di ruangan ber-AC atau mencuci dengan air dingin. Setelah dihangatkan, jari-jari kembali memerah dan berdenyut. Gambaran klinis saat serangan tampak seperti pada gambar berikut. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fenomena Raynaud",
+        "note": "Tepat: perubahan warna trifasik jari tangan (pucat → sianosis → eritema) yang dipicu paparan dingin akibat vasospasme arteriol digitalis."
+      },
+      {
+        "key": "B",
+        "text": "Penyakit Buerger (Tromboangiitis obliterans)",
+        "note": "Khas pada laki-laki perokok berat dengan klaudikasio dan ulkus/gangren iskemik distal."
+      },
+      {
+        "key": "C",
+        "text": "Akrosianosis",
+        "note": "Perubahan warna kebiruan persisten dan tidak nyeri tanpa fase pucat trifasik yang jelas."
+      },
+      {
+        "key": "D",
+        "text": "Eritromelalgia",
+        "note": "Serangan kemerahan, panas, dan nyeri terbakar yang dipicu oleh kehangatan, bukan dingin."
+      },
+      {
+        "key": "E",
+        "text": "Arteritis Takayasu",
+        "note": "Vaskulitis pembuluh besar (aorta dan cabangnya) dengan perbedaan TD ekstremitas dan pulseless disease."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Fenomena Raynaud",
+    "explanation": "Fenomena Raynaud ditandai vasospasme episodik arteriol digitalis yang dipicu dingin atau stres emosional, menimbulkan perubahan warna trifasik klasik: putih/pucat (iskemia/vasokonstriksi) → biru (sianosis/deoksigenasi) → merah (hiperemia reaktif saat reperfusi). Tata laksana awal meliputi hindari dingin dan calcium channel blocker dihidropiridin (mis. nifedipin).",
+    "pearl": "Jari dipicu dingin + perubahan warna trifasik (Putih → Biru → Merah) → Fenomena Raynaud → Hindari dingin + CCB (nifedipin).",
+    "id": "int-176"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Atrial Flutter",
+    "image": "images/fr25-atrial-flutter.jpg",
+    "vignette": "Seorang laki-laki, usia 64 tahun, datang ke IGD dengan keluhan jantung berdebar-debar dan cepat lelah sejak 2 hari yang lalu. Tekanan darah 125/80 mmHg, nadi 76 kali/menit reguler, laju napas 18 kali/menit. Pada pemeriksaan EKG 12 sadapan ditemukan gambaran seperti pada gambar berikut. Apakah interpretasi irama EKG yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Atrial fibrilasi",
+        "note": "Irama irregularly irregular tanpa gelombang P/F yang teratur."
+      },
+      {
+        "key": "B",
+        "text": "Atrial flutter",
+        "note": "Tepat: tampak gelombang flutter berbentuk gigi gergaji (sawtooth pattern) yang jelas di sadapan inferior (II, III, aVF) dengan konduksi AV 4:1."
+      },
+      {
+        "key": "C",
+        "text": "Supraventricular tachycardia (SVT)",
+        "note": "Takikardia QRS sempit reguler cepat (>150 bpm) tanpa gelombang sawtooth."
+      },
+      {
+        "key": "D",
+        "text": "Ventricular tachycardia (VT)",
+        "note": "Takikardia QRS lebar (>0,12 detik) dengan frekuensi tinggi."
+      },
+      {
+        "key": "E",
+        "text": "AV blok derajat 2 Mobitz tipe I",
+        "note": "Pemanjangan interval PR progresif hingga gelombang P tidak diikuti QRS, tanpa gelombang sawtooth."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Atrial Flutter",
+    "explanation": "EKG menunjukkan gambaran klasik gelombang flutter berbentuk gigi gergaji (sawtooth appearance) dengan laju atrium sekitar 300 kali/menit yang paling jelas terlihat pada sadapan inferior (II, III, aVF) disertai blok AV teratur (4:1). Prinsip tata laksana pada pasien stabil meliputi kendali laju (beta-blocker/CCB non-DHP) dan evaluasi antikoagulasi sesuai skor CHA2DS2-VASc.",
+    "pearl": "EKG gelombang gigi gergaji (sawtooth pattern) di lead II, III, aVF → Atrial Flutter.",
+    "id": "int-177"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Abses Hati Amoeba",
+    "vignette": "Seorang laki-laki, usia 42 tahun, datang ke IGD dengan keluhan nyeri perut kanan atas sejak 1 minggu yang lalu disertai demam tinggi dan mual. Pasien memiliki riwayat diare berlendir dan berdarah 3 minggu sebelumnya. Pada pemeriksaan fisik didapatkan hepatomegali dengan nyeri tekan sela iga kanan bawah (Ludwig sign positif). Pemeriksaan feses menemukan trofozoit Entamoeba histolytica. Apakah tata laksana definitif yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Metronidazol",
+        "note": "Tepat: metronidazol (750 mg 3×/hari selama 7–10 hari) adalah terapi lini pertama abses hati amoeba."
+      },
+      {
+        "key": "B",
+        "text": "Mebendazol",
+        "note": "Antelmintik untuk infeksi cacing (nematoda), tidak efektif untuk amoeba."
+      },
+      {
+        "key": "C",
+        "text": "Albendazol",
+        "note": "Antelmintik untuk cacing usus/kista hidatidosa, bukan amoebiasis."
+      },
+      {
+        "key": "D",
+        "text": "Eritromisin",
+        "note": "Antibiotik makrolida, bukan terapi pilihan abses hati amoeba."
+      },
+      {
+        "key": "E",
+        "text": "Doksisiklin",
+        "note": "Tetrasiklin untuk leptospirosis/riketsia/kolera, bukan amoebiasis."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Abses Hati Amoeba",
+    "explanation": "Nyeri perut kanan atas, demam, hepatomegali, Ludwig sign positif (nyeri tekan pada sela iga ke-6 garis aksilaris anterior kanan), dan temuan Entamoeba histolytica khas untuk abses hati amoeba. Tata laksana lini pertama adalah Metronidazol (750 mg 3× sehari selama 7–10 hari) diikuti agen luminal (paromomisin/diloksanid furoat).",
+    "pearl": "Demam + nyeri perut kanan atas + Ludwig sign (+) + E. histolytica → Abses Hati Amoeba → Metronidazol.",
+    "id": "int-178"
   }
 ]

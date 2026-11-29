@@ -258,5 +258,79 @@
     "diagnosis": "Skizofrenia katatonik",
     "explanation": "Pasien menunjukkan gambaran skizofrenia katatonik (F20.2 PPDGJ-III). Kriteria umum skizofrenia terpenuhi dengan adanya halusinasi auditorik imperatif dan waham kejar selama 4 bulan, melampaui batas minimum 1 bulan yang disyaratkan PPDGJ-III. Gambaran klinis saat ini didominasi oleh gejala katatonik berupa mutisme, stupor, posturing, dan waxy flexibility. Berdasarkan PPDGJ-III, diagnosis skizofrenia katatonik mensyaratkan terpenuhinya kriteria umum skizofrenia terlebih dahulu. Gambaran klinis kemudian harus didominasi oleh minimal satu gejala katatonik seperti stupor, gaduh gelisah, posturing, negativisme, rigiditas, waxy flexibility, atau command automatism.",
     "pearl": "Pasien menunjukkan gambaran skizofrenia katatonik (F20."
+  },
+  {
+    "stase": "Psikiatri",
+    "topic": "Bulimia Nervosa",
+    "vignette": "Seorang perempuan, usia 22 tahun, datang ke poliklinik dengan keluhan sering merasa bersalah setiap kali selesai makan dalam jumlah sangat banyak. Pasien mengaku makan berlebihan secara tidak terkontrol minimal 3 kali seminggu selama 4 bulan terakhir, lalu selalu memuntahkannya kembali dengan memasukkan jari ke tenggorokan karena takut berat badannya bertambah. Pemeriksaan fisik didapatkan IMT 31 kg/m² dan erosi enamel gigi. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anoreksia nervosa",
+        "note": "Wajib disertai berat badan sangat rendah (IMT <17,5 kg/m² menurut PPDGJ-III) dan restriksi makan berat."
+      },
+      {
+        "key": "B",
+        "text": "Bulimia nervosa",
+        "note": "Tepat: episode binge eating berulang disertai perilaku kompensasi tidak tepat (memuntahkan makanan), dengan IMT normal hingga berlebih."
+      },
+      {
+        "key": "C",
+        "text": "Binge eating disorder",
+        "note": "Episode makan berlebihan berulang TANPA perilaku kompensasi (tidak memuntahkan/laksatif)."
+      },
+      {
+        "key": "D",
+        "text": "Body dysmorphic disorder",
+        "note": "Preokupasi berlebihan pada cacat fisik tertentu yang sebenarnya minimal/tidak ada."
+      },
+      {
+        "key": "E",
+        "text": "Gangguan obsesif kompulsif",
+        "note": "Pikiran obsesif dan perilaku kompulsif umum, tidak spesifik siklus binge-purge."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Bulimia Nervosa",
+    "explanation": "Bulimia nervosa ditandai oleh episode makan berlebihan (binge eating) yang diikuti perilaku kompensasi tidak tepat untuk mencegah kenaikan berat badan (seperti memuntahkan makanan secara sengaja, penyalahgunaan laksatif, atau olahraga ekstrem). Berbeda dengan anoreksia nervosa (IMT <17,5), pasien bulimia nervosa memiliki IMT normal, overweight, bahkan obesitas.",
+    "pearl": "Binge eating + kompensasi muntah/purging + IMT normal/tinggi (≥17,5) + erosi gigi → Bulimia Nervosa.",
+    "id": "psi-058"
+  },
+  {
+    "stase": "Psikiatri",
+    "topic": "Vaginismus Non-Organik",
+    "vignette": "Seorang perempuan, usia 25 tahun, datang bersama suaminya ke poliklinik karena belum pernah berhasil melakukan penetrasi sejak menikah 6 bulan yang lalu. Setiap kali hendak berhubungan seksual, pasien merasa sangat takut dan otot sekitar vagina menegang kaku sehingga penis tidak dapat masuk sama sekali. Pemeriksaan ginekologi tidak menemukan kelainan anatomi maupun infeksi. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dispareunia non-organik",
+        "note": "Nyeri saat berhubungan seksual di mana penetrasi umumnya masih dapat terjadi."
+      },
+      {
+        "key": "B",
+        "text": "Vaginismus non-organik",
+        "note": "Tepat: spasme/kekakuan involunter otot dasar panggul sekitar vagina yang menghalangi penetrasi tanpa kelainan organik."
+      },
+      {
+        "key": "C",
+        "text": "Kurangnya hasrat seksual (hipoaktif)",
+        "note": "Penurunan minat/fantasi seksual, bukan spasme otot vagina saat penetrasi."
+      },
+      {
+        "key": "D",
+        "text": "Disfungsi orgasme",
+        "note": "Kesulitan mencapai orgasme setelah stimulasi seksual adekuat."
+      },
+      {
+        "key": "E",
+        "text": "Gangguan panik",
+        "note": "Serangan kecemasan akut berulang yang tidak terbatas pada situasi penetrasi seksual."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Vaginismus Non-Organik",
+    "explanation": "Vaginismus non-organik (F52.5 pada PPDGJ-III) adalah spasme involunter otot-otot sekitar vagina yang menyebabkan penutupan lubang vagina sehingga penetrasi tidak mungkin dilakukan atau sangat nyeri, tanpa ditemukan penyebab organik. Tata laksana meliputi psikoterapi, relaksasi otot dasar panggul, dan dilatasi bertahap.",
+    "pearl": "Takut berhubungan + otot vagina kaku/spasme sehingga tidak bisa penetrasi + anatomi normal → Vaginismus non-organik.",
+    "id": "psi-059"
   }
 ]
