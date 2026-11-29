@@ -1842,253 +1842,68 @@ function renderMateriDetail(data) {
 // =========================================================
 // BACKSOUND FOKUS BELAJAR (TOPBAR POPOVER, OFFLINE, 0 IKLAN)
 // =========================================================
-(function initMusicPlayer() {
-  const fab = $('musicFab');
-  const panel = $('musicPanel');
-  if (!fab || !panel) return;
+(function initLofiBgm() {
+  const btn = musicFab;
+  if (!btn) return;
 
-  fab.onclick = (e) => {
+  const STORAGE_MUTE = 'uknpdpd_bgm_muted';
+  const bgm = new Audio('./audio/lofi.mp3');
+  bgm.loop = true;
+  bgm.volume = 0.35;
+  bgm.preload = 'auto';
+
+  let isMuted = localStorage.getItem(STORAGE_MUTE) === '1';
+
+  function updateBtn() {
+    btn.textContent = isMuted ? '🔇' : '🔊';
+    btn.title = isMuted ? 'Nyalakan Backsound' : 'Senyapkan Backsound';
+    btn.setAttribute('aria-label', btn.title);
+    btn.classList.toggle('playing', !isMuted && !bgm.paused);
+  }
+
+  function tryPlay() {
+    if (isMuted || document.hidden) return;
+    bgm.play().then(updateBtn).catch(() => {});
+  }
+
+  // Mulai otomatis pada interaksi pertama (aturan autoplay browser)
+  const unlock = () => {
+    tryPlay();
+    window.removeEventListener('pointerdown', unlock);
+    window.removeEventListener('keydown', unlock);
+  };
+  window.addEventListener('pointerdown', unlock, { passive: true });
+  window.addEventListener('keydown', unlock, { passive: true });
+
+  // Tombol senyapkan / nyalakan saja
+  btn.onclick = (e) => {
     e.stopPropagation();
-    panel.classList.toggle('hidden');
-  };
-  $('btnCloseMusic').onclick = () => panel.classList.add('hidden');
-  document.addEventListener('click', (e) => {
-    if (!panel.classList.contains('hidden') && !panel.contains(e.target) && e.target !== fab) {
-      panel.classList.add('hidden');
-    }
-  });
-
-  // Tab switch: Playlist Cozy (Full) vs Backsound (Offline)
-  document.querySelectorAll('.music-tab').forEach((tab) => {
-    tab.onclick = () => {
-      document.querySelectorAll('.music-tab').forEach((t) => t.classList.remove('active'));
-      tab.classList.add('active');
-      const target = tab.dataset.mtab;
-      $('musicTabPlaylist').classList.toggle('hidden', target !== 'playlist');
-      $('musicTabFocus').classList.toggle('hidden', target !== 'focus');
-    };
-  });
-
-  // Curated Full-Length Cozy Study Playlist (Audius, 0 Iklan, Auto-Next)
-  const COZY_PLAYLIST = [
-    { id: '724a9By', title: 'Cozy Soft Piano & Strings', artist: 'tobyjaguar', dur: '3:00' },
-    { id: 'xQKyY1X', title: 'Deep & Sweet Piano', artist: 'Marc Corominas', dur: '2:18' },
-    { id: '4zKq9', title: 'Mind Sound (Acoustic Relax)', artist: 'Mind Sounds', dur: '3:52' },
-    { id: '7A9O9', title: 'Study Lofi Chill', artist: 'StudyChill', dur: '2:44' },
-    { id: 'v73XR', title: 'Coffee & Jazz Cafe', artist: 'lofi universe', dur: '2:44' }
-  ];
-
-  const cozyListEl = $('cozyTrackList');
-  const cozyAudio = $('cozyAudio');
-  const cozyNpBox = $('cozyNowPlaying');
-  let currentCozyIdx = -1;
-
-  function updateFabState() {
-    const playing = (cozyAudio && !cozyAudio.paused && !cozyAudio.ended) || Boolean(activeFocusType);
-    fab.classList.toggle('playing', playing);
-  }
-
-  function playCozyTrack(idx) {
-    if (idx < 0 || idx >= COZY_PLAYLIST.length) return;
-    stopFocusSound();
-    currentCozyIdx = idx;
-    const tr = COZY_PLAYLIST[idx];
-    cozyListEl.querySelectorAll('.music-track-item').forEach((b, i) => {
-      b.classList.toggle('active', i === idx);
-    });
-    $('cozyNpTitle').textContent = tr.title;
-    $('cozyNpArtist').textContent = `${tr.artist} • Full (${tr.dur})`;
-    cozyNpBox.classList.remove('hidden');
-    cozyAudio.src = `https://api.audius.co/v1/tracks/${tr.id}/stream?app_name=uknpdpd_prep`;
-    cozyAudio.play().catch(() => {});
-    updateFabState();
-  }
-
-  if (cozyListEl && cozyAudio) {
-    COZY_PLAYLIST.forEach((tr, idx) => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'music-track-item';
-      btn.innerHTML = `
-        <div class="music-track-meta">
-          <strong>${tr.title}</strong>
-          <span>${tr.artist} • ${tr.dur}</span>
-        </div>
-        <span>▶</span>
-      `;
-      btn.onclick = () => playCozyTrack(idx);
-      cozyListEl.appendChild(btn);
-    });
-    cozyAudio.addEventListener('play', updateFabState);
-    cozyAudio.addEventListener('pause', updateFabState);
-    cozyAudio.addEventListener('ended', () => {
-      playCozyTrack((currentCozyIdx + 1) % COZY_PLAYLIST.length);
-    });
-  }
-
-  let focusCtx = null;
-  let focusGain = null;
-  let focusNodes = [];
-  let focusTimer = null;
-  let activeFocusType = null;
-
-  function stopFocusSound() {
-    if (focusTimer) {
-      clearInterval(focusTimer);
-      focusTimer = null;
-    }
-    focusNodes.forEach((n) => {
-      try { if (n.stop) n.stop(); } catch (_) {}
-      try { n.disconnect(); } catch (_) {}
-    });
-    focusNodes = [];
-    activeFocusType = null;
-    document.querySelectorAll('.focus-btn').forEach((b) => b.classList.remove('active'));
-    fab.classList.remove('playing');
-  }
-
-  function playMelodicNote(freq, startTime, duration, style) {
-    if (!focusCtx || !focusGain) return;
-    const osc = focusCtx.createOscillator();
-    const osc2 = focusCtx.createOscillator();
-    const filter = focusCtx.createBiquadFilter();
-    const env = focusCtx.createGain();
-
-    if (style === 'piano') {
-      osc.type = 'triangle';
-      osc2.type = 'sine';
-      osc.frequency.setValueAtTime(freq, startTime);
-      osc2.frequency.setValueAtTime(freq * 2, startTime);
-      filter.type = 'lowpass';
-      filter.frequency.setValueAtTime(1600, startTime);
-      filter.frequency.exponentialRampToValueAtTime(420, startTime + duration);
-
-      env.gain.setValueAtTime(0.0001, startTime);
-      env.gain.linearRampToValueAtTime(0.28, startTime + 0.025);
-      env.gain.exponentialRampToValueAtTime(0.0008, startTime + duration);
+    isMuted = !isMuted;
+    localStorage.setItem(STORAGE_MUTE, isMuted ? '1' : '0');
+    if (isMuted) {
+      bgm.pause();
     } else {
-      // Warm acoustic guitar fingerstyle pluck
-      osc.type = 'sawtooth';
-      osc2.type = 'triangle';
-      osc.frequency.setValueAtTime(freq, startTime);
-      osc2.frequency.setValueAtTime(freq, startTime);
-      filter.type = 'lowpass';
-      filter.frequency.setValueAtTime(2200, startTime);
-      filter.frequency.exponentialRampToValueAtTime(340, startTime + duration * 0.75);
-
-      env.gain.setValueAtTime(0.0001, startTime);
-      env.gain.linearRampToValueAtTime(0.22, startTime + 0.012);
-      env.gain.exponentialRampToValueAtTime(0.0008, startTime + duration);
+      tryPlay();
     }
-
-    const subGain = focusCtx.createGain();
-    subGain.gain.value = style === 'piano' ? 0.25 : 0.5;
-
-    osc.connect(filter);
-    osc2.connect(subGain);
-    subGain.connect(filter);
-    filter.connect(env);
-    env.connect(focusGain);
-
-    osc.start(startTime);
-    osc2.start(startTime);
-    osc.stop(startTime + duration + 0.05);
-    osc2.stop(startTime + duration + 0.05);
-  }
-
-  function startFocusSound(type) {
-    if (activeFocusType === type) {
-      stopFocusSound();
-      return;
-    }
-    if (cozyAudio && !cozyAudio.paused) cozyAudio.pause();
-    stopFocusSound();
-    const AudioCtx = window.AudioContext || window.webkitAudioContext;
-    if (!focusCtx) focusCtx = new AudioCtx();
-    if (focusCtx.state === 'suspended') focusCtx.resume();
-
-    focusGain = focusCtx.createGain();
-    const vol = (Number($('focusVolume').value) || 45) / 100;
-    focusGain.gain.value = vol * 0.45;
-    focusGain.connect(focusCtx.destination);
-
-    if (type === 'rain' || type === 'brown') {
-      const bufferSize = focusCtx.sampleRate * 3;
-      const buffer = focusCtx.createBuffer(1, bufferSize, focusCtx.sampleRate);
-      const data = buffer.getChannelData(0);
-      let lastOut = 0;
-      for (let i = 0; i < bufferSize; i++) {
-        const white = Math.random() * 2 - 1;
-        if (type === 'brown') {
-          data[i] = (lastOut + 0.02 * white) / 1.02;
-          lastOut = data[i];
-          data[i] *= 3.2;
-        } else {
-          data[i] = white * 0.45;
-        }
-      }
-      const noise = focusCtx.createBufferSource();
-      noise.buffer = buffer;
-      noise.loop = true;
-
-      const filter = focusCtx.createBiquadFilter();
-      filter.type = type === 'rain' ? 'bandpass' : 'lowpass';
-      filter.frequency.value = type === 'rain' ? 1100 : 320;
-      filter.Q.value = type === 'rain' ? 0.6 : 1.0;
-
-      noise.connect(filter);
-      filter.connect(focusGain);
-      noise.start();
-      focusNodes.push(noise, filter, focusGain);
-    } else if (type === 'piano' || type === 'guitar') {
-      // Progresi akor santai: Cmaj7 -> Am7 -> Fmaj7 -> G6
-      const chords = type === 'piano'
-        ? [
-            [261.63, 329.63, 392.00, 493.88, 523.25], // Cmaj7
-            [220.00, 261.63, 329.63, 392.00, 440.00], // Am7
-            [174.61, 220.00, 261.63, 329.63, 349.23], // Fmaj7
-            [196.00, 246.94, 293.66, 329.63, 392.00]  // G6
-          ]
-        : [
-            [130.81, 196.00, 246.94, 329.63, 392.00, 329.63], // Cmaj7 fingerstyle
-            [110.00, 164.81, 220.00, 261.63, 329.63, 261.63], // Am7
-            [174.61, 220.00, 261.63, 329.63, 261.63, 220.00], // Fmaj7
-            [196.00, 246.94, 293.66, 392.00, 293.66, 246.94]  // G6
-          ];
-      let chordIdx = 0;
-      const stepSec = type === 'piano' ? 0.55 : 0.38;
-      const barMs = Math.round(chords[0].length * stepSec * 1000) + (type === 'piano' ? 400 : 120);
-
-      const scheduleBar = () => {
-        if (!focusCtx || activeFocusType !== type) return;
-        const now = focusCtx.currentTime + 0.05;
-        const notes = chords[chordIdx % chords.length];
-        notes.forEach((f, idx) => {
-          playMelodicNote(f, now + idx * stepSec, type === 'piano' ? 2.4 : 1.7, type);
-        });
-        chordIdx++;
-      };
-      scheduleBar();
-      focusTimer = setInterval(scheduleBar, barMs);
-      focusNodes.push(focusGain);
-    }
-
-    activeFocusType = type;
-    document.querySelectorAll('.focus-btn').forEach((b) => {
-      b.classList.toggle('active', b.dataset.sound === type);
-    });
-    fab.classList.add('playing');
-  }
-
-  document.querySelectorAll('.focus-btn').forEach((btn) => {
-    btn.onclick = () => startFocusSound(btn.dataset.sound);
-  });
-  $('btnStopFocus').onclick = stopFocusSound;
-  $('focusVolume').oninput = () => {
-    if (focusGain) {
-      focusGain.gain.value = ((Number($('focusVolume').value) || 0) / 100) * 0.35;
-    }
+    updateBtn();
   };
+
+  // Otomatis berhenti saat keluar tab, pencet tombol Home di HP, atau menutup browser
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      bgm.pause();
+      updateBtn();
+    } else if (!isMuted) {
+      tryPlay();
+    }
+  });
+  window.addEventListener('pagehide', () => {
+    bgm.pause();
+  });
+
+  bgm.addEventListener('play', updateBtn);
+  bgm.addEventListener('pause', updateBtn);
+  updateBtn();
 })();
 
 // =========================================================
