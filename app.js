@@ -373,7 +373,8 @@ async function hydrateMissingBanks() {
     let pool = Array.isArray(fallbackQuestions) ? fallbackQuestions : null;
     if (!pool) {
       try {
-        const res = await fetch('./questions.json');
+        const bust = manifest?.version ? `?v=${encodeURIComponent(manifest.version)}` : `?t=${Date.now()}`;
+        const res = await fetch('./questions.json' + bust, { cache: 'no-store' });
         if (res.ok) {
           pool = await res.json();
           fallbackQuestions = pool;
@@ -798,8 +799,14 @@ async function startSession(overrideBatch = null) {
   try {
     if (selectedMode === 'practice') {
       if (selectedStase === 'Pernah Salah') {
+        if (Object.keys(wrongBank).length < wrongIds.size) {
+          await hydrateMissingBanks();
+        }
         sessionQuestions = Object.values(wrongBank);
       } else if (selectedStase === 'Bookmark') {
+        if (Object.keys(savedBank).length < savedIds.size) {
+          await hydrateMissingBanks();
+        }
         sessionQuestions = Object.values(savedBank);
       } else {
         const staseObj = getSelectedStaseObj();
