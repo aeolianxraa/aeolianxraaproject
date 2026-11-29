@@ -495,6 +495,13 @@ async function init() {
   showView('viewLanding');
   bindEvents();
   initAuthAndSync();
+  const isOnlineNow = typeof navigator === 'undefined' || navigator.onLine !== false;
+  if (isOnlineNow && manifest?.version && localStorage.getItem('uknpdpd_bank_version') !== manifest.version) {
+    wrongBank = {};
+    bookmarkBank = {};
+    localStorage.setItem('uknpdpd_bank_version', manifest.version);
+    clearActiveBatchCache();
+  }
   hydrateMissingBanks();
 }
 
