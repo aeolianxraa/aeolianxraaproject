@@ -1,5 +1,5 @@
 import { firebaseConfig } from './firebase-config.js?v=24';
-import { createFirebaseClient, formatAuthError } from './firebase-client.js?v=25';
+import { createFirebaseClient, formatAuthError } from './firebase-client.js?v=41';
 import {
   STORAGE_KEYS,
   normalizeStreak,
@@ -74,6 +74,270 @@ let lastSessionWrongQuestions = [];
 function getSeriousTier() {
   return SERIOUS_TIERS[selectedSeriousTier] || SERIOUS_TIERS.lite;
 }
+
+// =========================================================
+// SISTEM RANK, LEVEL UP, XP ANTI-SPAM & LEADERBOARD HARIAN
+// =========================================================
+const STORAGE_XP = 'uknpdpd_user_xp';
+const STORAGE_DAILY_STATS = 'uknpdpd_daily_stats';
+const STORAGE_XP_CLAIMED_TODAY = 'uknpdpd_xp_claimed_today';
+const STORAGE_BONUS_COOLDOWN = 'uknpdpd_bonus_cooldown';
+
+const RANK_TIERS = [
+  { level: 1, name: 'Koas Baru', icon: '🩺', minXp: 0 },
+  { level: 2, name: 'Koas Jaga', icon: '📋', minXp: 300 },
+  { level: 3, name: 'Dokter Internship', icon: '💉', minXp: 800 },
+  { level: 4, name: 'Dokter Umum', icon: '⚕️', minXp: 1600 },
+  { level: 5, name: 'Residen Senior', icon: '🏅', minXp: 3000 },
+  { level: 6, name: 'Spesialis', icon: '🎖️', minXp: 5000 },
+  { level: 7, name: 'Konsulen', icon: '👑', minXp: 8000 },
+  { level: 8, name: 'One Shot Legend', icon: '🔥', minXp: 12000 }
+];
+
+let userXp = Math.max(0, Math.floor(Number(localStorage.getItem(STORAGE_XP)) || 0));
+let sessionStartTimeMs = 0;
+
+function getRankInfo(xpVal = userXp) {
+  const safeXp = Math.max(0, Math.floor(Number(xpVal) || 0));
+  let cur = RANK_TIERS[0];
+  let next = null;
+  for (let i = 0; i < RANK_TIERS.length; i++) {
+    if (safeXp >= RANK_TIERS[i].minXp) {
+      cur = RANK_TIERS[i];
+      next = RANK_TIERS[i + 1] || null;
+    }
+  }
+  const span = next ? (next.minXp - cur.minXp) : 1;
+  const pct = next ? Math.min(100, Math.round(((safeXp - cur.minXp) / span) * 100)) : 100;
+  return { ...cur, xp: safeXp, nextMinXp: next ? next.minXp : null, progressPct: pct };
+}
+
+function getLocalTodayKey() {
+  const d = new Date();
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+function loadDailyStats() {
+  const today = getLocalTodayKey();
+  try {
+    const parsed = JSON.parse(localStorage.getItem(STORAGE_DAILY_STATS) || '{}');
+    if (parsed && parsed.date === today) {
+      return {
+        date: today,
+        answered: Math.max(0, Math.floor(Number(parsed.answered) || 0)),
+        correct: Math.max(0, Math.floor(Number(parsed.correct) || 0))
+      };
+    }
+  } catch (_) {}
+  return { date: today, answered: 0, correct: 0 };
+}
+
+function saveDailyStats(stats) {
+  localStorage.setItem(STORAGE_DAILY_STATS, JSON.stringify(stats));
+}
+
+function loadClaimedTodaySet() {
+  const today = getLocalTodayKey();
+  try {
+    const parsed = JSON.parse(localStorage.getItem(STORAGE_XP_CLAIMED_TODAY) || '{}');
+    if (parsed && parsed.date === today && Array.isArray(parsed.ids)) {
+      return new Set(parsed.ids);
+    }
+  } catch (_) {}
+  return new Set();
+}
+
+function saveClaimedTodaySet(setObj) {
+  localStorage.setItem(STORAGE_XP_CLAIMED_TODAY, JSON.stringify({
+    date: getLocalTodayKey(),
+    ids: [...setObj].slice(-1000)
+  }));
+}
+
+function renderRankUI() {
+  const info = getRankInfo(userXp);
+  const daily = loadDailyStats();
+  const acc = daily.answered > 0 ? Math.round((daily.correct / daily.answered) * 100) : 0;
+  if ($('landRankIcon')) $('landRankIcon').textContent = info.icon;
+  if ($('landRankName')) $('landRankName').textContent = info.name;
+  if ($('landRankLevel')) $('landRankLevel').textContent = `Lv. ${info.level}`;
+  if ($('landRankBar')) $('landRankBar').style.width = `${info.progressPct}%`;
+  if ($('landRankXpText')) {
+    const xpLabel = info.nextMinXp ? `${info.xp.toLocaleString('id-ID')} / ${info.nextMinXp.toLocaleString('id-ID')} XP` : `${info.xp.toLocaleString('id-ID')} XP (MAX)`;
+    $('landRankXpText').textContent = `${xpLabel} • Hari ini: ${daily.answered} soal (${acc}% benar)`;
+  }
+}
+
+function awardSessionXpAndStats({ mode, tierKey, total, answeredCount, correctCount, abortedByCheat, elapsedSec, correctQIds }) {
+  const prevRank = getRankInfo(userXp);
+  const daily = loadDailyStats();
+  const claimedSet = loadClaimedTodaySet();
+
+  // Anti-spam: hitung hanya soal unik hari ini untuk XP per-soal
+  let freshCorrect = 0;
+  (correctQIds || []).forEach((qid) => {
+    if (!claimedSet.has(qid)) {
+      claimedSet.add(qid);
+      freshCorrect++;
+    }
+  });
+  saveClaimedTodaySet(claimedSet);
+
+  // Update statistik harian (hanya soal yang benar-benar dijawab & tidak terlalu instan)
+  const validPace = elapsedSec >= Math.max(5, answeredCount * 1.5);
+  if (answeredCount > 0 && validPace) {
+    daily.answered += answeredCount;
+    daily.correct += correctCount;
+    saveDailyStats(daily);
+  }
+
+  let perQRate = 3;
+  if (mode === 'serious') {
+    perQRate = tierKey === 'uknpdpd' ? 6 : (tierKey === 'medium' ? 5 : 4);
+  }
+  const perQXp = freshCorrect * perQRate;
+
+  let bonusXp = 0;
+  let antiSpamNote = '';
+  const pct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
+
+  if (mode === 'cbt' || mode === 'serious') {
+    const minAnsweredRatio = mode === 'serious' ? 0.6 : 0.5;
+    const minAnswered = Math.max(1, Math.ceil(total * minAnsweredRatio));
+    const minSec = mode === 'cbt' ? Math.max(180, answeredCount * 3) : Math.max(60, answeredCount * 3);
+
+    // Cooldown anti-spam: maks 1x bonus per mode/tier setiap 30 menit
+    const cdKey = `${mode}_${tierKey || 'std'}`;
+    let cdMap = {};
+    try { cdMap = JSON.parse(localStorage.getItem(STORAGE_BONUS_COOLDOWN) || '{}'); } catch (_) {}
+    const lastBonusMs = Number(cdMap[cdKey]) || 0;
+    const inCooldown = (Date.now() - lastBonusMs) < (30 * 60 * 1000);
+
+    if (abortedByCheat) {
+      antiSpamNote = '⚠️ Bonus XP dibatalkan karena pelanggaran Anti-Cheat.';
+    } else if (answeredCount < minAnswered || elapsedSec < minSec) {
+      antiSpamNote = `⚠️ Bonus XP tidak diberikan (Anti-Spam: minimal ${minAnswered} soal terjawab & durasi wajar).`;
+    } else if (inCooldown) {
+      antiSpamNote = '⏳ Bonus XP sesi sedang cooldown (maks 1× bonus per 30 menit).';
+    } else {
+      if (mode === 'cbt') {
+        if (pct >= 40) bonusXp = 120;
+        else antiSpamNote = 'ℹ️ Akurasi minimal 40% untuk bonus selesai Tryout CBT.';
+      } else if (mode === 'serious') {
+        const passed = pct >= 60;
+        if (tierKey === 'uknpdpd') bonusXp = passed ? 700 : 450;
+        else if (tierKey === 'medium') bonusXp = passed ? 260 : 180;
+        else bonusXp = passed ? 120 : 80;
+      }
+      if (bonusXp > 0) {
+        cdMap[cdKey] = Date.now();
+        localStorage.setItem(STORAGE_BONUS_COOLDOWN, JSON.stringify(cdMap));
+      }
+    }
+  }
+
+  const gainedXp = perQXp + bonusXp;
+  if (gainedXp > 0) {
+    userXp += gainedXp;
+    localStorage.setItem(STORAGE_XP, String(userXp));
+  }
+  const newRank = getRankInfo(userXp);
+  const leveledUp = newRank.level > prevRank.level;
+
+  renderRankUI();
+  syncDailyLeaderboardIfLoggedIn();
+
+  return { gainedXp, perQXp, bonusXp, antiSpamNote, prevRank, newRank, leveledUp };
+}
+
+async function syncDailyLeaderboardIfLoggedIn() {
+  try {
+    if (!currentUser || !isUserVerified(currentUser) || !firebaseClient?.isReady()) return;
+    const daily = loadDailyStats();
+    if (daily.answered <= 0) return;
+    const info = getRankInfo(userXp);
+    const rawName = (currentUser.email || 'Dokter').split('@')[0];
+    const displayName = rawName.charAt(0).toUpperCase() + rawName.slice(1);
+    await firebaseClient.saveDailyLeaderboardEntry(currentUser.uid, {
+      date: daily.date,
+      displayName,
+      answered: daily.answered,
+      correct: daily.correct,
+      xp: info.xp,
+      level: info.level,
+      rankName: info.name,
+      rankIcon: info.icon
+    });
+  } catch (_) {}
+}
+
+async function openLeaderboardModal() {
+  const modal = $('leaderboardModal');
+  if (!modal) return;
+  modal.classList.remove('hidden');
+
+  const info = getRankInfo(userXp);
+  const daily = loadDailyStats();
+  const acc = daily.answered > 0 ? Math.round((daily.correct / daily.answered) * 100) : 0;
+  if ($('lbDateSub')) $('lbDateSub').textContent = `Tanggal ${daily.date} • Diurutkan dari soal terbanyak & % benar`;
+  if ($('lbMySummary')) {
+    const nextTxt = info.nextMinXp ? `${info.xp.toLocaleString('id-ID')} / ${info.nextMinXp.toLocaleString('id-ID')} XP` : `${info.xp.toLocaleString('id-ID')} XP (MAX)`;
+    $('lbMySummary').innerHTML = `
+      <div class="lb-me-row">
+        <span class="lb-me-icon">${info.icon}</span>
+        <div class="lb-me-info">
+          <strong>${info.name} <span class="rank-lv-pill">Lv. ${info.level}</span></strong>
+          <span>${nextTxt} • Hari ini: <strong>${daily.answered} soal</strong> (${acc}% benar)</span>
+        </div>
+      </div>
+      <div class="progress-track progress-thin" style="margin-top:8px;">
+        <div class="progress-fill" style="width:${info.progressPct}%"></div>
+      </div>
+    `;
+  }
+
+  const wrap = $('lbListWrap');
+  if (!wrap) return;
+  wrap.innerHTML = '<p class="subtitle" style="text-align:center;padding:16px 0;">Memuat peringkat hari ini...</p>';
+
+  try {
+    if (!firebaseClient?.isReady()) {
+      await firebaseClient?.init?.();
+    }
+    if (!firebaseClient?.isReady()) {
+      wrap.innerHTML = '<p class="subtitle" style="text-align:center;padding:14px;">Leaderboard membutuhkan koneksi internet &amp; akun Firebase aktif.</p>';
+      return;
+    }
+    const rows = await firebaseClient.fetchDailyLeaderboard(daily.date, 20);
+    if (!rows.length) {
+      wrap.innerHTML = '<p class="subtitle" style="text-align:center;padding:18px;">Belum ada yang menyelesaikan soal hari ini. Jadilah #1 hari ini! 🚀</p>';
+      return;
+    }
+    wrap.innerHTML = rows.map((r, idx) => {
+      const medal = idx === 0 ? '🥇' : (idx === 1 ? '🥈' : (idx === 2 ? '🥉' : `#${idx + 1}`));
+      const isMe = currentUser && r.uid === currentUser.uid;
+      return `
+        <div class="lb-row ${isMe ? 'lb-row-me' : ''}">
+          <div class="lb-rank">${medal}</div>
+          <div class="lb-user">
+            <strong>${r.displayName}${isMe ? ' (Kamu)' : ''}</strong>
+            <span>${r.rankIcon} ${r.rankName} • Lv.${r.level} • ${r.xp.toLocaleString('id-ID')} XP</span>
+          </div>
+          <div class="lb-score">
+            <strong>${r.answered} soal</strong>
+            <span class="lb-acc">${r.accuracy}% benar</span>
+          </div>
+        </div>
+      `;
+    }).join('');
+  } catch (err) {
+    wrap.innerHTML = '<p class="subtitle" style="text-align:center;padding:14px;">Belum dapat memuat leaderboard (pastikan Firestore Rules untuk <code>leaderboard_daily</code> sudah dipublikasikan).</p>';
+  }
+}
+
 
 function playResultAudio(kind) {
   try {
@@ -434,6 +698,8 @@ function getCurrentUserStateSnapshot() {
     wrongIds: [...wrongIds],
     savedIds: [...savedIds],
     streak: loadStreak(),
+    xp: userXp,
+    dailyStats: loadDailyStats(),
     theme: localStorage.getItem(STORAGE_THEME) === 'light' ? 'light' : 'dark'
   };
 }
@@ -444,6 +710,14 @@ function applyUserStateToUi(state) {
   const nextSaved = new Set(Array.isArray(safeState.savedIds) ? safeState.savedIds : []);
   const nextMastered = new Set(Array.isArray(safeState.masteredIds) ? safeState.masteredIds : []);
   const nextMap = isPlainObject(safeState.masteredStaseMap) ? { ...safeState.masteredStaseMap } : {};
+  const srvXp = Math.max(0, Math.floor(Number(safeState.xp) || 0));
+  if (srvXp > userXp) { userXp = srvXp; localStorage.setItem(STORAGE_XP, String(userXp)); }
+  if (safeState.dailyStats && safeState.dailyStats.date === getLocalTodayKey()) {
+    const curD = loadDailyStats();
+    const mAns = Math.max(curD.answered, Math.floor(Number(safeState.dailyStats.answered) || 0));
+    const mCor = Math.max(curD.correct, Math.floor(Number(safeState.dailyStats.correct) || 0));
+    saveDailyStats({ date: curD.date, answered: mAns, correct: Math.min(mAns, mCor) });
+  }
 
   const nextWrongBank = {};
   for (const id of nextWrong) {
@@ -714,6 +988,7 @@ function updateLandingDashboard() {
   if ($('landStatPct')) $('landStatPct').textContent = `${pct}%`;
   if ($('landStatBar')) $('landStatBar').style.width = `${pct}%`;
   if ($('landStatWrong')) $('landStatWrong').textContent = wrongIds.size;
+  renderRankUI();
 }
 
 function showView(viewId) {
@@ -968,6 +1243,7 @@ async function startSession(overrideBatch = null) {
   flagged = new Set();
   isReviewing = false;
   isSessionActive = true;
+  sessionStartTimeMs = Date.now();
   showHighlight = false;
   comboCount = 0;
   cheatStrikes = 0;
@@ -1224,6 +1500,43 @@ function finishSession(opts = {}) {
   const wrong = total - correct;
   const pct = Math.round((correct / total) * 100);
 
+  const answeredCount = Object.keys(answers).length;
+  const correctQIds = sessionQuestions.filter((q) => answers[q.id] === q.answer).map((q) => q.id);
+  const elapsedSec = sessionStartTimeMs ? Math.max(0, Math.round((Date.now() - sessionStartTimeMs) / 1000)) : 0;
+  const xpRes = awardSessionXpAndStats({
+    mode: selectedMode,
+    tierKey: selectedMode === 'serious' ? getSeriousTier().key : null,
+    total,
+    answeredCount,
+    correctCount: correct,
+    abortedByCheat,
+    elapsedSec,
+    correctQIds
+  });
+  const luBanner = $('levelUpBanner');
+  if (luBanner) {
+    if (xpRes.leveledUp) {
+      luBanner.classList.remove('hidden');
+      $('luTitle').textContent = `⬆️ LEVEL UP! ${xpRes.newRank.icon} ${xpRes.newRank.name} (Lv. ${xpRes.newRank.level})`;
+      $('luSub').textContent = `Total XP kamu sekarang ${xpRes.newRank.xp.toLocaleString('id-ID')} XP!`;
+      playResultAudio('pass');
+    } else {
+      luBanner.classList.add('hidden');
+    }
+  }
+  const xpBox = $('resXpBox');
+  if (xpBox) {
+    xpBox.classList.remove('hidden');
+    const parts = [];
+    if (xpRes.gainedXp > 0) {
+      parts.push(`✨ <strong>+${xpRes.gainedXp} XP</strong> (${xpRes.perQXp} XP soal + ${xpRes.bonusXp} XP bonus)`);
+    } else {
+      parts.push('✨ <strong>+0 XP</strong>');
+    }
+    if (xpRes.antiSpamNote) parts.push(`<div class="res-xp-note">${xpRes.antiSpamNote}</div>`);
+    xpBox.innerHTML = parts.join('');
+  }
+
   $('resScore').textContent = `${pct}%`;
   $('resCorrect').textContent = correct;
   $('resWrong').textContent = wrong;
@@ -1447,6 +1760,16 @@ function bindEvents() {
   };
 
   $('btnFinish').onclick = () => finishSession();
+
+
+  if ($('btnQuickLeaderboard')) $('btnQuickLeaderboard').onclick = openLeaderboardModal;
+  if ($('btnOpenLeaderboardCard')) $('btnOpenLeaderboardCard').onclick = openLeaderboardModal;
+  if ($('btnCloseLeaderboard')) $('btnCloseLeaderboard').onclick = () => $('leaderboardModal')?.classList.add('hidden');
+  if ($('leaderboardModal')) {
+    $('leaderboardModal').onclick = (e) => {
+      if (e.target === $('leaderboardModal')) $('leaderboardModal').classList.add('hidden');
+    };
+  }
 
   $('btnReviewAll').onclick = () => {
     isReviewing = true;

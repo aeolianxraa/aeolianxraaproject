@@ -286,6 +286,12 @@ export function createFirebaseClient(options = {}) {
         count: clean.streak.count,
         lastDate: clean.streak.lastDate
       },
+      xp: Math.max(0, Math.floor(Number(state?.xp) || 0)),
+      dailyStats: {
+        date: String(state?.dailyStats?.date || ''),
+        answered: Math.max(0, Math.floor(Number(state?.dailyStats?.answered) || 0)),
+        correct: Math.max(0, Math.floor(Number(state?.dailyStats?.correct) || 0))
+      },
       theme: clean.theme,
       updatedAt: nowTs
     };
@@ -315,6 +321,56 @@ export function createFirebaseClient(options = {}) {
     }
   }
 
+  async function saveDailyLeaderboardEntry(uid, entry) {
+    if (!uid || !entry?.date) return false;
+    const { fsMod } = await requireReady();
+    const docId = `${entry.date}__${uid}`;
+    const ref = fsMod.doc(db, 'leaderboard_daily', docId);
+    const answered = Math.max(0, Math.floor(Number(entry.answered) || 0));
+    const correct = Math.min(answered, Math.max(0, Math.floor(Number(entry.correct) || 0)));
+    const accuracy = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+    await fsMod.setDoc(ref, {
+      uid,
+      date: String(entry.date).slice(0, 10),
+      displayName: String(entry.displayName || 'Dokter Muda').trim().slice(0, 40),
+      answered,
+      correct,
+      accuracy,
+      xp: Math.max(0, Math.floor(Number(entry.xp) || 0)),
+      level: Math.max(1, Math.floor(Number(entry.level) || 1)),
+      rankName: String(entry.rankName || 'Koas Baru').slice(0, 32),
+      rankIcon: String(entry.rankIcon || '🩺').slice(0, 8),
+      updatedAt: fsMod.serverTimestamp()
+    }, { merge: true });
+    return true;
+  }
+
+  async function fetchDailyLeaderboard(dateStr, maxCount = 20) {
+    const { fsMod } = await requireReady();
+    const colRef = fsMod.collection(db, 'leaderboard_daily');
+    const q = fsMod.query(colRef, fsMod.where('date', '==', String(dateStr).slice(0, 10)));
+    const snap = await fsMod.getDocs(q);
+    const rows = [];
+    snap.forEach((docSnap) => {
+      const d = docSnap.data() || {};
+      if ((Number(d.answered) || 0) > 0) {
+        rows.push({
+          uid: d.uid || '',
+          displayName: d.displayName || 'Dokter Muda',
+          answered: Number(d.answered) || 0,
+          correct: Number(d.correct) || 0,
+          accuracy: Number(d.accuracy) || 0,
+          xp: Number(d.xp) || 0,
+          level: Number(d.level) || 1,
+          rankName: d.rankName || 'Koas Baru',
+          rankIcon: d.rankIcon || '🩺'
+        });
+      }
+    });
+    rows.sort((a, b) => (b.answered - a.answered) || (b.accuracy - a.accuracy) || (b.xp - a.xp));
+    return rows.slice(0, maxCount);
+  }
+
   return {
     isConfigured,
     isReady,
@@ -327,6 +383,8 @@ export function createFirebaseClient(options = {}) {
     resendVerification,
     reloadUser,
     fetchUserProgress,
-    saveUserProgress
+    saveUserProgress,
+    saveDailyLeaderboardEntry,
+    fetchDailyLeaderboard
   };
 }

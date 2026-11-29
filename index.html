@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=54" />
+  <link rel="stylesheet" href="styles.css?v=41" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -90,10 +90,31 @@
         </div>
       </section>
 
+      <!-- Rank & XP Banner -->
+      <section class="rank-banner-card" id="landingRankCard">
+        <div class="rank-banner-left">
+          <span class="rank-icon-lg" id="landRankIcon">🩺</span>
+          <div>
+            <div class="rank-title-row">
+              <strong id="landRankName">Koas Baru</strong>
+              <span class="rank-lv-pill" id="landRankLevel">Lv. 1</span>
+            </div>
+            <div class="rank-xp-meta" id="landRankXpText">0 / 300 XP • 0 soal hari ini</div>
+          </div>
+        </div>
+        <div class="rank-banner-right">
+          <div class="progress-track progress-thin">
+            <div class="progress-fill" id="landRankBar" style="width: 0%"></div>
+          </div>
+          <button class="btn-secondary btn-sm" id="btnOpenLeaderboardCard" type="button">🏆 Leaderboard Hari Ini</button>
+        </div>
+      </section>
+
       <!-- Akses Cepat -->
       <section class="landing-quick-wrap">
         <div class="landing-quick-title">Akses Cepat</div>
         <div class="landing-quick-row">
+          <button class="quick-pill" id="btnQuickLeaderboard" type="button">🏆 Leaderboard</button>
           <button class="quick-pill" id="btnQuickWrong" type="button">🎯 Latih Pernah Salah</button>
           <button class="quick-pill" id="btnQuickSaved" type="button">★ Buka Bookmark</button>
           <button class="quick-pill" id="btnQuickNeuro" type="button">🧠 Materi Neurologi</button>
@@ -384,6 +405,12 @@
         </div>
         <p id="resSummary" class="subtitle"></p>
 
+        <div id="levelUpBanner" class="level-up-banner hidden">
+          <div class="lu-title" id="luTitle">⬆️ LEVEL UP!</div>
+          <p class="lu-sub" id="luSub"></p>
+        </div>
+        <div id="resXpBox" class="res-xp-box hidden"></div>
+
         <div class="result-breakdown">
           <div class="rb-item rb-correct">
             <strong id="resCorrect">0</strong>
@@ -456,6 +483,26 @@
         <div id="navGrid" class="nav-grid"></div>
       </div>
     </div>
+    <!-- LEADERBOARD & RANK MODAL -->
+    <div id="leaderboardModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="lbModalTitle">
+      <div class="modal-content lb-modal-content">
+        <div class="modal-header">
+          <div>
+            <strong id="lbModalTitle">🏆 Leaderboard Hari Ini</strong>
+            <div class="auth-modal-sub" id="lbDateSub">Peringkat berdasarkan soal terbanyak &amp; akurasi hari ini</div>
+          </div>
+          <button id="btnCloseLeaderboard" class="btn-icon" type="button" title="Tutup">✕</button>
+        </div>
+        <div id="lbMySummary" class="lb-my-summary"></div>
+        <div id="lbListWrap" class="lb-list-wrap">
+          <p class="subtitle">Memuat peringkat hari ini...</p>
+        </div>
+        <div class="lb-footnote">
+          🛡️ <strong>Anti-Spam XP:</strong> Latihan (+3 XP/benar, maks 1×/soal/hari) • Tryout CBT (+120 XP bonus, min 50% terjawab &amp; 3 mnt) • Mode Serius Lite/Medium/UKNPDPD (+80/+180/+450 XP, hingga <strong>+700 XP</strong> bila lolos UKNPDPD!).
+        </div>
+      </div>
+    </div>
+
     <!-- AUTH & CLOUD SYNC MODAL -->
     <div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
       <div class="modal-content auth-modal-content">
@@ -580,6 +627,6 @@
     </div>
   </div>
 
-  <script type="module" src="app.js?v=54"></script>
+  <script type="module" src="app.js?v=41"></script>
 </body>
 </html>
