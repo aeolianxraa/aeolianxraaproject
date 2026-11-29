@@ -4075,7 +4075,7 @@
       },
       {
         "key": "B",
-        "text": "Siprofloksasin 2x500 mg oral Rekap UKMPPD Agustus 2024 | 2",
+        "text": "Siprofloksasin 2x500 mg oral",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -4337,7 +4337,7 @@
       },
       {
         "key": "D",
-        "text": "Herpes simplex virus Rekap UKMPPD Agustus 2024 | 5",
+        "text": "Herpes simplex virus",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -4486,7 +4486,7 @@
       },
       {
         "key": "E",
-        "text": "Skin prick test Rekap UKMPPD Agustus 2024 | 7",
+        "text": "Skin prick test",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -4549,7 +4549,7 @@
       },
       {
         "key": "C",
-        "text": "Tinea capitis Rekap UKMPPD Agustus 2024 | 8",
+        "text": "Tinea capitis",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -4806,7 +4806,7 @@
       },
       {
         "key": "D",
-        "text": "Levotiroksin Rekap UKMPPD Agustus 2024 | 11",
+        "text": "Levotiroksin",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -4883,7 +4883,7 @@
       },
       {
         "key": "E",
-        "text": "Syndrome of inappropriate ADH secretion Rekap UKMPPD Agustus 2024 | 12",
+        "text": "Syndrome of inappropriate ADH secretion",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -5233,7 +5233,7 @@
       },
       {
         "key": "C",
-        "text": "Kejang Rekap UKMPPD Agustus 2024 | 17",
+        "text": "Kejang",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -5408,7 +5408,7 @@
       },
       {
         "key": "B",
-        "text": "Hiperamonemia Rekap UKMPPD Agustus 2024 | 19",
+        "text": "Hiperamonemia",
         "note": "Tepat sesuai klinis dan pembahasan."
       },
       {
@@ -5428,7 +5428,7 @@
       }
     ],
     "answer": "B",
-    "diagnosis": "Hiperamonemia Rekap UKMPPD Agustus 2024 | 19",
+    "diagnosis": "Hiperamonemia",
     "explanation": "Pasien pada kasus ini mengalami Reye syndrome. Penyakit ini merupakan ensefalopati hepatikum yang biasanya dicetuskan akibat konsumsi aspirin pada masa kanak-kanak. Hepar pasien belum dapat memetabolisme aspirin sehingga terjadi gangguan hepar yang parah. Hal ini menyebabkan hepar tidak dapat memetabolisme amonia dan menyebabkan peningkatan amonia dalam darah (hyperammonemia). Ammonia yang tinggi dapat menembus sawar darah otak dan menyebabkan ensefalopati."
   },
   {
@@ -5506,7 +5506,7 @@
   {
     "id": "int-023",
     "stase": "Interna",
-    "vignette": "Bila HBV DNA >20.000 IU/mL dan ALT >2 kali batas atas nilai normal: observasi selama tiga bulan, bila tidak serokonversi dapat dimulai terapi 2. Keadaan lainnya: observasi setiap 3 bulan, terapi dimulai bila ditemukan inflamasi sedang-berat atau fibrosis signifikan Referensi: PNPK Hepatitis B 2019, Kemenkes 9. Ny. Emelia, usia 45 tahun datang ke klinik pratama untuk follow up rutin. Pasien memiliki riwayat peningkatan enzim hati pada hasil lab sebelumnya. Pasien tidak memiliki gejala saat ini dan tidak memiliki riwayat muntah darah maupun BAB berdarah. Pemeriksaan fisik tidak menunjukkan jaundice maupun asites. Saat ini pemeriksaan lab menunjukkan SGOT 90 IU/mL, SGPT 150 IU/mL, HBsAg (-), dan anti-HCV (+). Langkah selanjutnya yang paling tepat pada kasus ini adalah…",
+    "vignette": "Ny. Emelia, usia 45 tahun datang ke klinik pratama untuk follow up rutin. Pasien memiliki riwayat peningkatan enzim hati pada hasil lab sebelumnya. Pasien tidak memiliki gejala saat ini dan tidak memiliki riwayat muntah darah maupun BAB berdarah. Pemeriksaan fisik tidak menunjukkan jaundice maupun asites. Saat ini pemeriksaan lab menunjukkan SGOT 90 IU/mL, SGPT 150 IU/mL, HBsAg (-), dan anti-HCV (+). Langkah selanjutnya yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -5542,7 +5542,7 @@
   {
     "id": "int-024",
     "stase": "Interna",
-    "vignette": "PNPK Hepatitis C 2019, Kemenkes 2. Juknis Pemeriksaan Hepatitis B dan C menggunakan TCM 2022, Kemenkes 10. Tn. Owen, usia 50 tahun datang ke klinik dengan rasa tidak nyaman pada perutnya sejak 6 bulan yang lalu dan diperburuk sejak 2 minggu yang lalu. Pasien juga melaporkan penurunan berat badan padahal makan dengan porsi normal, demam hilang timbul, dan perut sering terasa begah. Pada pemeriksaan ditemukan adanya jaundice disertai dengan abdomen yang cembung. Shifting dullness (+), hepar tidak teraba. Dokter melakukan pemeriksaan lab dan ditemukan anti-HCV (+). Diagnosis yang paling mungkin pada kasus ini adalah…",
+    "vignette": "Tn. Owen, usia 50 tahun datang ke klinik dengan rasa tidak nyaman pada perutnya sejak 6 bulan yang lalu dan diperburuk sejak 2 minggu yang lalu. Pasien juga melaporkan penurunan berat badan padahal makan dengan porsi normal, demam hilang timbul, dan perut sering terasa begah. Pada pemeriksaan ditemukan adanya jaundice disertai dengan abdomen yang cembung. Shifting dullness (+), hepar tidak teraba. Dokter melakukan pemeriksaan lab dan ditemukan anti-HCV (+). Diagnosis yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -5974,7 +5974,7 @@
   {
     "id": "int-033",
     "stase": "Interna",
-    "vignette": "Juknis Pengendalian Leptospirosis 2017, Kemenkes 2. Pedoman Penggunaan Antibiotik 2021, Permenkes 6. Tn. Wyatt, usia 45 tahun datang ke IGD dengan keluhan demam tinggi sejak 5 hari yang lalu. Keluhan disertai dengan kulit yang semakin menguning. Pasien bekerja sebagai pembersih selokan. Pada pemeriksaan fisik kulit pasien tampak menguning dengan sklera ikterik. Pemeriksaan lab menunjukkan peningkatan bilirubin total, AST dan ALT. Tata laksana yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Wyatt, usia 45 tahun datang ke IGD dengan keluhan demam tinggi sejak 5 hari yang lalu. Keluhan disertai dengan kulit yang semakin menguning. Pasien bekerja sebagai pembersih selokan. Pada pemeriksaan fisik kulit pasien tampak menguning dengan sklera ikterik. Pemeriksaan lab menunjukkan peningkatan bilirubin total, AST dan ALT. Tata laksana yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -6179,7 +6179,7 @@
       },
       {
         "key": "E",
-        "text": "Kontinu Rekap UKMPPD Agustus 2024 | 28",
+        "text": "Kontinu",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -6707,7 +6707,7 @@
       },
       {
         "key": "B",
-        "text": "Gips dan antibiotik Rekap UKMPPD Agustus 2024 | 35",
+        "text": "Gips dan antibiotik",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -6933,7 +6933,7 @@
       },
       {
         "key": "D",
-        "text": "Infeksi Rekap UKMPPD Agustus 2024 | 38",
+        "text": "Infeksi",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -7350,7 +7350,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Hematoma subdural Rekap UKMPPD Agustus 2024 | 43",
+        "text": "Hematoma subdural",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -7437,7 +7437,7 @@
       },
       {
         "key": "D",
-        "text": "Sinekia posterior Rekap UKMPPD Agustus 2024 | 44",
+        "text": "Sinekia posterior",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -7489,7 +7489,7 @@
   {
     "id": "mat-004",
     "stase": "Mata",
-    "vignette": "Anisomiopia: perbedaan antara kiri dan kanan sebanyak 3 dioptri 2. Anisoastigmatisme: perbedaan antara kiri dan kanan sebanyak 2 dioptri 3. Anisohiperopia: perbedaan antara kiri dan kanan sebanyak 1,5 dioptri Pada kasus ini pasien masih dapat dikembalikan visusnya hingga 6/6 sehingga belum menderita ambliopia. Referensi: Basic and Clinical Science Course, AAO 4. Ny. Graciella, usia 27 tahun datang ke IGD dengan keluhan pembengkakan pada palpebra superotemporal mata kiri yang sulit dibuka sepenuhnya. Keluhan disertai dengan rasa nyeri, demam, dan kemerahan di daerah tersebut. Pasien memiliki riwayat luka robek pada area palpebra kiri akibat kecelakaan 1 minggu yang lalu dan telah dijahit oleh dokter. Diagnosis yang paling tepat pada kasus ini adalah…",
+    "vignette": "Ny. Graciella, usia 27 tahun datang ke IGD dengan keluhan pembengkakan pada palpebra superotemporal mata kiri yang sulit dibuka sepenuhnya. Keluhan disertai dengan rasa nyeri, demam, dan kemerahan di daerah tersebut. Pasien memiliki riwayat luka robek pada area palpebra kiri akibat kecelakaan 1 minggu yang lalu dan telah dijahit oleh dokter. Diagnosis yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -7504,7 +7504,7 @@
       },
       {
         "key": "C",
-        "text": "Selulitis preseptal Rekap UKMPPD Agustus 2024 | 45",
+        "text": "Selulitis preseptal",
         "note": "Tepat sesuai klinis dan pembahasan."
       },
       {
@@ -7519,7 +7519,7 @@
       }
     ],
     "answer": "C",
-    "diagnosis": "Selulitis preseptal Rekap UKMPPD Agustus 2024 | 45",
+    "diagnosis": "Selulitis preseptal",
     "explanation": "Selulitis preseptal adalah infeksi pada jaringan yang terletak pada sisi anterior dari septum orbita. Infeksi ini biasanya terjadi akibat inokulasi langsung (seperti pada keadaan trauma), penyebaran dari infeksi lain (seperti dakriosistitis, dakrioadenitis, dll), dan penyebaran hematogen. Luka robekan pada palpebra pasien dapat menjadi pintu masuk infeksi yang dialami oleh pasien pada kasus ini."
   },
   {
@@ -7778,7 +7778,7 @@
   {
     "id": "psi-004",
     "stase": "Psikiatri",
-    "vignette": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4657308/ 2. https://www.drugs.com/drug-interactions/diazepam-with-fluoxetine-862-0-1115- 0.html?professional=1 3. https://www.drugs.com/drug-interactions/amitriptyline-with-diazepam-168-0-862- 0.html?professional=1 2. Tn. Raiden, usia 30 tahun datang ke dokter dengan keluhan palpitasi, keringat dingin, dan rasa cemas setiap kali ia harus bertemu orang baru atau bila ia harus berbicara di depan umum. Pasien sebisa mungkin menghindari situasi-situasi tersebut. Pasien berganti pekerjaan beberapa kali akibat ketakutan ini. Pasien menyangkal merasa sesak napas maupun tercekik. Terapi yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Raiden, usia 30 tahun datang ke dokter dengan keluhan palpitasi, keringat dingin, dan rasa cemas setiap kali ia harus bertemu orang baru atau bila ia harus berbicara di depan umum. Pasien sebisa mungkin menghindari situasi-situasi tersebut. Pasien berganti pekerjaan beberapa kali akibat ketakutan ini. Pasien menyangkal merasa sesak napas maupun tercekik. Terapi yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -7865,7 +7865,7 @@
       },
       {
         "key": "C",
-        "text": "Gangguan bipolar episode kini depresi Rekap UKMPPD Agustus 2024 | 49",
+        "text": "Gangguan bipolar episode kini depresi",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -7886,7 +7886,7 @@
   {
     "id": "psi-007",
     "stase": "Psikiatri",
-    "vignette": "PPDGJ-III 2. DSM-V-TR 5. Tn. Emiliano, usia 35 tahun dibawa ke RS karena mendengar suara-suara yang mengatakan bahwa tetangganya akan membunuhnya. Keadaan ini sudah ia rasakan sejak 6 bulan yang lalu. Ia yakin bahwa orang sekitarnya berusaha menyakitinya sehingga ia selalu curiga. Pasien tidak memiliki riwayat penggunaan narkoba. Diagnosis yang paling mungkin pada kasus ini adalah…",
+    "vignette": "Tn. Emiliano, usia 35 tahun dibawa ke RS karena mendengar suara-suara yang mengatakan bahwa tetangganya akan membunuhnya. Keadaan ini sudah ia rasakan sejak 6 bulan yang lalu. Ia yakin bahwa orang sekitarnya berusaha menyakitinya sehingga ia selalu curiga. Pasien tidak memiliki riwayat penggunaan narkoba. Diagnosis yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -8127,7 +8127,7 @@
       },
       {
         "key": "E",
-        "text": "Fase laten memanjang Rekap UKMPPD Agustus 2024 | 52",
+        "text": "Fase laten memanjang",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -8246,7 +8246,7 @@
   {
     "id": "psi-017",
     "stase": "Psikiatri",
-    "vignette": "Berikan infus oksitosin 20-40 IU dalam 1 L cairan kristaloid 2. Lakukan eksplorasi digital / aspirasi vakum / kuretase 3. Beri antibiotik profilaksis Referensi: Buku Saku Pelayanan Kesehatan Ibu di Fasilitas Kesehatan Dasar dan Rujukan 5. Ny. Emmy, usia 27 tahun dibawa ke RS dirujuk dari bidan setempat karena plasenta sulit keluar sejak 1 jam yang lalu. Pada pemeriksaan fisik tampak klem yang masih menjepit tali pusat. Perasat Kustner (+). His masih ada hilang timbul. Tata laksana yang paling tepat dilakukan adalah…",
+    "vignette": "Ny. Emmy, usia 27 tahun dibawa ke RS dirujuk dari bidan setempat karena plasenta sulit keluar sejak 1 jam yang lalu. Pada pemeriksaan fisik tampak klem yang masih menjepit tali pusat. Perasat Kustner (+). His masih ada hilang timbul. Tata laksana yang paling tepat dilakukan adalah…",
     "keywords": [],
     "options": [
       {
@@ -8369,7 +8369,7 @@
       },
       {
         "key": "C",
-        "text": "Ketuban pecah dini Rekap UKMPPD Agustus 2024 | 55",
+        "text": "Ketuban pecah dini",
         "note": "Tepat sesuai klinis dan pembahasan."
       },
       {
@@ -8384,7 +8384,7 @@
       }
     ],
     "answer": "C",
-    "diagnosis": "Ketuban pecah dini Rekap UKMPPD Agustus 2024 | 55",
+    "diagnosis": "Ketuban pecah dini",
     "explanation": "Pasien pada kasus ini mengalami ketuban pecah dini, yakni selaput ketuban yang ruptur tanpa disertai dengan tanda inpartu (pembukaan serviks disertai dengan kontraksi uterus ritmik). Air ketuban yang berada di dalam liang vagina dapat dibuktikan dengan beberapa cara seperti: uji kertas lakmus (nitrazine test) menjadi biru, fern test menunjukkan gambar bentuk pakis, dan rapid test."
   },
   {
@@ -8426,7 +8426,7 @@
   {
     "id": "psi-022",
     "stase": "Psikiatri",
-    "vignette": "Metronidazole 2 g single dose (pilihan pertama) 2. Metronidazole 2x500 mg/hari selama 7 hari 3. Klindamisin 2x300 mg/hari selama 7 hari Referensi: Pedoman Nasional Penanganan IMS 2016, Kemenkes 10. Ny. Cheyenne, usia 60 tahun datang ke dokter kandungan karena perdarahan post- menopause yang telah terjadi sejak beberapa bulan yang lalu. Pasien memiliki riwayat melahirkan 4 kali per vaginam dan telah menikah selama 17 tahun. Pada pemeriksaan inspekulo ditemukan massa pada serviks yang mudah berdarah bila disentuh. Biopsi massa menunjukkan adanya sel anaplastik. Etiologi yang paling mungkin pada kasus ini adalah…",
+    "vignette": "Ny. Cheyenne, usia 60 tahun datang ke dokter kandungan karena perdarahan post- menopause yang telah terjadi sejak beberapa bulan yang lalu. Pasien memiliki riwayat melahirkan 4 kali per vaginam dan telah menikah selama 17 tahun. Pada pemeriksaan inspekulo ditemukan massa pada serviks yang mudah berdarah bila disentuh. Biopsi massa menunjukkan adanya sel anaplastik. Etiologi yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -8524,7 +8524,7 @@
       },
       {
         "key": "E",
-        "text": "Bronkodilator dan kortikosteroid Rekap UKMPPD Agustus 2024 | 57",
+        "text": "Bronkodilator dan kortikosteroid",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -8596,7 +8596,7 @@
       },
       {
         "key": "E",
-        "text": "Zanamivir 4x10 mg/hari Rekap UKMPPD Agustus 2024 | 58",
+        "text": "Zanamivir 4x10 mg/hari",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -8715,7 +8715,7 @@
   {
     "id": "int-049",
     "stase": "Interna",
-    "vignette": "PNPK Tata Laksana Tuberkulosis 2020, Kemenkes 2. Juknis Penatalaksanaan TB Resisten Obat di Indonesia 2020, Kemenkes 3. Surat Edaran HK 02.02/III.1/936/2021 tentang Perubahan Alur Diagnosis dan Pengobatan Tuberkulosis di Indonesia 8. Tn. Desmond, usia 65 tahun datang ke IGD dengan keluhan sesak napas. Ia memiliki riwayat tersedak 1 hari yang lalu. Pasien saat ini batuk berdahak dengan sputum berwarna kehijauan. Pada pemeriksaan tampak adanya distress napas dengan SpO2 85%. Auskultasi menunjukkan penurunan suara napas pada lapang paru kanan bawah. Tata laksana awal yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Desmond, usia 65 tahun datang ke IGD dengan keluhan sesak napas. Ia memiliki riwayat tersedak 1 hari yang lalu. Pasien saat ini batuk berdahak dengan sputum berwarna kehijauan. Pada pemeriksaan tampak adanya distress napas dengan SpO2 85%. Auskultasi menunjukkan penurunan suara napas pada lapang paru kanan bawah. Tata laksana awal yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -8761,7 +8761,7 @@
       },
       {
         "key": "B",
-        "text": "Tension pneumotoraks Rekap UKMPPD Agustus 2024 | 60",
+        "text": "Tension pneumotoraks",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -11305,7 +11305,7 @@
       }
     ],
     "answer": "E",
-    "diagnosis": "Resusitasi cairan intravena Jawaban yang paling tepat untuk tata ",
+    "diagnosis": "Resusitasi cairan intravena Jawaban yang paling tepat untuk tata",
     "explanation": "1. Pilihan A: Masase uterus o Alasan kurang tepat: Masase uterus berguna untuk merangsang kontraksi uterus pada kasus perdarahan postpartum yang disebabkan oleh atonia uteri. Namun, pada kasus ini, penyebab perdarahan adalah robekan pada perineum dan portio, bukan atonia uteri. 2. Pilihan B: Tampon vagina o Alasan kurang tepat: Tampon vagina dapat digunakan untuk menghentikan perdarahan lokal, tetapi ini bukan langkah awal pada kondisi pasien dengan tanda-tanda hipovolemia. Prioritas utama adalah stabilisasi hemodinamik dengan resusitasi cairan. 3. Pilihan C: Uterotonika o Alasan kurang tepat: Uterotonika digunakan untuk mengatasi perdarahan akibat atonia uteri. Namun, pada kasus ini, penyebab perdarahan adalah laserasi perineum dan robekan pada portio, sehingga uterotonika tidak relevan. 4. Pilihan D: Jahit perineum o Alasan kurang tepat: Menjahit perineum dan robekan portio adalah tind"
   },
   {
@@ -14842,7 +14842,7 @@
       },
       {
         "key": "E",
-        "text": "Ablasi laser Tata laksana yang paling tepat untuk kasus ini adalah:",
+        "text": "Ablasi laser",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -14878,7 +14878,7 @@
       },
       {
         "key": "E",
-        "text": "Antihistamin oral setiap malam Tata laksana yang paling tepat untuk kasus ini adalah:",
+        "text": "Antihistamin oral setiap malam",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -14914,7 +14914,7 @@
       },
       {
         "key": "E",
-        "text": "Gaya hidup Penyebab erupsi yang paling tepat pada kasus ini adalah:",
+        "text": "Gaya hidup",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -14950,7 +14950,7 @@
       },
       {
         "key": "E",
-        "text": "Antibiotik intravena dan IVFD jumlah besar Tata laksana yang paling tepat untuk pasien ini adalah:",
+        "text": "Antibiotik intravena dan IVFD jumlah besar",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -15247,42 +15247,6 @@
     "explanation": "Mari kita analisis soal ini dengan format yang terstruktur. Analisis Soal Pasien berusia 40 tahun datang dengan rasa lelah, nyeri perut kanan atas, warna urin yang gelap, dan ikterus. Hasil laboratorium menunjukkan peningkatan ALT dan AST, serta HBsAg (+) dan IgM anti-HBc (+), yang menunjukkan bahwa pasien ini sedang mengalami infeksi hepatitis B akut (IgM anti-HBc menunjukkan infeksi akut). Diagnosis & Clinical Reasoning • Hepatitis B akut adalah infeksi virus hepatitis B yang bersifat sementara dan sering kali dapat sembuh dengan sendirinya pada pasien dewasa yang sehat. • Pada hepatitis B akut, penanganan biasanya bersifat suportif karena sebagian besar pasien akan sembuh tanpa komplikasi. Pengobatan definitif dengan antivirus seperti lamivudin atau interferon alfa tidak diperlukan pada kasus hepatitis B akut kecuali jika terjadi komplikasi berat seperti hepatitis fulminan atau jika h"
   },
   {
-    "id": "int-101",
-    "stase": "Interna",
-    "vignette": "Hepatoprotektor berfungsi melindungi dan membantu regenerasi sel-sel hati, sehingga lebih spesifik terhadap etiologi kasus hepatitis akut ini. 2. Antiemetik memang dapat diberikan untuk mengurangi gejala mual, tetapi bukan merupakan terapi utama dalam tatalaksana suportif hepatitis, yang intinya adalah mendukung fungsi hati selama infeksi. Revisi Jawaban",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Hepatitis neonatorum",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Alagille syndrome",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Atresia biliaris",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "D",
-        "text": "Defisiensi alpha-1 antitrypsin",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Kista koledokus",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "C",
-    "diagnosis": "Atresia biliaris",
-    "explanation": "E. Kista koledokus Mari kita bahas soal ini dengan format yang terstruktur. Analisis Soal Bayi perempuan berusia 6 minggu datang dengan ikterus yang persisten, feses berwarna pucat seperti dempul, urin gelap, dan hepatomegali. Pemeriksaan laboratorium menunjukkan peningkatan bilirubin direk dan total, dan USG memperlihatkan triangular cord sign. Diagnosis & Clinical Reasoning • Ikterus yang menetap, feses pucat, urin gelap, dan peningkatan bilirubin direk pada bayi menandakan adanya obstruksi pada saluran empedu atau masalah pada ekskresi bilirubin, yang umum pada atresia bilier. • Triangular cord sign pada USG adalah tanda khas dari atresia biliaris, yang muncul sebagai jaringan fibrotik yang menutupi area porta hepatis. Ini merupakan temuan diagnostik penting yang sering terlihat pada atresia biliaris. • Atresia biliaris adalah penyebab paling umum dari ikterus kolestatik yang persiste"
-  },
-  {
     "id": "int-102",
     "stase": "Interna",
     "vignette": "Tn. Markus, usia 45 tahun datang ke klinik dengan keluhan dada terasa terbakar dan rasa asam di mulut. Keluhan dirasakan terutama setelah makan atau ketika berbaring. Keluhan ini telah berlangsung selama beberapa bulan terakhir dan semakin mengganggu aktivitas sehari- hari. Pasien sudah menjalani pengobatan PPI tanpa perbaikan. Pada pemeriksaan endoskopi dokter ditemukan mucosal break pada esofagus dan ulkus pada gaster. Diagnosis utama yang paling tepat pada kasus ini adalah…",
@@ -15500,78 +15464,6 @@
     "explanation": "Mari kita analisis kasus ini berdasarkan informasi yang diberikan. Analisis Soal Pasien berusia 45 tahun dengan keluhan benjolan hilang timbul di area selangkangan kanan. Benjolan tersebut muncul saat berdiri dan hilang saat berbaring, yang mengindikasikan adanya hernia yang dapat kembali ke posisinya saat tidak ada tekanan (reponibel). Pasien tidak mengalami demam, dan hasil pemeriksaan fisik menunjukkan hasil thumb test (+) dan benjolan teraba di ujung jari pada finger test. Diagnosis & Clinical Reasoning • Hernia reponibel mengacu pada hernia yang bisa kembali ke posisi normal saat berbaring atau ketika tekanan hilang. • Berdasarkan pemeriksaan fisik: o Thumb test (+) dan benjolan teraba di ujung jari (finger test) merupakan tanda-tanda yang mengarah pada hernia inguinalis lateralis. o Ziemann test di mana massa teraba di telunjuk biasanya juga menunjukkan adanya hernia inguinalis lat"
   },
   {
-    "id": "int-108",
-    "stase": "Interna",
-    "vignette": "Nyeri perut kanan atas, 2. Demam, dan 3. Ikterus. Pasien ini memiliki ketiga gejala tersebut, yang sangat sesuai dengan kolangitis. Selain itu, nyeri yang memberat setelah makan menunjukkan adanya masalah pada sistem hepatobilier, dan hipoalbuminemia dapat terjadi pada pasien dengan kolangitis akibat peradangan atau obstruksi pada saluran empedu. Jawaban yang Benar",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Kolelitiasis",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Kolesistitis",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Koledokolitiasis",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Kolangitis",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "E",
-        "text": "Pankreatitis akut",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "D",
-    "diagnosis": "Kolangitis",
-    "explanation": "E. Hepatitis Mari kita bahas soal ini dengan analisis yang mendalam sesuai dengan gejala dan hasil pemeriksaan yang ada. Analisis Kasus Pasien adalah seorang wanita berusia 45 tahun yang datang dengan keluhan nyeri perut kanan atas, demam, dan kulit kuning (ikterus). Pasien juga melaporkan urin gelap dan BAB berwarna pucat (dempul), yang menunjukkan adanya obstruksi di saluran empedu. Hasil USG sebelumnya menunjukkan acoustic shadows, yang biasanya menunjukkan adanya batu empedu. USG saat ini menunjukkan adanya penebalan dinding duktus biliaris, yang dapat mengindikasikan adanya peradangan atau infeksi pada saluran empedu. Gejala Klinis dan Hasil Pemeriksaan Gejala klinis seperti nyeri perut kanan atas, ikterus, urin gelap, BAB dempul, serta demam sangat mengarah pada kolangitis. Kolangitis, terutama kolangitis akut, sering disebabkan oleh obstruksi batu pada duktus koledokus yang kemudi"
-  },
-  {
-    "id": "int-109",
-    "stase": "Interna",
-    "vignette": "DM yang tidak terkontrol: Pasien dengan kadar gula darah tinggi lebih rentan terhadap infeksi jamur karena imunitas yang terganggu. 2. Merokok berat: Merokok dapat mengganggu flora normal mulut dan meningkatkan risiko infeksi jamur. Jawaban yang Benar",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Siprofloksasin",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Albendazol",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Metronidazol",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "D",
-        "text": "Doksisiklin",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Kloramfenikol",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "C",
-    "diagnosis": "Metronidazol",
-    "explanation": "E. Azithromisin Berdasarkan gejala klinis dan hasil mikroskopi feses, mari kita analisis kasus ini. Analisis Klinis Pasien adalah seorang pria berusia 28 tahun dengan diare sebanyak 10 kali/hari selama 4 hari. Keluhan lain termasuk perut terasa bergas dan bau flatus seperti telur busuk. Pemeriksaan mikroskopi feses menunjukkan trofozoit berflagel berbentuk seperti buah pir, yang merupakan gambaran khas dari Giardia lamblia. Giardiasis adalah infeksi usus yang disebabkan oleh protozoa Giardia lamblia, yang sering ditemukan pada pasien dengan diare berbau busuk dan gejala gastrointestinal lainnya. Bentuk trofozoit dari Giardia terlihat berbentuk seperti buah pir dengan flagel di bawah mikroskop, menjadikannya khas untuk diagnosis ini. Tata Laksana yang Tepat C. Metronidazol adalah pilihan terapi yang paling tepat untuk giardiasis. Metronidazol bekerja efektif melawan protozoa seperti Giard"
-  },
-  {
     "id": "int-110",
     "stase": "Interna",
     "vignette": "Tn. Juan, usia 37 tahun dibawa ke IGD dengan keluhan muntah kehitaman berkali-kali sejak pagi. Pada pemeriksaan pasien tampak lemas dan tidak dapat mengenali tempat dan waktu. Rekam medik pasien menunjukkan riwayat sirosis hepatis. TD 80/50 mmHg, HR 110 kali/menit, RR 20 kali/menit, suhu afebris. Hb pasien 8 g/dL. Tata laksana awal yang paling tepat adalah…",
@@ -15676,7 +15568,7 @@
       }
     ],
     "answer": "E",
-    "diagnosis": "Sinus preaurikularis terinfeksi Berdasarkan gambar dan deskripsi ",
+    "diagnosis": "Sinus preaurikularis terinfeksi Berdasarkan gambar dan deskripsi",
     "explanation": "Berdasarkan gambar dan deskripsi klinis yang diberikan, pasien ini kemungkinan memiliki sinus preaurikularis terinfeksi. Analisis Klinis • Usia dan Lokasi: Pasien adalah anak berusia 8 tahun dengan bengkak, nyeri, dan keluarnya cairan kuning di depan telinga kanan. Lokasi dan riwayat keluarnya cairan mengarah ke sinus preaurikularis yang mengalami infeksi. • Riwayat Lubang di Depan Telinga: Sinus preaurikularis merupakan kelainan kongenital yang berupa lubang kecil atau saluran di depan telinga. Kelainan ini sering tidak menimbulkan gejala kecuali terjadi infeksi. • Keluhan saat Ini: Nyeri, bengkak, dan keluarnya cairan mengindikasikan adanya infeksi pada sinus preaurikularis tersebut, sehingga menimbulkan tanda peradangan lokal. Diagnosis E. Sinus preaurikularis terinfeksi adalah diagnosis yang paling tepat untuk kasus ini. Penjelasan Mengapa Jawaban E Tepat • Sinus preaurikularis merup"
   },
   {
@@ -16652,7 +16544,7 @@
       }
     ],
     "answer": "E",
-    "diagnosis": "Mengizinkan keluarga memandikan tanpa ditemani petugas pemandian ",
+    "diagnosis": "Mengizinkan keluarga memandikan tanpa ditemani petugas pemandian",
     "explanation": "Analisis Singkat Soal: • Pasien: Ny. Anabel, 33 tahun, meninggal di IGD akibat sepsis yang tidak tertolong. • Situasi: o Keluarga ingin jenazah dimandikan oleh perempuan. o Rumah sakit hanya memiliki pemandi jenazah laki-laki. o Keluarga menawarkan untuk memandikan jenazah sendiri jika tidak ada pemandi perempuan. • Permasalahan: Bagaimana dokter harus bertindak dalam menghormati keinginan keluarga sambil memastikan prosedur keamanan dan protokol rumah sakit terpenuhi. Jawaban yang Benar: E. Mengizinkan keluarga memandikan tanpa ditemani petugas pemandian Penjelasan Alasan Jawaban: • Penghormatan Terhadap Hak dan Keinginan Keluarga: o Keluarga memiliki hak untuk memandikan jenazah anggota mereka sesuai dengan keyakinan agama dan budaya. o Mengizinkan keluarga memandikan jenazah menghormati nilai-nilai religius mereka, terutama jika rumah sakit tidak dapat menyediakan pemandi perempuan. •"
   },
   {
@@ -16832,7 +16724,7 @@
       }
     ],
     "answer": "E",
-    "diagnosis": "Multistage sampling Analisis Singkat Soal: • Peneliti: Dr. Zion, ",
+    "diagnosis": "Multistage sampling Analisis Singkat Soal: • Peneliti: Dr. Zion,",
     "explanation": "Analisis Singkat Soal: • Peneliti: Dr. Zion, melakukan studi penyakit menular di sebuah provinsi. • Pendekatan Pengambilan Sampel: o Tahap 1: Memilih 10 kecamatan dari total 100 kecamatan di provinsi. o Tahap 2: Dari kecamatan terpilih, peneliti memilih sejumlah desa secara acak. o Tahap 3: Dari desa terpilih, dokter memilih 20 RW. o Anggota dari ke-20 RW ini dijadikan sampel penelitian. Jawaban yang Benar: E. Multistage sampling Penjelasan Alasan Jawaban: • Multistage Sampling adalah metode di mana pengambilan sampel dilakukan melalui beberapa tahap bertingkat, dengan setiap tahap menggunakan metode acak. • Dalam kasus ini: o Tahap pertama: Memilih kecamatan secara acak dari total kecamatan yang ada di provinsi. o Tahap kedua: Memilih desa secara acak dari kecamatan terpilih. o Tahap ketiga: Memilih 20 RW dari desa yang terpilih. • Proses ini memenuhi kriteria multistage sampling, di ma"
   },
   {
@@ -19498,7 +19390,7 @@
       }
     ],
     "answer": "E",
-    "diagnosis": "Hipertensi yang tidak diobati akan menimbulkan komplikasi jangka ",
+    "diagnosis": "Hipertensi yang tidak diobati akan menimbulkan komplikasi jangka",
     "explanation": "Pasien menunjukkan gambaran hipertensi derajat 3 asimtomatik, ditandai oleh TD sistolik ≥ 180 mmHg yang menetap selama 1 tahun dan terkonfirmasi melalui pengukuran di rumah. Pasien menolak pengobatan karena merasa sehat, sehingga hambatan utamanya adalah anggapan bahwa penyakit tanpa keluhan tidak berbahaya. Oleh karena itu, edukasi perlu menekankan bahwa hipertensi tetap merusak organ meskipun tidak menimbulkan keluhan. TD yang tinggi secara kronik menimbulkan cedera endotel dan mempercepat aterosklerosis, kemudian dinding arteriol menebal dan menyempit. Akibatnya, organ target mengalami kerusakan bertahap berupa hipertrofi ventrikel kiri, gagal jantung, penyakit jantung koroner, stroke, penyakit ginjal kronik, dan retinopati. Proses ini dapat berlangsung bertahun-tahun tanpa keluhan sehingga hipertensi dikenal sebagai silent killer. Pada hipertensi, obat antihipertensi sebaiknya dimulai segera bersamaan dengan modifikasi gaya hidup da"
   },
   {
