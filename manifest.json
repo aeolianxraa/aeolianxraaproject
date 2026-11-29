@@ -1,142 +1,17 @@
 {
-  "version": "2026-11-29T00:02:12.473879Z",
-  "batchSize": 50,
-  "totalQuestions": 471,
-  "stases": [
+  "name": "R-Med — Bank Soal & CBT UKNPDPD",
+  "short_name": "R-Med",
+  "description": "Aplikasi PWA latihan soal & tryout CBT kedokteran UKNPDPD dengan highlight kata kunci dan pembahasan.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "icons": [
     {
-      "name": "Psikiatri",
-      "slug": "psikiatri",
-      "total": 35,
-      "batches": [
-        {
-          "index": 1,
-          "count": 35,
-          "path": "data/chunks/psikiatri/batch-001.json"
-        }
-      ]
-    },
-    {
-      "name": "Interna",
-      "slug": "interna",
-      "total": 124,
-      "batches": [
-        {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/interna/batch-001.json"
-        },
-        {
-          "index": 2,
-          "count": 50,
-          "path": "data/chunks/interna/batch-002.json"
-        },
-        {
-          "index": 3,
-          "count": 24,
-          "path": "data/chunks/interna/batch-003.json"
-        }
-      ]
-    },
-    {
-      "name": "Bedah",
-      "slug": "bedah",
-      "total": 38,
-      "batches": [
-        {
-          "index": 1,
-          "count": 38,
-          "path": "data/chunks/bedah/batch-001.json"
-        }
-      ]
-    },
-    {
-      "name": "Anak",
-      "slug": "anak",
-      "total": 28,
-      "batches": [
-        {
-          "index": 1,
-          "count": 28,
-          "path": "data/chunks/anak/batch-001.json"
-        }
-      ]
-    },
-    {
-      "name": "Neurologi",
-      "slug": "neurologi",
-      "total": 87,
-      "batches": [
-        {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/neurologi/batch-001.json"
-        },
-        {
-          "index": 2,
-          "count": 37,
-          "path": "data/chunks/neurologi/batch-002.json"
-        }
-      ]
-    },
-    {
-      "name": "Kulit",
-      "slug": "kulit",
-      "total": 41,
-      "batches": [
-        {
-          "index": 1,
-          "count": 41,
-          "path": "data/chunks/kulit/batch-001.json"
-        }
-      ]
-    },
-    {
-      "name": "IKM",
-      "slug": "ikm",
-      "total": 50,
-      "batches": [
-        {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/ikm/batch-001.json"
-        }
-      ]
-    },
-    {
-      "name": "Mata",
-      "slug": "mata",
-      "total": 24,
-      "batches": [
-        {
-          "index": 1,
-          "count": 24,
-          "path": "data/chunks/mata/batch-001.json"
-        }
-      ]
-    },
-    {
-      "name": "THT",
-      "slug": "tht",
-      "total": 41,
-      "batches": [
-        {
-          "index": 1,
-          "count": 41,
-          "path": "data/chunks/tht/batch-001.json"
-        }
-      ]
-    },
-    {
-      "name": "Obgyn",
-      "slug": "obgyn",
-      "total": 3,
-      "batches": [
-        {
-          "index": 1,
-          "count": 3,
-          "path": "data/chunks/obgyn/batch-001.json"
-        }
-      ]
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
     }
   ]
 }
