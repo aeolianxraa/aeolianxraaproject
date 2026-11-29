@@ -2932,7 +2932,27 @@ function initAuthAndSync() {
   }
 
   if ($('btnAuthLogout')) {
-    $('btnAuthLogout').onclick = async () => {
+    const btnResendLoggedIn = $('btnLoggedInResendVerify');
+  if (btnResendLoggedIn) {
+    btnResendLoggedIn.onclick = async () => {
+      if (!firebaseClient || !currentUser) return;
+      if (currentUser.emailVerified) {
+        showAuthFeedback('Email kamu sudah terverifikasi ✅', 'success');
+        return;
+      }
+      btnResendLoggedIn.disabled = true;
+      try {
+        await firebaseClient.resendVerification();
+        showAuthFeedback('Email verifikasi berhasil dikirim ulang! Cek inbox atau folder spam.', 'success');
+      } catch (err) {
+        showAuthFeedback(err?.userMessage || formatAuthError(err), 'error');
+      } finally {
+        btnResendLoggedIn.disabled = false;
+      }
+    };
+  }
+
+  $('btnAuthLogout').onclick = async () => {
       const btn = $('btnAuthLogout');
       btn.disabled = true;
       try {

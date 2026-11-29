@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'uknpdpd-shell-v42';
+const SHELL_CACHE = 'uknpdpd-shell-v43';
 const ACTIVE_BATCH_CACHE = 'uknpdpd-active-batch';
 
 const SHELL_ASSETS = [
