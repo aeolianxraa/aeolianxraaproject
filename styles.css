@@ -2696,6 +2696,15 @@ body {
   .brand-text strong {
     display: none;
   }
+}
+
+@media (max-width: 440px) {
+  .brand-text {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
 
   .topbar-actions {
     gap: 5px;
