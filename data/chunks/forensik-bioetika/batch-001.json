@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "ikm-001",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Dokter Osvaldo bekerja di sebuah klinik swasta. Suatu hari ia menerima permintaan pasien untuk membuatkan surat keterangan sakit tanpa keluhan medis. Pasien mengaku surat tersebut diperlukan karena kepentingan pribadi yang mendesak dan berjanji akan memberikan 2 juta kepada dokter bila menuliskan surat tersebut. Dokter kemudian menuliskan surat tersebut. Hukuman dari MKEK yang paling tepat adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Denda 200 juta dan penjara 1 tahun",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Surat peringatan",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Denda 200 juta",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Non-aktivasi STR",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "E",
+        "text": "Tidak boleh praktek di tempat yang sama",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Non-aktivasi STR",
+    "explanation": "Pembuatan surat keterangan palsu melanggar etika kedokteran, disiplin kedokteran, serta hukum. Pelanggaran etika dapat dilihat pada KODEKI pasal 7 “Seorang dokter wajib hanya memberi surat keterangan dan pendapat yang telah diperiksa sendiri kebenarannya”. Pelanggaran disiplin dapat dilihat dari Peraturan KKI No 4 tahun 2011 Pasal 3 butir (r) “membuat keterangan medis yang tidak didasarkan kepada hasil pemeriksaan yang diketahuinya secara benar dan patut”. Pelanggaran hukum dapat dilihan dari KUHP Pasal 267 “Seorang dokter yang dengan sengaja memberikan surat keterangan palsu tentang ada atau tidaknya penyakit, kelemahan, atau cacat, diancam dengan pidana penjara paling lama empat tahun” Masing-masing pelanggaran tersebut memiliki sanksi yang berbeda pula. MKEK mengurusi pelanggaran terhadap KODEKI dan putusan sanksi dapat berupa pembinaan, penginsafan, pemberhentian keanggotaan sementara, pemberhentian keanggotaan tetap. Bila MKEK menjatuhkan sanksi pemberhentian keanggotaan, maka STR akan dinonaktivasi oleh KKI."
+  },
+  {
+    "id": "ikm-002",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Gavin adalah seorang pejalan kaki yang menemukan jasad bayi baru lahir di tepi sungai dan melaporkannya ke pihak berwenang. Setelah dilakukan investigasi oleh tim forensik, bayi tersebut memiliki berat badan lahir viabel. Autopsi menunjukkan paru-paru bayi mengapung saat dimasukkan ke dalam air. Tes apung gaster dan usus (+). Paru-paru menunjukkan pola mozaik. Tali pusat bayi belum terpotong dan tidak ditemukan penyakit bawaan atau kondisi medis yang dapat menyebabkan kematian. Keadaan pada kasus ini yang paling mungkin adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembunuhan anak sendiri",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "B",
+        "text": "Pembunuhan anak biasa",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Pembunuhan berencana",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Pembunuhan karena kelalaian",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Penelantaraan bayi tanpa pembunuhan",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Pembunuhan anak sendiri",
+    "explanation": "Secara umum, pembunuhan anak sendiri (UU No 1 tahun 2023 Pasal 460) memerlukan 4 unsur: ibu harus merupakan ibu kandung, korban harus anak kandung, waktu adalah segera atau tidak lama setelah dilahirkan, dan rasa takut ketahuan orang lain. Pada kasus ini unsur ibu dan rasa takut belum tegak tidak diketahui sehingga keadaan pembunuhan anak sendiri belum bisa ditegakkan. Namun, adanya tali pusat yang belum terpotong menunjukkan bahwa bayi kemungkinan masih belum menerima perawatan apapun (bayi dibunuh segera / tidak lama setelah dilahirkan) sehingga saat ini yang paling mungkin masihlah pembunuhan anak sendiri."
+  },
+  {
+    "id": "ikm-003",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Gavin ditemukan tewas tergantung di dalam kamarnya. Petugas yang tiba di lokasi mendapati jasa dalam posisi tergantung dengan tali yang melilit leher. Berdasarkan observasi tersebut, diduga penyebab kematian adalah gagal napas akibat penekanan saluran napas dari arah luar. Untuk memastikan penyebab kematian, dokter akan melakukan otopsi untuk mencari tanda-tanda yang mendukung dugaan tersebut. Temuan yang paling mungkin selama otopsi adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Lidah terjulur",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Lebam mayat warna biru di ekstremitas bawah",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Resapan darah di leher",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "D",
+        "text": "Kaku yang sukar dilawan",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Suhu tubuh 32 C",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Resapan darah di leher",
+    "explanation": "atau A Penekanan saluran napas dari arah luar yang menyebabkan kematian dapat berupa kasus pencekikan, penjeratan, maupun gantung. Melihat keadaan pasien pertama kali ditemukan, pasien kemungkinan gantung diri."
+  },
+  {
+    "id": "ikm-004",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Alfred, usia 30 tahun dibawa oleh warga ke IGD setelah mengalami KLL. Pasien tampak sulit bernapas dan pada rontgen toraks ditemukan garis lusen avaskular yang mendorong mediastinum. Kondisi pasien dinilai kritis dan tindakan medis segera diperlukan untuk menyelamatkan nyawa pasien. Pasien dalam keadaan tidak sadar dan tidak ada anggota keluarga yang dapat dihubungi atau hadir di RS tersebut. Tindakan yang harus dilakukan dokter di situasi ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Melakukan tindakan tanpa informed consent",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "B",
+        "text": "Meminta informed consent pada warga yang mengantar pasien",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Menunggu sampai pasien sadar untuk memberikan informed consent",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Mencari nomor kontak keluarga pasien sebelum melakukan tindakan",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Menunda tindakan hingga keluarga pasien tiba di rumah sakit",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Melakukan tindakan tanpa informed consent",
+    "explanation": "Untuk tindakan darurat life-saving, informed consent tidak diperlukan. Dalam Permenkes Nomor 290 tahun 2008 pasal 4 tertulis “Dalam keadaan gawat darurat, untuk menyelamatkan jiwa pasien dan / atau mencegah kecacatan tidak diperlukan persetujuan tindakan kedokteran.” Informed consent tidak boleh diberikan oleh orang asing, hanya boleh diberikan ke pasien atau keluarga terdekat (pasal satu butir 1). Keluarga terdekat yang dimaksud adalah suami / istri, ayah kandung / ibu kandung, anak-anak kandung, saudara-saudara kandung atau pengampunya (pasal 1 butir 2)."
+  },
+  {
+    "id": "ikm-005",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Darion, usia 45 tahun datang ke Puskesmas akibat nyeri perut yang sudah berlangsung selama 2 minggu. Setelah melakukan anamnesis dan pemeriksaan fisik, dokter menyarankan agar pasien melanjutkan tata laksana di tempat praktik pribadi dokter tersebut dengan alasan bahwa fasilitas di Puskesmas terbatas. Dokter tersebut menjanjikan bahwa pasien pasti sembuh jika dirawat di praktik pribadinya karena fasilitas yang terbaik, namun tidak memberikan informasi mengenai opsi perawatan lainnya. Pernyataan yang tepat pada kasus ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Tindakan dokter tepat karena sesuai dengan keinginan pasien",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Tindakan dokter tepat karena ingin memberikan yang terbaik kepada pasien",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Tindakan dokter tidak tepat karena pengambilan keputusan tidak independen",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Tindakan dokter tidak tepat karena tidak jujur",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Tindakan dokter tidak tepat karena memuji diri sendiri",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Tindakan dokter tidak tepat karena memuji diri sendiri",
+    "explanation": "KODEKI menyatakan pada Pasal 4 bahwa setiap dokter wajib menghindarkan diri dari perbuatan yang bersifat memuji diri. Dalam ayat 2c dokter dilarang untuk “mengiklankan diri, sejawat, almamater atau fasilitas pelayanan kesehatannya yang bertentangan dengan ketentuan hukum/disiplin yang berlaku seperti: fakta tidak akurat, tidak adil, tidak berimbang, berpihak, beritikad buruk, palsu, menipu, menghasut dan menyesatkan, mencampuradukkan fakta dan opini pribadi, menonjolkan unsur kekerasan, mempertentangkan suku, agama, ras, dan antar golongan, serta membuat berita bohong, fitnah, sadis, dan cabul.” Dokter pada kasus ini lebih berpihak pada praktik pribadinya dibandingkan Puskesmas, dan ia menyesatkan pasien dengan menyatakan bahwa pasien pasti sembuh bila berobat di praktik pribadinya (dokter tidak boleh menjanjikan kepastian kesembuhan)."
+  },
+  {
+    "id": "ikm-006",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Dokter Colton, usia 38 tahun bekerja di sebuah RS swasta. Suatu hari, dokter tersebut dihubungi oleh perwakilan perusahaan farmasi yang menawarkan kesempatan untuk mengikuti workshop internasional secara gratis dimana ia akan mendapatkan uang jajan, tiket pesawat, akomodasi, dan biaya registrasi. Namun, untuk memenuhi syarat, dokter harus memberikan setidaknya 3 resep obat tertentu dari perusahaan farmasi tersebut setiap hari selama 5 bulan ke depan. Dokter merasa tertarik dengan tawaran tersebut karena workshop tersebut sangat bergengsi. Dokter kemudian menyetujui syarat tersebut. Tindakan dokter pada kasus ini…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Tepat, karena obat tersebut adalah obat terbaik di golongannya",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Tepat, selama obat tersebut diberikan untuk pasien sesuai indikasi",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Tidak tepat, karena mengganggu kemandirian berprofesi",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "D",
+        "text": "Tidak tepat karena melanggar kode etik",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Tidak tepat karena melanggar disiplin kedokteran",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Tidak tepat, karena mengganggu kemandirian berprofesi",
+    "explanation": "KODEKI pasal 3 ayat 2b menyatakan bahwa dokter dilarang “membuat ikatan atau menerima imbalan yang berasal dari perusahaan farmasi / obat / vaksin / makanan / suplemen / alat kesehatan / alat kedokteran / bahan / produk atau jasa kesehatan / terkait kesehatan dan/atau berasal dari fasilitas pelayanan kesehatan apapun dan dari manapun dan / atau berasal dari pengusaha, perorangan, atau badan lain yang akan menghilangkan kepercayaan publik / masyarakat terhadap dan menurunkan profesi kedokteran.” Pada pasal 3 dokter juga dilarang untuk mempengaruhi kehendak pasien / keluarga untuk membeli obat dengan merk tertentu karena telah menerima imbalan dari perusahaan obat tertentu. Peraturan KKI Nomor 4 Tahun 2011 tentang Disiplin Dokter dan Dokter Gigi di pasal 3 butir w menyatakan bahwa dokter dilarang “menerima imbalan sebagai hasil dari merujuk, meminta pemeriksaan, atau memberikan resep obat/alat kesehatan” Dokter boleh menerima bantuan dari pihak sponsor terkait keikutsertaan dalam temu ilmiah, namun tidak diikat dengan kontrak meresepkan obat dll."
+  },
+  {
+    "id": "ikm-016",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Dokter Melo sedang melakukan praktik di klinik pribadinya ketika ia mendapatkan kasus pasien dengan kelainan jantung yang kompleks. Ia merasa tidak cukup mengetahui mengenai penyakit ini dan ragu apakah akan menanganinya sendiri atau merujuk pasien. Pilihan yang paling tepat pada kasus ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Melakukan pemeriksaan penunjang dan menangani pasien sendiri",
+        "note": "Alasan salah: Meskipun pemeriksaan penunjang dapat membantu, menangani pasien tanpa pengetahuan dan keahlian yang cukup untuk kelainan jantung kompleks dapat berisiko dan berpotensi membahayakan pasien."
+      },
+      {
+        "key": "B",
+        "text": "Konsultasi dokter spesialis melalui telepon/email",
+        "note": "Alasan kurang tepat: Konsultasi dengan spesialis memang bermanfaat, namun dalam kasus yang kompleks, sebaiknya pasien dirujuk langsung untuk pemeriksaan dan evaluasi lebih lanjut oleh spesialis yang memiliki peralatan dan keahlian yang diperlukan."
+      },
+      {
+        "key": "C",
+        "text": "Memberikan obat hipertensi dan obat jantung sambil observasi",
+        "note": "Alasan salah: Memberikan pengobatan tanpa pemahaman mendalam mengenai kondisi jantung yang kompleks dapat membahayakan pasien, terutama jika pengobatan yang diberikan tidak sesuai."
+      },
+      {
+        "key": "D",
+        "text": "Merujuk pasien ke dokter yang lebih kompeten",
+        "note": "Alasan benar: Merujuk pasien adalah langkah paling tepat dalam situasi ini, karena memastikan pasien mendapatkan penanganan dari ahli yang berkompeten dalam menangani kelainan jantung kompleks."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankan perubahan gaya hidup dan follow up rutin",
+        "note": "Alasan kurang tepat: Meskipun perubahan gaya hidup dan follow-up penting untuk pasien dengan masalah jantung, dalam kasus yang kompleks, intervensi lebih lanjut dan evaluasi mendalam oleh spesialis sangat diperlukan."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Merujuk pasien ke dokter yang lebih kompeten",
+    "explanation": "Jawaban yang tepat adalah D (Merujuk pasien ke dokter yang lebih kompeten). Merujuk pasien adalah langkah paling tepat dalam situasi ini, karena memastikan pasien mendapatkan penanganan dari ahli yang berkompeten dalam menangani kelainan jantung kompleks."
+  },
+  {
+    "id": "ikm-020",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Syahrul datang ke dokter karena ingin meminta surat keterangan sakit untuk anaknya. Anak pasien sudah sakit demam sejak 3 hari yang lalu. Saat ini anak pasien tidak dibawa dan ditinggal di rumah sehingga dokter tidak bisa memeriksa. Kaidah dasar yang menjadi pertimbangan dokter adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Alloanamnesis dan periksa apakah sesuai dengan indikasi medis",
+        "note": "Alasan benar: Alloanamnesis adalah langkah yang tepat untuk memperoleh informasi kondisi anak melalui orang lain (dalam hal ini, ayahnya) ketika pasien tidak hadir."
+      },
+      {
+        "key": "B",
+        "text": "Memberikan surat sakit kepada ayahnya",
+        "note": "Alasan kurang tepat: Memberikan surat sakit langsung tanpa melakukan alloanamnesis atau mempertimbangkan indikasi medis tidak sesuai dengan prosedur yang benar."
+      },
+      {
+        "key": "C",
+        "text": "Tidak memberi surat sakit kepada ayahnya",
+        "note": "Alasan kurang tepat: Langsung menolak pemberian surat tanpa melakukan alloanamnesis atau mempertimbangkan kondisi anak juga tidak sesuai dengan prosedur."
+      },
+      {
+        "key": "D",
+        "text": "Meminta anak untuk datang periksa",
+        "note": "Alasan kurang tepat: Meskipun pemeriksaan langsung adalah yang ideal, jika anak tidak bisa datang, dokter dapat melakukan alloanamnesis untuk memperoleh informasi yang cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pergi untuk periksa ke rumah anak tersebut",
+        "note": "Alasan kurang tepat: Pergi ke rumah pasien mungkin tidak selalu memungkinkan, terutama jika tidak ada indikasi darurat yang mengharuskan pemeriksaan rumah."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Alloanamnesis dan periksa apakah sesuai dengan indikasi medis",
+    "explanation": "Jawaban yang tepat adalah A (Alloanamnesis dan periksa apakah sesuai dengan indikasi medis). Alloanamnesis adalah langkah yang tepat untuk memperoleh informasi kondisi anak melalui orang lain (dalam hal ini, ayahnya) ketika pasien tidak hadir."
+  },
+  {
+    "id": "ikm-027",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Master, usia 50 tahun ditemukan meninggal di dalam rumahnya. Saat penyelidikan forensik, ditemukan luka pada jari 3-5 manus dekstra dengan lesi kecoklatan di pinggirnya dan bagian keputihan pada bagian dalamnya. Penyebab kematian yang paling mungkin pada kasus ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Luka petir",
+        "note": "Alasan kurang tepat: Luka petir juga merupakan bentuk luka listrik, tetapi biasanya disertai pola yang lebih menyebar (seperti pola \"ferning\" atau \"Lichtenberg figures\") dan tidak terbatas pada luka kecil seperti yang dijelaskan dalam soal."
+      },
+      {
+        "key": "B",
+        "text": "Luka listrik",
+        "note": "Alasan benar: Luka listrik pada jari menunjukkan adanya kontak dengan arus listrik, yang sering menghasilkan luka bakar lokal pada titik masuk dan keluar arus. Deskripsi lesi ini konsisten dengan luka listrik."
+      },
+      {
+        "key": "C",
+        "text": "Luka bakar",
+        "note": "Alasan salah: Luka bakar akibat api atau panas langsung biasanya tidak memiliki tepi kecoklatan dan bagian dalam yang keputihan seperti yang khas ditemukan pada luka listrik."
+      },
+      {
+        "key": "D",
+        "text": "Luka dingin",
+        "note": "Alasan salah: Luka dingin (frostbite) biasanya berwarna merah atau kehitaman dan tidak memiliki ciri khas seperti luka akibat arus listrik."
+      },
+      {
+        "key": "E",
+        "text": "Luka benda tajam",
+        "note": "Alasan salah: Luka benda tajam biasanya berupa sayatan atau tusukan dan tidak menimbulkan tepi kecoklatan atau bagian dalam keputihan yang khas pada luka listrik."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Luka listrik",
+    "explanation": "Jawaban yang tepat adalah B (Luka listrik). Luka listrik pada jari menunjukkan adanya kontak dengan arus listrik, yang sering menghasilkan luka bakar lokal pada titik masuk dan keluar arus. Deskripsi lesi ini konsisten dengan luka listrik."
+  },
+  {
+    "id": "ikm-028",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Dokter Bayu sedang menyelidiki seorang bayi yang telah meninggal dan ditemukan di tempat sampah. Bayi sudah mengalami pembusukan dan diperkirakan memiliki UK 16 minggu, panjang badan 20 cm, serta berat 500 g. Pernyataan yang paling tepat berdasarkan pemeriksaan ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Janin lahir hidup",
+        "note": "Alasan salah: Pada usia kehamilan 16 minggu, janin belum cukup berkembang untuk hidup di luar rahim. Tidak ada tanda yang menunjukkan bahwa janin ini sempat hidup di luar rahim."
+      },
+      {
+        "key": "B",
+        "text": "Janin tidak bisa bernapas saat lahir",
+        "note": "Alasan kurang tepat: Pada usia kehamilan 16 minggu, janin memang belum memiliki kapasitas paru-paru yang cukup untuk bernapas. Namun, pernyataan ini kurang tepat dalam konteks penentuan viabilitas dan kematian."
+      },
+      {
+        "key": "C",
+        "text": "Janin digugurkan ibunya",
+        "note": "Alasan salah: Tidak ada informasi yang menyimpulkan bahwa janin ini digugurkan secara aktif oleh ibunya. Hal ini hanya spekulatif tanpa bukti yang mendukung."
+      },
+      {
+        "key": "D",
+        "text": "Janin lahir mati",
+        "note": "Alasan kurang tepat: Istilah \"lahir mati\" umumnya digunakan untuk janin yang cukup besar atau cukup usia untuk hidup di luar rahim tetapi tidak bernyawa saat dilahirkan."
+      },
+      {
+        "key": "E",
+        "text": "Janin non-viabel",
+        "note": "Alasan benar: Pada usia kehamilan 16 minggu, janin ini masih non-viabel, artinya belum dapat bertahan hidup di luar rahim, terlepas dari kondisi atau upaya resusitasi apa pun."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Janin non-viabel Jawaban yang paling tepat berdasarkan pemeriksaa",
+    "explanation": "Jawaban yang tepat adalah E (Janin non-viabel). Pada usia kehamilan 16 minggu, janin ini masih non-viabel, artinya belum dapat bertahan hidup di luar rahim, terlepas dari kondisi atau upaya resusitasi apa pun."
+  },
+  {
+    "id": "ikm-029",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Seorang wanita datang ke RS dengan membawa hasil pemeriksaan ayahnya yang menyatakan bahwa ayahnya menderita kanker paru stadium 3. Saat ini wanita tersebut meminta penjelasan mengenai diagnosis ini kepada dokter. Sikap dokter yang tepat pada kasus ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan penyakit ayahnya secara umum",
+        "note": "Alasan kurang tepat: Menjelaskan penyakit secara umum tanpa persetujuan pasien tetap melanggar prinsip kerahasiaan medis."
+      },
+      {
+        "key": "B",
+        "text": "Menolak menjelaskan karena kerahasiaan medis",
+        "note": "Alasan kurang tepat: Sementara menolak menjelaskan adalah langkah yang melindungi kerahasiaan, ini bisa mengakibatkan kesalahpahaman. Lebih baik memberikan solusi agar pasien dapat hadir untuk persetujuan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta penjelasan dari ayahnya",
+        "note": "Alasan salah: Meminta penjelasan dari pasien (ayah) mungkin tidak relevan di sini karena pasien tidak hadir. Yang lebih baik adalah mengatur pertemuan di mana pasien hadir langsung."
+      },
+      {
+        "key": "D",
+        "text": "Meminta ayahnya untuk datang bersama dengan dia",
+        "note": "Alasan benar: Meminta pasien untuk datang bersama keluarganya adalah cara yang bijaksana untuk memastikan persetujuan langsung dari pasien, sehingga kerahasiaan medis tetap terjaga."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan bila ayahnya sudah terhubung via telepon",
+        "note": "Alasan kurang tepat: Memberikan penjelasan via telepon tidak ideal untuk hal-hal yang membutuhkan kerahasiaan dan bisa memunculkan risiko pelanggaran privasi."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Meminta ayahnya untuk datang bersama dengan dia",
+    "explanation": "Jawaban yang tepat adalah D (Meminta ayahnya untuk datang bersama dengan dia). Meminta pasien untuk datang bersama keluarganya adalah cara yang bijaksana untuk memastikan persetujuan langsung dari pasien, sehingga kerahasiaan medis tetap terjaga."
+  },
+  {
+    "id": "ikm-030",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Manakah pernyataan rekam medis yang boleh dibukakan?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Seorang penderita HIV yang ingin merahasiakannya dari orang tuanya",
+        "note": "Alasan kurang tepat: Meskipun tindakan ini juga melanggar prinsip etika kedokteran (seperti prinsip beneficence dan duty of care), yang utama adalah aspek disiplin karena ada kelalaian dalam pelaksanaan tugas profesi."
+      },
+      {
+        "key": "B",
+        "text": "Istri korban KDRT yang tidak ingin suaminya ditangkap",
+        "note": "Alasan benar: Ini adalah pelanggaran disiplin, karena Dokter Gillian mengabaikan tugasnya untuk memeriksa pasien secara langsung. Sebagai dokter jaga, ia memiliki tanggung jawab untuk memberikan penanganan langsung, terutama pada kasus darurat."
+      },
+      {
+        "key": "C",
+        "text": "Perempuan hamil yang belum menikah dan ingin merahasiakannya dari calon suaminya",
+        "note": "Alasan salah: Tidak ada indikasi pelanggaran pidana dalam kasus ini, karena meskipun dokter lalai, ini lebih berkaitan dengan disiplin dan tanggung jawab profesi daripada pelanggaran hukum pidana."
+      },
+      {
+        "key": "D",
+        "text": "Anak yang mengalami narkoba namun tidak mau memberitahu orang tua",
+        "note": "Alasan kurang tepat: Pelanggaran terhadap Permenkes bisa terjadi dalam banyak konteks, tetapi kasus ini lebih menunjukkan pelanggaran disiplin profesional daripada pelanggaran spesifik terhadap Permenkes."
+      },
+      {
+        "key": "E",
+        "text": "Seorang penderita kanker yang tidak ingin anggota keluarganya tahu",
+        "note": "Alasan salah: Pelanggaran perdata akan berkaitan dengan sengketa hak dan kewajiban antara pihak, seperti kelalaian yang menyebabkan kerugian bagi pasien yang kemudian mengajukan gugatan perdata."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Istri korban KDRT yang tidak ingin suaminya ditangkap",
+    "explanation": "Jawaban yang tepat adalah B (Istri korban KDRT yang tidak ingin suaminya ditangkap). Ini adalah pelanggaran disiplin, karena Dokter Gillian mengabaikan tugasnya untuk memeriksa pasien secara langsung. Sebagai dokter jaga, ia memiliki tanggung jawab untuk memberikan penanganan langsung, terutama pada kasus darurat."
+  },
+  {
+    "id": "ikm-031",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Suatu otopsi dilakukan pada korban demonstrasi anarkis beberapa hari yang lalu. Jenazah merupakan seorang laki-laki usia 24 tahun yang mengalami luka dengan gambaran demikian. Jenis luka yang tepat pada kasus ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Luka iris",
+        "note": "Alasan benar: Luka iris memiliki tepi yang tajam dan rapi, yang konsisten dengan gambaran luka pada foto. Luka ini biasanya disebabkan oleh benda tajam yang memotong secara bersih."
+      },
+      {
+        "key": "B",
+        "text": "Luka robek",
+        "note": "Alasan salah: Luka robek (laceration) umumnya memiliki tepi yang tidak rata dan tidak teratur, sering disertai dengan jaringan yang terkoyak di sekitar luka, yang tidak terlihat pada gambar ini."
+      },
+      {
+        "key": "C",
+        "text": "Luka tusuk",
+        "note": "Alasan salah: Luka tusuk biasanya lebih dalam daripada lebar, dengan luka masuk kecil. Luka pada gambar ini lebih menyerupai luka sayatan, bukan luka tusuk."
+      },
+      {
+        "key": "D",
+        "text": "Luka bacok",
+        "note": "Alasan salah: Luka bacok memiliki tepi yang tajam tetapi sering kali lebih dalam dan lebih besar, dengan kerusakan jaringan yang lebih luas, terutama jika disebabkan oleh benda berat dan tajam."
+      },
+      {
+        "key": "E",
+        "text": "Luka memar",
+        "note": "Alasan salah: Luka memar (kontusi) disebabkan oleh trauma tumpul dan biasanya tidak memiliki tepi tajam seperti yang terlihat pada gambar ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Luka iris",
+    "explanation": "Jawaban yang tepat adalah A (Luka iris). Luka iris memiliki tepi yang tajam dan rapi, yang konsisten dengan gambaran luka pada foto. Luka ini biasanya disebabkan oleh benda tajam yang memotong secara bersih.",
+    "image": "images/feb24-p112-1.jpg"
+  },
+  {
+    "id": "ikm-032",
+    "stase": "Forensik & Bioetika",
+    "vignette": "dr. Aryan sedang berpraktek di rumah sakit swasta. Hari ini ada seorang medical representative yang datang dari sebuah perusahaan farmasi besar yang ingin membantu biaya penelitian dokter tersebut bila ia lebih banyak meresepkan obat dari perusahaan tersebut. Setelah beberapa bulan sejak pertemuan tersebut, dokter lebih sering meresepkan obat-obatan dari perusahaan tersebut meskipun ada alternatif lain yang lebih murah dan sama efektifnya. Seorang rekan kerjanya mengetahui situasi ini dan melaporkan ke komite etik. Pelanggaran etika yang dilakukan dokter ini terkait dengan…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Standar pelayanan kedokteran yang baik",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Pindah pengobatan",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Kejujuran dan kebajikan sejawat",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Penghormatan hak-hak pasien dan sejawat",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Kemandirian profesi",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Kemandirian profesi Analisis Singkat Soal: Dr. Aryan menerima taw",
+    "explanation": "Analisis Singkat Soal: Dr. Aryan menerima tawaran dari medical representative untuk lebih sering meresepkan obat dari perusahaan tersebut dengan imbalan bantuan biaya penelitian. Akibatnya, ia meresepkan obat yang lebih mahal meskipun ada alternatif yang lebih murah dan sama efektifnya. Rekannya mengetahui hal ini dan melaporkannya ke komite etik. Jawaban yang Benar: E. Kemandirian profesi Penjelasan Alasan Jawaban: • Kemandirian Profesi mengharuskan dokter untuk mengambil keputusan klinis secara independen tanpa dipengaruhi oleh kepentingan pribadi atau tekanan eksternal. Dalam kasus ini, Dr. Aryan membiarkan keputusan medisnya dipengaruhi oleh imbalan finansial dari perusahaan farmasi. • Dengan menerima bantuan biaya penelitian sebagai imbalan untuk meresepkan obat tertentu, ia melanggar prinsip etika kedokteran yang menuntut integritas dan objektivitas dalam pelayanan kepada pasien."
+  },
+  {
+    "id": "ikm-033",
+    "stase": "Forensik & Bioetika",
+    "vignette": "An. Chase, laki-laki, usia 12 tahun dibawa ke klinik oleh orang tuanya karena lebamlebam di beberapa bagian tubuh. Saat ditanya mekanisme lebam tersebut, anak tampak cemas dan tidak mau menjawab. Orang tua pasien juga tidak dapat memberikan informasi yang jelas. Dokter mulai curiga adanya kekerasan dalam rumah tangga. Pemeriksaan fisik menunjukkan memar dengan warna yang berbeda-beda di lengan, punggung, dan kaki. Langkah paling tepat yang harus dilakukan dokter adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Minta pasien melaporkan ke polisi",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Interogasi keluarganya sampai mereka mengaku",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Minta keluarga mencari pelaku",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Laporkan hasil pemeriksaan ke polisi",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "E",
+        "text": "Menyediakan rujukan ke layanan perlindungan anak",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Laporkan hasil pemeriksaan ke polisi",
+    "explanation": "Analisis Singkat Soal: • Pasien: An. Chase, laki-laki, usia 12 tahun. • Keluhan Utama: Lebam-lebam di beberapa bagian tubuh. • Anamnesis: o Anak tampak cemas dan tidak mau menjawab saat ditanya tentang mekanisme lebam. o Orang tua tidak dapat memberikan informasi yang jelas. • Pemeriksaan Fisik: Memar dengan warna berbeda-beda di lengan, punggung, dan kaki. • Kecurigaan Dokter: Adanya kekerasan dalam rumah tangga. Jawaban yang Benar: D. Laporkan hasil pemeriksaan ke polisi Penjelasan Alasan Jawaban: • Kewajiban Hukum dan Etika: o Dokter memiliki kewajiban hukum untuk melaporkan dugaan kekerasan terhadap anak kepada pihak berwenang. o Undang-undang Perlindungan Anak mewajibkan tenaga medis untuk melaporkan kasus kekerasan. • Indikasi Kekerasan: o Memar dengan warna berbeda-beda mengindikasikan cedera yang terjadi pada waktu yang berbeda, menunjukkan kekerasan berulang."
+  },
+  {
+    "id": "ikm-034",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Yurem, usia 30 tahun ditemukan meninggal di tengah hutan. Beberapa waktu yang lalu terjadi badai hebat. Pada pemeriksaan fisik ditemukan luka yang khas pada area paha pasien seperti gambaran berikut ini. Gambaran yang paling tepat pada kasus ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Kelim jelaga",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Petekie",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Lichtenberg figures",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "D",
+        "text": "Kelim lecet",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Luka Listrik",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Lichtenberg figures",
+    "explanation": "Berdasarkan gambar dan informasi kasus, gambaran yang ditunjukkan di atas adalah \"Lichtenberg figures.\" Ini adalah pola bercabang atau seperti petir yang khas, biasanya terlihat pada kulit korban yang terkena sambaran petir. Pola ini terjadi akibat pelepasan muatan listrik yang sangat tinggi yang mengalir di sepanjang permukaan kulit, menghasilkan pola mirip pohon atau cabang. Pola ini berbeda dari luka listrik biasa, yang umumnya meninggalkan luka bakar di tempat masuk dan keluarnya arus. Sedangkan Lichtenberg figures sering kali tidak disertai luka bakar mendalam dan dapat menghilang dalam waktu beberapa jam hingga beberapa hari setelah kejadian.",
+    "image": "images/mei24-p150-0.jpg"
+  },
+  {
+    "id": "ikm-036",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Dokter Destiny adalah dokter yang sangat terkenal dan bekerja di sebuah klinik. Ia sering memberikan testimoni positif mengenai klinik tersebut. Di dalam testimoninya ia sering kali menyatakan bahwa klinik tersebut memiliki fasilitas terbaru dan tercanggih dari luar negeri. Klinik juga memasang reklame besar dengan diskon akhir tahun. Etika medis yang dilanggar oleh dokter ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Diskon akhir tahun klinik",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Mempromosikan obat dari luar negeri",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Dokter memberikan testimoni",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "D",
+        "text": "Dokter memberikan diskon",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Memasang papan reklame",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Dokter memberikan testimoni",
+    "explanation": "Analisis Singkat Soal: • Dokter: Dr. Destiny, dokter terkenal yang bekerja di sebuah klinik. • Tindakan Dokter: o Sering memberikan testimoni positif mengenai klinik. o Menyatakan klinik memiliki fasilitas terbaru dan tercanggih dari luar negeri. • Tindakan Klinik: o Memasang reklame besar dengan diskon akhir tahun. • Pertanyaan: Etika medis apa yang dilanggar oleh dokter ini? Jawaban yang Benar: C. Dokter memberikan testimoni Penjelasan Alasan Jawaban: • Kode Etik Kedokteran: o Dokter dilarang melakukan promosi diri atau praktik medisnya melalui media massa atau publikasi yang bersifat komersial. o Memberikan testimoni atau kesaksian untuk kepentingan promosi dianggap melanggar etika profesional. • Promosi Terselubung: o Dengan memberikan testimoni positif dan menonjolkan fasilitas klinik, Dr. Destiny secara tidak langsung melakukan promosi yang dapat mempengaruhi keputusan pasien."
+  },
+  {
+    "id": "ikm-037",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Ny. Anabel, usia 33 tahun dinyatakan meninggal di IGD akibat sepsis yang tidak tertolong. Setelah edukasi keluarga pasien, dokter segera mengurus dokumen pemulasaran jenazah. Anggota keluarga kemudian menghampiri dokter dan menyatakan bahwa jenazah harus dimandikan oleh perempuan. Dokter menyatakan bahwa rumah sakit tersebut hanya memiliki pemandi lelaki. Keluarga kemudian menyatakan bahwa bila tidak ada pemandi perempuan, maka keluarga sendirilah yang akan memandikan jenazah tersebut. Tindakan yang harus dilakukan dokter adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencari pemandi jenazah infeksius perempuan dari luar RS",
+        "note": "Memenuhi keinginan keluarga untuk jenazah dimandikan oleh perempuan. Memastikan proses pemulasaran dilakukan oleh profesional yang memahami protokol pengendalian infeksi."
+      },
+      {
+        "key": "B",
+        "text": "Meminta keluarga menandatangani pulang paksa bermaterai",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Meminta keluarga menandatangani persetujuan akan dimandikan oleh pemandi lelaki",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Semprot jenazah dengan disinfektan, lalu serahkan jenazah ke keluarga",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Mengizinkan keluarga memandikan tanpa ditemani petugas pemandian",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Mengizinkan keluarga memandikan tanpa ditemani petugas pemandian",
+    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Anabel, 33 tahun, meninggal di IGD akibat sepsis yang tidak tertolong. • Situasi: o Keluarga ingin jenazah dimandikan oleh perempuan. o Rumah sakit hanya memiliki pemandi jenazah laki-laki. o Keluarga menawarkan untuk memandikan jenazah sendiri jika tidak ada pemandi perempuan. • Permasalahan: Bagaimana dokter harus bertindak dalam menghormati keinginan keluarga sambil memastikan prosedur keamanan dan protokol rumah sakit terpenuhi. Jawaban yang Benar: E. Mengizinkan keluarga memandikan tanpa ditemani petugas pemandian Penjelasan Alasan Jawaban: • Penghormatan Terhadap Hak dan Keinginan Keluarga: o Keluarga memiliki hak untuk memandikan jenazah anggota mereka sesuai dengan keyakinan agama dan budaya. o Mengizinkan keluarga memandikan jenazah menghormati nilai-nilai religius mereka, terutama jika rumah sakit tidak dapat menyediakan pemandi perempuan."
+  },
+  {
+    "id": "ikm-038",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Alejandro, usia 78 tahun telah dirawat di ICU dengan menggunakan alat bantu selama 4 bulan. Keluarga pasien saat ini telah kehabisan dana dan meminta kepada dokter formulir permintaan pencabutan alat bantu hidup. Dokter kemudian berdiskusi lebih jauh dengan keluarga untuk menentukan pilihan yang paling tepat. Tindakan yang paling sesuai dengan asas beneficence adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyetujui semua keputusan keluarga pasien",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Melanjutkan perawatan karena masih ada harapan hidup",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "C",
+        "text": "Menandatangani surat persetujuan dengan keluarga",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Mengedukasi keluarga pasien untuk merujuk ke RS lain",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Langsung mencabut alat bantu hidup",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Melanjutkan perawatan karena masih ada harapan hidup",
+    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Alejandro, 78 tahun, telah dirawat di ICU dengan alat bantu hidup selama 4 bulan. • Situasi: Keluarga kehabisan dana dan meminta formulir permintaan pencabutan alat bantu hidup. • Dokter: Berdiskusi lebih lanjut dengan keluarga untuk menentukan pilihan yang paling tepat. • Pertanyaan: Tindakan yang paling sesuai dengan asas beneficence (prinsip berbuat kebaikan). Jawaban yang Benar: B. Melanjutkan perawatan karena masih ada harapan hidup Penjelasan Alasan Jawaban: • Asas Beneficence (Berbuat Kebaikan): o Prinsip ini mengharuskan dokter untuk melakukan tindakan yang terbaik bagi kesejahteraan dan kesehatan pasien. o Dokter harus berupaya semaksimal mungkin untuk menyelamatkan nyawa pasien jika masih ada harapan. • Melanjutkan Perawatan: o Jika masih ada harapan hidup, melanjutkan perawatan adalah tindakan yang sesuai dengan beneficence."
+  },
+  {
+    "id": "ikm-039",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Ny. Denisee, usia 70 tahun menjalani perawatan di rumah sakit karena pneumonia berat. Setelah perawatan 2 minggu kondisi pasien telah membaik. Lab dan radiologi menunjukkan bahwa infeksi telah terkendali. Pasien dapat makan dan minum mandiri, saturasi oksigen baik tanpa topangan oksigen. Namun selama beberapa hari terakhir dokter tidak melakukan visit pasien. Keluarga ingin agar pasien dipulangkan karena sudah sehat, namun perawat menyatakan bahwa dokter yang merawat belum memberikan persetujuan pemulangan karena belum bisa dihubungi. Isu etika yang prominen dalam kasus ini adalah...",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Keputusan dokter yang tidak tepat",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Kepentingan keuangan rumah sakit",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Dokter tidak melakukan perawatan optimal",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Dokter melakukan perbuatan melemahkan psikis maupun fisik",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Memperpanjang hari perawatan tanpa indikasi medis",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Memperpanjang hari perawatan tanpa indikasi medis Analisis Singka",
+    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Denisee, 70 tahun. • Kondisi Medis: o Dirawat karena pneumonia berat. o Setelah 2 minggu perawatan, kondisi membaik. o Lab dan radiologi menunjukkan infeksi terkendali. o Pasien bisa makan dan minum sendiri. o Saturasi oksigen baik tanpa bantuan oksigen. • Situasi: o Dokter tidak melakukan visit selama beberapa hari terakhir. o Keluarga ingin pasien dipulangkan karena sudah sehat. o Perawat menyatakan dokter belum memberikan persetujuan pulang karena tidak bisa dihubungi. Jawaban yang Benar: E. Memperpanjang hari perawatan tanpa indikasi medis Penjelasan Alasan Jawaban: • Tidak Ada Indikasi Medis untuk Perawatan Lanjut: o Pasien telah memenuhi kriteria untuk dipulangkan: ▪ Infeksi terkendali. ▪ Kondisi vital stabil. ▪ Tidak membutuhkan bantuan medis intensif."
+  },
+  {
+    "id": "ikm-046",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Isai, usia 45 tahun dibawa ke IGD karena penurunan kesadaran mendadak. Dokter segera memerintahkan perawat untuk memberikan bolus NaCl 3% pada pasien. Tidak lama setelah pemberian bolus tersebut, kondisi pasien memburuk dan akhirnya meninggal dunia. Jenis audit medik yang tepat untuk kasus ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Walk-through test",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Root cause analysis",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "C",
+        "text": "Clinical audit",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Peer review",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Mortality and morbidity meeting",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Root cause analysis",
+    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Isai, 45 tahun, dengan penurunan kesadaran mendadak. • Intervensi Medis: Dokter memerintahkan pemberian bolus NaCl 3%. • Outcome: Kondisi pasien memburuk setelah bolus dan akhirnya meninggal dunia. • Fokus Audit: Menilai keputusan klinis dan proses yang mungkin berkontribusi pada memburuknya kondisi dan kematian pasien. Jawaban yang Benar: B. Root cause analysis Penjelasan Alasan Jawaban: • Root Cause Analysis (RCA) adalah pendekatan yang digunakan untuk mengidentifikasi penyebab mendasar dari insiden atau kejadian yang merugikan, seperti kematian yang tidak diharapkan. • Pada kasus ini: o Terjadi kejadian serius (kematian) setelah pemberian bolus NaCl 3%. o RCA diperlukan untuk menganalisis apakah tindakan klinis tersebut sesuai, apakah ada kesalahan dalam pelaksanaan, dan apakah ada faktor lain yang berkontribusi pada memburuknya kondisi pasien."
+  },
+  {
+    "id": "ikm-047",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Tn. Mares, usia 70 tahun dirawat di RS karena stroke iskemik. Setelah perawatan di bangsal 1 minggu, pasien ditemukan terjatuh dari tempat tidur yang railing nya tidak dinaikkan. Akibatnya pasien mengalami cedera kepala dan pada CT ditemukan perdarahan intraserebral. Pasien kemudian dipindahkan ke ICU untuk perawatan lebih lanjut. Klasifikasi insiden yang paling tepat pada kasus ini adalah…",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Kejadian tidak diharapkan",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Near miss",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Kejadian potensi cedera",
+        "note": "Kurang tepat untuk kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Kejadian sentinel",
+        "note": "Tepat sesuai klinis dan pembahasan."
+      },
+      {
+        "key": "E",
+        "text": "Kejadian tidak cedera",
+        "note": "Kurang tepat untuk kasus ini."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Kejadian sentinel",
+    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Mares, 70 tahun, dirawat karena stroke iskemik. • Situasi: Pasien terjatuh dari tempat tidur yang railing-nya tidak dinaikkan. • Outcome: Pasien mengalami cedera kepala dan terdapat perdarahan intraserebral pada CT scan, yang mengharuskan perawatan lebih lanjut di ICU. • Fokus: Menentukan klasifikasi insiden dari kejadian jatuhnya pasien yang berakibat cedera serius. Jawaban yang Benar: D. Kejadian sentinel Penjelasan Alasan Jawaban: • Kejadian Sentinel adalah insiden yang menyebabkan cedera serius atau kematian yang tidak diharapkan, seringkali terkait dengan kegagalan sistem atau kesalahan yang dapat dicegah. • Dalam kasus ini: o Jatuhnya pasien yang menyebabkan cedera kepala dan perdarahan intraserebral merupakan cedera serius yang membutuhkan perawatan intensif di ICU."
+  },
+  {
+    "id": "ikm-055",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Seorang dokter puskesmas akan memberikan penyuluhan tentang stroke pada kegiatan posyandu lansia. Dokter ingin menampilkan kasus seorang pasien laki-laki berusia 68 tahun, lengkap dengan nama, diagnosis, dan terapi yang diterima. Pasien dalam kondisi stabil, sadar penuh, dan dapat berkomunikasi dengan baik. Dokter kemudian meminta izin kepada anak pasien yang mendampingi dan disetujui, namun dokter tidak meminta izin kepada pasien. Apakah sikap yang paling tepat terkait penggunaan data pasien tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Data dapat digunakan setelah identitas pasien dihilangkan",
+        "note": "Tepat: Kasus ini menunjukkan gambaran pembukaan rahasia kesehatan tanpa persetujuan pasien, karena izin hanya diperoleh dari anak pasien."
+      },
+      {
+        "key": "B",
+        "text": "Data dapat digunakan lengkap karena sudah disetujui oleh anak pasien",
+        "note": "Pilihan ini keliru karena anak baru berwenang memberikan persetujuan bila pasien tidak cakap, misalnya pada penurunan kesadaran atau demensia berat. Pasien ini masih mampu memutuskan sendiri, sehingga izin anak tidak dapat mewakilinya."
+      },
+      {
+        "key": "C",
+        "text": "Data dapat digunakan lengkap setelah disetujui oleh kepala puskesmas",
+        "note": "Pilihan ini keliru karena isi rekam medis merupakan milik pasien, sedangkan fasilitas kesehatan hanya memiliki dokumennya. Pimpinan fasilitas menerima permintaan pembukaan data, tetapi tidak dapat mengganti persetujuan pasien."
+      },
+      {
+        "key": "D",
+        "text": "Data dapat digunakan lengkap asalkan hanya ditampilkan di posyandu lansia",
+        "note": "Pilihan ini tetap membuka identitas pasien kepada orang lain tanpa izinnya. Peserta posyandu justru berasal dari lingkungan yang sama, sehingga pasien mudah dikenali dan berisiko mengalami stigma."
+      },
+      {
+        "key": "E",
+        "text": "Data dapat digunakan lengkap karena bertujuan untuk edukasi",
+        "note": "Pilihan ini hanya benar sebagian, karena tujuan pendidikan memang termasuk pengecualian kerahasiaan. Namun, pengecualian tersebut bersifat terbatas dan mensyaratkan identitas pasien tidak dibuka."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Data dapat digunakan setelah identitas pasien dihilangkan",
+    "explanation": "Kasus ini menunjukkan gambaran pembukaan rahasia kesehatan tanpa persetujuan pasien, karena izin hanya diperoleh dari anak pasien. Pasien sadar penuh dan dapat berkomunikasi dengan baik, sehingga pasien cakap untuk memutuskan sendiri. Oleh karena itu, persetujuan dari anak tidak sah dan data beridentitas tidak boleh ditampilkan. UU No. 17 Tahun 2023 Pasal 4 dan Pasal 301 menjamin hak pasien atas kerahasiaan data kesehatan pribadinya dan mewajibkan dokter menyimpan rahasia tersebut. Permenkes No. 24 Tahun 2022 Pasal 34 kemudian mengatur bahwa keluarga terdekat hanya dapat memberikan persetujuan bila pasien tidak cakap. Dengan demikian, selama pasien masih cakap, hak untuk mengizinkan pembukaan data tetap berada pada pasien sesuai prinsip autonomy. Kerahasiaan data dapat dikecualikan untuk kepentingan pendidikan dan penelitian secara terbatas. Namun, Permenkes No."
+  },
+  {
+    "id": "ikm-063",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Mayat laki-laki, usia 35 tahun, dibawa penyidik ke instalasi forensik RS dengan surat permintaan visum setelah ditemukan tergantung di kamar kosnya. Penyidik menyimpulkan sementara bahwa korban meninggal akibat gantung diri dan meminta dokter melakukan pemeriksaan luar. Korban diperkirakan telah meninggal 10 jam sebelum ditemukan dan posisinya tidak diubah hingga penyidik datang. Apakah temuan pemeriksaan luar yang paling sesuai dengan kesimpulan penyidik tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Jejas jerat mendatar melingkari leher secara utuh, lebam mayat di ujung tangan dan kaki",
+        "note": "Pilihan ini memiliki distribusi lebam mayat yang sesuai posisi tergantung, tetapi bentuk jejasnya merupakan gambaran penjeratan."
+      },
+      {
+        "key": "B",
+        "text": "Memar berbentuk bulan sabit di kedua sisi leher, lebam mayat di punggung dan bokong",
+        "note": "Pilihan ini merupakan gambaran pencekikan, yaitu luka lecet bekas kuku dan memar akibat tekanan jari pelaku."
+      },
+      {
+        "key": "C",
+        "text": "Jejas jerat mendatar melingkari leher secara utuh, lebam mayat di punggung dan bokong",
+        "note": "Pilihan ini merupakan gambaran penjeratan pada korban yang meninggal dalam posisi telentang. Temuan ini mengarah ke pembunuhan, bukan gantung diri."
+      },
+      {
+        "key": "D",
+        "text": "Jejas jerat miring ke atas dan terputus di daerah simpul, lebam mayat di punggung dan bokong",
+        "note": "Pilihan ini memiliki bentuk jejas yang sesuai gantung, tetapi lebam mayat menunjukkan korban terbaring telentang setelah meninggal. Kombinasi ini tidak sesuai dengan korban yang tergantung selama 10 jam tanpa diubah posisinya."
+      },
+      {
+        "key": "E",
+        "text": "Jejas jerat miring ke atas dan terputus di daerah simpul, lebam mayat di ujung tangan dan kaki",
+        "note": "Tepat: Kasus ini menunjukkan gambaran gantung diri, yang ditandai oleh jejas jerat miring ke atas dan terputus di daerah simpul disertai lebam mayat di ujung tangan dan kaki."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Jejas jerat miring ke atas dan terputus di daerah simpul, lebam m",
+    "explanation": "Kasus ini menunjukkan gambaran gantung diri, yang ditandai oleh jejas jerat miring ke atas dan terputus di daerah simpul disertai lebam mayat di ujung tangan dan kaki. Jejas umumnya terletak di atas kartilago tiroid, berwarna cokelat, dan teraba keras seperti kertas perkamen. Pada gantung, berat badan korban menarik tubuh ke bawah sehingga tali tertarik miring menuju titik gantung. Tekanan tali paling kuat di sisi yang berlawanan dengan simpul, sedangkan di daerah simpul tali terangkat menjauhi kulit, maka jejas tampak terputus dan membentuk huruf V. Posisi tubuh yang tegak membuat darah mengendap mengikuti gravitasi ke bagian terendah, yaitu ujung tangan dan kaki. Pembeda utama dengan penjeratan adalah arah dan keutuhan jejas. Pada penjeratan, gaya berasal dari tarikan tali secara melingkar sehingga jejas berjalan mendatar, melingkari leher secara utuh, dan terletak setinggi atau di bawah kartilago tiroid."
+  },
+  {
+    "id": "ikm-065",
+    "stase": "Forensik & Bioetika",
+    "vignette": "Perempuan, usia 27 tahun, diantar polisi ke IGD RS setelah disiram cairan oleh orang tidak dikenal 2 jam yang lalu. Warga di lokasi kejadian telah membilas dada pasien dengan air mengalir selama 30 menit, sedangkan baju yang dikenakan saat kejadian dilepas dan dibawa tanpa dicuci. Pemeriksaan fisik didapatkan eritema dan erosi pada kulit dada anterior. Penyidik menyerahkan surat permintaan visum dan meminta dokter menentukan apakah cairan tersebut bersifat asam atau basa. Apakah pemeriksaan yang paling tepat untuk memenuhi permintaan penyidik tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Pemeriksaan pH air bekas irigasi",
+        "note": "Pilihan ini berguna bila air ditampung saat irigasi masih berlangsung. Pada kasus ini irigasi dilakukan warga di lokasi kejadian, airnya tidak ditampung, dan zat sudah sangat encer."
+      },
+      {
+        "key": "B",
+        "text": "Biopsi tepi luka untuk pemeriksaan histopatologi",
+        "note": "Pilihan ini dapat memperlihatkan pola nekrosis, namun tidak mengukur pH zat penyebab. Tindakan ini juga invasif dan menambah luka pada korban hidup."
+      },
+      {
+        "key": "C",
+        "text": "Pemeriksaan pH permukaan kulit dada pasien",
+        "note": "Pilihan ini dipakai klinisi untuk menilai apakah irigasi sudah cukup, yaitu ketika pH kulit kembali netral. Hasilnya menggambarkan kondisi setelah pembilasan, bukan sifat zat asal."
+      },
+      {
+        "key": "D",
+        "text": "Penilaian foto klinis luka",
+        "note": "Pilihan ini penting untuk dokumentasi visum, tetapi hanya memberi dugaan dari tampilan luka. Tampilan tersebut sudah berubah setelah irigasi dan tidak dapat memastikan sifat zat."
+      },
+      {
+        "key": "E",
+        "text": "Pemeriksaan pH residu cairan pada baju pasien",
+        "note": "Tepat: Pasien menunjukkan gambaran luka bakar kimia akibat kekerasan. Sifat zat penyebab paling tepat ditentukan dari residu pada baju, karena baju belum dicuci dan masih menyimpan zat dalam kondisi yang mendekati aslinya."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Pemeriksaan pH residu cairan pada baju pasien",
+    "explanation": "Pasien menunjukkan gambaran luka bakar kimia akibat kekerasan. Sifat zat penyebab paling tepat ditentukan dari residu pada baju, karena baju belum dicuci dan masih menyimpan zat dalam kondisi yang mendekati aslinya. Kulit pasien sudah dibilas sehingga tidak lagi mewakili zat tersebut. Asam menyebabkan nekrosis koagulatif yang membentuk eskar kering, sedangkan basa menyebabkan nekrosis likuefaktif melalui saponifikasi lemak sehingga menembus lebih dalam. Irigasi bekerja dengan mengencerkan dan menghanyutkan zat dari permukaan kulit. Akibatnya pH kulit kembali mendekati netral dan tidak lagi mencerminkan pH zat penyebab. Dalam pemeriksaan forensik klinik, pakaian korban merupakan barang bukti yang harus diamankan sebelum dicuci atau dibuang. Residu pada kain dapat diperiksa dengan kertas indikator pH, kemudian dilanjutkan dengan pemeriksaan toksikologi untuk mengidentifikasi jenis zat."
+  },
+  {
+    "id": "ikm-074",
+    "stase": "Forensik & Bioetika",
+    "topic": "Rekomendasi pencabutan SIP",
+    "vignette": "Seorang dokter umum di sebuah rumah sakit diketahui mengambil sediaan psikotropika dari instalasi farmasi rumah sakit untuk digunakan secara pribadi. Selisih stok obat psikotropika terdeteksi saat audit internal farmasi selama 3 bulan berturut-turut. Setelah dilakukan investigasi, dokter tersebut mengakui penyalahgunaan tersebut. Kasus ini dilaporkan ke Majelis Disiplin Profesi. Apakah sanksi disiplin terberat yang dapat dijatuhkan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pencabutan STR permanen",
+        "note": "Pilihan ini tidak termasuk dalam kewenangan MDP berdasarkan Pasal 306 UU No. 17 Tahun 2023. MDP hanya dapat menonaktifkan STR untuk sementara waktu, bukan mencabut secara permanen. Pencabutan STR permanen bukan merupakan sanksi disiplin yang diatur dalam undang-undang ini."
+      },
+      {
+        "key": "B",
+        "text": "Penonaktifan STR untuk sementara waktu",
+        "note": "Pilihan ini merupakan sanksi disiplin tingkat ketiga. Penonaktifan STR menyebabkan dokter tidak dapat berpraktik di seluruh tempat praktiknya selama periode penonaktifan. Meskipun dampaknya luas, sanksi ini bersifat sementara dan masih di bawah rekomendasi pencabutan SIP dalam hierarki sanksi Pasal 306."
+      },
+      {
+        "key": "C",
+        "text": "Peringatan tertulis",
+        "note": "Pilihan ini merupakan sanksi disiplin teringan yang dapat dijatuhkan oleh MDP. Peringatan tertulis diberikan pada pelanggaran disiplin yang bersifat ringan dan tidak menimbulkan dampak langsung terhadap keselamatan pasien atau masyarakat. Pada kasus penyalahgunaan psikotropika yang berlangsung selama 3 bulan, sanksi ini tidak proporsional."
+      },
+      {
+        "key": "D",
+        "text": "Rekomendasi pencabutan SIP",
+        "note": "Tepat: Kasus ini merupakan pelanggaran disiplin profesi berat yang melibatkan penyalahgunaan sediaan psikotropika oleh seorang dokter."
+      },
+      {
+        "key": "E",
+        "text": "Kewajiban mengikuti pendidikan atau pelatihan",
+        "note": "Pilihan ini merupakan sanksi disiplin tingkat kedua yang bertujuan memperbaiki kompetensi atau perilaku profesional dokter yang melanggar. Meskipun dapat dijatuhkan bersamaan dengan sanksi lain, pilihan ini bukan merupakan sanksi terberat dalam hierarki sanksi MDP."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Rekomendasi pencabutan SIP",
+    "explanation": "Kasus ini merupakan pelanggaran disiplin profesi berat yang melibatkan penyalahgunaan sediaan psikotropika oleh seorang dokter. Majelis Disiplin Profesi (MDP), yang dibentuk oleh Menteri Kesehatan berdasarkan Pasal 304 UU No. 17 Tahun 2023 tentang Kesehatan dan dijabarkan dalam Pasal 712-720 PP No. 28 Tahun 2024, bertugas menentukan ada atau tidaknya pelanggaran disiplin profesi oleh tenaga medis dan tenaga kesehatan. Berdasarkan Pasal 306 ayat (1) UU No. 17 Tahun 2023, sanksi disiplin yang dapat dijatuhkan oleh MDP terdiri atas empat tingkatan yang bersifat hierarkis: • Peringatan tertulis • Kewajiban mengikuti pendidikan atau pelatihan di penyelenggara pendidikan bidang Kesehatan atau Rumah Sakit pendidikan terdekat yang memiliki kompetensi melakukan pelatihan tersebut • Penonaktifan STR untuk sementara waktu • Rekomendasi pencabutan SIP Sanksi-sanksi ini dapat dijatuhkan secara tersendiri atau dikombinasikan (dan/atau). Rekomendasi pencabutan SIP merupakan sanksi disiplin terberat yang dapat dijatuhkan oleh MDP karena berakibat dokter tidak dapat melakukan praktik di tempat praktik yang tercantum dalam SIP tersebut. Perlu dicatat bahwa MDP hanya memberikan rekomendasi pencabutan, sedangkan pencabutan SIP itu sendiri dilaksanakan oleh pejabat yang berwenang menerbitkan SIP.",
+    "pearl": "Kasus ini merupakan pelanggaran disiplin profesi berat yang melibatkan penyalahgunaan sediaan psikotropika oleh seorang dokter."
+  },
+  {
+    "id": "ikm-079",
+    "stase": "Forensik & Bioetika",
+    "topic": "Dokter mengabaikan kewajiban menjaga keselamatan diri sendir",
+    "vignette": "Seorang dokter di IGD melihat pasien datang dengan perdarahan aktif dari luka terbuka di lengan kanan akibat kecelakaan lalu lintas. Dokter langsung melakukan penekanan pada luka untuk menghentikan perdarahan tanpa menggunakan sarung tangan. Setelah perdarahan terkontrol, hasil pemeriksaan laboratorium menunjukkan HBsAg positif. Apakah evaluasi etik yang paling tepat terhadap dokter tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dokter melanggar prinsip non-maleficence terhadap pasien",
+        "note": "Pilihan ini tidak tepat karena tindakan dokter justru menguntungkan pasien dengan menghentikan perdarahan. Non-maleficence berarti tidak merugikan pasien, sedangkan yang dirugikan dalam kasus ini adalah dokter sendiri akibat paparan darah tanpa proteksi."
+      },
+      {
+        "key": "B",
+        "text": "Tindakan dokter sudah tepat karena mengutamakan prinsip beneficence",
+        "note": "Pilihan ini benar bahwa dokter menerapkan beneficence dengan menghentikan perdarahan. Namun beneficence tidak menghapus kewajiban proteksi diri, karena menolong pasien dan memakai sarung tangan dapat dilakukan bersamaan tanpa menunda pertolongan."
+      },
+      {
+        "key": "C",
+        "text": "Dokter mengabaikan kewajiban menjaga keselamatan diri sendiri",
+        "note": "Tepat: Dokter pada kasus ini memang bertindak untuk menyelamatkan pasien sesuai dengan KODEKI Pasal 17 tentang kewajiban dokter melakukan pertolongan darurat."
+      },
+      {
+        "key": "D",
+        "text": "Dokter melanggar kewajiban informed consent terhadap pasien",
+        "note": "Pilihan ini mengacu pada kewajiban memberikan informasi dan memperoleh persetujuan pasien sebelum tindakan. Pada situasi darurat dengan perdarahan aktif, tindakan life-saving dapat dilakukan tanpa informed consent tertulis berdasarkan prinsip implied consent."
+      },
+      {
+        "key": "E",
+        "text": "Tindakan dokter sudah tepat karena menerapkan prinsip justice",
+        "note": "Pilihan ini mengacu pada prinsip keadilan dalam distribusi pelayanan kesehatan, yaitu memberikan pelayanan yang setara tanpa diskriminasi. Prinsip ini tidak relevan dengan permasalahan utama kasus, yaitu kelalaian proteksi diri."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Dokter mengabaikan kewajiban menjaga keselamatan diri sendiri",
+    "explanation": "Dokter pada kasus ini memang bertindak untuk menyelamatkan pasien sesuai dengan KODEKI Pasal 17 tentang kewajiban dokter melakukan pertolongan darurat. Namun, melakukan penekanan luka tanpa sarung tangan berarti mengabaikan KODEKI Pasal 20 yang mewajibkan dokter untuk selalu memelihara kesehatannya supaya dapat bekerja dengan baik. Kewajiban ini mencakup penerapan universal precautions termasuk penggunaan sarung tangan saat kontak dengan darah dan cairan tubuh. Kedua pasal ini tidak saling bertentangan. Dokter tetap dapat memenuhi kewajiban pertolongan darurat (Pasal 17) sambil mengenakan sarung tangan untuk melindungi diri (Pasal 20), bahkan dalam situasi gawat darurat. Mengabaikan proteksi diri justru berpotensi merugikan dokter melalui penularan hepatitis B, dan secara tidak langsung merugikan pasien lain yang membutuhkan dokter tersebut di kemudian hari.",
+    "pearl": "Dokter pada kasus ini memang bertindak untuk menyelamatkan pasien sesuai dengan KODEKI Pasal 17 tentang kewajiban dokter melakukan pertolongan darurat."
+  },
+  {
+    "id": "ikm-095",
+    "stase": "Forensik & Bioetika",
+    "topic": "Asfiksia",
+    "vignette": "Laki-laki, usia 35 tahun, ditemukan meninggal di kamar kos oleh pemilik kos. Polisi membawa jenazah ke IGD RS untuk pemeriksaan. Pada pemeriksaan luar ditemukan jejas jerat melingkari leher berupa luka lecet tekan mendatar dengan dasar kecoklatan, tidak terputus, disertai resapan darah di jaringan sekitarnya. Ditemukan bintik perdarahan pada kedua konjungtiva dan wajah tampak sianosis. Apakah penyebab kematian yang paling tepat pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mati wajar",
+        "note": "Pilihan ini merupakan cara kematian yang merujuk pada kematian akibat proses penyakit alamiah tanpa pengaruh faktor luar. Adanya jejas jerat intravital di leher jelas menunjukkan kematian tidak wajar."
+      },
+      {
+        "key": "B",
+        "text": "Asfiksia",
+        "note": "Tepat: Soal pilihan yang tidak tepat. Temuan pada jenazah ini menunjukkan kematian akibat asfiksia mekanik tipe penjeratan (strangulasi ligatur)."
+      },
+      {
+        "key": "C",
+        "text": "Pembunuhan",
+        "note": "Pilihan ini juga merupakan cara kematian yang ditentukan oleh proses hukum. Meskipun temuan jerat di leher dapat mengarahkan kecurigaan, visum et repertum hanya menyatakan sebab kematian secara medis, bukan kesimpulan hukum."
+      },
+      {
+        "key": "D",
+        "text": "Bunuh diri",
+        "note": "Pilihan ini merupakan cara kematian (manner of death), bukan sebab kematian. Dokter tidak berwenang menyimpulkan cara kematian karena hal tersebut memerlukan investigasi penyidik dan penetapan pengadilan."
+      },
+      {
+        "key": "E",
+        "text": "Gantung diri",
+        "note": "Pilihan ini tidak sesuai dengan temuan pada kasus. Pada kasus gantung, jejas jerat umumnya berbentuk miring ke atas (oblik) mengikuti arah tali menuju titik gantung dan sering terputus (tidak melingkar penuh). Pada kasus ini jejas jerat mendatar, tidak terputus, dan melingkari leher penuh, yang merupakan gambaran khas penjeratan, bukan gantung."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Asfiksia",
+    "explanation": "Soal pilihan yang tidak tepat. Temuan pada jenazah ini menunjukkan kematian akibat asfiksia mekanik tipe penjeratan (strangulasi ligatur). Jejas jerat mendatar melingkari leher dengan resapan darah di jaringan sekitar menunjukkan kompresi leher intravital. Petechiae konjungtiva dan sianosis wajah terjadi akibat hambatan aliran balik vena dari kepala sementara aliran arteri masih berlangsung parsial. Dalam kedokteran forensik, sebab kematian (cause of death), mekanisme kematian (mechanism of death), dan cara kematian (manner of death) merupakan tiga konsep berbeda. Asfiksia merupakan satu-satunya pilihan yang merujuk pada proses kematian secara medis. Bunuh diri, pembunuhan, dan mati wajar merupakan cara kematian yang ditentukan oleh proses hukum, bukan oleh dokter. Gantung diri merupakan metode yang tidak sesuai dengan temuan pada kasus ini. Catatan: Secara teori forensik internasional, asfiksia lebih tepat dikategorikan sebagai mekanisme kematian (mechanism of death), sedangkan sebab kematian (cause of death) pada kasus ini seharusnya adalah penjeratan (strangulasi ligatur). Namun, dalam praktik penulisan visum et repertum di Indonesia, \"mati lemas (asfiksia)\" lazim ditulis sebagai sebab kematian. Soal ini kemungkinan mengikuti konvensi tersebut.",
+    "pearl": "Soal pilihan yang tidak tepat."
+  },
+  {
+    "id": "ikm-096",
+    "stase": "Forensik & Bioetika",
+    "topic": "Luka derajat ringan",
+    "vignette": "Laki-laki usia 35 tahun datang ke IGD setelah dipukul menggunakan tangan kosong pada bagian dahi oleh orang tidak dikenal 2 jam sebelumnya. Pasien sadar penuh dan tidak mengalami mual, muntah, atau gangguan penglihatan. Pemeriksaan fisik ditemukan bengkak pada regio frontal berukuran 3 x 3 cm, warna sama dengan kulit sekitar, konsistensi kenyal, nyeri tekan (+). Tidak ditemukan luka terbuka, deformitas tulang, maupun tanda defisit neurologis. Penyidik meminta visum et repertum. Apakah kualifikasi luka yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak termasuk penganiayaan",
+        "note": "Pilihan ini tidak tepat karena adanya bukti kekerasan fisik (dipukul) yang menyebabkan lesi pada tubuh korban. Meskipun luka bersifat ringan, perbuatan tersebut tetap memenuhi unsur penganiayaan sebagaimana dirumuskan dalam KUHP."
+      },
+      {
+        "key": "B",
+        "text": "Memerlukan observasi sebelum ditentukan derajatnya",
+        "note": "Pilihan ini dapat dipertimbangkan pada kasus cedera kepala dengan kecurigaan komplikasi intrakranial yang memerlukan pemantauan. Pada kasus ini, pasien sadar penuh tanpa tanda bahaya seperti penurunan kesadaran, mual, muntah, atau defisit neurologis, sehingga derajat luka sudah dapat ditentukan saat pemeriksaan."
+      },
+      {
+        "key": "C",
+        "text": "Luka derajat ringan",
+        "note": "Tepat: Pasien menunjukkan gambaran hematoma subkutan pada regio frontal akibat kekerasan benda tumpul (tangan kosong)."
+      },
+      {
+        "key": "D",
+        "text": "Luka derajat berat",
+        "note": "Pilihan ini sesuai dengan Pasal 155 UU No. 1 Tahun 2023, diterapkan pada luka yang menimbulkan bahaya maut, cacat permanen, kehilangan fungsi panca indera, atau kelumpuhan. Tidak ada satupun kriteria tersebut yang ditemukan pada kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Luka derajat sedang",
+        "note": "Pilihan ini sesuai dengan Pasal 466 UU No. 1 Tahun 2023, diterapkan pada luka yang menimbulkan penyakit atau menghalangi korban menjalankan pekerjaan untuk sementara waktu namun bukan luka berat. Hematoma subkutan terbatas tanpa komplikasi pada kasus ini tidak menimbulkan penyakit maupun halangan bekerja."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Luka derajat ringan",
+    "explanation": "Pasien menunjukkan gambaran hematoma subkutan pada regio frontal akibat kekerasan benda tumpul (tangan kosong). Bengkak sewarna kulit berukuran 3 x 3 cm tanpa luka terbuka atau fraktur merupakan lesi jaringan lunak superfisial. Pasien sadar penuh tanpa defisit neurologis, menyingkirkan cedera intrakranial. Penentuan derajat luka pada visum et repertum mengacu pada KUHP (UU No. 1 Tahun 2023) yang membagi luka menjadi tiga derajat berdasarkan dampak fungsionalnya. Luka derajat ringan sesuai dengan rumusan Pasal 471 UU No. 1 Tahun 2023, yaitu luka yang tidak menimbulkan penyakit atau halangan untuk menjalankan profesi, jabatan, atau mata pencaharian. Hematoma subkutan terbatas pada dahi tanpa komplikasi seperti pada kasus ini memenuhi kriteria tersebut karena tidak menyebabkan gangguan fungsi organ, tidak menimbulkan penyakit, dan tidak menghalangi korban menjalankan aktivitas sehari-hari. Luka derajat sedang sesuai rumusan Pasal 466 UU No. 1 Tahun 2023 menimbulkan penyakit atau halangan sementara dalam menjalankan pekerjaan, namun tidak memenuhi kriteria luka berat. Luka derajat berat didefinisikan dalam Pasal 155 UU No. 1 Tahun 2023, meliputi antara lain luka yang menimbulkan bahaya maut, ketidakmampuan permanen menjalankan pekerjaan, kehilangan salah satu panca indera atau anggota tubuh, cacat berat, kelumpuhan, gangguan daya pikir lebih dari 4 minggu, atau gugurnya kandungan.",
+    "pearl": "Pasien menunjukkan gambaran hematoma subkutan pada regio frontal akibat kekerasan benda tumpul (tangan kosong)."
+  },
+  {
+    "id": "ikm-098",
+    "stase": "Forensik & Bioetika",
+    "topic": "Unwitnessed death",
+    "vignette": "Seorang penghuni kos laki-laki usia 32 tahun ditemukan meninggal di dalam kamarnya yang terkunci dari dalam setelah penghuni lain mencium bau tidak sedap yang berasal dari kamar korban. Tidak ada seorangpun yang mengetahui atau menyaksikan saat korban meninggal. Korban terakhir terlihat oleh tetangga kos 3 hari sebelumnya dalam kondisi tampak sehat. Tidak diketahui adanya riwayat penyakit sebelumnya. Pada pemeriksaan luar ditemukan lebam mayat yang tidak hilang dengan penekanan dan kaku mayat yang sudah terlepas. Apakah klasifikasi kematian yang paling tepat pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Unexpected death",
+        "note": "Pilihan ini merujuk pada kematian yang tidak diantisipasi pada seseorang yang tampak sehat. Meskipun korban terakhir terlihat sehat, klasifikasi unexpected death tetap mengandaikan adanya informasi mengenai proses kematiannya. Pada kasus ini ketiadaan saksi merupakan ciri dominan yang lebih tepat diklasifikasikan sebagai unwitnessed death."
+      },
+      {
+        "key": "B",
+        "text": "Unwitnessed death",
+        "note": "Tepat: Kasus ini merupakan unwitnessed death (kematian tanpa saksi), yaitu kematian yang terjadi tanpa ada seorangpun yang menyaksikan proses kematian korban."
+      },
+      {
+        "key": "C",
+        "text": "Suspicious death",
+        "note": "Pilihan ini merujuk pada kematian dengan tanda atau keadaan yang mengarah pada kemungkinan tindak pidana, seperti tanda kekerasan pada tubuh, tanda perlawanan, atau kondisi tempat kejadian yang tidak wajar. Pada kasus ini kamar terkunci dari dalam dan pemeriksaan luar tidak menunjukkan tanda kekerasan."
+      },
+      {
+        "key": "D",
+        "text": "Sudden death",
+        "note": "Pilihan ini didefinisikan sebagai kematian yang terjadi dalam waktu 24 jam sejak timbulnya gejala pada seseorang yang sebelumnya tampak sehat. Tanpa saksi yang dapat memastikan kronologi kejadian, tidak ada dasar untuk menentukan apakah kematian berlangsung mendadak atau didahului gejala yang berkepanjangan."
+      },
+      {
+        "key": "E",
+        "text": "Natural death",
+        "note": "Pilihan ini merujuk pada kematian yang disebabkan oleh proses penyakit atau penuaan alami. Penentuan natural death memerlukan identifikasi sebab kematian yang jelas. Pada kasus ini sebab kematian belum diketahui, sehingga klasifikasi ini belum dapat ditegakkan tanpa investigasi forensik lebih lanjut."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Unwitnessed death",
+    "explanation": "Kasus ini merupakan unwitnessed death (kematian tanpa saksi), yaitu kematian yang terjadi tanpa ada seorangpun yang menyaksikan proses kematian korban. Klasifikasi ini didasarkan pada fakta utama bahwa tidak ada saksi mata yang dapat memberikan keterangan mengenai kejadian atau keadaan korban menjelang kematiannya. Jenazah ditemukan setelah beberapa hari berdasarkan bau tidak sedap, bukan karena adanya saksi yang melaporkan peristiwa kematian. Temuan lebam mayat yang tidak hilang dengan penekanan (fixed lividity) dan kaku mayat yang sudah terlepas (resolved rigor mortis) konsisten dengan estimasi kematian yang sudah berlangsung lebih dari 24-48 jam. Dalam konteks medikolegal, unwitnessed death memerlukan investigasi forensik dan berpotensi memerlukan autopsi untuk menentukan sebab dan cara kematian, karena tanpa saksi dan tanpa riwayat medis yang jelas, cara kematian belum dapat ditentukan.",
+    "pearl": "Kasus ini merupakan unwitnessed death (kematian tanpa saksi), yaitu kematian yang terjadi tanpa ada seorangpun yang menyaksikan proses kematian korban."
+  },
+  {
+    "id": "ikm-105",
+    "stase": "Forensik & Bioetika",
+    "topic": "Uji dilusi alkali",
+    "vignette": "Laki-laki usia 35 tahun ditemukan meninggal di dalam rumahnya yang terbakar. Pada pemeriksaan luar jenazah didapatkan luka bakar derajat II-III pada sebagian besar permukaan tubuh. Lebam mayat berwarna merah terang (cherry red). Dokter forensik perlu memastikan apakah korban masih hidup saat kebakaran terjadi dengan mendeteksi karboksihemoglobin dalam darah korban. Apakah pemeriksaan yang paling tepat untuk mendeteksi karboksihemoglobin pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Uji dilusi tannin",
+        "note": "Pilihan ini menggunakan larutan asam tanat untuk mendeteksi keberadaan hemoglobin dalam cairan atau noda yang dicurigai sebagai darah. Uji ini bersifat tes identifikasi darah secara umum, bukan untuk membedakan jenis hemoglobin."
+      },
+      {
+        "key": "B",
+        "text": "Uji presipitasi laktat",
+        "note": "Pilihan ini bukan merupakan metode standar dalam toksikologi forensik untuk deteksi COHb. Pemeriksaan laktat digunakan dalam konteks klinis untuk menilai perfusi jaringan dan hipoksia, bukan untuk identifikasi jenis hemoglobin."
+      },
+      {
+        "key": "C",
+        "text": "Uji teichmann",
+        "note": "Pilihan ini merupakan uji konfirmasi darah dengan memanaskan sampel bersama asam asetat glasial dan NaCl untuk membentuk kristal hemin (hematin klorida) berwarna cokelat keemasan berbentuk rhomboid. Uji ini membuktikan bahwa suatu noda adalah darah, bukan untuk mendeteksi COHb."
+      },
+      {
+        "key": "D",
+        "text": "Uji dilusi alkali",
+        "note": "Tepat: Kasus ini memerlukan pembuktian apakah korban menghirup asap dan karbon monoksida (CO) saat masih hidup (ante-mortem) atau sudah meninggal sebelum kebakaran terjadi."
+      },
+      {
+        "key": "E",
+        "text": "Uji spektroskopi absorpsi atom",
+        "note": "Pilihan ini digunakan untuk mengukur kadar logam berat seperti arsenik, merkuri, dan timbal dalam sampel biologis. Tidak dirancang untuk mendeteksi karboksih- emoglobin dalam darah."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Uji dilusi alkali",
+    "explanation": "Kasus ini memerlukan pembuktian apakah korban menghirup asap dan karbon monoksida (CO) saat masih hidup (ante-mortem) atau sudah meninggal sebelum kebakaran terjadi. Lebam mayat berwarna cherry red merupakan gambaran khas keracunan CO dan mendukung kecurigaan tersebut, namun perlu dikonfirmasi dengan pemeriksaan laboratorium. Uji dilusi alkali memanfaatkan perbedaan resistensi antara karboksihemoglobin (COHb) dan oksihemoglobin (OxyHb) terhadap denaturasi oleh NaOH. Ketika larutan NaOH ditambahkan ke sampel darah, OxyHb akan terdenaturasi dan berubah warna menjadi cokelat kehijauan dalam beberapa menit. Sebaliknya, COHb bersifat resisten terhadap denaturasi alkali sehingga darah tetap berwarna merah muda (pink). Hasil positif pada uji ini menunjukkan bahwa korban menghirup CO saat masih hidup.",
+    "pearl": "Kasus ini memerlukan pembuktian apakah korban menghirup asap dan karbon monoksida (CO) saat masih hidup (ante-mortem) atau sudah meninggal sebelum kebakaran terjadi."
+  },
+  {
+    "id": "ikm-106",
+    "stase": "Forensik & Bioetika",
+    "topic": "Pelanggaran pidana",
+    "vignette": "Seorang dokter berusia 26 tahun yang baru menyelesaikan program internsip bersedia menggantikan praktik dokter senior di sebuah klinik pratama selama satu minggu. Ia melayani pasien dan menulis resep menggunakan nama serta nomor SIP dokter senior tersebut. Dokter ini belum memiliki SIP sendiri. Apakah jenis pelanggaran yang dilakukan oleh dokter tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelanggaran etik",
+        "note": "Pilihan ini merupakan ranah organisasi profesi (IDI) yang menangani pelanggaran Kode Etik Kedokteran Indonesia. Meskipun aspek etik dapat terlibat juga pada kasus ini, urutan pelanggaran yang paling penting adalah hukum, disiplin, kemudian etika. Karena tidak ada pilihan yang mencakup ketiganya, terpaksa pilihan ini dieksklusikan."
+      },
+      {
+        "key": "B",
+        "text": "Pelanggaran pidana dan disiplin",
+        "note": "Pilihan ini juga hanya mencakup satu aspek. Selain konsekuensi pidana, dokter yang melanggar kewajiban profesi juga menghadapi proses penegakan disiplin oleh MDP sebagaimana diatur dalam Pasal 4 dan Pasal 28 Permenkes 3/2025."
+      },
+      {
+        "key": "C",
+        "text": "Pelanggaran pidana",
+        "note": "Tepat: Dokter pada kasus ini melakukan dua jenis pelanggaran."
+      },
+      {
+        "key": "D",
+        "text": "Pelanggaran disiplin",
+        "note": "Pilihan ini hanya mencakup satu aspek. Menulis resep menggunakan identitas dokter lain bukan sekadar pelanggaran disiplin karena memenuhi unsur pemalsuan surat dalam Pasal 391 UU 1/2023."
+      },
+      {
+        "key": "E",
+        "text": "Pelanggaran etik dan disiplin",
+        "note": "Pilihan ini mengabaikan unsur pidana. Pemalsuan resep dengan identitas dokter lain secara tegas memenuhi unsur tindak pidana pemalsuan surat dalam Pasal 391 UU 1/2023 dan penggunaan identitas tanpa hak dalam Pasal 441 UU 17/2023."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Pelanggaran pidana",
+    "explanation": "Dokter pada kasus ini melakukan dua jenis pelanggaran. Pertama, pelanggaran pidana karena menulis resep menggunakan nama dan nomor SIP dokter lain merupakan bentuk pemalsuan surat sebagaimana diatur dalam Pasal 391 UU 1/2023 tentang KUHP, dengan ancaman pidana penjara paling lama 6 tahun. Penggunaan identitas yang menimbulkan kesan sebagai tenaga medis yang memiliki SIP juga dapat dijerat berdasarkan Pasal 441 UU 17/2023 tentang Kesehatan, dengan ancaman pidana penjara paling lama 5 tahun. Kedua, pelanggaran disiplin berdasarkan Permenkes 3/2025 tentang Penegakan Disiplin Profesi Tenaga Medis dan Tenaga Kesehatan. Perbuatan dokter ini memenuhi dua jenis Pelanggaran Disiplin Profesi dalam Pasal 4 ayat (1), yaitu penyalahgunaan kewenangan profesi (huruf f) karena menjalankan praktik tanpa SIP, serta penipuan (huruf h) karena menggunakan identitas dokter lain dalam menulis resep. Majelis Disiplin Profesi (MDP) berwenang memeriksa dan menjatuhkan sanksi disiplin berdasarkan Pasal 28 ayat (1), berupa peringatan tertulis, kewajiban mengikuti pendidikan atau pelatihan, penonaktifan STR sementara waktu, dan rekomendasi pencabutan SIP.",
+    "pearl": "Dokter pada kasus ini melakukan dua jenis pelanggaran."
+  },
+  {
+    "id": "ikm-107",
+    "stase": "Forensik & Bioetika",
+    "topic": "Menolak sampai SIP diterbitkan",
+    "vignette": "Seorang dokter berusia 27 tahun telah menyelesaikan program internship dan memiliki STR yang masih berlaku. Dokter tersebut diminta oleh pimpinan sebuah klinik pratama untuk menggantikan sementara rekan sejawat yang sedang cuti selama satu minggu. SIP dokter tersebut belum terbit karena keterlambatan administrasi di Dinas Kesehatan setempat. Apakah sikap profesional yang paling tepat bagi dokter tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bersedia dengan syarat praktik dilakukan di bawah supervisi dokter lain yang memiliki SIP",
+        "note": "Pilihan ini keliru karena kewajiban kepemilikan SIP bersifat individual. UU No. 17 Tahun 2023 tidak mengenal mekanisme yang memperbolehkan dokter tanpa SIP berpraktik di bawah SIP milik dokter lain. Pengecualian hanya berlaku melalui surat tugas Menteri untuk dokter spesialis yang sudah memiliki SIP di tempat lain."
+      },
+      {
+        "key": "B",
+        "text": "Menolak sampai SIP diterbitkan",
+        "note": "Tepat: Berdasarkan Pasal 263 UU No. 17 Tahun 2023 tentang Kesehatan, setiap tenaga medis yang akan memberikan pelayanan kesehatan wajib memiliki SIP."
+      },
+      {
+        "key": "C",
+        "text": "Bersedia karena sudah memiliki STR yang masih berlaku",
+        "note": "Pilihan ini salah karena STR dan SIP memiliki fungsi hukum yang berbeda. Berdasarkan Pasal 264, STR merupakan salah satu syarat untuk mengajukan SIP, bukan dokumen yang memberikan kewenangan praktik. Dokter yang hanya memiliki STR tanpa SIP tetap termasuk dalam larangan Pasal 312 huruf c."
+      },
+      {
+        "key": "D",
+        "text": "Bersedia karena SIP sudah dalam proses pengurusan",
+        "note": "Pilihan ini tidak dapat dibenarkan karena SIP yang sedang diproses belum memiliki kekuatan hukum. Kewenangan praktik baru berlaku sejak SIP diterbitkan oleh pemerintah daerah kabupaten/kota, bukan sejak permohonan diajukan."
+      },
+      {
+        "key": "E",
+        "text": "Bersedia karena penugasan hanya bersifat sementara",
+        "note": "Pilihan ini keliru karena UU No. 17 Tahun 2023 tidak membedakan antara praktik tetap dan sementara. Kewajiban memiliki SIP berlaku untuk semua bentuk praktik kedokteran tanpa pengecualian berdasarkan durasi penugasan."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Menolak sampai SIP diterbitkan",
+    "explanation": "Berdasarkan Pasal 263 UU No. 17 Tahun 2023 tentang Kesehatan, setiap tenaga medis yang akan memberikan pelayanan kesehatan wajib memiliki SIP. SIP merupakan bukti tertulis yang memberikan kewenangan untuk menjalankan praktik, diterbitkan oleh pemerintah daerah kabupaten/kota tempat tenaga medis menjalankan praktiknya. Pasal 264 UU yang sama menegaskan bahwa syarat untuk memperoleh SIP adalah memiliki STR dan tempat praktik. Artinya, STR merupakan prasyarat administratif untuk mengajukan SIP, bukan pengganti SIP itu sendiri. Kewenangan untuk melakukan praktik kedokteran baru melekat pada dokter sejak SIP diterbitkan. Pasal 312 huruf c UU No. 17 Tahun 2023 secara tegas melarang setiap orang melakukan praktik sebagai tenaga medis tanpa memiliki STR dan/atau SIP. Pelanggaran terhadap ketentuan ini dikenai sanksi administratif berupa denda (Pasal 313), dan dalam konteks UU sebelumnya (Pasal 76 UU No. 29 Tahun 2004) bahkan diancam pidana penjara paling lama 3 tahun atau denda paling banyak Rp100.000.000. Tidak ada pengecualian untuk penugasan sementara atau SIP yang sedang dalam proses.",
+    "pearl": "Berdasarkan Pasal 263 UU No."
+  },
+  {
+    "stase": "Forensik & Bioetika",
+    "topic": "Forensik Kekerasan Seksual",
+    "vignette": "Seorang perempuan, usia 27 tahun, dibawa polisi ke IGD untuk pembuatan Visum et Repertum atas dugaan tindak pidana pemerkosaan. Pada pemeriksaan ginekologi ditemukan robekan himen sampai dasar disertai eritema dan perdarahan ringan pada arah jam 5 dan 10, serta robekan himen lama yang tidak eritematosa dan tidak sampai dasar pada arah jam 1. Selain itu, ditemukan 6 buah luka lecet berbentuk bulan sabit pada paha bagian dalam. Bagaimana kesimpulan pemeriksaan luka yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luka lama dengan tanda kekerasan",
+        "note": "Mengabaikan adanya robekan himen baru yang eritematosa di jam 5 dan 10."
+      },
+      {
+        "key": "B",
+        "text": "Luka lama tanpa tanda kekerasan",
+        "note": "Tidak sesuai karena ada luka baru dan luka lecet bulan sabit (bekas kuku) di paha dalam."
+      },
+      {
+        "key": "C",
+        "text": "Luka baru dengan tanda kekerasan",
+        "note": "Mengabaikan adanya robekan lama yang tidak eritematosa pada arah jam 1."
+      },
+      {
+        "key": "D",
+        "text": "Luka lama dan luka baru dengan tanda kekerasan",
+        "note": "Tepat: robekan jam 5 & 10 (eritema/berdarah) = luka baru; robekan jam 1 (tidak eritema) = luka lama; lecet bulan sabit paha dalam = tanda kekerasan."
+      },
+      {
+        "key": "E",
+        "text": "Luka baru tanpa tanda kekerasan",
+        "note": "Salah karena jelas terdapat tanda kekerasan berupa luka lecet bulan sabit di paha dalam."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Robekan Himen Lama dan Baru dengan Tanda Kekerasan",
+    "explanation": "Dalam forensik klinik kekerasan seksual, robekan himen dengan tepi hiperemis/eritema dan/atau perdarahan menandakan luka baru (<7 hari), sedangkan robekan dengan tepi pucat/tidak eritematosa dan sudah menyembuh menandakan luka lama. Luka lecet berbentuk bulan sabit (crescent mark) di paha dalam merupakan tanda khas kekerasan fisik akibat cengkeraman kuku.",
+    "pearl": "Robekan himen eritema = luka baru; tidak eritema = luka lama; lecet bulan sabit paha dalam = tanda kekerasan.",
+    "id": "ikm-108"
+  }
+]

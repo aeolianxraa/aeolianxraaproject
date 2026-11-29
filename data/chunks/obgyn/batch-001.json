@@ -913,6 +913,43 @@
     "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
+    "id": "ikm-088",
+    "stase": "Obgyn",
+    "topic": "Rujuk ke rumah sakit untuk repair oleh dokter spesialis obst",
+    "vignette": "Perempuan, usia 28 tahun, dibawa ke puskesmas oleh bidan setelah persalinan spontan 2 jam yang lalu. Bidan melaporkan adanya robekan perineum luas pascapersalinan. Pemeriksaan fisik ditemukan TD 110/70 mmHg dan HR 100 kali/menit. Tampak laserasi perineum dari komisura posterior vagina hingga menembus mukosa rektum dengan sfingter ani eksterna terputus dan perdarahan aktif. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kompresi luka dan pemberian antibiotik intravena sambil observasi",
+        "note": "Pilihan ini bersifat pasif dan tidak mengatasi kerusakan struktural pada sfingter ani dan mukosa rektum. Tanpa repair bedah, pasien berisiko mengalami inkontinensia ani dan infeksi luka perineum."
+      },
+      {
+        "key": "B",
+        "text": "Penjahitan perineum lapis demi lapis di puskesmas dengan anestesi lokal",
+        "note": "Pilihan ini hanya sesuai untuk ruptur derajat 1 dan 2 yang tidak melibatkan sfingter ani maupun mukosa rektum. Pada derajat 4, penjahitan oleh dokter umum di puskesmas berisiko tinggi menyebabkan kegagalan repair sfingter dan fistula rektovaginal."
+      },
+      {
+        "key": "C",
+        "text": "Penjahitan mukosa rektum di puskesmas dilanjutkan rujuk ke rumah sakit",
+        "note": "Pilihan ini melakukan repair parsial di fasilitas tanpa anestesi dan instrumen yang sesuai. Penjahitan mukosa rektum dan sfingter ani harus dilakukan secara utuh dalam satu prosedur oleh dokter spesialis di kamar operasi."
+      },
+      {
+        "key": "D",
+        "text": "Rujuk ke rumah sakit untuk repair oleh dokter spesialis obstetri dan ginekologi",
+        "note": "Tepat: Pasien menunjukkan gambaran ruptur perineum derajat 4, ditandai dengan laserasi perineum yang menembus mukosa rektum disertai terputusnya sfingter ani eksterna."
+      },
+      {
+        "key": "E",
+        "text": "Pemasangan tampon vagina dan pemberian oksitosin intravena",
+        "note": "Pilihan ini merupakan tata laksana perdarahan pascapersalinan akibat atonia uteri. Perdarahan pada kasus ini berasal dari laserasi perineum, bukan dari uterus, sehingga tampon vagina dan oksitosin tidak mengatasi sumber perdarahan."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Rujuk ke rumah sakit untuk repair oleh dokter spesialis obstetri dan ginekologi",
+    "explanation": "Pasien menunjukkan gambaran ruptur perineum derajat 4, ditandai dengan laserasi perineum yang menembus mukosa rektum disertai terputusnya sfingter ani eksterna. Klasifikasi ruptur perineum obstetrik berdasarkan kedalaman, di mana derajat 1 melibatkan mukosa vagina atau kulit perineum, derajat 2 melibatkan otot perineum, derajat 3 melibatkan sfingter ani, dan derajat 4 melibatkan sfingter ani dan mukosa rektum. Ruptur perineum derajat 3 dan 4 memerlukan rujukan ke rumah sakit untuk repair oleh dokter SpOG di kamar operasi dengan anestesi regional atau umum. Repair melibatkan penjahitan berlapis mulai dari mukosa rektum, sfingter ani, otot perineum, hingga kulit perineum, yang memerlukan keahlian dan fasilitas yang tidak tersedia di puskesmas.",
+    "pearl": "Pasien menunjukkan gambaran ruptur perineum derajat 4, ditandai dengan laserasi perineum yang menembus mukosa rektum disertai terputusnya sfingter ani eksterna."
+  },
+  {
     "id": "obg-026",
     "stase": "Obgyn",
     "topic": "Histerektomi",

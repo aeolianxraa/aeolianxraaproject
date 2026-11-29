@@ -1,5 +1,154 @@
 [
   {
+    "id": "bed-048",
+    "stase": "Bedah",
+    "topic": "Hambatan aliran vena akibat terpuntirnya korda spermatika",
+    "vignette": "Anak laki-laki usia 14 tahun dibawa ke IGD dengan keluhan nyeri hebat pada testis kiri yang muncul mendadak saat bermain sepak bola 3 jam sebelumnya. Nyeri disertai mual dan muntah. Pemeriksaan fisik ditemukan testis kiri posisi lebih tinggi dari kanan dengan aksis horizontal, bengkak, eritema pada kulit skrotum, nyeri tekan hebat. Refleks kremaster kiri tidak ditemukan. Elevasi testis tidak mengurangi nyeri. Apakah mekanisme yang mendasari kondisi pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Obstruksi duktus deferens oleh batu ureter distal",
+        "note": "Pilihan ini tidak sesuai karena batu ureter distal menyebabkan nyeri kolik pada pinggang atau perut bawah yang menjalar ke inguinal, bukan nyeri testis akut dengan perubahan posisi testis. Duktus deferens bukan merupakan lokasi obstruksi oleh batu."
+      },
+      {
+        "key": "B",
+        "text": "Hambatan aliran vena akibat terpuntirnya korda spermatika",
+        "note": "Tepat: Pasien menunjukkan gambaran torsio testis, ditandai dengan nyeri testis mendadak pada remaja, testis letak tinggi dengan aksis horizontal (bell-clapper deformity), refleks kremaster yang menghilang, d."
+      },
+      {
+        "key": "C",
+        "text": "Refluks urin ke epididimis melalui duktus deferens",
+        "note": "Pilihan ini merupakan mekanisme epididimitis, terutama pada laki-laki prepubertas atau pasien dengan anomali saluran kemih. Epididimitis ditandai dengan onset nyeri yang lebih gradual, Prehn sign positif, dan refleks kremaster yang masih ada."
+      },
+      {
+        "key": "D",
+        "text": "Vasodilatasi pleksus pampiniformis",
+        "note": "Pilihan ini merupakan mekanisme varikokel, yaitu dilatasi abnormal vena pada pleksus pampiniformis akibat insufisiensi katup vena. Varikokel bermanifestasi sebagai massa skrotum yang teraba seperti \"kantong cacing,\" membesar saat berdiri, dan umumnya tidak nyeri akut."
+      },
+      {
+        "key": "E",
+        "text": "Trombosis arteri testikularis",
+        "note": "Pilihan ini merupakan penyebab iskemia testis yang sangat jarang, umumnya terkait dengan gangguan koagulasi atau vaskulitis. Pada torsio testis, iskemia terjadi akibat kompresi mekanis dari puntiran korda spermatika, bukan pembentukan trombus di dalam lumen arteri."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Hambatan aliran vena akibat terpuntirnya korda spermatika",
+    "explanation": "Pasien menunjukkan gambaran torsio testis, ditandai dengan nyeri testis mendadak pada remaja, testis letak tinggi dengan aksis horizontal (bell-clapper deformity), refleks kremaster yang menghilang, dan Prehn sign negatif (nyeri tidak berkurang dengan elevasi testis). Torsio testis terjadi ketika testis berotasi pada aksis korda spermatika. Struktur pertama yang terganggu adalah vena pada korda spermatika karena dinding vena lebih tipis dan tekanan intraluminal lebih rendah dibandingkan arteri, sehingga lebih mudah terkompresi oleh puntiran. Hambatan aliran vena menyebabkan kongesti, edema, dan peningkatan tekanan intratestikular. Seiring pembengkakan bertambah, kompresi berlanjut ke arteri testikularis sehingga terjadi iskemia dan, jika tidak dikoreksi dalam 6 jam, infark testis. Prehn sign negatif membantu membedakan torsio dari epididimitis. Pada epididimitis, elevasi testis mengurangi nyeri karena mengurangi tarikan gravitasi pada epididimis yang meradang. Pada torsio, elevasi tidak mengurangi nyeri karena sumber nyeri adalah iskemia akibat puntiran vaskular, bukan inflamasi.",
+    "pearl": "Pasien menunjukkan gambaran torsio testis, ditandai dengan nyeri testis mendadak pada remaja, testis letak tinggi dengan aksis horizontal (bell-clapper deformity), refleks kremaster yang menghilang, dan Prehn sign negatif (nyeri tidak berkurang dengan elevasi testis)."
+  },
+  {
+    "id": "bed-049",
+    "stase": "Bedah",
+    "topic": "Pemasangan bidai posterior",
+    "vignette": "Laki-laki, usia 28 tahun, dibawa ke IGD setelah kecelakaan sepeda motor 1 jam yang lalu. Pasien mengeluhkan nyeri hebat pada tungkai kanan bawah dan tidak mampu berdiri. Pemeriksaan fisik ditemukan pembengkakan dan deformitas pada regio kruris kanan, nyeri tekan (+), krepitasi (+), dan gerakan abnormal pada 1/3 tengah tibia. Kulit intak tanpa luka terbuka. Pulsasi arteri dorsalis pedis teraba, CRT < 2 detik, sensorik dan motorik jari-jari kaki dalam batas normal. Foto rontgen kruris AP dan lateral menunjukkan fraktur transversal pada 1/3 tengah tibia kanan dengan pergeseran fragmen. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pemasangan gips sirkuler",
+        "note": "Pilihan ini merupakan imobilisasi melingkar penuh yang tidak boleh dipasang pada fase akut fraktur. Pembengkakan pasca-trauma yang terjadi di dalam gips sirkuler dapat meningkatkan tekanan intrakompartemen secara progresif dan menyebabkan sindrom kompartemen, yaitu kondisi darurat yang mengakibatkan iskemia dan nekrosis jaringan jika tidak segera didekompresi."
+      },
+      {
+        "key": "B",
+        "text": "Pemasangan bidai posterior",
+        "note": "Tepat: Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen."
+      },
+      {
+        "key": "C",
+        "text": "Traksi skeletal",
+        "note": "Pilihan ini merupakan metode imobilisasi menggunakan pin yang ditanamkan ke tulang untuk mempertahankan panjang dan alignment fragmen fraktur. Traksi skeletal dilakukan oleh dokter spesialis di fasilitas rujukan dan bukan merupakan tata laksana awal di IGD oleh dokter umum."
+      },
+      {
+        "key": "D",
+        "text": "Reposisi terbuka dan fiksasi internal",
+        "note": "Pilihan ini merupakan tata laksana definitif untuk fraktur tibia dengan pergeseran yang dilakukan oleh dokter spesialis ortopedi. ORIF bukan tata laksana awal di IGD oleh dokter umum, dan memerlukan persiapan operasi, anestesi, serta fasilitas bedah yang memadai. Tugas dokter umum pada kompetensi 3B adalah imobilisasi dan rujuk."
+      },
+      {
+        "key": "E",
+        "text": "Balut tekan elastis",
+        "note": "Pilihan ini hanya memberikan kompresi lunak tanpa imobilisasi yang memadai untuk fraktur tulang panjang. Balut elastis tidak mampu mencegah pergerakan fragmen fraktur sehingga dapat memperburuk cedera jaringan lunak, memperberat nyeri, dan berpotensi menyebabkan cedera neurovaskular sekunder."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Pemasangan bidai posterior",
+    "explanation": "Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen. Tidak ditemukan gangguan neurovaskular distal. Fraktur kruris merupakan kompetensi SKDI 3B, sehingga dokter umum diharapkan mampu mendiagnosis, memberikan tata laksana awal berupa imobilisasi, dan merujuk. Tata laksana awal fraktur kruris tertutup adalah imobilisasi dengan bidai posterior (back slab), yaitu bidai gips yang dipasang hanya pada satu sisi tungkai (tidak melingkar penuh). Bidai dipilih pada fase akut karena memberikan ruang bagi pembengkakan pasca-trauma yang mencapai puncaknya dalam 48-72 jam, sehingga menurunkan risiko sindrom kompartemen. Setelah imobilisasi, pasien dirujuk ke dokter spesialis ortopedi untuk tata laksana definitif.",
+    "pearl": "Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen.",
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
+  },
+  {
+    "id": "ikm-086",
+    "stase": "Bedah",
+    "topic": "CT urografi",
+    "vignette": "Seorang laki-laki berusia 38 tahun datang ke IGD dengan keluhan nyeri hebat pada pinggang kanan sejak 6 jam yang lalu. Nyeri dirasakan hilang timbul dan menjalar hingga ke skrotum kanan. Keluhan disertai mual dan muntah sebanyak 2 kali. Pasien juga mengeluhkan buang air kecil berwarna kemerahan. Pemeriksaan abdomen menunjukkan nyeri ketok CVA kanan positif. Pemeriksaan genitalia eksterna dalam batas normal, tidak ditemukan edema, hiperemis, maupun nyeri tekan pada testis dan epididimis. Hasil urinalisis menunjukkan eritrosit 20-30/LPB. Apakah pemeriksaan penunjang baku emas yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "BNO-IVP",
+        "note": "Pilihan ini merupakan pemeriksaan radiologi menggunakan kontras vena yang dahulu sering digunakan, namun saat ini bukan lagi merupakan baku emas karena membutuhkan waktu lama dan memiliki risiko nefrotoksik. Pemeriksaan ini juga tidak dapat dilakukan pada pasien dengan gangguan fungsi ginjal."
+      },
+      {
+        "key": "B",
+        "text": "Ultrasonografi ginjal dan saluran kemih",
+        "note": "Pilihan ini merupakan modalitas awal yang aman dan bebas radiasi, terutama untuk mendeteksi hidronefrosis atau batu pada ginjal dan buli-buli. Namun, pemeriksaan ini memiliki sensitivitas yang rendah untuk mendeteksi batu ureter karena terhalang oleh gas usus."
+      },
+      {
+        "key": "C",
+        "text": "CT urografi",
+        "note": "Tepat: Pasien ini menunjukkan gejala nyeri kolik pinggang kanan yang menjalar hingga ke skrotum disertai hematuria, yang merupakan gambaran dari ureterolithiasis dextra."
+      },
+      {
+        "key": "D",
+        "text": "Foto polos abdomen",
+        "note": "Pilihan ini hanya mampu mendeteksi batu radioopak, sedangkan batu radiolusen tidak akan terlihat. Pemeriksaan ini juga memiliki sensitivitas yang rendah karena batu berukuran kecil dapat tertutup oleh bayangan gas usus atau tulang."
+      },
+      {
+        "key": "E",
+        "text": "MRI saluran kemih",
+        "note": "Pilihan ini tidak digunakan sebagai pemeriksaan baku emas karena biaya yang mahal, waktu pemeriksaan yang lama, dan kurang sensitif dalam mendeteksi kalsifikasi batu saluran kemih dibandingkan dengan CT scan."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "CT urografi",
+    "explanation": "Pasien ini menunjukkan gejala nyeri kolik pinggang kanan yang menjalar hingga ke skrotum disertai hematuria, yang merupakan gambaran dari ureterolithiasis dextra. Nyeri kolik terjadi akibat spasme otot polos ureter dalam usaha mengeluarkan batu yang menyumbat lumen saluran kemih. Nyeri ketok sudut kostovertebra kanan positif menunjukkan adanya obstruksi aliran urin yang menyebabkan distensi kapsul ginjal. Pemeriksaan non-contrast computed tomography abdomen dan pelvis, yang sering disebut sebagai CT urografi tanpa kontras, merupakan pemeriksaan penunjang baku emas untuk diagnosis kasus ini. Pemeriksaan ini memiliki sensitivitas dan spesifisitas yang lebih tinggi dibandingkan modalitas pencitraan lain karena dapat mendeteksi lokasi, ukuran, serta densitas batu dengan akurat. Metode ini juga dapat mendeteksi batu radiolusen yang tidak terlihat pada foto polos abdomen.",
+    "pearl": "Pasien ini menunjukkan gejala nyeri kolik pinggang kanan yang menjalar hingga ke skrotum disertai hematuria, yang merupakan gambaran dari ureterolithiasis dextra."
+  },
+  {
+    "id": "bed-050",
+    "stase": "Bedah",
+    "topic": "CT scan abdomen dengan kontras",
+    "vignette": "Laki-laki, usia 25 tahun, dibawa ke IGD setelah mengalami luka tusuk pada abdomen kiri akibat perkelahian 2 jam yang lalu. Pasien sadar penuh. TD 125/80 mmHg, HR 78 kali/menit, RR 16 kali/menit, suhu 36,5°C. Tampak luka tusuk tunggal ukuran ± 2 cm di regio abdomen kiri, perdarahan aktif, tanpa eviserasi. Abdomen supel, bising usus normal, tanpa tanda peritonitis. Apakah tindakan selanjutnya yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT scan abdomen dengan kontras",
+        "note": "Tepat: Pasien menunjukkan gambaran luka tusuk abdomen anterior pada kondisi hemodinamik stabil tanpa tanda peritonitis maupun eviserasi."
+      },
+      {
+        "key": "B",
+        "text": "Laparotomi eksplorasi",
+        "note": "Pilihan ini diindikasikan pada pasien dengan instabilitas hemodinamik, peritonitis, eviserasi, atau luka tembak transperitoneal. Pada pasien stabil tanpa tanda tersebut, laparotomi langsung tidak tepat karena sekitar 30% luka tusuk abdomen tidak menyebabkan cedera intraperitoneal, sehingga angka non-therapeutic laparotomy akan tinggi dengan morbiditasnya sendiri."
+      },
+      {
+        "key": "C",
+        "text": "USG FAST",
+        "note": "Pilihan ini paling berperan pada pasien dengan hemodinamik abnormal untuk mendeteksi cairan bebas intraperitoneal secara cepat di bedside. Pada pasien hemodinamik stabil seperti kasus ini, FAST negatif tidak cukup untuk menyingkirkan cedera intra-abdomen, terutama cedera organ berongga dan retroperitoneal yang tidak terdeteksi oleh USG. ATLS edisi 11 menempatkan CT scan sebagai modalitas utama pada hemodinamik normal."
+      },
+      {
+        "key": "D",
+        "text": "Diagnostic peritoneal lavage",
+        "note": "Pilihan ini tercantum dalam ATLS edisi 11 sebagai salah satu opsi yang memberikan diagnosis dini. Namun, karena sifatnya invasif, tidak dapat diulang, dan mengganggu interpretasi modalitas lain, DPL lebih berperan pada pasien dengan hemodinamik abnormal ketika USG tidak tersedia. CT scan memberikan informasi anatomis yang lebih lengkap tanpa keterbatasan tersebut."
+      },
+      {
+        "key": "E",
+        "text": "Eksplorasi luka lokal",
+        "note": "Pilihan ini merupakan prosedur bedside untuk menilai apakah luka tusuk menembus fasia anterior dinding abdomen. Tekniknya meliputi pemberian anestesi lokal, pelebaran luka secukupnya dengan teknik steril dan pencahayaan baik, kemudian diseksi tajam dan tumpul untuk menelusuri seluruh kedalaman trayektori luka hingga integritas fasia posterior (fasia anterior rektus) dapat divisualisasikan. Jika fasia utuh, pasien dapat dipulangkan setelah perawatan luka. Jika fasia ditembus atau hasil inkonklusif, diperlukan evaluasi lanjutan. Prosedur ini merupakan jawaban yang tepat pada ATLS edisi 10, yang secara eksplisit mencantumkan eksplorasi luka lokal dalam algoritmanya. Namun, ATLS edisi 11 tidak lagi memasukkan eksplorasi luka lokal dalam daftar pilihan diagnostik untuk luka tusuk abdomen anterior, melainkan mengarahkan ke pemeriksaan fisik serial, FAST, DPL, CT scan, atau laparoskopi diagnostik."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "CT scan abdomen dengan kontras",
+    "explanation": "Pasien menunjukkan gambaran luka tusuk abdomen anterior pada kondisi hemodinamik stabil tanpa tanda peritonitis maupun eviserasi. Menurut ATLS edisi 11, indikasi laparotomi darurat pada trauma tembus abdomen meliputi instabilitas hemodinamik, luka tembak dengan trayektori transperitoneal, peritonitis, dan eviserasi. Karena tidak satu pun indikasi tersebut terpenuhi, pasien ini merupakan kandidat untuk manajemen non-operatif selektif. Ppada pasien hemodinamik normal tanpa tanda peritoneal maupun eviserasi, tersedia beberapa pilihan diagnostik yang kurang invasif: pemeriksaan fisik serial selama 24 jam, DPL, CT scan, atau laparoskopi diagnostik. Pemilihan antara ketiga modalitas diagnostik utama ditentukan oleh status hemodinamik pasien: • FAST merupakan pemeriksaan bedside yang cepat, non-invasif, dapat diulang, dan tidak memerlukan transportasi dari area resusitasi. Indikasi utamanya menurut ATLS edisi 11 adalah pasien dengan hemodinamik abnormal pada trauma tumpul abdomen atau trauma tembus tanpa indikasi laparotomi segera. Kelemahannya: bersifat operator-dependent, terganggu oleh gas usus dan udara subkutan, tidak dapat mendeteksi cedera diafragma, usus, dan pankreas, tidak sepenuhnya menilai struktur retroperitoneal, dan tidak memvisualisasikan udara ekstraluminal. Yang paling penting, FAST negatif tidak menyingkirkan kemungkinan cedera viseral jika volume cairan intra-abdomen tidak banyak. • DPL juga merupakan pemeriksaan bedside yang memberikan penentuan operatif dini dan dapat mendeteksi cedera usus. Indikasi utamanya sama dengan FAST, yaitu hemodinamik abnormal, atau sebagai alternatif jika USG tidak tersedia. Kelemahannya: bersifat invasif, memerlukan dekompresi gaster dan urinari, tidak dapat diulang, memiliki spesifisitas rendah, mengganggu interpretasi CT atau FAST berikutnya, dan dapat melewatkan cedera diafragma. • CT scan memberikan diagnosis anatomis, bersifat non-invasif, dapat diulang, memvisualisasikan struktur retroperitoneal, jaringan lunak dan tulang, serta mendeteksi udara ekstraluminal. Indikasi utamanya menurut ATLS edisi 11 adalah pasien dengan hemodinamik normal pada trauma tumpul maupun tembus, serta trauma tembus back/flank tanpa indikasi laparotomi segera. Kelemahannya meliputi biaya lebih tinggi, waktu lebih lama, paparan radiasi dan kontras IV, potensi melewatkan cedera diafragma serta sebagian cedera usus dan pankreas, dan memerlukan transportasi dari area resusitasi. Pada kasus ini, pasien hemodinamik stabil sehingga FAST dan DPL bukan pilihan utama. CT scan abdomen dengan kontras merupakan modalitas yang paling tepat karena memberikan pemetaan anatomis yang lengkap dan memungkinkan diagnosis cedera lebih dini pada pasien yang relatif asimtomatik. ATLS edisi 11 juga menyatakan bahwa pemeriksaan fisik serial, meskipun memiliki akurasi keseluruhan 94%, bersifat labor-intensive dan tidak memberikan diagnosis cedera sedini CT scan.",
+    "pearl": "Pasien menunjukkan gambaran luka tusuk abdomen anterior pada kondisi hemodinamik stabil tanpa tanda peritonitis maupun eviserasi."
+  },
+  {
     "id": "bed-051",
     "stase": "Bedah",
     "topic": "Massa apendiks",

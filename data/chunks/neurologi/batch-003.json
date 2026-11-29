@@ -1,5 +1,80 @@
 [
   {
+    "id": "ikm-091",
+    "stase": "Neurologi",
+    "topic": "Dimenhidrinat 50 mg per oral 30 menit sebelum perjalanan",
+    "vignette": "Perempuan, usia 30 tahun, datang ke puskesmas untuk konsultasi karena sering mengalami mual dan pusing berputar setiap kali melakukan perjalanan darat jarak jauh. Pasien berencana melakukan perjalanan bus selama 12 jam minggu depan dan ingin mendapatkan obat pencegahan. Pemeriksaan fisik dalam batas normal dan tidak ditemukan nistagmus spontan. Apakah tata laksana profilaksis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Omeprazol 20 mg per oral 1 jam sebelum perjalanan",
+        "note": "Pilihan ini merupakan proton pump inhibitor yang menghambat sekresi asam lambung melalui blokade pompa H⁺/K⁺-ATPase. Digunakan pada GERD dan ulkus peptikum, bukan pada mual akibat stimulasi vestibular."
+      },
+      {
+        "key": "B",
+        "text": "Betahistin 8 mg per oral 3 kali sehari",
+        "note": "Pilihan ini merupakan analog histamin yang meningkatkan aliran darah ke koklea dan mengurangi tekanan endolimfe. Digunakan untuk vertigo pada Ménière disease, bukan untuk profilaksis motion sickness pada individu sehat."
+      },
+      {
+        "key": "C",
+        "text": "Dimenhidrinat 50 mg per oral 30 menit sebelum perjalanan",
+        "note": "Tepat: Pasien menunjukkan gambaran motion sickness, yaitu keluhan mual dan pusing berputar yang timbul berulang saat perjalanan darat jarak jauh. Kondisi ini terjadi akibat ketidaksesuaian (sensory mismatch)"
+      },
+      {
+        "key": "D",
+        "text": "Ranitidin 150 mg per oral sebelum perjalanan",
+        "note": "Pilihan ini merupakan antagonis reseptor H2 yang menurunkan produksi asam lambung. Seperti omeprazol, obat ini ditujukan untuk kondisi terkait asam lambung dan tidak memiliki efek pada jalur vestibular yang mendasari motion sickness."
+      },
+      {
+        "key": "E",
+        "text": "Ondansetron 8 mg per oral sebelum perjalanan",
+        "note": "Pilihan ini merupakan antagonis reseptor 5-HT3 yang efektif untuk mual dan muntah akibat kemoterapi atau pascaoperasi. Obat ini bekerja pada jalur serotonergik di saluran cerna dan chemoreceptor trigger zone, namun tidak efektif untuk mual yang dimediasi oleh jalur vestibular."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Dimenhidrinat 50 mg per oral 30 menit sebelum perjalanan",
+    "explanation": "Pasien menunjukkan gambaran motion sickness, yaitu keluhan mual dan pusing berputar yang timbul berulang saat perjalanan darat jarak jauh. Kondisi ini terjadi akibat ketidaksesuaian (sensory mismatch) antara sinyal vestibular, visual, dan proprioseptif yang diterima oleh otak selama pergerakan pasif. Profilaksis motion sickness menggunakan dimenhidrinat, yaitu antihistamin H1 generasi pertama yang memiliki efek antikolinergik sentral. Obat ini bekerja dengan menekan stimulasi berlebihan pada nukleus vestibularis dan chemoreceptor trigger zone. Dosis 50 mg diberikan per oral 30 menit sebelum perjalanan dan dapat diulang setiap 4-6 jam bila diperlukan.",
+    "pearl": "Pasien menunjukkan gambaran motion sickness, yaitu keluhan mual dan pusing berputar yang timbul berulang saat perjalanan darat jarak jauh."
+  },
+  {
+    "id": "neu-100",
+    "stase": "Neurologi",
+    "topic": "Sumatriptan",
+    "vignette": "Perempuan usia 30 tahun datang ke poli saraf dengan keluhan nyeri kepala berdenyut di sisi kiri sejak 6 jam yang lalu. Nyeri disertai mual, muntah, dan fotofobia. Pasien memiliki riwayat keluhan serupa yang hilang timbul sejak 2 tahun terakhir dengan frekuensi sekitar 1 kali per bulan. Pemeriksaan neurologis dalam batas normal. Apakah tata laksana serangan yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Propranolol",
+        "note": "Pilihan ini merupakan beta blocker non-selektif yang termasuk terapi profilaksis migrain lini pertama. Propranolol diberikan harian dan memerlukan waktu beberapa minggu untuk mencapai efek pencegahan, sehingga tidak berperan dalam menghentikan serangan akut."
+      },
+      {
+        "key": "B",
+        "text": "Asam valproat",
+        "note": "Pilihan ini merupakan antikonvulsan yang memiliki peran sebagai terapi profilaksis migrain. Diberikan secara rutin untuk menurunkan frekuensi serangan, bukan sebagai terapi abortif saat serangan akut."
+      },
+      {
+        "key": "C",
+        "text": "Sumatriptan",
+        "note": "Tepat: Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun."
+      },
+      {
+        "key": "D",
+        "text": "Amitriptilin",
+        "note": "Pilihan ini merupakan antidepresan trisiklik yang digunakan sebagai terapi profilaksis migrain, bukan terapi abortif. Amitriptilin diberikan secara rutin setiap hari untuk mengurangi frekuensi dan intensitas serangan, dan diindikasikan bila serangan terjadi lebih dari 4 kali per bulan atau mengganggu aktivitas."
+      },
+      {
+        "key": "E",
+        "text": "Flunarizin",
+        "note": "Pilihan ini merupakan calcium channel blocker yang juga digunakan sebagai terapi profilaksis migrain. Seperti amitriptilin, flunarizin diberikan harian jangka panjang untuk mencegah serangan, bukan untuk menghentikan serangan yang sedang berlangsung."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Sumatriptan",
+    "explanation": "Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun. Soal secara eksplisit menanyakan tata laksana serangan akut (terapi abortif), bukan pencegahan. Terapi abortif migrain mengikuti pendekatan bertahap. Pada serangan ringan hingga sedang, lini pertama adalah analgesik nonspesifik seperti NSAID (ibuprofen, naproksen) atau parasetamol, yang dapat dikombinasikan dengan antiemetik bila disertai mual. Bila serangan sedang hingga berat, atau bila analgesik nonspesifik tidak memberikan respons, digunakan terapi spesifik migrain yaitu golongan triptan. Sumatriptan merupakan golongan triptan yang menjadi pilihan utama terapi abortif spesifik untuk serangan migrain. Obat ini bekerja sebagai agonis reseptor serotonin (5-HT1B/1D) yang menyebabkan vasokonstriksi pembuluh darah kranial dan menghambat pelepasan neuropeptida proinflamasi. Pemberian paling efektif bila diberikan di awal serangan.",
+    "pearl": "Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun.",
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
+  },
+  {
     "id": "neu-101",
     "stase": "Neurologi",
     "topic": "Fenofibrat",

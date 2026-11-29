@@ -1030,6 +1030,78 @@
     "explanation": "Analisis Singkat Soal: • Pasien: An. Arthur, 13 bulan. • Keluhan: Sulit bernapas dan bibir kebiruan setelah berlari sambil makan. • Pemeriksaan Fisik: o RR: 33 kali/menit. o Wheezing pada paru kanan. o Bibir kebiruan (sianosis), tetapi pasien masih sadar. Kemungkinan Diagnosis: • Aspirasi benda asing di saluran napas, kemungkinan tersangkut di bronkus kanan, mengingat wheezing hanya terdengar pada paru kanan dan onset gejala mendadak setelah makan sambil berlari. Jawaban yang Benar: D. Back blow Penjelasan Alasan Jawaban: • Tata Laksana Obstruksi Saluran Napas pada Anak di Bawah 1 Tahun: Back blow adalah langkah pertama yang direkomendasikan pada anak-anak di bawah usia 1 tahun yang mengalami tanda-tanda obstruksi jalan napas."
   },
   {
+    "id": "ikm-054",
+    "stase": "Anak",
+    "vignette": "Anak perempuan, usia 2 tahun, dibawa ibunya ke puskesmas dengan keluhan diare yang sudah berulang 4 kali dalam 3 bulan terakhir. Pemeriksaan antropometri menunjukkan BB/PB di antara -3 SD dan -2 SD. Kunjungan rumah menunjukkan keluarga memakai air sungai yang tidak dimasak untuk minum, tidak memiliki jamban, dan anak sehari-hari makan nasi dengan kuah sayur. Kepala puskesmas kemudian membagi tugas penanganan kasus ini kepada tim lintas profesi. Apakah intervensi yang paling tepat dilakukan oleh tenaga gizi puskesmas?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Melakukan inspeksi kesehatan lingkungan di rumah pasien",
+        "note": "Pilihan ini merupakan tugas tenaga sanitasi lingkungan, yaitu menilai sumber air, jamban, dan pengelolaan limbah di rumah pasien. Hasilnya kemudian menjadi dasar saran perbaikan lingkungan bagi keluarga."
+      },
+      {
+        "key": "B",
+        "text": "Menyediakan sumber air bersih dan pangan bergizi bagi keluarga",
+        "note": "Pilihan ini merupakan intervensi gizi sensitif yang memerlukan anggaran dan pembangunan sarana. Pelaksananya adalah pemerintah desa dan dinas terkait melalui kerja sama lintas sektor, bukan tenaga gizi."
+      },
+      {
+        "key": "C",
+        "text": "Melakukan pemicuan stop buang air besar sembarangan di lingkungan pasien",
+        "note": "Pilihan ini merupakan kegiatan pemberdayaan masyarakat dalam program STBM yang dipimpin oleh tenaga sanitasi lingkungan dan promosi kesehatan. Sasarannya adalah perubahan perilaku satu komunitas, bukan asuhan gizi pada satu anak."
+      },
+      {
+        "key": "D",
+        "text": "Menegakkan diagnosis dan meresepkan zinc serta oralit",
+        "note": "Pilihan ini merupakan kewenangan dokter sebagai bagian dari tata laksana diare pada anak. Tenaga gizi tidak berwenang menegakkan diagnosis atau meresepkan obat."
+      },
+      {
+        "key": "E",
+        "text": "Memberikan konseling pemberian makan kepada orang tua dan memantau pertumbuhan anak",
+        "note": "Tepat: Pasien menunjukkan gambaran gizi kurang dengan diare berulang yang berkaitan dengan sanitasi lingkungan dan pola makan yang buruk."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Memberikan konseling pemberian makan kepada orang tua dan memanta",
+    "explanation": "Pasien menunjukkan gambaran gizi kurang dengan diare berulang yang berkaitan dengan sanitasi lingkungan dan pola makan yang buruk. Masalah ini memiliki beberapa penyebab sekaligus, sehingga penanganannya dibagi sesuai kewenangan tiap profesi di puskesmas. Tenaga gizi berwenang atas asuhan gizi, maka intervensinya adalah konseling pemberian makan kepada orang tua dan pemantauan pertumbuhan anak. Diare dan malnutrisi saling memperberat dalam satu siklus. Diare menurunkan asupan makan dan penyerapan zat gizi sehingga berat badan anak turun, kemudian malnutrisi menurunkan daya tahan tubuh dan memperlambat pemulihan mukosa usus. Akibatnya, anak lebih mudah terkena diare berikutnya, sehingga siklus ini harus diputus dari sisi gizi dan dari sisi lingkungan secara bersamaan."
+  },
+  {
+    "id": "ikm-060",
+    "stase": "Anak",
+    "vignette": "Bayi perempuan, usia 2 bulan, dibawa ibunya ke puskesmas untuk imunisasi sesuai jadwal. Buku KIA mencatat bayi sudah mendapat HB-0 saat lahir serta BCG dan OPV 1 pada usia 1 bulan. Bayi aktif, menyusu kuat, dan tidak demam. Apakah imunisasi yang paling tepat diberikan pada kunjungan ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "DPT-HB-Hib 1 dan RV 1",
+        "note": "Pilihan ini belum mencakup OPV 2 dan PCV 1. OPV diberikan setiap bulan hingga usia 4 bulan sehingga dosis kedua jatuh pada kunjungan ini."
+      },
+      {
+        "key": "B",
+        "text": "DPT-HB-Hib 1, OPV 2, dan PCV 1",
+        "note": "Pilihan ini merupakan jadwal sebelum RV masuk ke program nasional. Saat ini RV 1 diberikan mulai usia 2 bulan."
+      },
+      {
+        "key": "C",
+        "text": "DPT-HB-Hib 1, OPV 2, IPV 1, dan RV 1",
+        "note": "Pilihan ini keliru karena IPV baru diberikan pada usia 4 dan 9 bulan. Suntikan kedua pada usia 2 bulan adalah PCV, bukan IPV."
+      },
+      {
+        "key": "D",
+        "text": "DPT-HB-Hib 1 saja",
+        "note": "Pilihan ini hanya memuat satu dari empat imunisasi yang dijadwalkan. Bayi kehilangan kesempatan mendapat perlindungan terhadap polio, pneumonia pneumokokus, dan diare rotavirus."
+      },
+      {
+        "key": "E",
+        "text": "DPT-HB-Hib 1, OPV 2, PCV 1, dan RV 1",
+        "note": "Tepat: Bayi ini berada pada jadwal imunisasi usia 2 bulan dengan status imunisasi sebelumnya yang lengkap."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "DPT-HB-Hib 1, OPV 2, PCV 1, dan RV 1",
+    "explanation": "Bayi ini berada pada jadwal imunisasi usia 2 bulan dengan status imunisasi sebelumnya yang lengkap. Menurut jadwal imunisasi program nasional, pada usia ini diberikan empat jenis imunisasi sekaligus, yaitu DPT-HB-Hib 1, OPV 2, PCV 1, dan RV 1. Jadwal imunisasi rutin bayi menurut KMK HK.01.07/MENKES/1098/2024 adalah sebagai berikut: • Usia kurang dari 24 jam: HB-0. • Usia 1 bulan: BCG dan OPV 1. • Usia 2 bulan: DPT-HB-Hib 1, OPV 2, PCV 1, RV 1. • Usia 3 bulan: DPT-HB-Hib 2, OPV 3, PCV 2, RV 2. • Usia 4 bulan: DPT-HB-Hib 3, OPV 4, IPV 1, RV 3. • Usia 9 bulan: MR 1 dan IPV 2, lalu JE pada usia 10 bulan di daerah endemis. PCV dan RV merupakan antigen yang lebih baru dalam program nasional sehingga sering terlewat saat menjawab. PCV diberikan pada usia 2 dan 3 bulan dengan dosis lanjutan pada usia 12 bulan, sedangkan RV diberikan tiga kali pada usia 2, 3, dan 4 bulan."
+  },
+  {
     "id": "ana-029",
     "stase": "Anak",
     "vignette": "Anak laki-laki, usia 10 tahun, dibawa ke poli anak RS dengan keluhan mata kuning sejak 5 hari yang didahului demam, mual, dan urine berwarna seperti teh. Pasien menjalani khitan massal 2 bulan yang lalu dan riwayat imunisasi dasarnya tidak lengkap. Pemeriksaan fisik menunjukkan sklera ikterik dan hepatomegali dengan nyeri tekan. Pemeriksaan laboratorium menunjukkan ALT 1.250 U/L dan IgM anti-HAV nonreaktif. Apakah pemeriksaan penunjang yang paling tepat untuk pasien ini?",
@@ -1250,6 +1322,43 @@
     "diagnosis": "Penurunan tekanan onkotik plasma",
     "explanation": "Pasien menunjukkan gambaran sindrom nefrotik, ditandai dengan edema anasarka, proteinuria nefrotik (+4), hipoalbuminemia (1,8 g/dL), dan hiperkolesterolemia. Pada anak usia 1-8 tahun, penyebab tersering adalah minimal change disease. Mekanisme utama edema pada sindrom nefrotik adalah penurunan tekanan onkotik plasma. Kerusakan pada membran filtrasi glomerulus menyebabkan hilangnya albumin dalam jumlah besar melalui urin (proteinuria nefrotik). Albumin merupakan protein plasma utama yang mempertahankan tekanan onkotik intravaskular. Ketika kadar albumin turun di bawah 2,5 g/dL, tekanan onkotik tidak cukup untuk menahan cairan di dalam pembuluh darah. Akibatnya cairan berpindah dari kompartemen intravaskular ke interstitium, menyebabkan edema yang dimulai dari jaringan longgar (periorbital) dan kemudian menjadi generalisata. Perpindahan cairan ke interstitium juga menurunkan volume intravaskular efektif, yang mengaktivasi sistem renin-angiotensin-aldosteron (RAAS) dan hormon antidiuretik (ADH). Aktivasi ini menyebabkan retensi natrium dan air di tubulus ginjal. Namun retensi natrium dan air pada konteks ini merupakan mekanisme kompensasi sekunder terhadap hipovolemia, bukan penyebab primer edema.",
     "pearl": "Pasien menunjukkan gambaran sindrom nefrotik, ditandai dengan edema anasarka, proteinuria nefrotik (+4), hipoalbuminemia (1,8 g/dL), dan hiperkolesterolemia."
+  },
+  {
+    "id": "ikm-094",
+    "stase": "Anak",
+    "topic": "Antibiotik empiris oral",
+    "vignette": "Anak laki-laki usia 7 tahun dibawa ke puskesmas oleh ibunya karena benjolan di leher kanan yang nyeri dan membesar sejak 5 hari. Pasien juga mengalami demam. Ibu menyebutkan anaknya memiliki gigi berlubang yang sering mengeluhkan sakit gigi. Pemeriksaan fisik ditemukan suhu 38,2°C dan massa soliter berukuran 3x2 cm di regio submandibula kanan yang hangat, eritema, nyeri tekan, dan tidak fluktuatif. Pemeriksaan rongga mulut ditemukan karies profunda pada gigi molar pertama bawah kanan. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Antibiotik empiris oral",
+        "note": "Tepat: Pasien menunjukkan gambaran limfadenitis submandibula akut akibat infeksi odontogenik, ditandai dengan pembesaran kelenjar getah bening yang nyeri, hangat, dan eritema di regio submandibula ipsilatera."
+      },
+      {
+        "key": "B",
+        "text": "Insisi dan drainase",
+        "note": "Pilihan ini merupakan tata laksana pada limfadenitis yang sudah berkembang menjadi abses, ditandai dengan massa yang fluktuatif. Pada kasus ini massa tidak fluktuatif yang menunjukkan belum terbentuk abses, sehingga antibiotik masih menjadi tata laksana utama."
+      },
+      {
+        "key": "C",
+        "text": "Kortikosteroid dosis tinggi",
+        "note": "Pilihan ini digunakan pada limfadenopati akibat penyakit autoimun atau sebagai bagian dari kemoterapi limfoma. Pemberian kortikosteroid pada limfadenitis bakterial justru menekan respons imun dan memperburuk infeksi."
+      },
+      {
+        "key": "D",
+        "text": "Antipiretik intravena dan observasi",
+        "note": "Pilihan ini bersifat suportif dan hanya mengatasi gejala demam tanpa mengeradikasi sumber infeksi. Pemberian antipiretik tanpa antibiotik memungkinkan infeksi berlanjut dan berkembang menjadi abses atau selulitis."
+      },
+      {
+        "key": "E",
+        "text": "Biopsi eksisi kelenjar getah bening",
+        "note": "Pilihan ini diindikasikan pada kecurigaan keganasan, yaitu pembesaran KGB yang tidak nyeri, konsistensi keras, terfiksir, membesar progresif, dan tidak respons terhadap antibiotik setelah 4-6 minggu. Pada kasus ini terdapat tanda inflamasi akut dengan sumber infeksi yang jelas sehingga biopsi tidak diperlukan."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Antibiotik empiris oral",
+    "explanation": "Pasien menunjukkan gambaran limfadenitis submandibula akut akibat infeksi odontogenik, ditandai dengan pembesaran kelenjar getah bening yang nyeri, hangat, dan eritema di regio submandibula ipsilateral dengan karies profunda pada gigi molar bawah. Infeksi pada gigi molar bawah menyebar melalui drainase limfatik ke kelenjar submandibula dan submental sebagai stasiun pertama. Tata laksana yang tepat adalah antibiotik empiris oral yang mencakup flora oral, terutama streptokokus dan anaerob. Amoksisilin-klavulanat merupakan pilihan utama karena spektrumnya mencakup bakteri aerob dan anaerob yang umum ditemukan pada infeksi odontogenik. Selain antibiotik, pasien perlu dirujuk ke dokter gigi untuk tata laksana definitif karies profunda sebagai sumber infeksi.",
+    "pearl": "Pasien menunjukkan gambaran limfadenitis submandibula akut akibat infeksi odontogenik, ditandai dengan pembesaran kelenjar getah bening yang nyeri, hangat, dan eritema di regio submandibula ipsilateral dengan karies profunda pada gigi molar bawah."
   },
   {
     "id": "ank-007",

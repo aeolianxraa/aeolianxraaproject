@@ -1,5 +1,379 @@
 [
   {
+    "id": "ikm-077",
+    "stase": "Interna",
+    "topic": "DHP selama 3 hari + primakuin selama 14 hari",
+    "vignette": "Laki-laki usia 28 tahun datang ke puskesmas dengan keluhan demam menggigil berulang sejak 5 hari. Demam muncul setiap 48 jam, didahului menggigil lalu berkeringat banyak. Pasien baru kembali dari bekerja di Papua selama 3 bulan. Pemeriksaan fisik ditemukan suhu 39,2°C, konjungtiva anemis, splenomegali Schuffner II. Apusan darah tepi menunjukkan eritrosit membesar dengan titik-titik Schüffner dan trofozoit berbentuk ameboid. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHP selama 3 hari tanpa primakuin",
+        "note": "Pilihan ini merupakan regimen untuk malaria malariae, yang juga tidak membentuk hipnozoit. P. malariae ditandai oleh demam kuartana (setiap 72 jam) dan gambaran apusan darah berupa trofozoit bentuk pita (band form) tanpa titik Schüffner, berbeda dengan temuan pada kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "DHP selama 3 hari + primakuin dosis tunggal hari pertama",
+        "note": "Pilihan ini merupakan regimen untuk malaria falsiparum tanpa komplikasi. Primakuin dosis tunggal pada P. falciparum berfungsi sebagai gametosid karena spesies ini tidak membentuk hipnozoit di hati. Regimen ini tidak cukup untuk eradikasi hipnozoit P. vivax sehingga pasien berisiko mengalami relaps."
+      },
+      {
+        "key": "C",
+        "text": "Kina selama 7 hari + primakuin dosis tunggal hari pertama",
+        "note": "Pilihan ini merupakan bagian dari regimen lini kedua malaria falsiparum yang dikombinasikan dengan doksisiklin atau tetrasiklin. Kina bukan lini pertama pada malaria vivaks tanpa komplikasi di Indonesia, dan durasi primakuin satu hari tidak memadai untuk eradikasi hipnozoit."
+      },
+      {
+        "key": "D",
+        "text": "DHP selama 3 hari + primakuin selama 14 hari",
+        "note": "Tepat: Pasien menunjukkan gambaran malaria vivaks tanpa komplikasi, ditandai dengan demam paroksismal setiap 48 jam (demam tersiana) pada pasien dengan riwayat tinggal di daerah endemis (Papua)."
+      },
+      {
+        "key": "E",
+        "text": "Artesunat intravena + DHP oral setelah stabil",
+        "note": "Pilihan ini merupakan tata laksana malaria berat. Artesunat intravena diberikan pada pasien dengan tanda bahaya seperti penurunan kesadaran, anemia berat, gangguan napas, atau syok. Pasien ini sadar penuh tanpa tanda malaria berat sehingga cukup diterapi dengan regimen oral."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "DHP selama 3 hari + primakuin selama 14 hari",
+    "explanation": "Pasien menunjukkan gambaran malaria vivaks tanpa komplikasi, ditandai dengan demam paroksismal setiap 48 jam (demam tersiana) pada pasien dengan riwayat tinggal di daerah endemis (Papua). Apusan darah tepi menunjukkan temuan khas Plasmodium vivax berupa eritrosit yang membesar, titik-titik Schüffner, dan trofozoit berbentuk ameboid. Tata laksana lini pertama malaria vivaks tanpa komplikasi menurut pedoman nasional adalah DHP (dihidroartemisinin-piperakuin) selama 3 hari dikombinasikan dengan primakuin 0,25 mg/kgBB/hari selama 14 hari. DHP berfungsi membunuh parasit dalam bentuk aseksual di eritrosit (skizon darah). Primakuin selama 14 hari berfungsi sebagai hipnozoitosid, yaitu membunuh bentuk dorman P. vivax (hipnozoit) yang bersembunyi di hepatosit. Tanpa primakuin 14 hari, hipnozoit akan tetap hidup dan menyebabkan relaps berminggu hingga berbulan-bulan kemudian. Perbedaan terapi malaria falsiparum terletak pada durasi primakuin. P. falciparum tidak membentuk hipnozoit di hati, sehingga primakuin hanya diberikan dosis tunggal pada hari pertama sebagai gametosid untuk memutus rantai penularan. Sebaliknya, P. vivax dan P. ovale membentuk hipnozoit, sehingga memerlukan primakuin 14 hari untuk eradikasi lengkap.",
+    "pearl": "Pasien menunjukkan gambaran malaria vivaks tanpa komplikasi, ditandai dengan demam paroksismal setiap 48 jam (demam tersiana) pada pasien dengan riwayat tinggal di daerah endemis (Papua).",
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
+  },
+  {
+    "id": "ikm-078",
+    "stase": "Interna",
+    "topic": "Menekankan kedisiplinan jadwal pola makan dan mempertimbangk",
+    "vignette": "Seorang laki-laki berusia 58 tahun dibawa ke IGD dengan keluhan lemas, keringat dingin, dan gemetar sejak 2 jam yang lalu. Pasien memiliki riwayat DMT2 sejak 3 tahun lalu dan rutin mengonsumsi Metformin 2x500 mg dan Glimepiride 2 mg sekali sehari. Hari ini pasien mengaku terlambat makan siang karena kesibukan pekerjaan. Pada pemeriksaan fisik didapatkan tekanan darah 110/70 mmHg, denyut nadi 102 x/menit, frekuensi napas 18 x/menit, dan suhu 36,2°C. Pemeriksaan GDS saat masuk adalah 45 mg/dL. Setelah diberikan bolus Dextrose 40% intravena, kondisi pasien membaik, sadar penuh, dan nilai GDS naik menjadi 110 mg/dL. Edukasi yang paling tepat untuk mencegah berulangnya kondisi tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menekankan kedisiplinan jadwal pola makan dan mempertimbangkan penggantian glimepirid",
+        "note": "Tepat: Pasien pada kasus ini memiliki gambaran hipoglikemia iatrogenik yang dipicu oleh keterlambatan makan di tengah penggunaan obat golongan sulfonilurea, yaitu glimepiride."
+      },
+      {
+        "key": "B",
+        "text": "Menghentikan penggunaan metformin dan melanjutkan glimepirid dengan dosis yang sama",
+        "note": "Pilihan ini keliru karena menghentikan metformin tidak menyelesaikan masalah utama, sementara mempertahankan glimepiride dengan dosis sama tetap berisiko memicu hipoglikemia."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan makan siang tidak terlambat dan meningkatkan dosis glimepirid",
+        "note": "Pilihan ini tidak tepat karena meningkatkan dosis glimepiride justru akan memperbesar risiko kejadian hipoglikemia berulang yang lebih berat."
+      },
+      {
+        "key": "D",
+        "text": "Menganjurkan konsumsi karbohidrat sederhana setiap jam dan mempertahankan rejimen obat saat ini",
+        "note": "Pilihan ini salah karena konsumsi karbohidrat sederhana setiap jam akan menyebabkan hiperglikemia yang sulit dikontrol. Karbohidrat sederhana hanya digunakan untuk mengatasi episode akut, bukan sebagai pencegahan rutin harian."
+      },
+      {
+        "key": "E",
+        "text": "Mengurangi frekuensi makan harian dan mengganti glimepirid dengan terapi insulin basal",
+        "note": "Pilihan ini tidak tepat karena mengurangi frekuensi makan akan memperburuk fluktuasi glukosa darah, serta penggunaan insulin basal belum diindikasikan pada pasien ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Menekankan kedisiplinan jadwal pola makan dan mempertimbangkan penggantian glimepirid",
+    "explanation": "Pasien pada kasus ini memiliki gambaran hipoglikemia iatrogenik yang dipicu oleh keterlambatan makan di tengah penggunaan obat golongan sulfonilurea, yaitu glimepiride. Glimepiride bekerja dengan merangsang sekresi insulin dari sel beta pankreas secara terus-menerus tanpa bergantung pada kadar glukosa darah. Hal ini menyebabkan risiko penurunan kadar glukosa darah menjadi sangat tinggi apabila pasien melewatkan waktu makan. Langkah pencegahan terbaik adalah mengedukasi pasien untuk disiplin menjaga jadwal makan guna mengimbangi efek sekresi insulin tersebut. Selain itu, dokter perlu mempertimbangkan untuk mengganti glimepiride dengan obat antidiabetes lain yang memiliki risiko hipoglikemia lebih rendah. Metformin tetap dilanjutkan karena obat ini bekerja meningkatkan sensitivitas insulin tanpa merangsang sekresi insulin, sehingga risiko hipoglikemianya minimal.",
+    "pearl": "Pasien pada kasus ini memiliki gambaran hipoglikemia iatrogenik yang dipicu oleh keterlambatan makan di tengah penggunaan obat golongan sulfonilurea, yaitu glimepiride."
+  },
+  {
+    "id": "int-146",
+    "stase": "Interna",
+    "topic": "Abses hepar amoeba",
+    "vignette": "Laki-laki usia 38 tahun datang ke IGD dengan keluhan nyeri perut kanan atas sejak 5 hari disertai demam. Dua minggu sebelumnya pasien mengalami diare berlendir dan berdarah yang membaik tanpa pengobatan. Pemeriksaan fisik ditemukan suhu 38,8°C, hepatomegali dengan nyeri tekan di RUQ. USG abdomen menunjukkan lesi kistik soliter berukuran 8 cm di lobus kanan hepar dengan internal echo homogen. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hemangioma hepar",
+        "note": "Pilihan ini merupakan tumor jinak tersering di hepar yang terdiri dari pembuluh darah abnormal. Pada USG tampak sebagai lesi hiperekoik homogen yang khas, bukan kistik. Hemangioma bersifat asimtomatik dan tidak menyebabkan demam atau nyeri akut."
+      },
+      {
+        "key": "B",
+        "text": "Abses hepar amoeba",
+        "note": "Tepat: Pasien menunjukkan gambaran abses hepar amoeba, ditandai dengan nyeri RUQ dan demam yang didahului oleh episode diare berlendir dan berdarah (disentri ameba) 2 minggu sebelumnya."
+      },
+      {
+        "key": "C",
+        "text": "Kista hepar sederhana",
+        "note": "Pilihan ini merupakan lesi jinak berisi cairan serosa jernih yang ditemukan secara insidental pada pencitraan. Kista sederhana berdinding tipis, anekoik pada USG, dan bersifat asimtomatik. Keadaan ini tidak disertai demam, nyeri tekan, maupun tanda infeksi."
+      },
+      {
+        "key": "D",
+        "text": "Abses hepar piogenik",
+        "note": "Pilihan ini disebabkan oleh infeksi bakteri (tersering Escherichia coli dan Klebsiella pneumoniae), sering terkait dengan penyakit bilier, apendisitis, atau divertikulitis. Abses piogenik cenderung multipel dan dapat menunjukkan air-fluid level akibat gas dari bakteri pembentuk gas. Keadaan ini juga tidak didahului oleh disentri."
+      },
+      {
+        "key": "E",
+        "text": "Karsinoma hepatoselular",
+        "note": "Pilihan ini merupakan keganasan primer hepar yang umumnya terjadi pada latar sirosis atau hepatitis B/C kronis. Ditandai oleh massa solid (bukan kistik) yang hipervaskular dengan peningkatan alfa-fetoprotein. Keadaan ini tidak disertai demam akut maupun riwayat disentri."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Abses hepar amoeba",
+    "explanation": "Pasien menunjukkan gambaran abses hepar amoeba, ditandai dengan nyeri RUQ dan demam yang didahului oleh episode diare berlendir dan berdarah (disentri ameba) 2 minggu sebelumnya. Abses hepar amebik terjadi melalui penyebaran Entamoeba histolytica bentuk trofozoit dari kolon ke hepar melalui vena porta. Trofozoit menyebabkan nekrosis likuefaktif jaringan hepar yang menghasilkan rongga berisi material nekrotik berwarna cokelat kemerahan menyerupai saus cokelat (anchovy sauce). Lesi khas berupa abses soliter di lobus kanan hepar karena lobus kanan menerima sebagian besar aliran darah dari vena mesenterika superior yang mendrainase kolon kanan, lokasi tersering kolitis ameba. Tata laksana meliputi metronidazol sebagai amebisid jaringan untuk mengeradikasi trofozoit di hepar, diikuti oleh agen luminal seperti diloksanid furoat atau paromomisin untuk mengeliminasi kista di lumen usus dan mencegah relaps. Aspirasi jarum perkutan dipertimbangkan pada abses berukuran besar (>5 cm) yang tidak merespons terapi medikamentosa atau berisiko ruptur.",
+    "pearl": "Pasien menunjukkan gambaran abses hepar amoeba, ditandai dengan nyeri RUQ dan demam yang didahului oleh episode diare berlendir dan berdarah (disentri ameba) 2 minggu sebelumnya.",
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
+  },
+  {
+    "id": "int-147",
+    "stase": "Interna",
+    "topic": "Peningkatan tekanan vena porta",
+    "vignette": "Laki-laki usia 52 tahun datang ke IGD dengan keluhan muntah darah berwarna merah kehitaman sebanyak 3 kali sejak 6 jam yang lalu. Pasien memiliki riwayat konsumsi alkohol selama lebih dari 15 tahun. Pemeriksaan fisik didapatkan TD 90/60 mmHg, HR 118 kali/menit, konjungtiva anemis, spider nevi di dada, ginekomastia bilateral, asites dengan shifting dullness (+), dan splenomegali. Pemeriksaan laboratorium menunjukkan hemoglobin 7,2 g/dL, trombosit 78.000/µL, albumin 2,1 g/dL, dan INR 1,8. Apakah mekanisme yang mendasari muntah darah pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Robekan mukosa gastroesofageal akibat muntah berulang",
+        "note": "Pilihan ini merupakan mekanisme pada Mallory-Weiss tear, yaitu robekan longitudinal pada mukosa di gastroesophageal junction akibat peningkatan tekanan intraabdominal saat muntah atau retching. Pada kasus ini muntah darah merupakan keluhan utama yang baru terjadi, bukan didahului oleh episode muntah berulang yang memicu robekan."
+      },
+      {
+        "key": "B",
+        "text": "Trombositopenia akibat hipersplenisme",
+        "note": "Pilihan ini juga ditemukan pada kasus ini (trombosit 78.000/µL). Splenomegali kongestif akibat hipertensi portal menyebabkan sekuestrasi trombosit berlebihan di lien. Seperti koagulopati, trombositopenia merupakan faktor yang memperberat perdarahan, bukan penyebab primer ruptur varises."
+      },
+      {
+        "key": "C",
+        "text": "Koagulopati akibat defisiensi faktor pembekuan",
+        "note": "Pilihan ini memang ditemukan pada kasus ini (INR 1,8) karena hepar yang sirotik gagal memproduksi faktor pembekuan secara normal. Koagulopati memperberat perdarahan setelah ruptur varises terjadi, namun bukan mekanisme yang menyebabkan ruptur varises itu sendiri. Tanpa hipertensi portal, koagulopati saja tidak menyebabkan hematemesis."
+      },
+      {
+        "key": "D",
+        "text": "Peningkatan tekanan vena porta",
+        "note": "Tepat: Pasien menunjukkan gambaran hematemesis akibat ruptur varises esofagus pada sirosis hepatis."
+      },
+      {
+        "key": "E",
+        "text": "Erosi mukosa lambung oleh asam lambung",
+        "note": "Pilihan ini merupakan mekanisme pada gastritis erosif dan ulkus peptikum, yang biasanya dipicu oleh NSAID atau infeksi Helicobacter pylori. Meskipun pasien sirosis juga dapat mengalami gastropati kongestif, temuan klinis pada kasus ini berupa tanda hipertensi portal yang jelas (asites, splenomegali) lebih mengarah pada ruptur varises sebagai penyebab hematemesis."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Peningkatan tekanan vena porta",
+    "explanation": "Pasien menunjukkan gambaran hematemesis akibat ruptur varises esofagus pada sirosis hepatis. Tanda sirosis pada kasus ini meliputi spider nevi, ginekomastia (akibat gangguan metabolisme estrogen di hepar), asites dengan shifting dullness, splenomegali, hipoalbuminemia, trombositopenia, dan pemanjangan INR. Riwayat konsumsi alkohol kronik merupakan etiologi sirosis pada pasien ini. Mekanisme utama hematemesis pada sirosis adalah peningkatan tekanan vena porta (hipertensi portal). Fibrosis dan pembentukan nodul regeneratif pada sirosis meningkatkan resistensi aliran darah portal intrahepatik. Ketika tekanan portal melampaui 10 mmHg (clinically significant portal hypertension), terbentuk kolateral portosistemik untuk mengalirkan darah melewati hepar. Salah satu kolateral utama melewati vena-vena submukosa di esofagus bagian distal dan fundus lambung, membentuk varises. Ketika tekanan portal melebihi 12 mmHg, dinding varises yang tipis dan berdilatasi tidak mampu menahan tekanan intraluminal sehingga terjadi ruptur dan perdarahan.",
+    "pearl": "Pasien menunjukkan gambaran hematemesis akibat ruptur varises esofagus pada sirosis hepatis."
+  },
+  {
+    "id": "int-148",
+    "stase": "Interna",
+    "topic": "Tromboflebitis superfisial",
+    "vignette": "Perempuan usia 50 tahun datang ke poli bedah dengan keluhan nyeri dan kemerahan pada tungkai bawah kanan sejak 2 hari. Pasien baru menjalani rawat inap selama 5 hari dengan tirah baring pascaoperasi dan dipasang kanula intravena di dorsum pedis dextra selama perawatan. Pemeriksaan fisik ditemukan eritema linier dari dorsum pedis hingga kruris dextra mengikuti jalur vena superfisial disertai struktur linear keras dan nyeri tekan. Kulit sekitar teraba hangat tanpa edema pada keseluruhan tungkai. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Limfangitis",
+        "note": "Pilihan ini juga dapat menunjukkan garis kemerahan linier pada kulit, namun berasal dari fokus infeksi distal dan mengarah ke kelenjar getah bening regional. Pada kasus ini tidak ditemukan fokus infeksi primer dan kelainan bermula dari lokasi kanulasi intravena."
+      },
+      {
+        "key": "B",
+        "text": "Insufisiensi vena kronik",
+        "note": "Pilihan ini merupakan kondisi kronis akibat inkompetensi katup vena yang ditandai oleh edema tungkai, hiperpigmentasi, dan dermatitis stasis. Onset akut dengan inflamasi lokal pada jalur vena tidak sesuai dengan perjalanan penyakit yang kronik dan progresif."
+      },
+      {
+        "key": "C",
+        "text": "Tromboflebitis superfisial",
+        "note": "Tepat: Pasien menunjukkan gambaran tromboflebitis superfisial, ditandai dengan eritema linier sepanjang jalur vena superfisial, struktur linear keras dan nyeri tekan (palpable cord), serta kulit hangat di ar."
+      },
+      {
+        "key": "D",
+        "text": "Deep vein thrombosis",
+        "note": "Pilihan ini melibatkan sistem vena profunda dan ditandai oleh edema unilateral pada seluruh tungkai serta nyeri pada betis. Meskipun tirah baring merupakan faktor risiko bersama, pada kasus ini kelainan terlokalisir pada jalur vena superfisial tanpa edema tungkai."
+      },
+      {
+        "key": "E",
+        "text": "Selulitis",
+        "note": "Pilihan ini merupakan infeksi jaringan subkutan yang ditandai oleh eritema difus dengan batas tidak tegas dan sering disertai demam. Eritema pada kasus ini bersifat linier mengikuti jalur vena dan disertai palpable cord, bukan penyebaran difus seperti pada selulitis."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Tromboflebitis superfisial",
+    "explanation": "Pasien menunjukkan gambaran tromboflebitis superfisial, ditandai dengan eritema linier sepanjang jalur vena superfisial, struktur linear keras dan nyeri tekan (palpable cord), serta kulit hangat di area bekas kanulasi intravena. Kondisi ini terjadi akibat trauma endotel vena oleh kanula yang memicu kaskade koagulasi dan inflamasi lokal pada dinding vena superfisial. Perbedaan utama dengan deep vein thrombosis terletak pada keterlibatan sistem vena. Tromboflebitis superfisial mengenai vena di atas fasia yang dapat teraba dan terlihat dari permukaan kulit sebagai palpable cord. DVT melibatkan vena profunda di bawah fasia sehingga manifestasinya berupa edema difus pada keseluruhan tungkai, bukan eritema linier yang terlokalisir.",
+    "pearl": "Pasien menunjukkan gambaran tromboflebitis superfisial, ditandai dengan eritema linier sepanjang jalur vena superfisial, struktur linear keras dan nyeri tekan (palpable cord), serta kulit hangat di area bekas kanulasi intravena."
+  },
+  {
+    "id": "int-149",
+    "stase": "Interna",
+    "topic": "Ekstrasistol ventrikular",
+    "vignette": "Laki-laki, usia 55 tahun, datang ke poli RS untuk kontrol rutin. Pasien mengeluhkan jantung terasa berdebar tidak teratur yang hilang timbul sejak 2 minggu. Pemeriksaan fisik ditemukan TD 130/80 mmHg, HR 78 kali/menit ireguler. Pada EKG didapatkan irama sinus dengan kompleks QRS lebar yang muncul prematur secara berselang-seling setiap satu denyut normal, tanpa didahului gelombang P, disertai pause kompensatorik penuh setelah setiap kompleks prematur tersebut. Apakah interpretasi EKG yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Right bundle branch block",
+        "note": "Pilihan ini merupakan gangguan konduksi, bukan aritmia prematur. QRS lebar ditemukan pada setiap denyut secara konsisten, bukan secara intermiten, dengan morfologi khas berupa pola rSR' di V1-V2 dan gelombang S lebar di V5-V6. Setiap QRS tetap didahului gelombang P dengan interval PR normal."
+      },
+      {
+        "key": "B",
+        "text": "Left bundle branch block",
+        "note": "Pilihan ini juga merupakan gangguan konduksi yang melebarkan QRS pada setiap denyut secara konsisten, dengan morfologi khas berupa gelombang R lebar atau notched di V5-V6 dan kompleks QS atau rS di V1. Seperti RBBB, setiap kompleks QRS tetap didahului gelombang P normal."
+      },
+      {
+        "key": "C",
+        "text": "Ekstrasistol junctional",
+        "note": "Pilihan ini berasal dari AV junction sehingga kompleks QRS tetap sempit. Gelombang P dapat terlihat retrograd (inverted di lead II, III, aVF), tersembunyi di dalam QRS, atau muncul setelah QRS, tergantung waktu relatif konduksi retrograd dan anterograd."
+      },
+      {
+        "key": "D",
+        "text": "Ekstrasistol ventrikular",
+        "note": "Tepat: Pasien menunjukkan gambaran ekstrasistol ventrikular (PVC) dengan pola bigemini, ditandai oleh kompleks QRS prematur yang lebar dan bizar, tidak didahului gelombang P, dan muncul berselang-seling deng."
+      },
+      {
+        "key": "E",
+        "text": "Ekstrasistol atrial",
+        "note": "Pilihan ini berasal dari fokus ektopik di atrium sehingga didahului oleh gelombang P prematur dengan morfologi berbeda dari P sinus. Kompleks QRS umumnya sempit karena konduksi ke ventrikular tetap melalui jalur His-Purkinje yang normal, dan pause yang mengikuti umumnya bersifat non-kompensatorik."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Ekstrasistol ventrikular",
+    "explanation": "Pasien menunjukkan gambaran ekstrasistol ventrikular (PVC) dengan pola bigemini, ditandai oleh kompleks QRS prematur yang lebar dan bizar, tidak didahului gelombang P, dan muncul berselang-seling dengan denyut sinus normal. Pause kompensatorik penuh terjadi karena impuls dari nodus sinus berikutnya tetap datang tepat waktu namun menemui miokardium dalam periode refrakter akibat depolarisasi prematur dari fokus ektopik ventrikular. Kompleks QRS pada PVC tampak lebar karena impuls berasal dari miokardium ventrikular di luar sistem konduksi His-Purkinje. Depolarisasi menyebar secara lambat melalui miokardium (bukan melalui jalur konduksi cepat), menghasilkan durasi QRS yang memanjang dengan morfologi yang berbeda dari kompleks sinus normal.",
+    "pearl": "Pasien menunjukkan gambaran ekstrasistol ventrikular (PVC) dengan pola bigemini, ditandai oleh kompleks QRS prematur yang lebar dan bizar, tidak didahului gelombang P, dan muncul berselang-seling dengan denyut sinus normal.",
+    "image": "images/aug26-p129-1.jpg"
+  },
+  {
+    "id": "int-150",
+    "stase": "Interna",
+    "topic": "Pemberian kortikosteroid dengan metode tapering off",
+    "vignette": "Seorang wanita berusia 45 tahun datang ke poliklinik dengan keluhan lemas, cepat lelah, dan nafsu makan menurun sejak 3 hari yang lalu. Pasien memiliki riwayat mengonsumsi prednison 10 mg setiap hari selama 6 bulan terakhir untuk mengatasi nyeri sendinya. Namun, pasien telah menghentikan konsumsi obat tersebut secara mendadak sejak 1 minggu yang lalu karena merasa keluhannya sudah membaik. Pada pemeriksaan fisik didapatkan tekanan darah 110/70 mmHg, denyut nadi 80 x/menit, frekuensi napas 18 x/menit, dan suhu 36,8°C. Pemeriksaan fisik menunjukkan adanya moon face ringan. Apakah tatalaksana yang paling tepat untuk menghindari kegawatdaruratan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Injeksi hidrokortison 100 mg intravena",
+        "note": "Pilihan ini merupakan tata laksana utama untuk krisis adrenal akut yang ditandai dengan hipotensi berat, syok, atau penurunan kesadaran. Pasien pada kasus ini masih dalam kondisi hemodinamik stabil tanpa tanda syok, sehingga tidak memerlukan terapi intravena darurat."
+      },
+      {
+        "key": "B",
+        "text": "Resusitasi cairan dengan NaCl 0,9%",
+        "note": "Pilihan ini diindikasikan untuk mengatasi dehidrasi berat, hipotensi, atau syok sirkulasi pada krisis adrenal. Pasien saat ini memiliki tekanan darah normal tanpa tanda deplesi volume cairan yang nyata."
+      },
+      {
+        "key": "C",
+        "text": "Pemberian fludrokortison oral",
+        "note": "Pilihan ini merupakan mineralokortikoid sintetik yang digunakan pada insufisiensi adrenal primer seperti Addison disease untuk mengatasi defisiensi aldosteron. Pada insufisiensi adrenal sekunder, fungsi mineralokortikoid tetap intak karena regulasinya diatur oleh sistem renin-angiotensin-aldosteron, bukan oleh ACTH."
+      },
+      {
+        "key": "D",
+        "text": "Pemberian kortikosteroid dengan metode tapering off",
+        "note": "Tepat: Pasien pada kasus ini memiliki gambaran insufisiensi adrenal sekunder akibat supresi kelenjar adrenal setelah penghentian mendadak terapi kortikosteroid jangka panjang."
+      },
+      {
+        "key": "E",
+        "text": "Injeksi deksametason 4 mg intravena",
+        "note": "Pilihan ini diberikan pada kecurigaan krisis adrenal akut jika pemeriksaan kadar kortisol serum akan dilakukan, karena deksametason tidak mengganggu pengukuran kortisol. Terapi ini tidak diindikasikan pada pasien stabil yang hanya membutuhkan penyesuaian dosis oral bertahap."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Pemberian kortikosteroid dengan metode tapering off",
+    "explanation": "Pasien pada kasus ini memiliki gambaran insufisiensi adrenal sekunder akibat supresi kelenjar adrenal setelah penghentian mendadak terapi kortikosteroid jangka panjang. Konsumsi prednison dosis suprafisiologis selama 6 bulan menyebabkan atrofi kelenjar adrenal akibat umpan balik negatif berkepanjangan pada hypothalamic-pituitary-adrenal axis. Ketika obat dihentikan tiba-tiba, kelenjar adrenal tidak mampu memproduksi kortisol endogen dalam jumlah cukup, sehingga timbul gejala lemas, cepat lelah, dan gambaran moon face ringan. Tata laksana utama untuk menghindari kegawatdaruratan krisis adrenal pada pasien yang hemodinamik stabil adalah dengan pemberian kembali kortikosteroid diikuti metode tapering off. Langkah ini bertujuan mengganti hormon yang kurang sementara waktu sekaligus memberi kesempatan bagi kelenjar adrenal untuk memulihkan fungsinya secara bertahap. Penurunan dosis dilakukan secara perlahan hingga mencapai dosis fisiologis sebelum akhirnya dihentikan sepenuhnya.",
+    "pearl": "Pasien pada kasus ini memiliki gambaran insufisiensi adrenal sekunder akibat supresi kelenjar adrenal setelah penghentian mendadak terapi kortikosteroid jangka panjang."
+  },
+  {
+    "id": "int-151",
+    "stase": "Interna",
+    "topic": "Pankreatitis akut",
+    "vignette": "Laki-laki, usia 45 tahun, datang ke IGD dengan keluhan nyeri perut hebat di epigastrium yang menjalar ke punggung sejak 8 jam. Nyeri muncul setelah mengonsumsi makanan berlemak dan disertai muntah kehijauan berulang. Pemeriksaan fisik ditemukan TD 100/60 mmHg, HR 112 kali/menit, suhu 37,6°C, abdomen distensi dengan nyeri tekan epigastrium dan Cullen sign (+). Pemeriksaan laboratorium menunjukkan bilirubin total 3,2 mg/dL dan amilase serum 1500 U/L. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kolelitiasis",
+        "note": "Pilihan ini merupakan keberadaan batu di kandung empedu yang dapat asimtomatik atau menimbulkan kolik bilier berupa nyeri RUQ episodik setelah makan berlemak. Bilirubin umumnya normal pada kolelitiasis tanpa komplikasi dan amilase serum tidak meningkat."
+      },
+      {
+        "key": "B",
+        "text": "Koledokolitiasis",
+        "note": "Pilihan ini merupakan batu di common bile duct yang menyebabkan ikterus obstruktif dengan peningkatan bilirubin. Namun, Cullen sign dan peningkatan amilase serum yang tinggi bukan gambaran koledokolitiasis tanpa pankreatitis."
+      },
+      {
+        "key": "C",
+        "text": "Kolesistitis akut",
+        "note": "Pilihan ini ditandai dengan nyeri di RUQ, Murphy sign (+), dan demam. Amilase serum umumnya normal atau hanya sedikit meningkat, dan Cullen sign bukan gambaran yang dijumpai pada kolesistitis."
+      },
+      {
+        "key": "D",
+        "text": "Pankreatitis akut",
+        "note": "Tepat: Pasien menunjukkan gambaran pankreatitis akut, ditandai dengan nyeri epigastrium menjalar ke punggung, muntah kehijauan, dan peningkatan amilase serum lebih dari tiga kali batas atas normal."
+      },
+      {
+        "key": "E",
+        "text": "Kolangitis akut",
+        "note": "Pilihan ini ditandai oleh trias Charcot berupa demam tinggi, ikterus, dan nyeri RUQ. Pada kasus ini suhu hanya subfebris tanpa demam tinggi, dan nyeri terlokalisir di epigastrium bukan di RUQ."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Pankreatitis akut",
+    "explanation": "Pasien menunjukkan gambaran pankreatitis akut, ditandai dengan nyeri epigastrium menjalar ke punggung, muntah kehijauan, dan peningkatan amilase serum lebih dari tiga kali batas atas normal. Peningkatan bilirubin total menunjukkan etiologi bilier, yaitu batu yang migrasi ke common bile duct dan menyumbat ampula Vateri sehingga menghambat aliran sekresi pankreas. Cullen sign berupa ekimosis periumbilikal terjadi akibat perdarahan retroperitoneal yang berdifusi melalui ligamentum falciforme menuju dinding abdomen anterior di sekitar umbilikus. Tanda ini mengindikasikan pankreatitis derajat berat dengan komponen hemoragik atau nekrotik.",
+    "pearl": "Pasien menunjukkan gambaran pankreatitis akut, ditandai dengan nyeri epigastrium menjalar ke punggung, muntah kehijauan, dan peningkatan amilase serum lebih dari tiga kali batas atas normal."
+  },
+  {
+    "id": "int-152",
+    "stase": "Interna",
+    "topic": "Gangguan klirens mukosilier",
+    "vignette": "Laki-laki usia 40 tahun datang ke poli paru dengan keluhan batuk berdahak kekuningan yang berulang sejak 2 tahun. Pasien memiliki riwayat pneumonia berulang sejak usia muda. Pemeriksaan fisik didapatkan ronki basah kasar persisten di basal paru kanan. Rontgen toraks menunjukkan gambaran tram track sign di lobus kanan bawah. CT scan toraks mengonfirmasi dilatasi bronkus dengan signet ring sign dan penebalan dinding bronkus. Apakah mekanisme yang mendasari kondisi pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kolonisasi bakteri yang memicu inflamasi kronis persisten",
+        "note": "Pilihan ini merupakan bagian dari Cole's vicious cycle namun bukan mekanisme yang mengawali proses penyakit. Kolonisasi bakteri terjadi karena stasis mukus akibat gangguan klirens mukosilier yang sudah ada sebelumnya. Meskipun kolonisasi dan inflamasi menjelaskan mengapa bronkiektasis bersifat progresif dan ireversibel, keduanya merupakan peristiwa sekunder dalam urutan patogenesis."
+      },
+      {
+        "key": "B",
+        "text": "Gangguan klirens mukosilier",
+        "note": "Tepat: Pasien menunjukkan gambaran bronkiektasis, ditandai dengan batuk produktif kronik berulang, riwayat pneumonia berulang sejak usia muda, dan gambaran radiologis berupa tram track sign serta signet ring."
+      },
+      {
+        "key": "C",
+        "text": "Fibrosis interstisial progresif",
+        "note": "Pilihan ini merupakan mekanisme pada penyakit paru interstisial seperti idiopathic pulmonary fibrosis, yang ditandai oleh penumpukan jaringan fibrosis di interstitium paru. Gambaran radiologisnya berupa honeycombing subpleural di basal paru bilateral, berbeda dengan dilatasi bronkus dan signet ring sign yang ditemukan pada bronkiektasis."
+      },
+      {
+        "key": "D",
+        "text": "Hiperreaktivitas bronkus",
+        "note": "Pilihan ini merupakan mekanisme utama pada asma, di mana saluran napas mengalami bronkokonstriksi berlebihan terhadap berbagai pencetus. Asma menyebabkan obstruksi reversibel, sedangkan bronkiektasis merupakan dilatasi permanen akibat kerusakan struktural dinding bronkus."
+      },
+      {
+        "key": "E",
+        "text": "Destruksi parenkim oleh enzim protease",
+        "note": "Pilihan ini merupakan mekanisme utama pada emfisema, terutama pada defisiensi alfa-1 antitripsin, di mana ketidakseimbangan protease-antiproteas- e menyebabkan destruksi dinding alveolus. Pada bronkiektasis, protease neutrofilik memang berperan dalam kerusakan dinding bronkus, namun ini merupakan bagian hilir dari siklus yang dipicu oleh gangguan klirens."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Gangguan klirens mukosilier",
+    "explanation": "Pasien menunjukkan gambaran bronkiektasis, ditandai dengan batuk produktif kronik berulang, riwayat pneumonia berulang sejak usia muda, dan gambaran radiologis berupa tram track sign serta signet ring sign. Tram track sign menunjukkan penebalan dinding bronkus yang tampak sebagai dua garis paralel pada proyeksi longitudinal, sedangkan signet ring sign menunjukkan dilatasi bronkus dengan diameter yang lebih besar dari arteri pulmonalis di sebelahnya pada potongan aksial CT. Mekanisme dasar bronkiektasis adalah gangguan klirens mukosilier. Kerusakan pada epitel bersilia atau perubahan kualitas mukus menyebabkan stasis sekret di dalam saluran napas, yang menjadi titik awal dari seluruh proses penyakit. Tanpa kemampuan membersihkan mukus secara normal, saluran napas menjadi rentan terhadap kolonisasi bakteri dan infeksi berulang. Proses ini dijelaskan dalam model Cole's vicious cycle yang menggambarkan empat tahap yang saling memperberat secara siklis: • Gangguan klirens mukosilier menyebabkan stasis mukus di saluran napas. • Stasis mukus menciptakan lingkungan yang mendukung kolonisasi dan proliferasi bakteri (terutama Pseudomonas aeruginosa dan Haemophilus influenzae). • Kolonisasi bakteri memicu respons inflamasi kronis dengan pelepasan protease neutrofilik, reactive oxygen species, dan sitokin proinflamasi. • Inflamasi kronis menyebabkan destruksi dinding bronkus, kehilangan komponen elastis dan muskular, serta dilatasi permanen. Kerusakan struktural ini semakin memperburuk klirens mukosilier, dan siklus berulang kembali. Gangguan klirens mukosilier merupakan defek inisiator yang memulai seluruh kaskade ini. Kolonisasi bakteri dan inflamasi kronis baru terjadi sebagai konsekuensi hilir dari stasis mukus, dan berperan mempertahankan serta memperberat penyakit, bukan mengawalinya.",
+    "pearl": "Pasien menunjukkan gambaran bronkiektasis, ditandai dengan batuk produktif kronik berulang, riwayat pneumonia berulang sejak usia muda, dan gambaran radiologis berupa tram track sign serta signet ring sign.",
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
+  },
+  {
+    "id": "int-153",
+    "stase": "Interna",
+    "topic": "Resusitasi cairan kristaloid",
+    "vignette": "Laki-laki, usia 52 tahun, datang ke IGD dengan keluhan muntah berwarna kehitaman disertai BAB hitam sejak 1 hari yang lalu. Pasien memiliki riwayat konsumsi jamu secara rutin dan sering mengeluhkan nyeri ulu hati. Pemeriksaan fisik ditemukan pasien tampak pucat, akral dingin, TD 90/60 mmHg, HR 116 kali/menit, dan nyeri tekan epigastrium. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Resusitasi cairan kristaloid",
+        "note": "Tepat: Pasien menunjukkan gambaran perdarahan saluran cerna bagian atas (SCBA) dengan syok hipovolemik, ditandai dengan hematemesis kehitaman, melena, hipotensi, takikardia, dan akral dingin."
+      },
+      {
+        "key": "B",
+        "text": "Omeprazol intravena bolus",
+        "note": "Pilihan ini merupakan PPI yang mengurangi sekresi asam lambung dan mendukung hemostasis pada ulkus. Pemberiannya penting dalam tata laksana perdarahan SCBA, namun dilakukan setelah hemodinamik pasien stabil."
+      },
+      {
+        "key": "C",
+        "text": "Endoskopi emergensi",
+        "note": "Pilihan ini merupakan tindakan diagnostik sekaligus terapeutik untuk identifikasi dan hemostasis sumber perdarahan. Endoskopi dilakukan setelah resusitasi awal dan stabilisasi hemodinamik, bukan sebagai langkah pertama pada pasien dengan syok."
+      },
+      {
+        "key": "D",
+        "text": "Octreotide intravena",
+        "note": "Pilihan ini merupakan analog somatostatin yang menurunkan aliran darah splanknik dan digunakan pada perdarahan varises esofagus. Pada kasus ini tidak ada tanda hipertensi portal atau sirosis hepatis yang mengarah pada perdarahan variseal."
+      },
+      {
+        "key": "E",
+        "text": "Transfusi PRC",
+        "note": "Pilihan ini diperlukan pada perdarahan dengan Hb rendah, namun bukan langkah pertama pada syok hipovolemik. Kristaloid diberikan lebih dahulu karena segera tersedia tanpa memerlukan proses crossmatch, sehingga dapat mengembalikan volume sirkulasi lebih cepat."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Resusitasi cairan kristaloid",
+    "explanation": "Pasien menunjukkan gambaran perdarahan saluran cerna bagian atas (SCBA) dengan syok hipovolemik, ditandai dengan hematemesis kehitaman, melena, hipotensi, takikardia, dan akral dingin. Riwayat konsumsi jamu rutin mengarahkan etiologi pada gastropati erosif, mengingat banyak sediaan jamu mengandung bahan dengan efek antiinflamasi non-steroid. Pada perdarahan SCBA dengan hemodinamik tidak stabil, prioritas utama adalah resusitasi cairan kristaloid untuk mengembalikan volume intravaskular dan perfusi jaringan. Prinsip ini mengikuti pendekatan ABC, di mana stabilisasi sirkulasi harus tercapai sebelum intervensi diagnostik atau terapeutik lainnya dilakukan.",
+    "pearl": "Pasien menunjukkan gambaran perdarahan saluran cerna bagian atas (SCBA) dengan syok hipovolemik, ditandai dengan hematemesis kehitaman, melena, hipotensi, takikardia, dan akral dingin."
+  },
+  {
     "id": "int-154",
     "stase": "Interna",
     "topic": "Asma persisten ringan serangan ringan-sedang",
@@ -109,6 +483,43 @@
     "diagnosis": "Oksigenasi target SpO2 88-92% + SABA nebulisasi + antibiotik + kortikosteroid sistemik",
     "explanation": "Pasien menunjukkan gambaran eksaserbasi akut PPOK, ditandai dengan perburukan sesak napas akut pada pasien dengan riwayat merokok lama dan sesak napas kronik. Sputum purulen (kehijauan) menunjukkan keterlibatan infeksi bakteri sebagai pencetus eksaserbasi. SpO2 88% dan analisis gas darah menunjukkan asidosis respiratorik kompensasi parsial (pH 7,33 dan pCO2 55 mmHg) yang mengonfirmasi gagal napas tipe II (hiperkapnia). Tata laksana eksaserbasi akut PPOK mencakup empat komponen utama. • Oksigenasi dengan target SpO2 88-92%. Pemberian oksigen berlebihan pada pasien PPOK dapat menekan hypoxic drive dan memperburuk hiperkapnia. • Bronkodilator kerja cepat (SABA seperti salbutamol, dapat dikombinasikan dengan SAMA seperti ipratropium) diberikan via nebulisasi untuk mengatasi bronkospasme. • Antibiotik diindikasikan karena pasien memiliki gejala sputum purulen. • Kortikosteroid sistemik (prednison 40 mg/hari selama 5 hari) mempercepat pemulihan fungsi paru dan mengurangi durasi eksaserbasi. Pada pasien ini, pH 7,33 menunjukkan asidosis respiratorik yang belum berat. Jika kondisi tidak membaik dengan terapi medikamentosa di atas, langkah selanjutnya adalah ventilasi non-invasif (NIV) yang diindikasikan pada pH 7,25-7,35 dengan hiperkapnia. Intubasi dan ventilasi mekanik invasif dipertimbangkan jika pH turun di bawah 7,25 atau terjadi perburukan meskipun telah dilakukan NIV.",
     "pearl": "Pasien menunjukkan gambaran eksaserbasi akut PPOK, ditandai dengan perburukan sesak napas akut pada pasien dengan riwayat merokok lama dan sesak napas kronik."
+  },
+  {
+    "id": "ikm-084",
+    "stase": "Interna",
+    "topic": "Riwayat diabetes melitus tipe 1",
+    "vignette": "Laki-laki usia 22 tahun dengan riwayat diabetes melitus tipe 1 datang ke IGD dengan keluhan demam tinggi mendadak, nyeri otot seluruh tubuh, batuk kering, dan pilek sejak 2 hari. Pasien mengeluh badan terasa sangat lemas. Di lingkungan kampus pasien sedang terjadi wabah influenza. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 102 kali/menit, RR 20 kali/menit, suhu 39,2°C, faring hiperemis tanpa eksudat, dan auskultasi paru vesikuler tanpa ronki. Apakah alasan utama pemberian oseltamivir pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Riwayat diabetes melitus tipe 1",
+        "note": "Tepat: Pasien menunjukkan gambaran influenza, ditandai dengan onset mendadak demam tinggi, mialgia, batuk kering, dan lemas pada konteks wabah influenza di lingkungan sekitar."
+      },
+      {
+        "key": "B",
+        "text": "Suhu tubuh di atas 39°C",
+        "note": "Pilihan ini merupakan temuan klinis yang umum pada influenza dan tidak dengan sendirinya menjadi indikasi pemberian antiviral. Demam tinggi merupakan bagian dari respons imun normal terhadap infeksi virus. Pada pasien tanpa faktor risiko tinggi dengan influenza tanpa komplikasi, terapi bersifat suportif (antipiretik dan hidrasi) meskipun suhu di atas 39°C."
+      },
+      {
+        "key": "C",
+        "text": "Demam lebih dari 48 jam",
+        "note": "Pilihan ini justru bertentangan dengan prinsip terapi antiviral. Oseltamivir paling efektif bila diberikan dalam 48 jam pertama dari onset gejala. Durasi demam yang lama bukan merupakan indikasi pemberian antiviral. Pada pasien tanpa faktor risiko tinggi, pemberian oseltamivir setelah 48 jam memberikan manfaat yang terbatas. Pada pasien risiko tinggi seperti kasus ini, oseltamivir tetap diberikan meskipun sudah melewati 48 jam, namun alasannya adalah status risiko tinggi, bukan lamanya demam."
+      },
+      {
+        "key": "D",
+        "text": "Usia lebih dari 20 tahun",
+        "note": "Pilihan ini tidak termasuk kriteria risiko tinggi komplikasi influenza. Kelompok usia yang dianggap berisiko tinggi adalah anak di bawah 5 tahun (terutama di bawah 2 tahun) dan lansia 65 tahun ke atas. Usia 22 tahun justru termasuk kelompok usia dewasa muda yang umumnya tidak memerlukan antiviral tanpa faktor risiko lain."
+      },
+      {
+        "key": "E",
+        "text": "Adanya kontak erat dengan penderita influenza",
+        "note": "Pilihan ini merupakan pertimbangan untuk profilaksis pascapajanan, bukan untuk terapi. Riwayat kontak membantu menegakkan diagnosis influenza secara klinis, namun bukan alasan untuk memulai terapi antiviral. Terapi ditentukan oleh derajat keparahan dan ada tidaknya faktor risiko tinggi komplikasi."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Riwayat diabetes melitus tipe 1",
+    "explanation": "Pasien menunjukkan gambaran influenza, ditandai dengan onset mendadak demam tinggi, mialgia, batuk kering, dan lemas pada konteks wabah influenza di lingkungan sekitar. Gejala sistemik yang dominan membedakan influenza dari rhinitis viral (common cold), yang didominasi gejala nasal tanpa demam tinggi dan mialgia. Oseltamivir (penghambat neuraminidase) diindikasikan pada influenza terutama pada pasien dengan faktor risiko rentan komplikasi. Diabetes melitus tipe 1 termasuk dalam kelompok risiko tinggi karena gangguan respons imun terkait hiperglikemia meningkatkan kerentanan terhadap pneumonia sekunder, ARDS, dan dekompensasi metabolik berupa ketoasidosis diabetikum yang dipicu oleh stres infeksi. Pada pasien risiko tinggi, oseltamivir diberikan meskipun onset gejala sudah melewati 48 jam, karena manfaat dalam mengurangi komplikasi dan mortalitas tetap bermakna.",
+    "pearl": "Pasien menunjukkan gambaran influenza, ditandai dengan onset mendadak demam tinggi, mialgia, batuk kering, dan lemas pada konteks wabah influenza di lingkungan sekitar."
   },
   {
     "id": "int-157",
@@ -446,6 +857,44 @@
     "pearl": "Pasien ini menunjukkan gejala nyeri pinggang bilateral, disuria, dan hematuria setelah mengonsumsi jengkol, yang merupakan gambaran dari keracunan asam jengkolat."
   },
   {
+    "id": "ikm-089",
+    "stase": "Interna",
+    "topic": "Pneumonia komunitas",
+    "vignette": "Laki-laki usia 72 tahun datang ke puskesmas dengan keluhan batuk berdahak kuning kehijauan sejak 1 minggu disertai demam dan sesak napas yang memberat. Pasien tidak memiliki riwayat rawat inap dalam 90 hari terakhir. Pemeriksaan fisik ditemukan suhu 38,4°C, RR 28 kali/menit, dan ronki basah kasar di lapang paru kanan bawah. Foto toraks menunjukkan infiltrat di lobus kanan bawah. Apakah klasifikasi pneumonia yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ventilator-associated pneumonia",
+        "note": "Pilihan ini merupakan subset dari HAP yang terjadi pada pasien dengan ventilasi mekanik ≥48 jam. Pasien tidak sedang dirawat dan tidak terpasang ventilator."
+      },
+      {
+        "key": "B",
+        "text": "Pneumonia komunitas",
+        "note": "Tepat: Pasien menunjukkan gambaran pneumonia komunitas (community-acquired pneumonia), ditandai dengan batuk produktif, demam, takipnea, ronki, dan infiltrat pada foto toraks yang terjadi di luar lingkungan."
+      },
+      {
+        "key": "C",
+        "text": "Hospital-acquired pneumonia",
+        "note": "Pilihan ini merupakan pneumonia yang terjadi ≥48 jam setelah rawat inap. Pasien pada kasus ini datang dari komunitas tanpa riwayat rawat inap sehingga tidak memenuhi kriteria HAP."
+      },
+      {
+        "key": "D",
+        "text": "Pneumonia aspirasi",
+        "note": "Pilihan ini terjadi akibat aspirasi isi orofaring atau lambung ke saluran napas bawah, umumnya pada pasien dengan gangguan kesadaran, disfagia, atau refluks gastroesofageal berat. Tidak ada faktor risiko aspirasi yang ditemukan pada kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Pneumonia atipik",
+        "note": "Pilihan ini merujuk pada pneumonia yang disebabkan oleh patogen seperti Mycoplasma pneumoniae, Chlamydophila pneumoniae, atau Legionella. Istilah ini merupakan klasifikasi berdasarkan etiologi, bukan berdasarkan tempat akuisisi yang ditanyakan pada soal."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Pneumonia komunitas",
+    "explanation": "Pasien menunjukkan gambaran pneumonia komunitas (community-acquired pneumonia), ditandai dengan batuk produktif, demam, takipnea, ronki, dan infiltrat pada foto toraks yang terjadi di luar lingkungan rumah sakit tanpa riwayat rawat inap sebelumnya. Klasifikasi pneumonia berdasarkan tempat akuisisi terdiri dari tiga kategori: • Pneumonia komunitas (CAP): pneumonia yang didapat di luar rumah sakit, atau yang muncul dalam 48 jam pertama sejak pasien masuk rumah sakit. • Hospital-acquired pneumonia (HAP): pneumonia yang terjadi ≥48 jam setelah rawat inap dan tidak sedang dalam masa inkubasi saat pasien masuk. • Ventilator-associated pneumonia (VAP): pneumonia yang terjadi ≥48 jam setelah intubasi endotrakeal dan inisiasi ventilasi mekanik. Kategori healthcare-associated pneumonia (HCAP), yang sebelumnya mencakup pasien dari fasilitas perawatan jangka panjang, pasien hemodialisis rutin, atau pasien yang menerima antibiotik IV dalam 90 hari terakhir, sudah tidak digunakan sejak pedoman ATS/IDSA tahun 2016. Kategori ini dihapus karena tidak terbukti secara konsisten memprediksi infeksi oleh patogen resisten obat.",
+    "pearl": "Pasien menunjukkan gambaran pneumonia komunitas (community-acquired pneumonia), ditandai dengan batuk produktif, demam, takipnea, ronki, dan infiltrat pada foto toraks yang terjadi di luar lingkungan rumah sakit tanpa riwayat rawat inap sebelumnya.",
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
+  },
+  {
     "id": "int-166",
     "stase": "Interna",
     "topic": "Praziquantel",
@@ -632,6 +1081,43 @@
     "pearl": "Kedua variabel pada penelitian ini menggunakan skala rasio."
   },
   {
+    "id": "ikm-097",
+    "stase": "Interna",
+    "topic": "Diet kaya sayuran, kacang-kacangan, ikan, dan rendah lemak j",
+    "vignette": "Laki-laki usia 45 tahun datang ke puskesmas untuk pemeriksaan kesehatan rutin. Pasien bekerja sebagai pegawai kantor dengan aktivitas fisik minimal dan jarang berolahraga. TB 165 cm, BB 82 kg, lingkar pinggang 96 cm. Pemeriksaan fisik dalam batas normal. Hasil laboratorium menunjukkan trigliserida 250 mg/dL dan GDS 120 mg/dL. Apakah edukasi diet yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diet tinggi protein dan tinggi lemak jenuh",
+        "note": "Pilihan ini menggabungkan dua komponen yang tidak dianjurkan bersama. PNPK merekomendasikan konsumsi MUFA dan PUFA, bukan lemak jenuh. Asupan lemak jenuh tinggi memperburuk profil lipid dan meningkatkan risiko kardiovaskular pada pasien yang sudah memiliki hipertrigliseridemia dan obesitas sentral."
+      },
+      {
+        "key": "B",
+        "text": "Diet kaya sayuran, kacang-kacangan, ikan, dan rendah lemak jenuh",
+        "note": "Tepat: Pasien menunjukkan gambaran obesitas derajat II (IMT 30,1 kg/m2) dengan hipertrigliseridemia (trigliserida ≥150 mg/dL) dan obesitas sentral (lingkar pinggang >90 cm)."
+      },
+      {
+        "key": "C",
+        "text": "Diet dengan karbohidrat kurang dari 10% kalori total",
+        "note": "Pilihan ini merupakan diet ketogenik yang sangat restriktif. PNPK Obesitas Dewasa 2025 menyebutkan bahwa diet tinggi protein rendah karbohidrat perlu kehati-hatian pada pasien dengan osteoporosis, gangguan ginjal, atau LDL tinggi, dan dapat menyebabkan defisiensi berbagai mikronutrien. Restriksi ekstrem di bawah 10% sulit dipertahankan jangka panjang."
+      },
+      {
+        "key": "D",
+        "text": "Diet tinggi lemak jenuh dan rendah karbohidrat",
+        "note": "Pilihan ini bertentangan dengan rekomendasi PNPK Obesitas Dewasa 2025, yang menganjurkan pembatasan lemak jenuh dan lemak trans pada diet Mediterania. Asam lemak jenuh merangsang sintesis VLDL di hepar sehingga justru meningkatkan trigliserida dan LDL."
+      },
+      {
+        "key": "E",
+        "text": "Diet rendah lemak total dan rendah kolesterol",
+        "note": "Pilihan ini lebih ditujukan untuk hiperkolesterolemia. Pada hipertrigliseridemia, restriksi lemak total secara ketat dapat mendorong peningkatan asupan karbohidrat sederhana sebagai kompensasi kalori, yang justru merangsang lipogenesis de novo dan meningkatkan trigliserida."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Diet kaya sayuran, kacang-kacangan, ikan, dan rendah lemak jenuh",
+    "explanation": "Pasien menunjukkan gambaran obesitas derajat II (IMT 30,1 kg/m2) dengan hipertrigliseridemia (trigliserida ≥150 mg/dL) dan obesitas sentral (lingkar pinggang >90 cm). Berdasarkan klasifikasi IMT Asia Pasifik pada PNPK Obesitas Dewasa (KMK HK.01.07/MENKES/509/2025), IMT ≥30 kg/m2 termasuk obesitas derajat II dengan risiko komorbid berat. Trigliserida 250 mg/dL dan lingkar pinggang 96 cm memenuhi dua dari lima kriteria sindrom metabolik menurut PNPK yang sama. PNPK Obesitas Dewasa 2025 merekomendasikan diet Mediterania sebagai salah satu pola makan berbasis komposisi untuk tata laksana obesitas (Rekomendasi B). Pola diet ini mengutamakan makanan nabati, kacang-kacangan, dan ikan sebagai sumber asam lemak omega-3, dengan pembatasan lemak jenuh dan lemak trans. Konsumsi lemak tak jenuh tunggal (MUFA) dan lemak tak jenuh ganda (PUFA) lebih diutamakan. Diet Mediterania terbukti menurunkan risiko penyakit jantung koroner, diabetes, dan penyakit inflamasi kronik. Secara umum, PNPK ini menekankan bahwa pola diet apapun yang menerapkan restriksi kalori dan dilakukan secara patuh terbukti dapat menurunkan berat badan (Rekomendasi A), namun pilihan komposisi diet perlu disesuaikan dengan profil metabolik pasien. Pada hipertrigliseridemia, asam lemak omega-3 dari ikan menurunkan trigliserida melalui penghambatan lipogenesis hepatik, sementara serat larut dari sayuran dan kacang-kacangan memperlambat absorpsi lemak dan karbohidrat.",
+    "pearl": "Pasien menunjukkan gambaran obesitas derajat II (IMT 30,1 kg/m2) dengan hipertrigliseridemia (trigliserida ≥150 mg/dL) dan obesitas sentral (lingkar pinggang >90 cm)."
+  },
+  {
     "id": "int-171",
     "stase": "Interna",
     "topic": "Defibrilasi 200 J",
@@ -705,6 +1191,118 @@
     "diagnosis": "Ganglion",
     "explanation": "Pasien menunjukkan gambaran ganglion, yaitu massa kistik berisi cairan musinosa yang berasal dari kapsul sendi atau selubung tendon. Ganglion merupakan tumor jaringan lunak tersering di tangan dan pergelangan tangan, dengan lokasi paling umum di dorsal pergelangan tangan. Temuan kunci pada kasus ini adalah massa berbatas tegas, konsistensi kenyal-padat, dan transillumination positif yang menunjukkan isi cairan. Ganglion dapat menimbulkan nyeri tekan, terutama jika berukuran cukup besar untuk mengompresi struktur di sekitarnya atau saat aktivitas berulang yang meningkatkan tekanan intra-artikuler.",
     "pearl": "Pasien menunjukkan gambaran ganglion, yaitu massa kistik berisi cairan musinosa yang berasal dari kapsul sendi atau selubung tendon."
+  },
+  {
+    "id": "ikm-101",
+    "stase": "Interna",
+    "topic": "Ekstrasistol atrium",
+    "vignette": "Seorang laki-laki berusia 28 tahun datang ke Puskesmas dengan keluhan dada terasa berdebar-debar sejak 1 hari yang lalu. Keluhan dirasakan hilang timbul dan sering kali muncul setelah pasien mengonsumsi kopi berlebih saat lembur kerja. Pada pemeriksaan fisik didapatkan keadaan umum baik, tekanan darah 120/80 mmHg, denyut nadi 84 kali/menit ireguler, frekuensi napas 18 kali/menit, dan suhu 36,7°C. Dokter kemudian melakukan pemeriksaan EKG dengan hasil sebagai berikut: Apakah diagnosis yang paling tepat pada pasien tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Takikardia supraventrikular",
+        "note": "Pilihan ini merupakan takikardia reguler dengan kompleks QRS sempit dan laju jantung yang sangat cepat, biasanya antara 150 hingga 250 kali/menit. Gelombang P sering kali tidak terlihat karena terbenam di dalam kompleks QRS."
+      },
+      {
+        "key": "B",
+        "text": "Fibrilasi atrium",
+        "note": "Pilihan ini ditandai dengan irama irregularly irregular tanpa gelombang P yang jelas, melainkan digantikan oleh gelombang fibrilasi yang cepat dan kacau. Laju jantung biasanya meningkat dengan denyut nadi yang sangat tidak teratur."
+      },
+      {
+        "key": "C",
+        "text": "Ekstrasistol ventrikel",
+        "note": "Pilihan ini ditandai dengan kompleks QRS lebar dan abnormal tanpa gelombang P yang mendahuluinya, serta diikuti oleh fully compensatory pause. Kondisi ini terjadi akibat fokus ektopik yang berasal dari miokardium ventrikel."
+      },
+      {
+        "key": "D",
+        "text": "Ekstrasistol atrium",
+        "note": "Tepat: Pasien ini menunjukkan gejala dada terasa berdebar-debar setelah konsumsi kopi dengan nadi ireguler, yang merupakan gambaran dari ekstrasistol atrium."
+      },
+      {
+        "key": "E",
+        "text": "Flutter atrium",
+        "note": "Pilihan ini ditandai dengan gambaran sawtooth appearance pada sadapan EKG akibat depolarisasi atrium yang cepat dan teratur. Irama biasanya reguler dengan rasio konduksi nodus AV yang konstan."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Ekstrasistol atrium",
+    "explanation": "Pasien ini menunjukkan gejala dada terasa berdebar-debar setelah konsumsi kopi dengan nadi ireguler, yang merupakan gambaran dari ekstrasistol atrium. Kondisi ini disebabkan oleh adanya fokus ektopik di atrium di luar nodus sinoatrial yang melepaskan impuls secara prematur. Pada EKG, kondisi ini ditandai dengan gelombang P prematur dengan morfologi berbeda dari gelombang P normal, diikuti kompleks QRS sempit dan non-compensatory pause. Konsumsi kafein berlebih memicu eksitabilitas fokus ektopik tersebut melalui peningkatan aktivitas simpatis.",
+    "pearl": "Pasien ini menunjukkan gejala dada terasa berdebar-debar setelah konsumsi kopi dengan nadi ireguler, yang merupakan gambaran dari ekstrasistol atrium.",
+    "image": "images/aug26-p289-1.jpg"
+  },
+  {
+    "id": "ikm-102",
+    "stase": "Interna",
+    "topic": "Feritin serum menurun, TIBC meningkat",
+    "vignette": "Seorang perempuan berusia 28 tahun datang ke puskesmas dengan keluhan lemas dan cepat lelah sejak 2 bulan yang lalu. Pasien juga mengeluhkan sering pusing dan sulit berkonsentrasi saat bekerja. Riwayat menstruasi menunjukkan perdarahan yang banyak dan memanjang. Pada pemeriksaan fisik didapatkan konjungtiva anemis (+/+), cheilitis angularis (+), dan kuku tampak cekung seperti sendok. Hasil pemeriksaan darah lengkap menunjukkan Hb 8,2 g/dL, leukosit 6.800/µL, trombosit 280.000/µL, MCV 68 fL, dan MCH 21 pg. Apakah hasil pemeriksaan status besi yang paling mungkin ditemukan pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Feritin serum menurun, TIBC meningkat",
+        "note": "Tepat: Pasien ini menunjukkan gejala konjungtiva anemis, angular cheilitis, dan koilonychia, yang merupakan gambaran dari anemia defisiensi besi akibat menoragia."
+      },
+      {
+        "key": "B",
+        "text": "Feritin serum menurun, TIBC menurun",
+        "note": "Pilihan ini tidak sesuai dengan patofisiologi anemia defisiensi besi karena penurunan feritin selalu diikuti dengan peningkatan TIBC sebagai kompensasi tubuh. Kondisi ini sangat jarang terjadi dan tidak menggambarkan status besi pada anemia mikrositik hipokromik."
+      },
+      {
+        "key": "C",
+        "text": "Feritin serum meningkat, TIBC menurun",
+        "note": "Pilihan ini merupakan profil status besi yang ditemukan pada anemia akibat penyakit kronis. Pada kondisi tersebut, sitokin inflamasi meningkatkan kadar hepsidin yang menghambat pelepasan besi dari cadangan makrofag, sehingga feritin meningkat dan TIBC menurun."
+      },
+      {
+        "key": "D",
+        "text": "Feritin serum normal, TIBC normal",
+        "note": "Pilihan ini menunjukkan status besi yang normal, yang dapat ditemukan pada anemia akut akibat perdarahan sebelum terjadi deplesi cadangan besi. Pasien dengan gejala kronis dan tanda fisik defisiensi besi kronis tidak akan menunjukkan profil yang normal."
+      },
+      {
+        "key": "E",
+        "text": "Feritin serum meningkat, TIBC meningkat",
+        "note": "Pilihan ini tidak mencerminkan diagnosis anemia defisiensi besi karena peningkatan feritin menunjukkan kelebihan cadangan besi atau adanya reaksi fase akut. TIBC dan feritin umumnya memiliki hubungan yang berbanding terbalik pada sebagian besar gangguan metabolisme besi."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Feritin serum menurun, TIBC meningkat",
+    "explanation": "Pasien ini menunjukkan gejala konjungtiva anemis, angular cheilitis, dan koilonychia, yang merupakan gambaran dari anemia defisiensi besi akibat menoragia. Kondisi ini ditandai dengan penurunan cadangan besi tubuh yang menyebabkan gangguan sintesis hemoglobin, sehingga menghasilkan sel darah merah yang mikrositik dan hipokromik. Tanda koilonychia terjadi akibat penipisan dan pelunakan lempeng kuku yang disebabkan oleh berkurangnya suplai enzim yang mengandung besi ke matriks kuku secara kronis. Hal ini menyebabkan kuku kehilangan kelengkungan normalnya dan melengkung ke atas membentuk cekungan. Pada anemia defisiensi besi, kadar feritin serum menurun karena habisnya cadangan besi di dalam makrofag dan hepatosit. Sebaliknya, kadar TIBC meningkat sebagai kompensasi hati untuk memproduksi lebih banyak transferrin guna meningkatkan kapasitas pengikatan besi yang bersirkulasi.",
+    "pearl": "Pasien ini menunjukkan gejala konjungtiva anemis, angular cheilitis, dan koilonychia, yang merupakan gambaran dari anemia defisiensi besi akibat menoragia."
+  },
+  {
+    "id": "ikm-103",
+    "stase": "Interna",
+    "topic": "Rujukan untuk evaluasi tim terpadu obesitas dan terapi baria",
+    "vignette": "Perempuan usia 42 tahun datang ke poli penyakit dalam dengan keluhan berat badan yang sulit turun meskipun sudah menjalani berbagai upaya selama 2 tahun terakhir. Pasien memiliki riwayat DM tipe 2 dan telah menjalankan program diet rendah kalori, olahraga rutin 3 kali per minggu, serta mengonsumsi metformin 2x850 mg dan glimepirid 1x2 mg secara teratur. Pemeriksaan fisik didapatkan BB 108 kg, TB 162 cm, IMT 41,2 kg/m², lingkar pinggang 104 cm. Pemeriksaan laboratorium menunjukkan HbA1c 8,7% dan GDP 198 mg/dL. Apakah tindakan selanjutnya yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menambahkan orlistat dan intensifikasi terapi insulin",
+        "note": "Pilihan ini merupakan langkah farmakoterapi adjuvan yang direkomendasikan untuk pasien dengan IMT ≥25 kg/m² dengan komorbid. Namun pada pasien dengan IMT 41,2 kg/m² disertai DM tipe 2 yang gagal terapi konservatif selama 2 tahun, orlistat hanya mampu menurunkan berat badan rata-rata 2,9 kg dalam 1 tahun, jauh dari kebutuhan klinis pasien ini."
+      },
+      {
+        "key": "B",
+        "text": "Rujukan untuk evaluasi tim terpadu obesitas dan terapi bariatrik",
+        "note": "Tepat: Pasien menunjukkan gambaran obesitas derajat II (IMT ≥30 kg/m² berdasarkan kriteria Asia Pasifik) dengan diabetes melitus tipe 2 yang tidak terkontrol (HbA1c 8,7%), meskipun sudah menjalani modifikasi."
+      },
+      {
+        "key": "C",
+        "text": "Melanjutkan modifikasi gaya hidup dan monitoring berkala",
+        "note": "Pilihan ini sudah dilakukan selama 2 tahun tanpa hasil yang bermakna. Melanjutkan pendekatan yang sama tanpa eskalasi terapi tidak akan mengatasi obesitas dan DM yang tidak terkontrol pada pasien ini."
+      },
+      {
+        "key": "D",
+        "text": "Meningkatkan restriksi kalori dengan diet sangat rendah kalori",
+        "note": "Pilihan ini (very low-calorie diet, <800 kkal/hari) hanya boleh dilakukan maksimal 12 minggu di bawah pengawasan tim medis dan berisiko menimbulkan fenomena yo-yo. Diet ini juga tidak mengatasi masalah metabolik yang mendasari obesitas pada pasien ini."
+      },
+      {
+        "key": "E",
+        "text": "Mengganti seluruh antidiabetik oral dengan insulin basal-bolus",
+        "note": "Pilihan ini mengatasi kontrol glikemik namun tidak menyelesaikan masalah obesitas. Insulin justru berpotensi meningkatkan berat badan melalui efek lipogenik dan peningkatan nafsu makan, sehingga dapat memperburuk obesitas pasien."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Rujukan untuk evaluasi tim terpadu obesitas dan terapi bariatrik",
+    "explanation": "Pasien menunjukkan gambaran obesitas derajat II (IMT ≥30 kg/m² berdasarkan kriteria Asia Pasifik) dengan diabetes melitus tipe 2 yang tidak terkontrol (HbA1c 8,7%), meskipun sudah menjalani modifikasi gaya hidup dan terapi medikamentosa selama 2 tahun. Berdasarkan PNPK Obesitas Dewasa 2025, terapi bariatrik diindikasikan pada pasien dengan IMT ≥30 kg/m² yang disertai DM tipe 2, serta pada IMT ≥35 kg/m² baik dengan maupun tanpa komorbid. Pasien ini memenuhi kedua kriteria tersebut (IMT 41,2 kg/m² dan DM tipe 2) dan telah gagal mencapai penurunan berat badan dengan terapi konservatif selama periode yang jauh melampaui batas evaluasi 3 bulan. Rujukan ke tim terpadu obesitas di FKTL diperlukan untuk evaluasi menyeluruh oleh tim multidisiplin yang mencakup gizi klinik, penyakit dalam, kedokteran fisik dan rehabilitasi, kedokteran jiwa, kedokteran olahraga, dan bedah digestif sebelum menentukan jenis prosedur bariatrik.",
+    "pearl": "Pasien menunjukkan gambaran obesitas derajat II (IMT ≥30 kg/m² berdasarkan kriteria Asia Pasifik) dengan diabetes melitus tipe 2 yang tidak terkontrol (HbA1c 8,7%), meskipun sudah menjalani modifikasi gaya hidup dan terapi medikamentosa selama 2 tahun."
   },
   {
     "id": "int-173",

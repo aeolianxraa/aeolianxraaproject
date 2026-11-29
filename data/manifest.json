@@ -1,100 +1,94 @@
 {
-  "version": "2026.11.29-fr-nov25-clean3",
+  "version": "2026.11.29-stase-clean",
   "batchSize": 50,
   "totalQuestions": 780,
   "stases": [
     {
-      "name": "Psikiatri",
-      "slug": "psikiatri",
-      "total": 59,
+      "name": "Anak",
+      "slug": "anak",
+      "total": 42,
       "batches": [
         {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/psikiatri/batch-001.json"
-        },
-        {
-          "index": 2,
-          "count": 9,
-          "path": "data/chunks/psikiatri/batch-002.json"
-        }
-      ]
-    },
-    {
-      "name": "Interna",
-      "slug": "interna",
-      "total": 175,
-      "batches": [
-        {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/interna/batch-001.json"
-        },
-        {
-          "index": 2,
-          "count": 50,
-          "path": "data/chunks/interna/batch-002.json"
-        },
-        {
-          "index": 3,
-          "count": 50,
-          "path": "data/chunks/interna/batch-003.json"
-        },
-        {
-          "index": 4,
-          "count": 25,
-          "path": "data/chunks/interna/batch-004.json"
+          "id": "anak-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/anak/batch-001.json",
+          "count": 42
         }
       ]
     },
     {
       "name": "Bedah",
       "slug": "bedah",
-      "total": 58,
+      "total": 62,
       "batches": [
         {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/bedah/batch-001.json"
+          "id": "bedah-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/bedah/batch-001.json",
+          "count": 50
         },
         {
-          "index": 2,
-          "count": 8,
-          "path": "data/chunks/bedah/batch-002.json"
+          "id": "bedah-b2",
+          "label": "Batch 2",
+          "file": "data/chunks/bedah/batch-002.json",
+          "count": 12
         }
       ]
     },
     {
-      "name": "Anak",
-      "slug": "anak",
-      "total": 39,
+      "name": "Forensik & Bioetika",
+      "slug": "forensik-bioetika",
+      "total": 34,
       "batches": [
         {
-          "index": 1,
-          "count": 39,
-          "path": "data/chunks/anak/batch-001.json"
+          "id": "forensik-bioetika-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/forensik-bioetika/batch-001.json",
+          "count": 34
         }
       ]
     },
     {
-      "name": "Neurologi",
-      "slug": "neurologi",
-      "total": 106,
+      "name": "IKM",
+      "slug": "ikm",
+      "total": 48,
       "batches": [
         {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/neurologi/batch-001.json"
+          "id": "ikm-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/ikm/batch-001.json",
+          "count": 48
+        }
+      ]
+    },
+    {
+      "name": "Interna",
+      "slug": "interna",
+      "total": 191,
+      "batches": [
+        {
+          "id": "interna-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/interna/batch-001.json",
+          "count": 50
         },
         {
-          "index": 2,
-          "count": 50,
-          "path": "data/chunks/neurologi/batch-002.json"
+          "id": "interna-b2",
+          "label": "Batch 2",
+          "file": "data/chunks/interna/batch-002.json",
+          "count": 50
         },
         {
-          "index": 3,
-          "count": 6,
-          "path": "data/chunks/neurologi/batch-003.json"
+          "id": "interna-b3",
+          "label": "Batch 3",
+          "file": "data/chunks/interna/batch-003.json",
+          "count": 50
+        },
+        {
+          "id": "interna-b4",
+          "label": "Batch 4",
+          "file": "data/chunks/interna/batch-004.json",
+          "count": 41
         }
       ]
     },
@@ -104,36 +98,16 @@
       "total": 70,
       "batches": [
         {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/kulit/batch-001.json"
+          "id": "kulit-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/kulit/batch-001.json",
+          "count": 50
         },
         {
-          "index": 2,
-          "count": 20,
-          "path": "data/chunks/kulit/batch-002.json"
-        }
-      ]
-    },
-    {
-      "name": "IKM",
-      "slug": "ikm",
-      "total": 108,
-      "batches": [
-        {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/ikm/batch-001.json"
-        },
-        {
-          "index": 2,
-          "count": 50,
-          "path": "data/chunks/ikm/batch-002.json"
-        },
-        {
-          "index": 3,
-          "count": 8,
-          "path": "data/chunks/ikm/batch-003.json"
+          "id": "kulit-b2",
+          "label": "Batch 2",
+          "file": "data/chunks/kulit/batch-002.json",
+          "count": 20
         }
       ]
     },
@@ -143,14 +117,73 @@
       "total": 61,
       "batches": [
         {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/mata/batch-001.json"
+          "id": "mata-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/mata/batch-001.json",
+          "count": 50
         },
         {
-          "index": 2,
-          "count": 11,
-          "path": "data/chunks/mata/batch-002.json"
+          "id": "mata-b2",
+          "label": "Batch 2",
+          "file": "data/chunks/mata/batch-002.json",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "Neurologi",
+      "slug": "neurologi",
+      "total": 108,
+      "batches": [
+        {
+          "id": "neurologi-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/neurologi/batch-001.json",
+          "count": 50
+        },
+        {
+          "id": "neurologi-b2",
+          "label": "Batch 2",
+          "file": "data/chunks/neurologi/batch-002.json",
+          "count": 50
+        },
+        {
+          "id": "neurologi-b3",
+          "label": "Batch 3",
+          "file": "data/chunks/neurologi/batch-003.json",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "name": "Obgyn",
+      "slug": "obgyn",
+      "total": 33,
+      "batches": [
+        {
+          "id": "obgyn-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/obgyn/batch-001.json",
+          "count": 33
+        }
+      ]
+    },
+    {
+      "name": "Psikiatri",
+      "slug": "psikiatri",
+      "total": 59,
+      "batches": [
+        {
+          "id": "psikiatri-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/psikiatri/batch-001.json",
+          "count": 50
+        },
+        {
+          "id": "psikiatri-b2",
+          "label": "Batch 2",
+          "file": "data/chunks/psikiatri/batch-002.json",
+          "count": 9
         }
       ]
     },
@@ -160,26 +193,16 @@
       "total": 72,
       "batches": [
         {
-          "index": 1,
-          "count": 50,
-          "path": "data/chunks/tht/batch-001.json"
+          "id": "tht-b1",
+          "label": "Batch 1",
+          "file": "data/chunks/tht/batch-001.json",
+          "count": 50
         },
         {
-          "index": 2,
-          "count": 22,
-          "path": "data/chunks/tht/batch-002.json"
-        }
-      ]
-    },
-    {
-      "name": "Obgyn",
-      "slug": "obgyn",
-      "total": 32,
-      "batches": [
-        {
-          "index": 1,
-          "count": 32,
-          "path": "data/chunks/obgyn/batch-001.json"
+          "id": "tht-b2",
+          "label": "Batch 2",
+          "file": "data/chunks/tht/batch-002.json",
+          "count": 22
         }
       ]
     }

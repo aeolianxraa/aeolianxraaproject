@@ -1510,6 +1510,42 @@
     "explanation": "Pasien menunjukkan gambaran Guillain-Barre syndrome, yaitu kelemahan tipe LMN yang simetris dan bersifat ascending setelah infeksi. Adanya refleks fisiologis yang menurun dan hipestesia pola glove and stocking mengarah ke diagnosis ini karena menunjukkan lesi pada saraf tepi. Selain itu, tidak ada gangguan BAK dan BAB sehingga lesi medula spinalis dapat disingkirkan. Penyakit ini terjadi melalui mekanisme molecular mimicry, yaitu antigen patogen seperti Campylobacter jejuni memiliki struktur yang mirip dengan gangliosida pada saraf tepi. Akibatnya, antibodi yang terbentuk saat infeksi kemudian menyerang selubung mielin atau akson sehingga hantaran saraf terganggu. Kerusakan ini umumnya dimulai dari serabut saraf yang lebih panjang, maka kelemahan muncul lebih dahulu di tungkai dan kemudian naik ke lengan."
   },
   {
+    "id": "ikm-070",
+    "stase": "Neurologi",
+    "vignette": "Perempuan, usia 68 tahun, dibawa anaknya kontrol ke puskesmas 3 bulan setelah mengalami stroke iskemik. Sejak pulang dari RS pasien lebih banyak duduk di rumah dan aktivitas hariannya minimal. Pasien dapat makan dan memakai baju sendiri, namun membutuhkan bantuan saat naik tangga. Pasien tinggal bersama anaknya yang bekerja dari rumah, dan pemeriksaan fisik menunjukkan hemiparesis dekstra dengan kekuatan motorik 4. Apakah edukasi yang paling tepat untuk pasien dan keluarga ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Pendampingan keluarga dan latihan fisik terarah",
+        "note": "Tepat: Pasien menunjukkan gambaran ketergantungan sebagian dalam activities of daily living pasca stroke."
+      },
+      {
+        "key": "B",
+        "text": "Pelatihan keluarga sebagai asisten penuh untuk seluruh aktivitas pasien",
+        "note": "Pilihan ini sesuai untuk pasien dengan ketergantungan total. Bantuan berlebihan pada pasien yang masih mampu akan menghilangkan kesempatan berlatih, maka kemandirian yang sudah ada dapat menurun."
+      },
+      {
+        "key": "C",
+        "text": "Penitipan pasien di panti werdha",
+        "note": "Pilihan ini dipertimbangkan pada lansia dengan ketergantungan berat yang tidak memiliki caregiver. Pasien ini tinggal bersama anaknya dan masih mandiri untuk perawatan diri."
+      },
+      {
+        "key": "D",
+        "text": "Aktivitas fisik rutin bersama kelompok di posyandu lansia",
+        "note": "Pilihan ini berupa senam umum yang ditujukan untuk lansia mandiri dan tidak disesuaikan dengan defisit motorik pasien. Tanpa pendampingan, pasien dengan hemiparesis berisiko jatuh."
+      },
+      {
+        "key": "E",
+        "text": "Pembatasan aktivitas di rumah untuk mencegah jatuh",
+        "note": "Pilihan ini justru mempercepat deconditioning dan komplikasi imobilisasi. Pencegahan jatuh dilakukan dengan latihan keseimbangan dan modifikasi lingkungan rumah."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Pendampingan keluarga dan latihan fisik terarah",
+    "explanation": "Pasien menunjukkan gambaran ketergantungan sebagian dalam activities of daily living pasca stroke. Pasien masih mandiri untuk perawatan diri seperti makan dan berpakaian, namun memerlukan bantuan pada mobilitas yang lebih berat seperti naik tangga. Kondisi ini berarti pasien masih memiliki kapasitas fungsional yang dapat ditingkatkan. Pemulihan fungsi motorik pasca stroke bergantung pada neuroplastisitas, yang dirangsang oleh latihan berulang dan bertahap. Aktivitas yang minimal menyebabkan deconditioning berupa atrofi otot, kontraktur, dan penurunan keseimbangan. Akibatnya risiko jatuh dan derajat ketergantungan justru meningkat. Prinsip rehabilitasi pada pasien ini adalah mempertahankan kemandirian yang sudah ada dan melatih fungsi yang masih terganggu. Keluarga berperan sebagai pendamping, yaitu membantu hanya pada aktivitas yang belum mampu dilakukan dan mengawasi latihan di rumah sesuai program."
+  },
+  {
     "id": "neu-092",
     "stase": "Neurologi",
     "topic": "Amitriptilin",
@@ -1807,43 +1843,5 @@
     "diagnosis": "Cluster headache",
     "explanation": "Pasien menunjukkan gambaran cluster headache, ditandai dengan nyeri periorbital unilateral yang sangat hebat disertai gejala otonom ipsilateral berupa injeksi konjungtiva, lakrimasi, rinore, dan ptosis parsial. Pola serangan yang berulang setiap malam selama beberapa minggu mencerminkan periodisitas sirkadian yang khas untuk kondisi ini. Ptosis parsial dan miosis (sindrom Horner inkomplit) pada sisi nyeri terjadi akibat disfungsi simpatis perikarotid selama serangan. Ciri penting yang membedakan cluster headache dari nyeri kepala primer lain adalah agitasi psikomotor, di mana pasien tampak gelisah dan mondar-mandir, berbeda dengan pasien migrain yang cenderung mencari tempat gelap dan tenang.",
     "pearl": "Pasien menunjukkan gambaran cluster headache, ditandai dengan nyeri periorbital unilateral yang sangat hebat disertai gejala otonom ipsilateral berupa injeksi konjungtiva, lakrimasi, rinore, dan ptosis parsial."
-  },
-  {
-    "id": "neu-100",
-    "stase": "Neurologi",
-    "topic": "Sumatriptan",
-    "vignette": "Perempuan usia 30 tahun datang ke poli saraf dengan keluhan nyeri kepala berdenyut di sisi kiri sejak 6 jam yang lalu. Nyeri disertai mual, muntah, dan fotofobia. Pasien memiliki riwayat keluhan serupa yang hilang timbul sejak 2 tahun terakhir dengan frekuensi sekitar 1 kali per bulan. Pemeriksaan neurologis dalam batas normal. Apakah tata laksana serangan yang paling tepat?",
-    "options": [
-      {
-        "key": "A",
-        "text": "Propranolol",
-        "note": "Pilihan ini merupakan beta blocker non-selektif yang termasuk terapi profilaksis migrain lini pertama. Propranolol diberikan harian dan memerlukan waktu beberapa minggu untuk mencapai efek pencegahan, sehingga tidak berperan dalam menghentikan serangan akut."
-      },
-      {
-        "key": "B",
-        "text": "Asam valproat",
-        "note": "Pilihan ini merupakan antikonvulsan yang memiliki peran sebagai terapi profilaksis migrain. Diberikan secara rutin untuk menurunkan frekuensi serangan, bukan sebagai terapi abortif saat serangan akut."
-      },
-      {
-        "key": "C",
-        "text": "Sumatriptan",
-        "note": "Tepat: Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun."
-      },
-      {
-        "key": "D",
-        "text": "Amitriptilin",
-        "note": "Pilihan ini merupakan antidepresan trisiklik yang digunakan sebagai terapi profilaksis migrain, bukan terapi abortif. Amitriptilin diberikan secara rutin setiap hari untuk mengurangi frekuensi dan intensitas serangan, dan diindikasikan bila serangan terjadi lebih dari 4 kali per bulan atau mengganggu aktivitas."
-      },
-      {
-        "key": "E",
-        "text": "Flunarizin",
-        "note": "Pilihan ini merupakan calcium channel blocker yang juga digunakan sebagai terapi profilaksis migrain. Seperti amitriptilin, flunarizin diberikan harian jangka panjang untuk mencegah serangan, bukan untuk menghentikan serangan yang sedang berlangsung."
-      }
-    ],
-    "answer": "C",
-    "diagnosis": "Sumatriptan",
-    "explanation": "Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun. Soal secara eksplisit menanyakan tata laksana serangan akut (terapi abortif), bukan pencegahan. Terapi abortif migrain mengikuti pendekatan bertahap. Pada serangan ringan hingga sedang, lini pertama adalah analgesik nonspesifik seperti NSAID (ibuprofen, naproksen) atau parasetamol, yang dapat dikombinasikan dengan antiemetik bila disertai mual. Bila serangan sedang hingga berat, atau bila analgesik nonspesifik tidak memberikan respons, digunakan terapi spesifik migrain yaitu golongan triptan. Sumatriptan merupakan golongan triptan yang menjadi pilihan utama terapi abortif spesifik untuk serangan migrain. Obat ini bekerja sebagai agonis reseptor serotonin (5-HT1B/1D) yang menyebabkan vasokonstriksi pembuluh darah kranial dan menghambat pelepasan neuropeptida proinflamasi. Pemberian paling efektif bila diberikan di awal serangan.",
-    "pearl": "Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun.",
-    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   }
 ]

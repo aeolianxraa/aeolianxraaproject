@@ -1492,6 +1492,114 @@
     "explanation": "Pasien menunjukkan gambaran luka bakar derajat II akibat uap panas, yang termasuk cedera akibat faktor bahaya fisik. Bula dengan dasar luka merah muda, basah, dan nyeri menandakan kerusakan sampai lapisan dermis akibat pajanan termal. Faktor bahaya fisik adalah bahaya yang berasal dari energi, meliputi suhu ekstrem, tekanan, kebisingan, getaran, radiasi, dan pencahayaan. Uap air bertekanan tinggi menyimpan energi panas yang besar, lalu melepaskannya ke kulit saat mengembun. Akibatnya kerusakan jaringan yang terjadi lebih dalam dibandingkan pajanan air panas pada suhu yang sama. Pembeda utamanya adalah mekanisme cedera, bukan jenis industrinya. Uap pada steam boiler adalah air dalam fase gas yang merusak jaringan melalui perpindahan panas, bukan melalui reaksi kimia dengan jaringan. Pengendalian bahaya ini dilakukan dengan pemeliharaan katup pengaman, pemantauan tekanan berkala, dan pemakaian alat pelindung diri tahan panas."
   },
   {
+    "id": "ikm-061",
+    "stase": "Bedah",
+    "vignette": "Anak laki-laki, usia 8 tahun, dibawa ke IGD puskesmas setelah telapak kaki kanan tertusuk paku berkarat di kandang ternak 6 jam yang lalu. Pemeriksaan menunjukkan luka tusuk sedalam 2 cm yang terkontaminasi tanah. Ibu pasien tidak mengingat riwayat imunisasi anaknya dan buku KIA sudah hilang. Luka telah dibersihkan dan dilakukan debridement. Apakah tata laksana selanjutnya yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Metronidazol dan HTIG",
+        "note": "Pilihan ini memuat metronidazol, yang merupakan antibiotik pilihan pada tetanus yang sudah bermanifestasi. Antibiotik tidak menggantikan vaksin sebagai profilaksis."
+      },
+      {
+        "key": "B",
+        "text": "Vaksin Td dan HTIG",
+        "note": "Pilihan ini cukup untuk luka bersih pada pasien dengan imunisasi tidak diketahui, atau luka kotor pada pasien imunisasi lengkap dengan dosis terakhir lebih dari 5 tahun. Pada luka kotor pasien ini, perlindungan segera belum tercapai."
+      },
+      {
+        "key": "C",
+        "text": "ATS dan antibiotik",
+        "note": "Pilihan ini memakai serum kuda sebagai alternatif bila HTIG tidak tersedia, dengan risiko reaksi hipersensitivitas sehingga perlu uji kulit. Kombinasi ini tidak menyertakan imunisasi aktif."
+      },
+      {
+        "key": "D",
+        "text": "HTIG saja",
+        "note": "Pilihan ini hanya memberikan kekebalan pasif yang bertahan beberapa minggu. Pasien tetap tidak memiliki kekebalan jangka panjang terhadap luka berikutnya."
+      },
+      {
+        "key": "E",
+        "text": "Vaksin Td",
+        "note": "Tepat: Pasien menunjukkan gambaran luka rentan tetanus dengan status imunisasi yang tidak diketahui. Adanya luka tusuk yang dalam dan terkontaminasi tanah mengarah ke risiko tinggi infeksi Clostridium tetani."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Vaksin Td",
+    "explanation": "Pasien menunjukkan gambaran luka rentan tetanus dengan status imunisasi yang tidak diketahui. Adanya luka tusuk yang dalam dan terkontaminasi tanah mengarah ke risiko tinggi infeksi Clostridium tetani. Riwayat imunisasi yang tidak diketahui diperlakukan sama dengan imunisasi kurang dari 3 dosis. Spora Clostridium tetani dari tanah dan kotoran hewan bergerminasi pada luka dalam yang bersifat anaerob, lalu menghasilkan tetanospasmin. Imunisasi aktif memerlukan waktu beberapa minggu untuk membentuk antibodi, maka tidak melindungi pada masa inkubasi. Akibatnya diperlukan antibodi siap pakai untuk menetralkan toksin yang belum terikat pada saraf. Luka kotor dengan imunisasi tidak diketahui atau kurang dari 3 dosis memerlukan imunisasi aktif dan pasif sekaligus. Vaksin Td dipakai pada usia 7 tahun ke atas, dan HTIG 250-500 IU disuntikkan intramuskular di lokasi yang berbeda. Seri vaksin kemudian dilengkapi sampai 3 dosis."
+  },
+  {
+    "id": "ikm-062",
+    "stase": "Bedah",
+    "vignette": "Laki-laki, usia 34 tahun, datang ke puskesmas setelah lengan bawah kanannya tersiram larutan soda api di tempat kerja 15 menit yang lalu. Pasien langsung berangkat ke puskesmas dan belum melakukan penanganan apa pun. Pemeriksaan fisik didapatkan eritema dan beberapa bula utuh pada lengan bawah kanan dengan nyeri hebat. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Netralisasi dengan larutan asam asetat encer",
+        "note": "Pilihan ini tidak dianjurkan karena reaksi asam dengan basa bersifat eksotermik. Panas yang dihasilkan menambah luka bakar termal di atas luka bakar kimia."
+      },
+      {
+        "key": "B",
+        "text": "Irigasi luka dengan air mengalir",
+        "note": "Tepat: Pasien menunjukkan gambaran luka bakar kimia akibat basa dengan kedalaman derajat II, ditandai oleh bula. Zat belum dibersihkan dari kulit sehingga kerusakan jaringan masih berlangsung."
+      },
+      {
+        "key": "C",
+        "text": "Pemberian antibiotik oral",
+        "note": "Pilihan ini tidak diberikan sebagai profilaksis rutin pada luka bakar. Antibiotik sistemik baru diperlukan bila terdapat tanda infeksi."
+      },
+      {
+        "key": "D",
+        "text": "Kompres luka dengan kasa lembap",
+        "note": "Pilihan ini dilakukan sebagai penutup luka setelah dekontaminasi selesai. Kompres tidak menghanyutkan zat, maka basa tetap menempel dan luka bertambah dalam."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian krim silver sulfadiazine",
+        "note": "Pilihan ini merupakan bagian dari perawatan luka bakar derajat II untuk mencegah infeksi. Pemberiannya sebelum irigasi akan memerangkap zat kimia di permukaan kulit."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Irigasi luka dengan air mengalir",
+    "explanation": "Pasien menunjukkan gambaran luka bakar kimia akibat basa dengan kedalaman derajat II, ditandai oleh bula. Zat belum dibersihkan dari kulit sehingga kerusakan jaringan masih berlangsung. Munculnya bula dalam 15 menit menunjukkan zat terus menembus ke lapisan yang lebih dalam. Basa menyebabkan nekrosis likuefaktif melalui saponifikasi lemak dan denaturasi protein. Jaringan yang mencair tidak membentuk eskar penghalang, maka ion hidroksil terus berdifusi ke dalam selama zat masih menempel di kulit. Akibatnya luka bakar basa cenderung lebih dalam daripada luka bakar asam dan dapat terus memburuk hingga beberapa jam setelah paparan. Tindakan pertama pada luka bakar kimia adalah dekontaminasi, yaitu melepas pakaian yang terkena dan mengirigasi luka dengan air mengalir dalam jumlah banyak."
+  },
+  {
+    "id": "ikm-066",
+    "stase": "Bedah",
+    "vignette": "Laki-laki, usia 32 tahun, dibawa ke IGD puskesmas 4 jam setelah lengan bawah kanannya tersengat kabel listrik tegangan tinggi saat bekerja. Pasien mengeluh jari tangan kanan terasa kesemutan dan makin sulit digerakkan. Pemeriksaan fisik didapatkan luka bakar melingkar pada lengan bawah kanan dengan kulit berwarna putih kehitaman, kaku, dan tidak nyeri saat ditusuk. Jari tangan kanan tampak pucat dan dingin dengan CRT 4 detik, serta pulsasi arteri radialis tidak teraba. Resusitasi cairan sudah diberikan melalui dua jalur IV. Apakah tindakan selanjutnya yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Kompres luka dengan NaCl 0,9% dingin",
+        "note": "Pilihan ini merupakan pertolongan pertama untuk menghentikan proses termal pada menit-menit awal luka bakar. Tindakan ini tidak mengurangi jeratan eskar, dan suhu dingin justru memperberat vasokonstriksi pada ekstremitas yang iskemik."
+      },
+      {
+        "key": "B",
+        "text": "Oles silver sulfadiazine dan balut luka secara tertutup",
+        "note": "Pilihan ini merupakan perawatan luka topikal untuk mencegah infeksi. Balutan tidak mengatasi peningkatan tekanan di bawah eskar, dan balutan yang ketat dapat menambah kompresi."
+      },
+      {
+        "key": "C",
+        "text": "Elevasi lengan dan observasi pulsasi tiap jam",
+        "note": "Pilihan ini sesuai untuk luka bakar sirkumferensial yang perfusi distalnya masih baik. Pada kasus ini pulsasi sudah hilang, sehingga observasi hanya menunda dekompresi."
+      },
+      {
+        "key": "D",
+        "text": "Debridement jaringan nekrotik dan pemberian antibiotik IV",
+        "note": "Pilihan ini bukan prioritas pada fase akut. Debridement dikerjakan secara terencana setelah perfusi ekstremitas aman, sedangkan antibiotik sistemik hanya diberikan bila terdapat tanda infeksi."
+      },
+      {
+        "key": "E",
+        "text": "Rujuk segera ke dokter spesialis bedah untuk eskarotomi",
+        "note": "Tepat: Pasien menunjukkan gambaran luka bakar listrik derajat III sirkumferensial dengan gangguan perfusi distal."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Rujuk segera ke dokter spesialis bedah untuk eskarotomi",
+    "explanation": "Pasien menunjukkan gambaran luka bakar listrik derajat III sirkumferensial dengan gangguan perfusi distal. Adanya parestesia, jari yang pucat dan dingin, CRT memanjang, serta pulsasi arteri radialis yang tidak teraba mengarah ke iskemia ekstremitas akibat jeratan eskar. Eskar pada luka bakar derajat III bersifat kaku dan tidak elastis. Edema jaringan di bawahnya tidak dapat mengembang ke luar, sehingga tekanan di dalam ekstremitas meningkat hingga melampaui tekanan kapiler, vena, lalu arteri. Pada trauma listrik, arus merambat melalui jaringan dalam sehingga nekrosis dan edema otot di bawah fasia sering lebih berat daripada yang tampak di kulit. Iskemia ekstremitas memerlukan dekompresi segera karena kerusakan otot dan saraf menjadi ireversibel dalam beberapa jam. Eskarotomi dilakukan dengan menyayat eskar hingga jaringan subkutan untuk mengembalikan perfusi distal."
+  },
+  {
     "id": "bed-040",
     "stase": "Bedah",
     "vignette": "Laki-laki, usia 25 tahun, dibawa ke IGD setelah mengalami kecelakaan sepeda motor dengan dada kanan membentur stang 1 jam yang lalu. Pasien mengeluh sesak napas dan nyeri pada dada kanan. TD 100/70 mmHg, HR 112 kali/menit, RR 28 kali/menit, suhu 36,8°C, jejas pada hemitoraks kanan, dan gerakan dada kanan tertinggal saat inspirasi. Torakosentesis pada hemitoraks kanan mengeluarkan darah. Apakah temuan PF paru yang paling mungkin ditemukan?",
@@ -1785,117 +1893,5 @@
     "explanation": "Pasien menunjukkan gambaran nefrolitiasis dextra dengan kolik renal, ditandai dengan nyeri pinggang kanan yang menjalar ke perut bawah, nyeri ketok CVA (+), dan opasitas radioopak pada foto BNO. Batu radioopak berukuran 6 mm di ginjal kanan umumnya merupakan batu kalsium oksalat atau kalsium fosfat. Tata laksana awal pada kolik renal adalah pengendalian nyeri. NSAID seperti ketorolak intravena atau diklofenak intramuskular merupakan analgesik lini pertama. NSAID memiliki efikasi analgesik yang lebih baik dibandingkan opioid pada kolik renal karena selain meredakan nyeri, NSAID juga menghambat sintesis prostaglandin yang bertanggung jawab atas spasme otot polos ureter dan edema peritubular. Pasien yang menerima NSAID juga lebih jarang memerlukan analgesik tambahan dibandingkan yang menerima opioid.",
     "pearl": "Pasien menunjukkan gambaran nefrolitiasis dextra dengan kolik renal, ditandai dengan nyeri pinggang kanan yang menjalar ke perut bawah, nyeri ketok CVA (+), dan opasitas radioopak pada foto BNO.",
     "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
-  },
-  {
-    "id": "bed-048",
-    "stase": "Bedah",
-    "topic": "Hambatan aliran vena akibat terpuntirnya korda spermatika",
-    "vignette": "Anak laki-laki usia 14 tahun dibawa ke IGD dengan keluhan nyeri hebat pada testis kiri yang muncul mendadak saat bermain sepak bola 3 jam sebelumnya. Nyeri disertai mual dan muntah. Pemeriksaan fisik ditemukan testis kiri posisi lebih tinggi dari kanan dengan aksis horizontal, bengkak, eritema pada kulit skrotum, nyeri tekan hebat. Refleks kremaster kiri tidak ditemukan. Elevasi testis tidak mengurangi nyeri. Apakah mekanisme yang mendasari kondisi pasien ini?",
-    "options": [
-      {
-        "key": "A",
-        "text": "Obstruksi duktus deferens oleh batu ureter distal",
-        "note": "Pilihan ini tidak sesuai karena batu ureter distal menyebabkan nyeri kolik pada pinggang atau perut bawah yang menjalar ke inguinal, bukan nyeri testis akut dengan perubahan posisi testis. Duktus deferens bukan merupakan lokasi obstruksi oleh batu."
-      },
-      {
-        "key": "B",
-        "text": "Hambatan aliran vena akibat terpuntirnya korda spermatika",
-        "note": "Tepat: Pasien menunjukkan gambaran torsio testis, ditandai dengan nyeri testis mendadak pada remaja, testis letak tinggi dengan aksis horizontal (bell-clapper deformity), refleks kremaster yang menghilang, d."
-      },
-      {
-        "key": "C",
-        "text": "Refluks urin ke epididimis melalui duktus deferens",
-        "note": "Pilihan ini merupakan mekanisme epididimitis, terutama pada laki-laki prepubertas atau pasien dengan anomali saluran kemih. Epididimitis ditandai dengan onset nyeri yang lebih gradual, Prehn sign positif, dan refleks kremaster yang masih ada."
-      },
-      {
-        "key": "D",
-        "text": "Vasodilatasi pleksus pampiniformis",
-        "note": "Pilihan ini merupakan mekanisme varikokel, yaitu dilatasi abnormal vena pada pleksus pampiniformis akibat insufisiensi katup vena. Varikokel bermanifestasi sebagai massa skrotum yang teraba seperti \"kantong cacing,\" membesar saat berdiri, dan umumnya tidak nyeri akut."
-      },
-      {
-        "key": "E",
-        "text": "Trombosis arteri testikularis",
-        "note": "Pilihan ini merupakan penyebab iskemia testis yang sangat jarang, umumnya terkait dengan gangguan koagulasi atau vaskulitis. Pada torsio testis, iskemia terjadi akibat kompresi mekanis dari puntiran korda spermatika, bukan pembentukan trombus di dalam lumen arteri."
-      }
-    ],
-    "answer": "B",
-    "diagnosis": "Hambatan aliran vena akibat terpuntirnya korda spermatika",
-    "explanation": "Pasien menunjukkan gambaran torsio testis, ditandai dengan nyeri testis mendadak pada remaja, testis letak tinggi dengan aksis horizontal (bell-clapper deformity), refleks kremaster yang menghilang, dan Prehn sign negatif (nyeri tidak berkurang dengan elevasi testis). Torsio testis terjadi ketika testis berotasi pada aksis korda spermatika. Struktur pertama yang terganggu adalah vena pada korda spermatika karena dinding vena lebih tipis dan tekanan intraluminal lebih rendah dibandingkan arteri, sehingga lebih mudah terkompresi oleh puntiran. Hambatan aliran vena menyebabkan kongesti, edema, dan peningkatan tekanan intratestikular. Seiring pembengkakan bertambah, kompresi berlanjut ke arteri testikularis sehingga terjadi iskemia dan, jika tidak dikoreksi dalam 6 jam, infark testis. Prehn sign negatif membantu membedakan torsio dari epididimitis. Pada epididimitis, elevasi testis mengurangi nyeri karena mengurangi tarikan gravitasi pada epididimis yang meradang. Pada torsio, elevasi tidak mengurangi nyeri karena sumber nyeri adalah iskemia akibat puntiran vaskular, bukan inflamasi.",
-    "pearl": "Pasien menunjukkan gambaran torsio testis, ditandai dengan nyeri testis mendadak pada remaja, testis letak tinggi dengan aksis horizontal (bell-clapper deformity), refleks kremaster yang menghilang, dan Prehn sign negatif (nyeri tidak berkurang dengan elevasi testis)."
-  },
-  {
-    "id": "bed-049",
-    "stase": "Bedah",
-    "topic": "Pemasangan bidai posterior",
-    "vignette": "Laki-laki, usia 28 tahun, dibawa ke IGD setelah kecelakaan sepeda motor 1 jam yang lalu. Pasien mengeluhkan nyeri hebat pada tungkai kanan bawah dan tidak mampu berdiri. Pemeriksaan fisik ditemukan pembengkakan dan deformitas pada regio kruris kanan, nyeri tekan (+), krepitasi (+), dan gerakan abnormal pada 1/3 tengah tibia. Kulit intak tanpa luka terbuka. Pulsasi arteri dorsalis pedis teraba, CRT < 2 detik, sensorik dan motorik jari-jari kaki dalam batas normal. Foto rontgen kruris AP dan lateral menunjukkan fraktur transversal pada 1/3 tengah tibia kanan dengan pergeseran fragmen. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
-    "options": [
-      {
-        "key": "A",
-        "text": "Pemasangan gips sirkuler",
-        "note": "Pilihan ini merupakan imobilisasi melingkar penuh yang tidak boleh dipasang pada fase akut fraktur. Pembengkakan pasca-trauma yang terjadi di dalam gips sirkuler dapat meningkatkan tekanan intrakompartemen secara progresif dan menyebabkan sindrom kompartemen, yaitu kondisi darurat yang mengakibatkan iskemia dan nekrosis jaringan jika tidak segera didekompresi."
-      },
-      {
-        "key": "B",
-        "text": "Pemasangan bidai posterior",
-        "note": "Tepat: Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen."
-      },
-      {
-        "key": "C",
-        "text": "Traksi skeletal",
-        "note": "Pilihan ini merupakan metode imobilisasi menggunakan pin yang ditanamkan ke tulang untuk mempertahankan panjang dan alignment fragmen fraktur. Traksi skeletal dilakukan oleh dokter spesialis di fasilitas rujukan dan bukan merupakan tata laksana awal di IGD oleh dokter umum."
-      },
-      {
-        "key": "D",
-        "text": "Reposisi terbuka dan fiksasi internal",
-        "note": "Pilihan ini merupakan tata laksana definitif untuk fraktur tibia dengan pergeseran yang dilakukan oleh dokter spesialis ortopedi. ORIF bukan tata laksana awal di IGD oleh dokter umum, dan memerlukan persiapan operasi, anestesi, serta fasilitas bedah yang memadai. Tugas dokter umum pada kompetensi 3B adalah imobilisasi dan rujuk."
-      },
-      {
-        "key": "E",
-        "text": "Balut tekan elastis",
-        "note": "Pilihan ini hanya memberikan kompresi lunak tanpa imobilisasi yang memadai untuk fraktur tulang panjang. Balut elastis tidak mampu mencegah pergerakan fragmen fraktur sehingga dapat memperburuk cedera jaringan lunak, memperberat nyeri, dan berpotensi menyebabkan cedera neurovaskular sekunder."
-      }
-    ],
-    "answer": "B",
-    "diagnosis": "Pemasangan bidai posterior",
-    "explanation": "Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen. Tidak ditemukan gangguan neurovaskular distal. Fraktur kruris merupakan kompetensi SKDI 3B, sehingga dokter umum diharapkan mampu mendiagnosis, memberikan tata laksana awal berupa imobilisasi, dan merujuk. Tata laksana awal fraktur kruris tertutup adalah imobilisasi dengan bidai posterior (back slab), yaitu bidai gips yang dipasang hanya pada satu sisi tungkai (tidak melingkar penuh). Bidai dipilih pada fase akut karena memberikan ruang bagi pembengkakan pasca-trauma yang mencapai puncaknya dalam 48-72 jam, sehingga menurunkan risiko sindrom kompartemen. Setelah imobilisasi, pasien dirujuk ke dokter spesialis ortopedi untuk tata laksana definitif.",
-    "pearl": "Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen.",
-    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
-  },
-  {
-    "id": "bed-050",
-    "stase": "Bedah",
-    "topic": "CT scan abdomen dengan kontras",
-    "vignette": "Laki-laki, usia 25 tahun, dibawa ke IGD setelah mengalami luka tusuk pada abdomen kiri akibat perkelahian 2 jam yang lalu. Pasien sadar penuh. TD 125/80 mmHg, HR 78 kali/menit, RR 16 kali/menit, suhu 36,5°C. Tampak luka tusuk tunggal ukuran ± 2 cm di regio abdomen kiri, perdarahan aktif, tanpa eviserasi. Abdomen supel, bising usus normal, tanpa tanda peritonitis. Apakah tindakan selanjutnya yang paling tepat untuk pasien ini?",
-    "options": [
-      {
-        "key": "A",
-        "text": "CT scan abdomen dengan kontras",
-        "note": "Tepat: Pasien menunjukkan gambaran luka tusuk abdomen anterior pada kondisi hemodinamik stabil tanpa tanda peritonitis maupun eviserasi."
-      },
-      {
-        "key": "B",
-        "text": "Laparotomi eksplorasi",
-        "note": "Pilihan ini diindikasikan pada pasien dengan instabilitas hemodinamik, peritonitis, eviserasi, atau luka tembak transperitoneal. Pada pasien stabil tanpa tanda tersebut, laparotomi langsung tidak tepat karena sekitar 30% luka tusuk abdomen tidak menyebabkan cedera intraperitoneal, sehingga angka non-therapeutic laparotomy akan tinggi dengan morbiditasnya sendiri."
-      },
-      {
-        "key": "C",
-        "text": "USG FAST",
-        "note": "Pilihan ini paling berperan pada pasien dengan hemodinamik abnormal untuk mendeteksi cairan bebas intraperitoneal secara cepat di bedside. Pada pasien hemodinamik stabil seperti kasus ini, FAST negatif tidak cukup untuk menyingkirkan cedera intra-abdomen, terutama cedera organ berongga dan retroperitoneal yang tidak terdeteksi oleh USG. ATLS edisi 11 menempatkan CT scan sebagai modalitas utama pada hemodinamik normal."
-      },
-      {
-        "key": "D",
-        "text": "Diagnostic peritoneal lavage",
-        "note": "Pilihan ini tercantum dalam ATLS edisi 11 sebagai salah satu opsi yang memberikan diagnosis dini. Namun, karena sifatnya invasif, tidak dapat diulang, dan mengganggu interpretasi modalitas lain, DPL lebih berperan pada pasien dengan hemodinamik abnormal ketika USG tidak tersedia. CT scan memberikan informasi anatomis yang lebih lengkap tanpa keterbatasan tersebut."
-      },
-      {
-        "key": "E",
-        "text": "Eksplorasi luka lokal",
-        "note": "Pilihan ini merupakan prosedur bedside untuk menilai apakah luka tusuk menembus fasia anterior dinding abdomen. Tekniknya meliputi pemberian anestesi lokal, pelebaran luka secukupnya dengan teknik steril dan pencahayaan baik, kemudian diseksi tajam dan tumpul untuk menelusuri seluruh kedalaman trayektori luka hingga integritas fasia posterior (fasia anterior rektus) dapat divisualisasikan. Jika fasia utuh, pasien dapat dipulangkan setelah perawatan luka. Jika fasia ditembus atau hasil inkonklusif, diperlukan evaluasi lanjutan. Prosedur ini merupakan jawaban yang tepat pada ATLS edisi 10, yang secara eksplisit mencantumkan eksplorasi luka lokal dalam algoritmanya. Namun, ATLS edisi 11 tidak lagi memasukkan eksplorasi luka lokal dalam daftar pilihan diagnostik untuk luka tusuk abdomen anterior, melainkan mengarahkan ke pemeriksaan fisik serial, FAST, DPL, CT scan, atau laparoskopi diagnostik."
-      }
-    ],
-    "answer": "A",
-    "diagnosis": "CT scan abdomen dengan kontras",
-    "explanation": "Pasien menunjukkan gambaran luka tusuk abdomen anterior pada kondisi hemodinamik stabil tanpa tanda peritonitis maupun eviserasi. Menurut ATLS edisi 11, indikasi laparotomi darurat pada trauma tembus abdomen meliputi instabilitas hemodinamik, luka tembak dengan trayektori transperitoneal, peritonitis, dan eviserasi. Karena tidak satu pun indikasi tersebut terpenuhi, pasien ini merupakan kandidat untuk manajemen non-operatif selektif. Ppada pasien hemodinamik normal tanpa tanda peritoneal maupun eviserasi, tersedia beberapa pilihan diagnostik yang kurang invasif: pemeriksaan fisik serial selama 24 jam, DPL, CT scan, atau laparoskopi diagnostik. Pemilihan antara ketiga modalitas diagnostik utama ditentukan oleh status hemodinamik pasien: • FAST merupakan pemeriksaan bedside yang cepat, non-invasif, dapat diulang, dan tidak memerlukan transportasi dari area resusitasi. Indikasi utamanya menurut ATLS edisi 11 adalah pasien dengan hemodinamik abnormal pada trauma tumpul abdomen atau trauma tembus tanpa indikasi laparotomi segera. Kelemahannya: bersifat operator-dependent, terganggu oleh gas usus dan udara subkutan, tidak dapat mendeteksi cedera diafragma, usus, dan pankreas, tidak sepenuhnya menilai struktur retroperitoneal, dan tidak memvisualisasikan udara ekstraluminal. Yang paling penting, FAST negatif tidak menyingkirkan kemungkinan cedera viseral jika volume cairan intra-abdomen tidak banyak. • DPL juga merupakan pemeriksaan bedside yang memberikan penentuan operatif dini dan dapat mendeteksi cedera usus. Indikasi utamanya sama dengan FAST, yaitu hemodinamik abnormal, atau sebagai alternatif jika USG tidak tersedia. Kelemahannya: bersifat invasif, memerlukan dekompresi gaster dan urinari, tidak dapat diulang, memiliki spesifisitas rendah, mengganggu interpretasi CT atau FAST berikutnya, dan dapat melewatkan cedera diafragma. • CT scan memberikan diagnosis anatomis, bersifat non-invasif, dapat diulang, memvisualisasikan struktur retroperitoneal, jaringan lunak dan tulang, serta mendeteksi udara ekstraluminal. Indikasi utamanya menurut ATLS edisi 11 adalah pasien dengan hemodinamik normal pada trauma tumpul maupun tembus, serta trauma tembus back/flank tanpa indikasi laparotomi segera. Kelemahannya meliputi biaya lebih tinggi, waktu lebih lama, paparan radiasi dan kontras IV, potensi melewatkan cedera diafragma serta sebagian cedera usus dan pankreas, dan memerlukan transportasi dari area resusitasi. Pada kasus ini, pasien hemodinamik stabil sehingga FAST dan DPL bukan pilihan utama. CT scan abdomen dengan kontras merupakan modalitas yang paling tepat karena memberikan pemetaan anatomis yang lengkap dan memungkinkan diagnosis cedera lebih dini pada pasien yang relatif asimtomatik. ATLS edisi 11 juga menyatakan bahwa pemeriksaan fisik serial, meskipun memiliki akurasi keseluruhan 94%, bersifat labor-intensive dan tidak memberikan diagnosis cedera sedini CT scan.",
-    "pearl": "Pasien menunjukkan gambaran luka tusuk abdomen anterior pada kondisi hemodinamik stabil tanpa tanda peritonitis maupun eviserasi."
   }
 ]

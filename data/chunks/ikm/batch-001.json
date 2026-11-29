@@ -1,221 +1,5 @@
 [
   {
-    "id": "ikm-001",
-    "stase": "IKM",
-    "vignette": "Dokter Osvaldo bekerja di sebuah klinik swasta. Suatu hari ia menerima permintaan pasien untuk membuatkan surat keterangan sakit tanpa keluhan medis. Pasien mengaku surat tersebut diperlukan karena kepentingan pribadi yang mendesak dan berjanji akan memberikan 2 juta kepada dokter bila menuliskan surat tersebut. Dokter kemudian menuliskan surat tersebut. Hukuman dari MKEK yang paling tepat adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Denda 200 juta dan penjara 1 tahun",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Surat peringatan",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Denda 200 juta",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Non-aktivasi STR",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "E",
-        "text": "Tidak boleh praktek di tempat yang sama",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "D",
-    "diagnosis": "Non-aktivasi STR",
-    "explanation": "Pembuatan surat keterangan palsu melanggar etika kedokteran, disiplin kedokteran, serta hukum. Pelanggaran etika dapat dilihat pada KODEKI pasal 7 “Seorang dokter wajib hanya memberi surat keterangan dan pendapat yang telah diperiksa sendiri kebenarannya”. Pelanggaran disiplin dapat dilihat dari Peraturan KKI No 4 tahun 2011 Pasal 3 butir (r) “membuat keterangan medis yang tidak didasarkan kepada hasil pemeriksaan yang diketahuinya secara benar dan patut”. Pelanggaran hukum dapat dilihan dari KUHP Pasal 267 “Seorang dokter yang dengan sengaja memberikan surat keterangan palsu tentang ada atau tidaknya penyakit, kelemahan, atau cacat, diancam dengan pidana penjara paling lama empat tahun” Masing-masing pelanggaran tersebut memiliki sanksi yang berbeda pula. MKEK mengurusi pelanggaran terhadap KODEKI dan putusan sanksi dapat berupa pembinaan, penginsafan, pemberhentian keanggotaan sementara, pemberhentian keanggotaan tetap. Bila MKEK menjatuhkan sanksi pemberhentian keanggotaan, maka STR akan dinonaktivasi oleh KKI."
-  },
-  {
-    "id": "ikm-002",
-    "stase": "IKM",
-    "vignette": "Tn. Gavin adalah seorang pejalan kaki yang menemukan jasad bayi baru lahir di tepi sungai dan melaporkannya ke pihak berwenang. Setelah dilakukan investigasi oleh tim forensik, bayi tersebut memiliki berat badan lahir viabel. Autopsi menunjukkan paru-paru bayi mengapung saat dimasukkan ke dalam air. Tes apung gaster dan usus (+). Paru-paru menunjukkan pola mozaik. Tali pusat bayi belum terpotong dan tidak ditemukan penyakit bawaan atau kondisi medis yang dapat menyebabkan kematian. Keadaan pada kasus ini yang paling mungkin adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Pembunuhan anak sendiri",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "B",
-        "text": "Pembunuhan anak biasa",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Pembunuhan berencana",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Pembunuhan karena kelalaian",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Penelantaraan bayi tanpa pembunuhan",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "A",
-    "diagnosis": "Pembunuhan anak sendiri",
-    "explanation": "Secara umum, pembunuhan anak sendiri (UU No 1 tahun 2023 Pasal 460) memerlukan 4 unsur: ibu harus merupakan ibu kandung, korban harus anak kandung, waktu adalah segera atau tidak lama setelah dilahirkan, dan rasa takut ketahuan orang lain. Pada kasus ini unsur ibu dan rasa takut belum tegak tidak diketahui sehingga keadaan pembunuhan anak sendiri belum bisa ditegakkan. Namun, adanya tali pusat yang belum terpotong menunjukkan bahwa bayi kemungkinan masih belum menerima perawatan apapun (bayi dibunuh segera / tidak lama setelah dilahirkan) sehingga saat ini yang paling mungkin masihlah pembunuhan anak sendiri."
-  },
-  {
-    "id": "ikm-003",
-    "stase": "IKM",
-    "vignette": "Tn. Gavin ditemukan tewas tergantung di dalam kamarnya. Petugas yang tiba di lokasi mendapati jasa dalam posisi tergantung dengan tali yang melilit leher. Berdasarkan observasi tersebut, diduga penyebab kematian adalah gagal napas akibat penekanan saluran napas dari arah luar. Untuk memastikan penyebab kematian, dokter akan melakukan otopsi untuk mencari tanda-tanda yang mendukung dugaan tersebut. Temuan yang paling mungkin selama otopsi adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Lidah terjulur",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Lebam mayat warna biru di ekstremitas bawah",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Resapan darah di leher",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "D",
-        "text": "Kaku yang sukar dilawan",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Suhu tubuh 32 C",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "C",
-    "diagnosis": "Resapan darah di leher",
-    "explanation": "atau A Penekanan saluran napas dari arah luar yang menyebabkan kematian dapat berupa kasus pencekikan, penjeratan, maupun gantung. Melihat keadaan pasien pertama kali ditemukan, pasien kemungkinan gantung diri."
-  },
-  {
-    "id": "ikm-004",
-    "stase": "IKM",
-    "vignette": "Tn. Alfred, usia 30 tahun dibawa oleh warga ke IGD setelah mengalami KLL. Pasien tampak sulit bernapas dan pada rontgen toraks ditemukan garis lusen avaskular yang mendorong mediastinum. Kondisi pasien dinilai kritis dan tindakan medis segera diperlukan untuk menyelamatkan nyawa pasien. Pasien dalam keadaan tidak sadar dan tidak ada anggota keluarga yang dapat dihubungi atau hadir di RS tersebut. Tindakan yang harus dilakukan dokter di situasi ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Melakukan tindakan tanpa informed consent",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "B",
-        "text": "Meminta informed consent pada warga yang mengantar pasien",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Menunggu sampai pasien sadar untuk memberikan informed consent",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Mencari nomor kontak keluarga pasien sebelum melakukan tindakan",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Menunda tindakan hingga keluarga pasien tiba di rumah sakit",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "A",
-    "diagnosis": "Melakukan tindakan tanpa informed consent",
-    "explanation": "Untuk tindakan darurat life-saving, informed consent tidak diperlukan. Dalam Permenkes Nomor 290 tahun 2008 pasal 4 tertulis “Dalam keadaan gawat darurat, untuk menyelamatkan jiwa pasien dan / atau mencegah kecacatan tidak diperlukan persetujuan tindakan kedokteran.” Informed consent tidak boleh diberikan oleh orang asing, hanya boleh diberikan ke pasien atau keluarga terdekat (pasal satu butir 1). Keluarga terdekat yang dimaksud adalah suami / istri, ayah kandung / ibu kandung, anak-anak kandung, saudara-saudara kandung atau pengampunya (pasal 1 butir 2)."
-  },
-  {
-    "id": "ikm-005",
-    "stase": "IKM",
-    "vignette": "Tn. Darion, usia 45 tahun datang ke Puskesmas akibat nyeri perut yang sudah berlangsung selama 2 minggu. Setelah melakukan anamnesis dan pemeriksaan fisik, dokter menyarankan agar pasien melanjutkan tata laksana di tempat praktik pribadi dokter tersebut dengan alasan bahwa fasilitas di Puskesmas terbatas. Dokter tersebut menjanjikan bahwa pasien pasti sembuh jika dirawat di praktik pribadinya karena fasilitas yang terbaik, namun tidak memberikan informasi mengenai opsi perawatan lainnya. Pernyataan yang tepat pada kasus ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Tindakan dokter tepat karena sesuai dengan keinginan pasien",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Tindakan dokter tepat karena ingin memberikan yang terbaik kepada pasien",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Tindakan dokter tidak tepat karena pengambilan keputusan tidak independen",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Tindakan dokter tidak tepat karena tidak jujur",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Tindakan dokter tidak tepat karena memuji diri sendiri",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      }
-    ],
-    "answer": "E",
-    "diagnosis": "Tindakan dokter tidak tepat karena memuji diri sendiri",
-    "explanation": "KODEKI menyatakan pada Pasal 4 bahwa setiap dokter wajib menghindarkan diri dari perbuatan yang bersifat memuji diri. Dalam ayat 2c dokter dilarang untuk “mengiklankan diri, sejawat, almamater atau fasilitas pelayanan kesehatannya yang bertentangan dengan ketentuan hukum/disiplin yang berlaku seperti: fakta tidak akurat, tidak adil, tidak berimbang, berpihak, beritikad buruk, palsu, menipu, menghasut dan menyesatkan, mencampuradukkan fakta dan opini pribadi, menonjolkan unsur kekerasan, mempertentangkan suku, agama, ras, dan antar golongan, serta membuat berita bohong, fitnah, sadis, dan cabul.” Dokter pada kasus ini lebih berpihak pada praktik pribadinya dibandingkan Puskesmas, dan ia menyesatkan pasien dengan menyatakan bahwa pasien pasti sembuh bila berobat di praktik pribadinya (dokter tidak boleh menjanjikan kepastian kesembuhan)."
-  },
-  {
-    "id": "ikm-006",
-    "stase": "IKM",
-    "vignette": "Dokter Colton, usia 38 tahun bekerja di sebuah RS swasta. Suatu hari, dokter tersebut dihubungi oleh perwakilan perusahaan farmasi yang menawarkan kesempatan untuk mengikuti workshop internasional secara gratis dimana ia akan mendapatkan uang jajan, tiket pesawat, akomodasi, dan biaya registrasi. Namun, untuk memenuhi syarat, dokter harus memberikan setidaknya 3 resep obat tertentu dari perusahaan farmasi tersebut setiap hari selama 5 bulan ke depan. Dokter merasa tertarik dengan tawaran tersebut karena workshop tersebut sangat bergengsi. Dokter kemudian menyetujui syarat tersebut. Tindakan dokter pada kasus ini…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Tepat, karena obat tersebut adalah obat terbaik di golongannya",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Tepat, selama obat tersebut diberikan untuk pasien sesuai indikasi",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Tidak tepat, karena mengganggu kemandirian berprofesi",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "D",
-        "text": "Tidak tepat karena melanggar kode etik",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Tidak tepat karena melanggar disiplin kedokteran",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "C",
-    "diagnosis": "Tidak tepat, karena mengganggu kemandirian berprofesi",
-    "explanation": "KODEKI pasal 3 ayat 2b menyatakan bahwa dokter dilarang “membuat ikatan atau menerima imbalan yang berasal dari perusahaan farmasi / obat / vaksin / makanan / suplemen / alat kesehatan / alat kedokteran / bahan / produk atau jasa kesehatan / terkait kesehatan dan/atau berasal dari fasilitas pelayanan kesehatan apapun dan dari manapun dan / atau berasal dari pengusaha, perorangan, atau badan lain yang akan menghilangkan kepercayaan publik / masyarakat terhadap dan menurunkan profesi kedokteran.” Pada pasal 3 dokter juga dilarang untuk mempengaruhi kehendak pasien / keluarga untuk membeli obat dengan merk tertentu karena telah menerima imbalan dari perusahaan obat tertentu. Peraturan KKI Nomor 4 Tahun 2011 tentang Disiplin Dokter dan Dokter Gigi di pasal 3 butir w menyatakan bahwa dokter dilarang “menerima imbalan sebagai hasil dari merujuk, meminta pemeriksaan, atau memberikan resep obat/alat kesehatan” Dokter boleh menerima bantuan dari pihak sponsor terkait keikutsertaan dalam temu ilmiah, namun tidak diikat dengan kontrak meresepkan obat dll."
-  },
-  {
     "id": "ikm-007",
     "stase": "IKM",
     "vignette": "Dokter Valerie sedang meneliti data kematian di beberapa Rumah Sakit di Palembang. Dalam 1 tahun terakhir ditemukan jumlah neonatus meninggal 15 individu dan jumlah kematian anak dari 0-11 bulan 30 individu. Dalam kurun waktu yang sama total kelahiran sebanyak 2.600 individu dengan lahir mati sebanyak 100 individu. Angka kematian bayi yang paling tepat pada kasus ini adalah…",
@@ -540,42 +324,6 @@
     "explanation": "Layanan yang paling dibutuhkan pada bencana alam adalah layanan untuk trauma."
   },
   {
-    "id": "ikm-016",
-    "stase": "IKM",
-    "vignette": "Dokter Melo sedang melakukan praktik di klinik pribadinya ketika ia mendapatkan kasus pasien dengan kelainan jantung yang kompleks. Ia merasa tidak cukup mengetahui mengenai penyakit ini dan ragu apakah akan menanganinya sendiri atau merujuk pasien. Pilihan yang paling tepat pada kasus ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Melakukan pemeriksaan penunjang dan menangani pasien sendiri",
-        "note": "Alasan salah: Meskipun pemeriksaan penunjang dapat membantu, menangani pasien tanpa pengetahuan dan keahlian yang cukup untuk kelainan jantung kompleks dapat berisiko dan berpotensi membahayakan pasien."
-      },
-      {
-        "key": "B",
-        "text": "Konsultasi dokter spesialis melalui telepon/email",
-        "note": "Alasan kurang tepat: Konsultasi dengan spesialis memang bermanfaat, namun dalam kasus yang kompleks, sebaiknya pasien dirujuk langsung untuk pemeriksaan dan evaluasi lebih lanjut oleh spesialis yang memiliki peralatan dan keahlian yang diperlukan."
-      },
-      {
-        "key": "C",
-        "text": "Memberikan obat hipertensi dan obat jantung sambil observasi",
-        "note": "Alasan salah: Memberikan pengobatan tanpa pemahaman mendalam mengenai kondisi jantung yang kompleks dapat membahayakan pasien, terutama jika pengobatan yang diberikan tidak sesuai."
-      },
-      {
-        "key": "D",
-        "text": "Merujuk pasien ke dokter yang lebih kompeten",
-        "note": "Alasan benar: Merujuk pasien adalah langkah paling tepat dalam situasi ini, karena memastikan pasien mendapatkan penanganan dari ahli yang berkompeten dalam menangani kelainan jantung kompleks."
-      },
-      {
-        "key": "E",
-        "text": "Menyarankan perubahan gaya hidup dan follow up rutin",
-        "note": "Alasan kurang tepat: Meskipun perubahan gaya hidup dan follow-up penting untuk pasien dengan masalah jantung, dalam kasus yang kompleks, intervensi lebih lanjut dan evaluasi mendalam oleh spesialis sangat diperlukan."
-      }
-    ],
-    "answer": "D",
-    "diagnosis": "Merujuk pasien ke dokter yang lebih kompeten",
-    "explanation": "Jawaban yang tepat adalah D (Merujuk pasien ke dokter yang lebih kompeten). Merujuk pasien adalah langkah paling tepat dalam situasi ini, karena memastikan pasien mendapatkan penanganan dari ahli yang berkompeten dalam menangani kelainan jantung kompleks."
-  },
-  {
     "id": "ikm-017",
     "stase": "IKM",
     "vignette": "Angka DBD di Jakarta meningkat drastis dan sudah terjadi kasus DBD terkonfirmasi di Puskesmas Jatinegara. Dokter Puskesmas tersebut berencana untuk melakukan pemberantasan sarang nyamuk dengan memberikan warga bubuk untuk diletakkan di bak mandi. Kegiatan yang dilakukan Puskesmas ini termasuk…",
@@ -682,42 +430,6 @@
     "answer": "B",
     "diagnosis": "Specific protection",
     "explanation": "Jawaban yang tepat adalah B (Specific protection). Specific protection melibatkan tindakan pencegahan yang ditujukan untuk melindungi seseorang dari penyakit tertentu, seperti vaksinasi meningitis untuk mencegah infeksi selama perjalanan ke daerah endemik."
-  },
-  {
-    "id": "ikm-020",
-    "stase": "IKM",
-    "vignette": "Tn. Syahrul datang ke dokter karena ingin meminta surat keterangan sakit untuk anaknya. Anak pasien sudah sakit demam sejak 3 hari yang lalu. Saat ini anak pasien tidak dibawa dan ditinggal di rumah sehingga dokter tidak bisa memeriksa. Kaidah dasar yang menjadi pertimbangan dokter adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Alloanamnesis dan periksa apakah sesuai dengan indikasi medis",
-        "note": "Alasan benar: Alloanamnesis adalah langkah yang tepat untuk memperoleh informasi kondisi anak melalui orang lain (dalam hal ini, ayahnya) ketika pasien tidak hadir."
-      },
-      {
-        "key": "B",
-        "text": "Memberikan surat sakit kepada ayahnya",
-        "note": "Alasan kurang tepat: Memberikan surat sakit langsung tanpa melakukan alloanamnesis atau mempertimbangkan indikasi medis tidak sesuai dengan prosedur yang benar."
-      },
-      {
-        "key": "C",
-        "text": "Tidak memberi surat sakit kepada ayahnya",
-        "note": "Alasan kurang tepat: Langsung menolak pemberian surat tanpa melakukan alloanamnesis atau mempertimbangkan kondisi anak juga tidak sesuai dengan prosedur."
-      },
-      {
-        "key": "D",
-        "text": "Meminta anak untuk datang periksa",
-        "note": "Alasan kurang tepat: Meskipun pemeriksaan langsung adalah yang ideal, jika anak tidak bisa datang, dokter dapat melakukan alloanamnesis untuk memperoleh informasi yang cukup."
-      },
-      {
-        "key": "E",
-        "text": "Pergi untuk periksa ke rumah anak tersebut",
-        "note": "Alasan kurang tepat: Pergi ke rumah pasien mungkin tidak selalu memungkinkan, terutama jika tidak ada indikasi darurat yang mengharuskan pemeriksaan rumah."
-      }
-    ],
-    "answer": "A",
-    "diagnosis": "Alloanamnesis dan periksa apakah sesuai dengan indikasi medis",
-    "explanation": "Jawaban yang tepat adalah A (Alloanamnesis dan periksa apakah sesuai dengan indikasi medis). Alloanamnesis adalah langkah yang tepat untuk memperoleh informasi kondisi anak melalui orang lain (dalam hal ini, ayahnya) ketika pasien tidak hadir."
   },
   {
     "id": "ikm-021",
@@ -936,296 +648,6 @@
     "explanation": "Jawaban yang tepat adalah B (1000/800.000). Dalam cohort prospektif, peneliti mengikuti kelompok yang terpapar (menerima suplemen besi) dari waktu ke waktu untuk melihat efek pada outcome (perubahan kadar Hb). Ini sesuai dengan desain penelitian pada kasus ini."
   },
   {
-    "id": "ikm-027",
-    "stase": "IKM",
-    "vignette": "Tn. Master, usia 50 tahun ditemukan meninggal di dalam rumahnya. Saat penyelidikan forensik, ditemukan luka pada jari 3-5 manus dekstra dengan lesi kecoklatan di pinggirnya dan bagian keputihan pada bagian dalamnya. Penyebab kematian yang paling mungkin pada kasus ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Luka petir",
-        "note": "Alasan kurang tepat: Luka petir juga merupakan bentuk luka listrik, tetapi biasanya disertai pola yang lebih menyebar (seperti pola \"ferning\" atau \"Lichtenberg figures\") dan tidak terbatas pada luka kecil seperti yang dijelaskan dalam soal."
-      },
-      {
-        "key": "B",
-        "text": "Luka listrik",
-        "note": "Alasan benar: Luka listrik pada jari menunjukkan adanya kontak dengan arus listrik, yang sering menghasilkan luka bakar lokal pada titik masuk dan keluar arus. Deskripsi lesi ini konsisten dengan luka listrik."
-      },
-      {
-        "key": "C",
-        "text": "Luka bakar",
-        "note": "Alasan salah: Luka bakar akibat api atau panas langsung biasanya tidak memiliki tepi kecoklatan dan bagian dalam yang keputihan seperti yang khas ditemukan pada luka listrik."
-      },
-      {
-        "key": "D",
-        "text": "Luka dingin",
-        "note": "Alasan salah: Luka dingin (frostbite) biasanya berwarna merah atau kehitaman dan tidak memiliki ciri khas seperti luka akibat arus listrik."
-      },
-      {
-        "key": "E",
-        "text": "Luka benda tajam",
-        "note": "Alasan salah: Luka benda tajam biasanya berupa sayatan atau tusukan dan tidak menimbulkan tepi kecoklatan atau bagian dalam keputihan yang khas pada luka listrik."
-      }
-    ],
-    "answer": "B",
-    "diagnosis": "Luka listrik",
-    "explanation": "Jawaban yang tepat adalah B (Luka listrik). Luka listrik pada jari menunjukkan adanya kontak dengan arus listrik, yang sering menghasilkan luka bakar lokal pada titik masuk dan keluar arus. Deskripsi lesi ini konsisten dengan luka listrik."
-  },
-  {
-    "id": "ikm-028",
-    "stase": "IKM",
-    "vignette": "Dokter Bayu sedang menyelidiki seorang bayi yang telah meninggal dan ditemukan di tempat sampah. Bayi sudah mengalami pembusukan dan diperkirakan memiliki UK 16 minggu, panjang badan 20 cm, serta berat 500 g. Pernyataan yang paling tepat berdasarkan pemeriksaan ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Janin lahir hidup",
-        "note": "Alasan salah: Pada usia kehamilan 16 minggu, janin belum cukup berkembang untuk hidup di luar rahim. Tidak ada tanda yang menunjukkan bahwa janin ini sempat hidup di luar rahim."
-      },
-      {
-        "key": "B",
-        "text": "Janin tidak bisa bernapas saat lahir",
-        "note": "Alasan kurang tepat: Pada usia kehamilan 16 minggu, janin memang belum memiliki kapasitas paru-paru yang cukup untuk bernapas. Namun, pernyataan ini kurang tepat dalam konteks penentuan viabilitas dan kematian."
-      },
-      {
-        "key": "C",
-        "text": "Janin digugurkan ibunya",
-        "note": "Alasan salah: Tidak ada informasi yang menyimpulkan bahwa janin ini digugurkan secara aktif oleh ibunya. Hal ini hanya spekulatif tanpa bukti yang mendukung."
-      },
-      {
-        "key": "D",
-        "text": "Janin lahir mati",
-        "note": "Alasan kurang tepat: Istilah \"lahir mati\" umumnya digunakan untuk janin yang cukup besar atau cukup usia untuk hidup di luar rahim tetapi tidak bernyawa saat dilahirkan."
-      },
-      {
-        "key": "E",
-        "text": "Janin non-viabel",
-        "note": "Alasan benar: Pada usia kehamilan 16 minggu, janin ini masih non-viabel, artinya belum dapat bertahan hidup di luar rahim, terlepas dari kondisi atau upaya resusitasi apa pun."
-      }
-    ],
-    "answer": "E",
-    "diagnosis": "Janin non-viabel Jawaban yang paling tepat berdasarkan pemeriksaa",
-    "explanation": "Jawaban yang tepat adalah E (Janin non-viabel). Pada usia kehamilan 16 minggu, janin ini masih non-viabel, artinya belum dapat bertahan hidup di luar rahim, terlepas dari kondisi atau upaya resusitasi apa pun."
-  },
-  {
-    "id": "ikm-029",
-    "stase": "IKM",
-    "vignette": "Seorang wanita datang ke RS dengan membawa hasil pemeriksaan ayahnya yang menyatakan bahwa ayahnya menderita kanker paru stadium 3. Saat ini wanita tersebut meminta penjelasan mengenai diagnosis ini kepada dokter. Sikap dokter yang tepat pada kasus ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Menjelaskan penyakit ayahnya secara umum",
-        "note": "Alasan kurang tepat: Menjelaskan penyakit secara umum tanpa persetujuan pasien tetap melanggar prinsip kerahasiaan medis."
-      },
-      {
-        "key": "B",
-        "text": "Menolak menjelaskan karena kerahasiaan medis",
-        "note": "Alasan kurang tepat: Sementara menolak menjelaskan adalah langkah yang melindungi kerahasiaan, ini bisa mengakibatkan kesalahpahaman. Lebih baik memberikan solusi agar pasien dapat hadir untuk persetujuan."
-      },
-      {
-        "key": "C",
-        "text": "Meminta penjelasan dari ayahnya",
-        "note": "Alasan salah: Meminta penjelasan dari pasien (ayah) mungkin tidak relevan di sini karena pasien tidak hadir. Yang lebih baik adalah mengatur pertemuan di mana pasien hadir langsung."
-      },
-      {
-        "key": "D",
-        "text": "Meminta ayahnya untuk datang bersama dengan dia",
-        "note": "Alasan benar: Meminta pasien untuk datang bersama keluarganya adalah cara yang bijaksana untuk memastikan persetujuan langsung dari pasien, sehingga kerahasiaan medis tetap terjaga."
-      },
-      {
-        "key": "E",
-        "text": "Menjelaskan bila ayahnya sudah terhubung via telepon",
-        "note": "Alasan kurang tepat: Memberikan penjelasan via telepon tidak ideal untuk hal-hal yang membutuhkan kerahasiaan dan bisa memunculkan risiko pelanggaran privasi."
-      }
-    ],
-    "answer": "D",
-    "diagnosis": "Meminta ayahnya untuk datang bersama dengan dia",
-    "explanation": "Jawaban yang tepat adalah D (Meminta ayahnya untuk datang bersama dengan dia). Meminta pasien untuk datang bersama keluarganya adalah cara yang bijaksana untuk memastikan persetujuan langsung dari pasien, sehingga kerahasiaan medis tetap terjaga."
-  },
-  {
-    "id": "ikm-030",
-    "stase": "IKM",
-    "vignette": "Manakah pernyataan rekam medis yang boleh dibukakan?",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Seorang penderita HIV yang ingin merahasiakannya dari orang tuanya",
-        "note": "Alasan kurang tepat: Meskipun tindakan ini juga melanggar prinsip etika kedokteran (seperti prinsip beneficence dan duty of care), yang utama adalah aspek disiplin karena ada kelalaian dalam pelaksanaan tugas profesi."
-      },
-      {
-        "key": "B",
-        "text": "Istri korban KDRT yang tidak ingin suaminya ditangkap",
-        "note": "Alasan benar: Ini adalah pelanggaran disiplin, karena Dokter Gillian mengabaikan tugasnya untuk memeriksa pasien secara langsung. Sebagai dokter jaga, ia memiliki tanggung jawab untuk memberikan penanganan langsung, terutama pada kasus darurat."
-      },
-      {
-        "key": "C",
-        "text": "Perempuan hamil yang belum menikah dan ingin merahasiakannya dari calon suaminya",
-        "note": "Alasan salah: Tidak ada indikasi pelanggaran pidana dalam kasus ini, karena meskipun dokter lalai, ini lebih berkaitan dengan disiplin dan tanggung jawab profesi daripada pelanggaran hukum pidana."
-      },
-      {
-        "key": "D",
-        "text": "Anak yang mengalami narkoba namun tidak mau memberitahu orang tua",
-        "note": "Alasan kurang tepat: Pelanggaran terhadap Permenkes bisa terjadi dalam banyak konteks, tetapi kasus ini lebih menunjukkan pelanggaran disiplin profesional daripada pelanggaran spesifik terhadap Permenkes."
-      },
-      {
-        "key": "E",
-        "text": "Seorang penderita kanker yang tidak ingin anggota keluarganya tahu",
-        "note": "Alasan salah: Pelanggaran perdata akan berkaitan dengan sengketa hak dan kewajiban antara pihak, seperti kelalaian yang menyebabkan kerugian bagi pasien yang kemudian mengajukan gugatan perdata."
-      }
-    ],
-    "answer": "B",
-    "diagnosis": "Istri korban KDRT yang tidak ingin suaminya ditangkap",
-    "explanation": "Jawaban yang tepat adalah B (Istri korban KDRT yang tidak ingin suaminya ditangkap). Ini adalah pelanggaran disiplin, karena Dokter Gillian mengabaikan tugasnya untuk memeriksa pasien secara langsung. Sebagai dokter jaga, ia memiliki tanggung jawab untuk memberikan penanganan langsung, terutama pada kasus darurat."
-  },
-  {
-    "id": "ikm-031",
-    "stase": "IKM",
-    "vignette": "Suatu otopsi dilakukan pada korban demonstrasi anarkis beberapa hari yang lalu. Jenazah merupakan seorang laki-laki usia 24 tahun yang mengalami luka dengan gambaran demikian. Jenis luka yang tepat pada kasus ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Luka iris",
-        "note": "Alasan benar: Luka iris memiliki tepi yang tajam dan rapi, yang konsisten dengan gambaran luka pada foto. Luka ini biasanya disebabkan oleh benda tajam yang memotong secara bersih."
-      },
-      {
-        "key": "B",
-        "text": "Luka robek",
-        "note": "Alasan salah: Luka robek (laceration) umumnya memiliki tepi yang tidak rata dan tidak teratur, sering disertai dengan jaringan yang terkoyak di sekitar luka, yang tidak terlihat pada gambar ini."
-      },
-      {
-        "key": "C",
-        "text": "Luka tusuk",
-        "note": "Alasan salah: Luka tusuk biasanya lebih dalam daripada lebar, dengan luka masuk kecil. Luka pada gambar ini lebih menyerupai luka sayatan, bukan luka tusuk."
-      },
-      {
-        "key": "D",
-        "text": "Luka bacok",
-        "note": "Alasan salah: Luka bacok memiliki tepi yang tajam tetapi sering kali lebih dalam dan lebih besar, dengan kerusakan jaringan yang lebih luas, terutama jika disebabkan oleh benda berat dan tajam."
-      },
-      {
-        "key": "E",
-        "text": "Luka memar",
-        "note": "Alasan salah: Luka memar (kontusi) disebabkan oleh trauma tumpul dan biasanya tidak memiliki tepi tajam seperti yang terlihat pada gambar ini."
-      }
-    ],
-    "answer": "A",
-    "diagnosis": "Luka iris",
-    "explanation": "Jawaban yang tepat adalah A (Luka iris). Luka iris memiliki tepi yang tajam dan rapi, yang konsisten dengan gambaran luka pada foto. Luka ini biasanya disebabkan oleh benda tajam yang memotong secara bersih.",
-    "image": "images/feb24-p112-1.jpg"
-  },
-  {
-    "id": "ikm-032",
-    "stase": "IKM",
-    "vignette": "dr. Aryan sedang berpraktek di rumah sakit swasta. Hari ini ada seorang medical representative yang datang dari sebuah perusahaan farmasi besar yang ingin membantu biaya penelitian dokter tersebut bila ia lebih banyak meresepkan obat dari perusahaan tersebut. Setelah beberapa bulan sejak pertemuan tersebut, dokter lebih sering meresepkan obat-obatan dari perusahaan tersebut meskipun ada alternatif lain yang lebih murah dan sama efektifnya. Seorang rekan kerjanya mengetahui situasi ini dan melaporkan ke komite etik. Pelanggaran etika yang dilakukan dokter ini terkait dengan…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Standar pelayanan kedokteran yang baik",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Pindah pengobatan",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Kejujuran dan kebajikan sejawat",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Penghormatan hak-hak pasien dan sejawat",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Kemandirian profesi",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      }
-    ],
-    "answer": "E",
-    "diagnosis": "Kemandirian profesi Analisis Singkat Soal: Dr. Aryan menerima taw",
-    "explanation": "Analisis Singkat Soal: Dr. Aryan menerima tawaran dari medical representative untuk lebih sering meresepkan obat dari perusahaan tersebut dengan imbalan bantuan biaya penelitian. Akibatnya, ia meresepkan obat yang lebih mahal meskipun ada alternatif yang lebih murah dan sama efektifnya. Rekannya mengetahui hal ini dan melaporkannya ke komite etik. Jawaban yang Benar: E. Kemandirian profesi Penjelasan Alasan Jawaban: • Kemandirian Profesi mengharuskan dokter untuk mengambil keputusan klinis secara independen tanpa dipengaruhi oleh kepentingan pribadi atau tekanan eksternal. Dalam kasus ini, Dr. Aryan membiarkan keputusan medisnya dipengaruhi oleh imbalan finansial dari perusahaan farmasi. • Dengan menerima bantuan biaya penelitian sebagai imbalan untuk meresepkan obat tertentu, ia melanggar prinsip etika kedokteran yang menuntut integritas dan objektivitas dalam pelayanan kepada pasien."
-  },
-  {
-    "id": "ikm-033",
-    "stase": "IKM",
-    "vignette": "An. Chase, laki-laki, usia 12 tahun dibawa ke klinik oleh orang tuanya karena lebamlebam di beberapa bagian tubuh. Saat ditanya mekanisme lebam tersebut, anak tampak cemas dan tidak mau menjawab. Orang tua pasien juga tidak dapat memberikan informasi yang jelas. Dokter mulai curiga adanya kekerasan dalam rumah tangga. Pemeriksaan fisik menunjukkan memar dengan warna yang berbeda-beda di lengan, punggung, dan kaki. Langkah paling tepat yang harus dilakukan dokter adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Minta pasien melaporkan ke polisi",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Interogasi keluarganya sampai mereka mengaku",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Minta keluarga mencari pelaku",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Laporkan hasil pemeriksaan ke polisi",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "E",
-        "text": "Menyediakan rujukan ke layanan perlindungan anak",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "D",
-    "diagnosis": "Laporkan hasil pemeriksaan ke polisi",
-    "explanation": "Analisis Singkat Soal: • Pasien: An. Chase, laki-laki, usia 12 tahun. • Keluhan Utama: Lebam-lebam di beberapa bagian tubuh. • Anamnesis: o Anak tampak cemas dan tidak mau menjawab saat ditanya tentang mekanisme lebam. o Orang tua tidak dapat memberikan informasi yang jelas. • Pemeriksaan Fisik: Memar dengan warna berbeda-beda di lengan, punggung, dan kaki. • Kecurigaan Dokter: Adanya kekerasan dalam rumah tangga. Jawaban yang Benar: D. Laporkan hasil pemeriksaan ke polisi Penjelasan Alasan Jawaban: • Kewajiban Hukum dan Etika: o Dokter memiliki kewajiban hukum untuk melaporkan dugaan kekerasan terhadap anak kepada pihak berwenang. o Undang-undang Perlindungan Anak mewajibkan tenaga medis untuk melaporkan kasus kekerasan. • Indikasi Kekerasan: o Memar dengan warna berbeda-beda mengindikasikan cedera yang terjadi pada waktu yang berbeda, menunjukkan kekerasan berulang."
-  },
-  {
-    "id": "ikm-034",
-    "stase": "IKM",
-    "vignette": "Tn. Yurem, usia 30 tahun ditemukan meninggal di tengah hutan. Beberapa waktu yang lalu terjadi badai hebat. Pada pemeriksaan fisik ditemukan luka yang khas pada area paha pasien seperti gambaran berikut ini. Gambaran yang paling tepat pada kasus ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Kelim jelaga",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Petekie",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Lichtenberg figures",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "D",
-        "text": "Kelim lecet",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Luka Listrik",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "C",
-    "diagnosis": "Lichtenberg figures",
-    "explanation": "Berdasarkan gambar dan informasi kasus, gambaran yang ditunjukkan di atas adalah \"Lichtenberg figures.\" Ini adalah pola bercabang atau seperti petir yang khas, biasanya terlihat pada kulit korban yang terkena sambaran petir. Pola ini terjadi akibat pelepasan muatan listrik yang sangat tinggi yang mengalir di sepanjang permukaan kulit, menghasilkan pola mirip pohon atau cabang. Pola ini berbeda dari luka listrik biasa, yang umumnya meninggalkan luka bakar di tempat masuk dan keluarnya arus. Sedangkan Lichtenberg figures sering kali tidak disertai luka bakar mendalam dan dapat menghilang dalam waktu beberapa jam hingga beberapa hari setelah kejadian.",
-    "image": "images/mei24-p150-0.jpg"
-  },
-  {
     "id": "ikm-035",
     "stase": "IKM",
     "vignette": "Tn. Jaylan, usia 40 tahun dengan riwayat hipertensi datang ke IGD karena nyeri dada hebat mendadak. Setelah evaluasi, dokter mendiagnosis adanya infark miokard akut dan membutuhkan terapi intervensi segera. Pasien memiliki asuransi kesehatan BPJS, namun RS ini tidak bekerja sama dengan BPJS. Pernyataan yang paling tepat pada kasus ini adalah…",
@@ -1260,150 +682,6 @@
     "answer": "B",
     "diagnosis": "BPJS menanggung seluruh tindakan emergency RS dan akan dibayarkan",
     "explanation": "Analisis Singkat Soal: • Pasien: Tn. Jaylan, 40 tahun, dengan riwayat hipertensi. • Keluhan Utama: Nyeri dada hebat mendadak. • Diagnosis: Infark miokard akut (serangan jantung) yang membutuhkan terapi intervensi segera. • Situasi Tambahan: Pasien memiliki asuransi BPJS, tetapi rumah sakit tempat pasien dirawat tidak bekerja sama dengan BPJS. Jawaban yang Benar: B. BPJS menanggung seluruh tindakan emergency RS dan akan dibayarkan sesuai INA-CBG Penjelasan Alasan Jawaban: • Ketentuan dalam Pelayanan Gawat Darurat: o Sesuai dengan peraturan BPJS Kesehatan, dalam kondisi gawat darurat, peserta BPJS berhak mendapatkan pelayanan di fasilitas kesehatan mana pun, termasuk rumah sakit yang tidak bekerja sama dengan BPJS. o Gawat darurat didefinisikan sebagai kondisi yang mengancam nyawa dan membutuhkan penanganan medis segera, seperti infark miokard akut."
-  },
-  {
-    "id": "ikm-036",
-    "stase": "IKM",
-    "vignette": "Dokter Destiny adalah dokter yang sangat terkenal dan bekerja di sebuah klinik. Ia sering memberikan testimoni positif mengenai klinik tersebut. Di dalam testimoninya ia sering kali menyatakan bahwa klinik tersebut memiliki fasilitas terbaru dan tercanggih dari luar negeri. Klinik juga memasang reklame besar dengan diskon akhir tahun. Etika medis yang dilanggar oleh dokter ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Diskon akhir tahun klinik",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Mempromosikan obat dari luar negeri",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Dokter memberikan testimoni",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "D",
-        "text": "Dokter memberikan diskon",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Memasang papan reklame",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "C",
-    "diagnosis": "Dokter memberikan testimoni",
-    "explanation": "Analisis Singkat Soal: • Dokter: Dr. Destiny, dokter terkenal yang bekerja di sebuah klinik. • Tindakan Dokter: o Sering memberikan testimoni positif mengenai klinik. o Menyatakan klinik memiliki fasilitas terbaru dan tercanggih dari luar negeri. • Tindakan Klinik: o Memasang reklame besar dengan diskon akhir tahun. • Pertanyaan: Etika medis apa yang dilanggar oleh dokter ini? Jawaban yang Benar: C. Dokter memberikan testimoni Penjelasan Alasan Jawaban: • Kode Etik Kedokteran: o Dokter dilarang melakukan promosi diri atau praktik medisnya melalui media massa atau publikasi yang bersifat komersial. o Memberikan testimoni atau kesaksian untuk kepentingan promosi dianggap melanggar etika profesional. • Promosi Terselubung: o Dengan memberikan testimoni positif dan menonjolkan fasilitas klinik, Dr. Destiny secara tidak langsung melakukan promosi yang dapat mempengaruhi keputusan pasien."
-  },
-  {
-    "id": "ikm-037",
-    "stase": "IKM",
-    "vignette": "Ny. Anabel, usia 33 tahun dinyatakan meninggal di IGD akibat sepsis yang tidak tertolong. Setelah edukasi keluarga pasien, dokter segera mengurus dokumen pemulasaran jenazah. Anggota keluarga kemudian menghampiri dokter dan menyatakan bahwa jenazah harus dimandikan oleh perempuan. Dokter menyatakan bahwa rumah sakit tersebut hanya memiliki pemandi lelaki. Keluarga kemudian menyatakan bahwa bila tidak ada pemandi perempuan, maka keluarga sendirilah yang akan memandikan jenazah tersebut. Tindakan yang harus dilakukan dokter adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Mencari pemandi jenazah infeksius perempuan dari luar RS",
-        "note": "Memenuhi keinginan keluarga untuk jenazah dimandikan oleh perempuan. Memastikan proses pemulasaran dilakukan oleh profesional yang memahami protokol pengendalian infeksi."
-      },
-      {
-        "key": "B",
-        "text": "Meminta keluarga menandatangani pulang paksa bermaterai",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Meminta keluarga menandatangani persetujuan akan dimandikan oleh pemandi lelaki",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Semprot jenazah dengan disinfektan, lalu serahkan jenazah ke keluarga",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Mengizinkan keluarga memandikan tanpa ditemani petugas pemandian",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      }
-    ],
-    "answer": "E",
-    "diagnosis": "Mengizinkan keluarga memandikan tanpa ditemani petugas pemandian",
-    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Anabel, 33 tahun, meninggal di IGD akibat sepsis yang tidak tertolong. • Situasi: o Keluarga ingin jenazah dimandikan oleh perempuan. o Rumah sakit hanya memiliki pemandi jenazah laki-laki. o Keluarga menawarkan untuk memandikan jenazah sendiri jika tidak ada pemandi perempuan. • Permasalahan: Bagaimana dokter harus bertindak dalam menghormati keinginan keluarga sambil memastikan prosedur keamanan dan protokol rumah sakit terpenuhi. Jawaban yang Benar: E. Mengizinkan keluarga memandikan tanpa ditemani petugas pemandian Penjelasan Alasan Jawaban: • Penghormatan Terhadap Hak dan Keinginan Keluarga: o Keluarga memiliki hak untuk memandikan jenazah anggota mereka sesuai dengan keyakinan agama dan budaya. o Mengizinkan keluarga memandikan jenazah menghormati nilai-nilai religius mereka, terutama jika rumah sakit tidak dapat menyediakan pemandi perempuan."
-  },
-  {
-    "id": "ikm-038",
-    "stase": "IKM",
-    "vignette": "Tn. Alejandro, usia 78 tahun telah dirawat di ICU dengan menggunakan alat bantu selama 4 bulan. Keluarga pasien saat ini telah kehabisan dana dan meminta kepada dokter formulir permintaan pencabutan alat bantu hidup. Dokter kemudian berdiskusi lebih jauh dengan keluarga untuk menentukan pilihan yang paling tepat. Tindakan yang paling sesuai dengan asas beneficence adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Menyetujui semua keputusan keluarga pasien",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Melanjutkan perawatan karena masih ada harapan hidup",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "C",
-        "text": "Menandatangani surat persetujuan dengan keluarga",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Mengedukasi keluarga pasien untuk merujuk ke RS lain",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Langsung mencabut alat bantu hidup",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "B",
-    "diagnosis": "Melanjutkan perawatan karena masih ada harapan hidup",
-    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Alejandro, 78 tahun, telah dirawat di ICU dengan alat bantu hidup selama 4 bulan. • Situasi: Keluarga kehabisan dana dan meminta formulir permintaan pencabutan alat bantu hidup. • Dokter: Berdiskusi lebih lanjut dengan keluarga untuk menentukan pilihan yang paling tepat. • Pertanyaan: Tindakan yang paling sesuai dengan asas beneficence (prinsip berbuat kebaikan). Jawaban yang Benar: B. Melanjutkan perawatan karena masih ada harapan hidup Penjelasan Alasan Jawaban: • Asas Beneficence (Berbuat Kebaikan): o Prinsip ini mengharuskan dokter untuk melakukan tindakan yang terbaik bagi kesejahteraan dan kesehatan pasien. o Dokter harus berupaya semaksimal mungkin untuk menyelamatkan nyawa pasien jika masih ada harapan. • Melanjutkan Perawatan: o Jika masih ada harapan hidup, melanjutkan perawatan adalah tindakan yang sesuai dengan beneficence."
-  },
-  {
-    "id": "ikm-039",
-    "stase": "IKM",
-    "vignette": "Ny. Denisee, usia 70 tahun menjalani perawatan di rumah sakit karena pneumonia berat. Setelah perawatan 2 minggu kondisi pasien telah membaik. Lab dan radiologi menunjukkan bahwa infeksi telah terkendali. Pasien dapat makan dan minum mandiri, saturasi oksigen baik tanpa topangan oksigen. Namun selama beberapa hari terakhir dokter tidak melakukan visit pasien. Keluarga ingin agar pasien dipulangkan karena sudah sehat, namun perawat menyatakan bahwa dokter yang merawat belum memberikan persetujuan pemulangan karena belum bisa dihubungi. Isu etika yang prominen dalam kasus ini adalah...",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Keputusan dokter yang tidak tepat",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Kepentingan keuangan rumah sakit",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Dokter tidak melakukan perawatan optimal",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Dokter melakukan perbuatan melemahkan psikis maupun fisik",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Memperpanjang hari perawatan tanpa indikasi medis",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      }
-    ],
-    "answer": "E",
-    "diagnosis": "Memperpanjang hari perawatan tanpa indikasi medis Analisis Singka",
-    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Denisee, 70 tahun. • Kondisi Medis: o Dirawat karena pneumonia berat. o Setelah 2 minggu perawatan, kondisi membaik. o Lab dan radiologi menunjukkan infeksi terkendali. o Pasien bisa makan dan minum sendiri. o Saturasi oksigen baik tanpa bantuan oksigen. • Situasi: o Dokter tidak melakukan visit selama beberapa hari terakhir. o Keluarga ingin pasien dipulangkan karena sudah sehat. o Perawat menyatakan dokter belum memberikan persetujuan pulang karena tidak bisa dihubungi. Jawaban yang Benar: E. Memperpanjang hari perawatan tanpa indikasi medis Penjelasan Alasan Jawaban: • Tidak Ada Indikasi Medis untuk Perawatan Lanjut: o Pasien telah memenuhi kriteria untuk dipulangkan: ▪ Infeksi terkendali. ▪ Kondisi vital stabil. ▪ Tidak membutuhkan bantuan medis intensif."
   },
   {
     "id": "ikm-040",
@@ -1622,78 +900,6 @@
     "explanation": "Analisis Singkat Soal: • Pasien: Tn. Frank, 60 tahun, penderita diabetes melitus yang tidak terkontrol. • Kondisi: Luka pada kaki yang tidak sembuh, dengan ulkus diabetikum dan nekrosis jaringan. • Tindakan: Dokter memutuskan untuk melakukan amputasi kaki guna mencegah komplikasi lanjutan. Jawaban yang Benar: D. Disability limitation Penjelasan Alasan Jawaban: • Disability limitation adalah tindakan pencegahan yang dilakukan untuk membatasi perkembangan disabilitas atau mencegah semakin parahnya kondisi yang dapat menyebabkan disabilitas lebih lanjut. • Pada kasus ini: o Amputasi dilakukan untuk mencegah komplikasi lanjutan dari ulkus diabetikum yang telah mengalami nekrosis. o Tindakan ini bertujuan untuk membatasi kerusakan lebih lanjut dan menghindari disabilitas atau komplikasi yang lebih serius."
   },
   {
-    "id": "ikm-046",
-    "stase": "IKM",
-    "vignette": "Tn. Isai, usia 45 tahun dibawa ke IGD karena penurunan kesadaran mendadak. Dokter segera memerintahkan perawat untuk memberikan bolus NaCl 3% pada pasien. Tidak lama setelah pemberian bolus tersebut, kondisi pasien memburuk dan akhirnya meninggal dunia. Jenis audit medik yang tepat untuk kasus ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Walk-through test",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Root cause analysis",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "C",
-        "text": "Clinical audit",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Peer review",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "E",
-        "text": "Mortality and morbidity meeting",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "B",
-    "diagnosis": "Root cause analysis",
-    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Isai, 45 tahun, dengan penurunan kesadaran mendadak. • Intervensi Medis: Dokter memerintahkan pemberian bolus NaCl 3%. • Outcome: Kondisi pasien memburuk setelah bolus dan akhirnya meninggal dunia. • Fokus Audit: Menilai keputusan klinis dan proses yang mungkin berkontribusi pada memburuknya kondisi dan kematian pasien. Jawaban yang Benar: B. Root cause analysis Penjelasan Alasan Jawaban: • Root Cause Analysis (RCA) adalah pendekatan yang digunakan untuk mengidentifikasi penyebab mendasar dari insiden atau kejadian yang merugikan, seperti kematian yang tidak diharapkan. • Pada kasus ini: o Terjadi kejadian serius (kematian) setelah pemberian bolus NaCl 3%. o RCA diperlukan untuk menganalisis apakah tindakan klinis tersebut sesuai, apakah ada kesalahan dalam pelaksanaan, dan apakah ada faktor lain yang berkontribusi pada memburuknya kondisi pasien."
-  },
-  {
-    "id": "ikm-047",
-    "stase": "IKM",
-    "vignette": "Tn. Mares, usia 70 tahun dirawat di RS karena stroke iskemik. Setelah perawatan di bangsal 1 minggu, pasien ditemukan terjatuh dari tempat tidur yang railing nya tidak dinaikkan. Akibatnya pasien mengalami cedera kepala dan pada CT ditemukan perdarahan intraserebral. Pasien kemudian dipindahkan ke ICU untuk perawatan lebih lanjut. Klasifikasi insiden yang paling tepat pada kasus ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Kejadian tidak diharapkan",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Near miss",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Kejadian potensi cedera",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Kejadian sentinel",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "E",
-        "text": "Kejadian tidak cedera",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "D",
-    "diagnosis": "Kejadian sentinel",
-    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Mares, 70 tahun, dirawat karena stroke iskemik. • Situasi: Pasien terjatuh dari tempat tidur yang railing-nya tidak dinaikkan. • Outcome: Pasien mengalami cedera kepala dan terdapat perdarahan intraserebral pada CT scan, yang mengharuskan perawatan lebih lanjut di ICU. • Fokus: Menentukan klasifikasi insiden dari kejadian jatuhnya pasien yang berakibat cedera serius. Jawaban yang Benar: D. Kejadian sentinel Penjelasan Alasan Jawaban: • Kejadian Sentinel adalah insiden yang menyebabkan cedera serius atau kematian yang tidak diharapkan, seringkali terkait dengan kegagalan sistem atau kesalahan yang dapat dicegah. • Dalam kasus ini: o Jatuhnya pasien yang menyebabkan cedera kepala dan perdarahan intraserebral merupakan cedera serius yang membutuhkan perawatan intensif di ICU."
-  },
-  {
     "id": "ikm-048",
     "stase": "IKM",
     "vignette": "dr. Yasmin sedang mempelajari hubungan antara konsumsi makanan cepat saji (junk food) dengan kejadian hiperkolesterolemia. Hasil penelitian menunjukkan nilai p sebesar 0,019 dan odds ratio 3,0. Interpretasi yang paling tepat pada kasus ini adalah…",
@@ -1730,42 +936,6 @@
     "explanation": "hiperkolesterolemia Analisis Singkat Soal: • Penelitian: Hubungan antara konsumsi junk food dan kejadian hiperkolesterolemia. • Hasil Statistik: o Nilai p: 0,019. o Odds ratio (OR): 3,0. Jawaban yang Benar: C. Orang yang suka makan junk food memiliki risiko 3 kali lebih tinggi mengalami hiperkolesterolemia Penjelasan Alasan Jawaban: • Odds Ratio (OR): Odds ratio sebesar 3,0 menunjukkan bahwa orang yang mengonsumsi junk food memiliki kemungkinan 3 kali lebih tinggi mengalami hiperkolesterolemia dibandingkan mereka yang tidak mengonsumsi junk food. • Nilai p (0,019): Nilai p di bawah 0,05 menunjukkan bahwa hubungan antara konsumsi junk food dan kejadian hiperkolesterolemia adalah signifikan secara statistik. Ini berarti bahwa hubungan tersebut tidak terjadi secara kebetulan dan memiliki tingkat kepercayaan yang tinggi."
   },
   {
-    "id": "ikm-049",
-    "stase": "IKM",
-    "vignette": "Tn. Maximilian, usia 28 tahun datang ke IGD dengan keluhan berdebar-debar yang baru pertama kali dirasakan. Pasien tidak memiliki riwayat penyakit jantung ataupun penyakit kronis lainnya. Pada pemeriksaan fisik ditemukan TD 130/80 mmHg, HR 180 kali/menit, RR 20 kali/menit, suhu afebris. Pada pemeriksaan EKG ditemukan irama cepat reguler tanpa gelombang P. Tata laksana awal yang paling tepat pada kasus ini adalah…",
-    "keywords": [],
-    "options": [
-      {
-        "key": "A",
-        "text": "Manuver Epley",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "B",
-        "text": "Manuver Romberg",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "C",
-        "text": "Manuver Valsava",
-        "note": "Kurang tepat untuk kasus ini."
-      },
-      {
-        "key": "D",
-        "text": "Manuver Vagal",
-        "note": "Tepat sesuai klinis dan pembahasan."
-      },
-      {
-        "key": "E",
-        "text": "Manuver Adson",
-        "note": "Kurang tepat untuk kasus ini."
-      }
-    ],
-    "answer": "D",
-    "diagnosis": "Manuver Vagal",
-    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Maximilian, 28 tahun, dengan keluhan berdebar-debar pertama kali. • Riwayat Penyakit: Tidak ada riwayat penyakit jantung atau penyakit kronis. • Pemeriksaan Fisik: o TD: 130/80 mmHg o HR: 180 kali/menit (takikardia) o RR: 20 kali/menit o Suhu: Afebris • EKG: Irama cepat reguler tanpa gelombang P, yang kemungkinan menunjukkan takikardia supraventrikular (SVT). Jawaban yang Benar: D. Manuver Vagal Penjelasan Alasan Jawaban: • Manuver Vagal adalah tindakan non-invasif pertama yang sering digunakan untuk mengelola takikardia supraventrikular (SVT). Manuver ini bekerja dengan merangsang saraf vagus, yang dapat memperlambat konduksi di nodus atrioventrikular (AV) dan menurunkan frekuensi jantung. • Manuver Valsava adalah salah satu jenis manuver vagal yang paling sering digunakan dalam kondisi SVT untuk mengurangi laju jantung secara non-invasif."
-  },
-  {
     "id": "ikm-050",
     "stase": "IKM",
     "vignette": "Ibu Wendy sedang membawa anaknya yang berusia 4 bulan ke Posyandu. Ibu pertama kali ke posyandu karena diajak oleh kader setempat. Pada pemeriksaan anak tidak ditemukan adanya kelainan. Penimbangan anak dalam batas normal. Ibu kemudian mendapatkan edukasi dari kader mengenai cara mempertahankan berat badan optimal. Lalu kader melakukan vaksinasi untuk anak tersebut. Upaya kesehatan yang tergambar pada kasus ini adalah…",
@@ -1800,5 +970,780 @@
     "answer": "B",
     "diagnosis": "Promotif dan preventif",
     "explanation": "Analisis Singkat Soal: • Kegiatan di Posyandu: o Ibu Wendy membawa anaknya untuk pemeriksaan. o Pemeriksaan menunjukkan bahwa anak dalam batas normal, dan ibu diberikan edukasi untuk mempertahankan berat badan optimal. o Anak juga diberikan vaksinasi. Jawaban yang Benar: B. Promotif dan preventif Penjelasan Alasan Jawaban: • Promotif: Kegiatan edukasi yang diberikan kepada ibu mengenai cara mempertahankan berat badan optimal adalah upaya promotif. Upaya promotif bertujuan untuk meningkatkan kesadaran kesehatan dan mendorong perilaku sehat, dalam hal ini mempertahankan status gizi anak yang baik. • Preventif: Pemberian vaksinasi pada anak adalah tindakan preventif, yaitu upaya untuk mencegah penyakit di masa mendatang dengan meningkatkan daya tahan tubuh terhadap penyakit tertentu."
+  },
+  {
+    "id": "ikm-051",
+    "stase": "IKM",
+    "vignette": "Seorang dokter kepala puskesmas menemukan peningkatan kasus cedera kepala akibat kecelakaan lalu lintas di wilayah kerjanya dalam 3 bulan terakhir. Sebagian besar korban adalah pengendara sepeda motor yang tidak memakai helm. Dokter tersebut kemudian menemui camat dan meminta agar dibuat peraturan serta rambu wajib helm di seluruh jalan wilayah kecamatan. Apakah strategi promosi kesehatan yang dilakukan oleh dokter tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Advokasi",
+        "note": "Tepat: Kasus ini menunjukkan gambaran advokasi, yaitu upaya terencana untuk memperoleh komitmen dan dukungan dari pihak yang berwenang membuat kebijakan."
+      },
+      {
+        "key": "B",
+        "text": "Komunikasi, informasi, dan edukasi",
+        "note": "Pilihan ini merupakan metode penyampaian pesan kesehatan seperti penyuluhan atau pemasangan poster. Metode ini digunakan dalam pemberdayaan dan bukan termasuk strategi promosi kesehatan tersendiri."
+      },
+      {
+        "key": "C",
+        "text": "Kemitraan",
+        "note": "Pilihan ini merupakan kerja sama setara dengan pihak lain yang saling menguntungkan, misalnya dengan kepolisian atau produsen helm. Pada kasus ini dokter meminta dibuatkan aturan, bukan membagi peran dan sumber daya."
+      },
+      {
+        "key": "D",
+        "text": "Pemberdayaan masyarakat",
+        "note": "Pilihan ini merupakan proses pemberian informasi secara terus-menerus agar masyarakat tahu, mau, dan mampu berperilaku sehat, dikenal juga sebagai empowerment. Sasarannya langsung pengendara sepeda motor, bukan pejabat wilayah."
+      },
+      {
+        "key": "E",
+        "text": "Bina suasana",
+        "note": "Pilihan ini merupakan upaya menciptakan lingkungan sosial yang mendorong masyarakat berperilaku sehat, dikenal juga sebagai social support. Contohnya meminta tokoh agama atau ketua RW menjadi panutan dan mengimbau warga memakai helm."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Advokasi",
+    "explanation": "Kasus ini menunjukkan gambaran advokasi, yaitu upaya terencana untuk memperoleh komitmen dan dukungan dari pihak yang berwenang membuat kebijakan. Dokter mendatangi camat sebagai penentu kebijakan di wilayah kecamatan, dan hasil yang diminta berupa peraturan wajib helm. Berdasarkan Kepmenkes No. 1114 Tahun 2005 tentang Pedoman Pelaksanaan Promosi Kesehatan di Daerah, strategi promosi kesehatan dibedakan menurut sasarannya: • Pemberdayaan ditujukan kepada sasaran primer, yaitu individu, keluarga, dan masyarakat yang diharapkan berubah perilakunya. • Bina suasana ditujukan kepada sasaran sekunder, yaitu tokoh masyarakat, tokoh agama, dan media yang membentuk opini lingkungan. • Advokasi ditujukan kepada sasaran tersier, yaitu pembuat kebijakan dan penyandang dana. • Kemitraan memperkuat ketiga strategi tersebut melalui kerja sama dengan pihak lain. Cara membedakannya adalah dengan melihat siapa sasarannya dan apa hasil yang diharapkan."
+  },
+  {
+    "id": "ikm-056",
+    "stase": "IKM",
+    "vignette": "Puskesmas menerima laporan 12 kasus campak terkonfirmasi laboratorium pada anak di satu desa dalam 3 minggu terakhir sehingga dinas kesehatan menetapkan status KLB. Cakupan imunisasi campak-rubela di desa tersebut hanya 62%. Kepala puskesmas merencanakan outbreak response immunization bagi seluruh anak usia 9 bulan hingga 15 tahun yang belum sakit di desa tersebut dan desa sekitarnya tanpa melihat status imunisasi sebelumnya. Apakah tingkat pencegahan yang sesuai dengan kegiatan tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Pencegahan primer, health promotion",
+        "note": "Pilihan ini juga berada pada fase prepatogenesis, namun bersifat umum dan tidak ditujukan pada satu penyakit. Contohnya penyuluhan gizi seimbang, PHBS, dan perbaikan sanitasi."
+      },
+      {
+        "key": "B",
+        "text": "Pencegahan sekunder, early diagnosis and prompt treatment",
+        "note": "Pilihan ini ditujukan pada individu yang sudah berada dalam fase patogenesis. Pada KLB campak, bentuknya adalah skrining anak dengan demam dan ruam serta pengobatan segera kasus yang ditemukan."
+      },
+      {
+        "key": "C",
+        "text": "Pencegahan primer, specific protection",
+        "note": "Tepat: Kegiatan pada kasus ini merupakan pencegahan primer berupa specific protection."
+      },
+      {
+        "key": "D",
+        "text": "Pencegahan primordial",
+        "note": "Pilihan ini bertujuan mencegah munculnya faktor risiko di masyarakat melalui kebijakan dan perubahan kondisi sosial atau lingkungan. Contohnya adalah regulasi kawasan tanpa rokok dan pembatasan kadar garam pada makanan kemasan."
+      },
+      {
+        "key": "E",
+        "text": "Pencegahan tersier, rehabilitation",
+        "note": "Pilihan ini dilakukan setelah penyakit menimbulkan kecacatan untuk memulihkan fungsi. Contohnya rehabilitasi anak dengan gangguan penglihatan atau sekuele neurologis pasca campak."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Pencegahan primer, specific protection",
+    "explanation": "Kegiatan pada kasus ini merupakan pencegahan primer berupa specific protection. ORI adalah pemberian imunisasi kepada kelompok rentan di wilayah KLB untuk membentuk kekebalan terhadap satu penyakit tertentu, yaitu campak. Menurut Leavell dan Clark, tingkat pencegahan ditentukan oleh fase riwayat alamiah penyakit pada sasaran intervensi. Pencegahan primer bekerja pada fase prepatogenesis, yaitu saat individu masih sehat, melalui health promotion dan specific protection. Pencegahan sekunder dan tersier baru berlaku setelah proses penyakit berjalan pada individu tersebut. Adanya KLB tidak mengubah tingkat pencegahan menjadi sekunder karena sasaran ORI adalah anak yang belum sakit. Kegiatan sekunder pada KLB campak adalah penemuan kasus aktif dan pengobatan anak yang sudah sakit, termasuk pemberian vitamin A. Maka, penentu jawabannya adalah status sasaran, bukan situasi wabahnya."
+  },
+  {
+    "id": "ikm-057",
+    "stase": "IKM",
+    "vignette": "Seorang dokter puskesmas melaporkan 24 kasus campak pada balita dalam 1 bulan terakhir ke dinas kesehatan kabupaten, yaitu tiga kali lipat dibandingkan bulan sebelumnya. Hasil penyelidikan epidemiologi memastikan terjadinya KLB campak di kecamatan tersebut. Dinas kesehatan kemudian memberikan imunisasi campak-rubela kepada seluruh balita di wilayah terjangkit tanpa melihat riwayat imunisasi sebelumnya, disertai edukasi kepada semua orang tua balita. Apakah jenis kegiatan imunisasi yang dilakukan pada kasus ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Pekan Imunisasi Nasional",
+        "note": "Pilihan ini juga diberikan tanpa melihat status imunisasi, namun dilakukan secara serentak di seluruh negara dalam waktu singkat. Tujuannya memutus rantai penularan penyakit seperti polio, bukan menanggulangi KLB di satu wilayah."
+      },
+      {
+        "key": "B",
+        "text": "Outbreak response immunization",
+        "note": "Tepat: Kasus ini menunjukkan gambaran outbreak response immunization, yaitu imunisasi tambahan yang diberikan sebagai respons terhadap KLB penyakit yang dapat dicegah dengan imunisasi."
+      },
+      {
+        "key": "C",
+        "text": "Crash program",
+        "note": "Pilihan ini ditujukan untuk wilayah yang memerlukan intervensi cepat guna mencegah KLB. Kriterianya antara lain angka kematian bayi akibat PD3I yang tinggi, infrastruktur kurang, atau desa yang 3 tahun berturut-turut tidak mencapai UCI."
+      },
+      {
+        "key": "D",
+        "text": "Catch up campaign",
+        "note": "Pilihan ini merupakan imunisasi massal pada kelompok umur tertentu, misalnya anak usia sekolah, untuk memutus transmisi penyakit. Kegiatan ini direncanakan sebagai kampanye, bukan dipicu oleh KLB."
+      },
+      {
+        "key": "E",
+        "text": "Backlog fighting",
+        "note": "Pilihan ini merupakan upaya aktif melengkapi imunisasi dasar pada anak usia di bawah 3 tahun. Kegiatan ini diprioritaskan di desa yang 2 tahun berturut-turut tidak mencapai UCI, dan hanya menyasar anak yang imunisasinya belum lengkap."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Outbreak response immunization",
+    "explanation": "Kasus ini menunjukkan gambaran outbreak response immunization, yaitu imunisasi tambahan yang diberikan sebagai respons terhadap KLB penyakit yang dapat dicegah dengan imunisasi. Kata kuncinya adalah KLB yang sudah terjadi, wilayah sasaran terbatas pada daerah terjangkit, dan pemberian tanpa melihat status imunisasi. Kenaikan kasus dua kali atau lebih dibandingkan periode sebelumnya memenuhi kriteria KLB. Pada kondisi ini penularan sedang berlangsung, maka kekebalan kelompok harus dinaikkan secepat mungkin untuk memutus rantai penularan. Imunisasi diberikan kepada semua anak pada kelompok umur berisiko tanpa melihat riwayat imunisasi karena pemeriksaan status satu per satu memperlambat respons, sedangkan dosis tambahan tetap aman. Jenis imunisasi tambahan dibedakan dari pemicu dan cakupan wilayahnya."
+  },
+  {
+    "id": "ikm-064",
+    "stase": "IKM",
+    "vignette": "Seorang dokter puskesmas meneliti pengaruh terapi tawa terhadap skor kecemasan pada 40 lansia di panti wreda. Subjek dibagi secara acak menjadi kelompok yang mendapat terapi tawa dan kelompok yang tidak mendapat terapi, kemudian skor kecemasan diukur sebelum dan sesudah 4 minggu. Peneliti menghitung selisih skor sebelum dan sesudah pada setiap subjek dan ingin membandingkan selisih tersebut antara kedua kelompok. Uji Shapiro-Wilk terhadap selisih skor menunjukkan p = 0,012. Apakah uji statistik yang paling tepat untuk penelitian ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Paired t-test",
+        "note": "Pilihan ini digunakan untuk data berpasangan dengan distribusi normal. Kedua syarat tersebut tidak terpenuhi karena kelompoknya tidak berpasangan dan p uji normalitas kurang dari 0,05."
+      },
+      {
+        "key": "B",
+        "text": "Mann-Whitney",
+        "note": "Tepat: Penelitian ini menunjukkan gambaran uji komparatif variabel numerik pada dua kelompok tidak berpasangan dengan distribusi tidak normal, sehingga uji yang tepat adalah Mann-Whitney."
+      },
+      {
+        "key": "C",
+        "text": "Independent t-test",
+        "note": "Pilihan ini sesuai dari sisi desain karena membandingkan dua kelompok tidak berpasangan. Namun uji ini mensyaratkan distribusi normal, sehingga harus diganti dengan padanan nonparametriknya."
+      },
+      {
+        "key": "D",
+        "text": "Wilcoxon signed-rank",
+        "note": "Pilihan ini digunakan untuk data numerik berpasangan yang tidak terdistribusi normal, misalnya membandingkan skor sebelum dengan skor sesudah terapi dalam satu kelompok yang sama. Pada penelitian ini yang dibandingkan adalah dua kelompok dengan subjek berbeda."
+      },
+      {
+        "key": "E",
+        "text": "Spearman",
+        "note": "Pilihan ini merupakan uji korelasi antara dua variabel numerik atau ordinal yang tidak terdistribusi normal. Penelitian ini mencari perbedaan antara dua kelompok, bukan hubungan antara dua variabel numerik."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Mann-Whitney",
+    "explanation": "Penelitian ini menunjukkan gambaran uji komparatif variabel numerik pada dua kelompok tidak berpasangan dengan distribusi tidak normal, sehingga uji yang tepat adalah Mann-Whitney. Variabel bebasnya adalah pemberian terapi tawa yang bersifat kategorik dengan dua kelompok, sedangkan variabel terikatnya adalah selisih skor kecemasan yang bersifat numerik. Selain itu, kedua kelompok berisi subjek yang berbeda sehingga datanya tidak berpasangan. Skor memang diukur dua kali pada setiap subjek, namun peneliti sudah merangkum kedua pengukuran tersebut menjadi satu nilai selisih per subjek. Akibatnya, yang dibandingkan bukan lagi skor sebelum dengan skor sesudah, melainkan selisih pada kelompok terapi dengan selisih pada kelompok kontrol. Kemudian nilai p pada uji normalitas kurang dari 0,05 menunjukkan data tidak terdistribusi normal, maka uji parametrik tidak dapat digunakan."
+  },
+  {
+    "id": "ikm-068",
+    "stase": "IKM",
+    "vignette": "Laki-laki, usia 45 tahun, datang ke puskesmas dengan keluhan nyeri kepala dan tengkuk terasa berat sejak 1 minggu. Pasien merokok 1,5 bungkus per hari selama 20 tahun dan menyatakan ingin berhenti merokok. Pemeriksaan fisik didapatkan TD 150/90 mmHg, HR 84 kali/menit, RR 18 kali/menit, dan suhu 36,7°C. Penilaian dengan kuesioner Fagerstrom didapatkan skor 3. Apakah tindakan yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Merujuk ke psikiater karena ketergantungan nikotin",
+        "note": "Pilihan ini belum diperlukan karena ketergantungan pasien rendah dan konseling belum dicoba. Rujukan ke FKTL baru dipertimbangkan jika konseling selama 3 bulan gagal, gejala putus nikotin tidak dapat ditangani, atau terdapat komorbid berat."
+      },
+      {
+        "key": "B",
+        "text": "Memberikan motivasi dan menyarankan mengurangi rokok menjadi 5 batang per hari",
+        "note": "Pilihan ini melewatkan penilaian tingkat motivasi dan tidak memiliki rencana tindak lanjut. Cara pengurangan memang diperbolehkan, tetapi tujuannya adalah hari tanpa rokok yang sudah ditetapkan, bukan bertahan pada 5 batang per hari."
+      },
+      {
+        "key": "C",
+        "text": "Memberikan varenicline 1 mg tiap 12 jam",
+        "note": "Pilihan ini langsung memberikan obat tanpa telaah motivasi, konseling, dan tindak lanjut. Selain itu, pedoman menempatkan farmakoterapi di klinik berhenti merokok FKTL dan menyebutkan obat ini belum tersedia di Indonesia."
+      },
+      {
+        "key": "D",
+        "text": "Menelaah motivasi dan menyarankan mengurangi rokok menjadi 5 batang per hari",
+        "note": "Pilihan ini sudah menilai motivasi, tetapi berhenti pada saran pengurangan tanpa tanggal berhenti dan tanpa jadwal kontrol. Akibatnya, keberhasilan dan gejala putus nikotin tidak dapat dipantau."
+      },
+      {
+        "key": "E",
+        "text": "Menelaah motivasi, memberikan tata laksana farmakologi atau nonfarmakologi, dan menyusun rencana tindak lanjut",
+        "note": "Tepat: Pasien menunjukkan gambaran perokok yang sudah berniat berhenti dengan ketergantungan nikotin rendah, yaitu skor Fagerstrom 0-3."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Menelaah motivasi, memberikan tata laksana farmakologi atau nonfa",
+    "explanation": "Pasien menunjukkan gambaran perokok yang sudah berniat berhenti dengan ketergantungan nikotin rendah, yaitu skor Fagerstrom 0-3. Klien dengan tipe ini dapat ditangani di FKTP, sehingga dokter puskesmas perlu menjalankan seluruh langkah layanan upaya berhenti merokok. Selain itu, hipertensi pada pasien ini merupakan dampak kardiovaskular dari rokok yang dapat digunakan sebagai bahan konseling. Layanan upaya berhenti merokok di FKTP menggunakan metode 4T yang dilakukan secara berurutan: • Tanyakan: menilai tipe klien, profil perokok, dan tingkat ketergantungan nikotin dengan kuesioner Fagerstrom. • Telaah: menilai keinginan dan tingkat motivasi dengan skala 0-10, kemudian menentukan tahap kesiapan klien. • Tolong dan Nasehati: memilih terapi nonfarmakologi atau farmakologi, menetapkan tanggal berhenti, dan melibatkan keluarga."
+  },
+  {
+    "id": "ikm-072",
+    "stase": "IKM",
+    "topic": "Pekerja Bukan Penerima Upah (PBPU)",
+    "vignette": "Laki-laki usia 40 tahun datang ke kantor BPJS Kesehatan bersama istri dan ketiga anaknya untuk mendaftarkan kepesertaan JKN. Pasien bekerja sebagai pengusaha mebel yang dikelola sendiri dan tidak memiliki hubungan kerja dengan perusahaan atau pemberi kerja mana pun. Ia ingin mendaftarkan seluruh anggota keluarganya secara mandiri dan memilih kelas perawatan sesuai kemampuan. Apakah jenis kepesertaan BPJS Kesehatan yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bukan Pekerja (BP)",
+        "note": "Pilihan ini diperuntukkan bagi peserta yang bukan termasuk kategori pekerja, seperti investor, pensiunan, veteran, atau perintis kemerdekaan. Pasien ini aktif bekerja sebagai pengusaha mebel sehingga tidak termasuk kategori ini."
+      },
+      {
+        "key": "B",
+        "text": "Pekerja Penerima Upah (PPU)",
+        "note": "Pilihan ini mencakup pekerja yang bekerja pada pemberi kerja (perusahaan, instansi pemerintah, atau badan usaha) dan menerima gaji atau upah. Iuran ditanggung bersama antara pemberi kerja dan pekerja. Pasien ini tidak memiliki hubungan kerja dengan perusahaan mana pun."
+      },
+      {
+        "key": "C",
+        "text": "Pekerja Bukan Penerima Upah (PBPU)",
+        "note": "Tepat: Pasien menunjukkan gambaran peserta Pekerja Bukan Penerima Upah (PBPU)."
+      },
+      {
+        "key": "D",
+        "text": "PPU dengan tambahan anggota keluarga",
+        "note": "Pilihan ini merupakan skema perluasan kepesertaan bagi pekerja yang sudah terdaftar sebagai PPU. Karena pasien tidak memiliki hubungan kerja dengan pemberi kerja mana pun, ia tidak memenuhi syarat sebagai PPU sejak awal."
+      },
+      {
+        "key": "E",
+        "text": "Penerima Bantuan Iuran (PBI)",
+        "note": "Pilihan ini merupakan kepesertaan bagi masyarakat miskin dan tidak mampu yang iurannya dibayarkan oleh pemerintah. Peserta PBI ditetapkan melalui data terpadu kesejahteraan sosial, bukan mendaftar mandiri dan memilih kelas perawatan sendiri seperti pada kasus ini."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Pekerja Bukan Penerima Upah (PBPU)",
+    "explanation": "Pasien menunjukkan gambaran peserta Pekerja Bukan Penerima Upah (PBPU). Kategori ini mencakup pekerja mandiri yang memiliki penghasilan namun tidak bekerja pada pemberi kerja, sehingga tidak menerima upah dari perusahaan atau institusi. Sebagai pengusaha mebel tanpa hubungan kerja dengan perusahaan mana pun, iuran JKN ditanggung sendiri oleh peserta dan didaftarkan secara mandiri ke BPJS Kesehatan. Dalam sistem JKN, peserta PBPU dapat mendaftarkan anggota keluarga inti (istri/suami dan anak) dalam satu kepesertaan. Kelas perawatan dipilih sendiri oleh peserta sesuai kemampuan membayar iuran.",
+    "pearl": "Pasien menunjukkan gambaran peserta Pekerja Bukan Penerima Upah (PBPU)."
+  },
+  {
+    "id": "ikm-073",
+    "stase": "IKM",
+    "topic": "Diagram fishbone",
+    "vignette": "Kepala puskesmas ingin menganalisis penyebab tingginya angka kunjungan ulang pasien TB yang tidak terjadwal di puskesmasnya untuk dilaporkan ke dinas kesehatan. Tim mutu mengadakan sesi diskusi dan memetakan seluruh kemungkinan penyebab masalah tersebut ke dalam beberapa kategori yaitu faktor tenaga kesehatan, metode pelayanan, sarana prasarana, dan lingkungan. Hasil analisis disajikan dalam bentuk diagram visual yang menghubungkan seluruh faktor penyebab tersebut ke masalah utama. Apakah metode analisis masalah yang digunakan oleh tim tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diagram fishbone",
+        "note": "Tepat: Tim menggunakan diagram fishbone (diagram Ishikawa / diagram sebab-akibat) untuk menganalisis masalah tersebut."
+      },
+      {
+        "key": "B",
+        "text": "Analisis SWOT",
+        "note": "Pilihan ini merupakan alat perencanaan strategis yang memetakan strengths (kekuatan), weaknesses (kelemahan), opportunities (peluang), dan threats (ancaman) suatu organisasi. SWOT menilai posisi organisasi secara keseluruhan, bukan menganalisis hubungan sebab-akibat dari suatu masalah tertentu."
+      },
+      {
+        "key": "C",
+        "text": "Failure mode and effect analysis",
+        "note": "Pilihan ini merupakan metode proaktif yang menganalisis potensi kegagalan suatu proses sebelum terjadi, dengan menghitung skor risk priority number (RPN) berdasarkan severity, occurrence, dan detection. FMEA menghasilkan tabel numerik, bukan diagram visual kategori penyebab."
+      },
+      {
+        "key": "D",
+        "text": "Pohon masalah",
+        "note": "Pilihan ini juga digunakan untuk analisis sebab-akibat, namun strukturnya berbeda. Pohon masalah memetakan secara hierarkis vertikal dengan akar pohon sebagai penyebab, batang sebagai masalah utama, dan cabang sebagai dampak/akibat. Ciri khasnya adalah adanya pemetaan dampak di bagian atas, sedangkan pada skenario ini tim hanya memetakan penyebab yang dikategorikan ke masalah utama tanpa memetakan dampak."
+      },
+      {
+        "key": "E",
+        "text": "Root cause analysis dengan metode 5 Whys",
+        "note": "Pilihan ini merupakan teknik yang menggali akar penyebab dengan bertanya \"mengapa\" secara berulang (hingga lima kali) terhadap satu rantai kausal. Metode 5 Whys bersifat linear mengikuti satu jalur penyebab secara mendalam, bukan mengelompokkan banyak penyebab ke dalam beberapa kategori secara simultan seperti pada skenario."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Diagram fishbone",
+    "explanation": "Tim menggunakan diagram fishbone (diagram Ishikawa / diagram sebab-akibat) untuk menganalisis masalah tersebut. Diagram ini memetakan seluruh kemungkinan penyebab suatu masalah ke dalam kategori yang terstruktur, dengan masalah utama di \"kepala ikan\" dan faktor-faktor penyebab di \"tulang-tulang\" ikan. Kategori standar yang digunakan dikenal sebagai 5M+1E, yaitu man (manusia/SDM), method (metode kerja), machine (mesin/alat), material (bahan), measurement (pengukuran), dan environment (lingkungan). Pada skenario kasus, tim mutu mengelompokkan penyebab ke dalam faktor tenaga kesehatan (man), metode pelayanan (method), sarana prasarana (machine), dan lingkungan (environment), lalu menghubungkan semuanya ke masalah utama dalam diagram visual. Pola kategorisasi penyebab ini merupakan ciri khas diagram fishbone.",
+    "pearl": "Tim menggunakan diagram fishbone (diagram Ishikawa / diagram sebab-akibat) untuk menganalisis masalah tersebut."
+  },
+  {
+    "id": "ikm-075",
+    "stase": "IKM",
+    "topic": "Kapitasi",
+    "vignette": "Seorang dokter umum baru ditugaskan sebagai kepala puskesmas di sebuah kecamatan dengan jumlah peserta BPJS Kesehatan terdaftar sebanyak 8.000 orang. Setiap bulan puskesmas menerima pembayaran tetap dari BPJS berdasarkan jumlah peserta tersebut, terlepas dari berapa banyak pasien yang datang berobat. Dokter tersebut ingin memahami sistem pembiayaan yang berlaku di fasilitas kerjanya. Apakah sistem pembayaran yang digunakan pada fasilitas tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "INA-CBGs",
+        "note": "Pilihan ini merupakan sistem pembayaran berbasis paket diagnosis yang digunakan di fasilitas kesehatan rujukan tingkat lanjut (FKRTL) seperti rumah sakit. Pembayaran dihitung per episode perawatan berdasarkan kelompok diagnosis, bukan per jumlah peserta terdaftar seperti di puskesmas."
+      },
+      {
+        "key": "B",
+        "text": "Global budget",
+        "note": "Pilihan ini merupakan sistem di mana fasilitas kesehatan menerima anggaran total tetap untuk satu periode tertentu yang mencakup seluruh pelayanan. Berbeda dengan kapitasi yang dihitung berdasarkan jumlah peserta terdaftar, global budget ditentukan berdasarkan proyeksi kebutuhan institusi secara keseluruhan."
+      },
+      {
+        "key": "C",
+        "text": "Reimbursement",
+        "note": "Pilihan ini merupakan mekanisme di mana pasien membayar terlebih dahulu kemudian mengajukan penggantian biaya kepada penjamin. Dalam JKN, pembayaran dilakukan langsung dari BPJS ke fasilitas kesehatan tanpa melalui pasien."
+      },
+      {
+        "key": "D",
+        "text": "Fee for service",
+        "note": "Pilihan ini merupakan sistem pembayaran berdasarkan volume pelayanan di mana setiap tindakan, obat, dan pemeriksaan dihitung dan ditagihkan terpisah. Sistem ini lazim digunakan pada praktik non-BPJS dan tidak diterapkan pada FKTP dalam skema JKN."
+      },
+      {
+        "key": "E",
+        "text": "Kapitasi",
+        "note": "Tepat: Fasilitas kesehatan tingkat pertama (FKTP) seperti puskesmas dalam sistem JKN menerima pembayaran dari BPJS Kesehatan melalui sistem kapitasi."
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Kapitasi",
+    "explanation": "Fasilitas kesehatan tingkat pertama (FKTP) seperti puskesmas dalam sistem JKN menerima pembayaran dari BPJS Kesehatan melalui sistem kapitasi. Pembayaran diberikan di muka setiap bulan berdasarkan jumlah peserta BPJS yang terdaftar di puskesmas tersebut, bukan berdasarkan jumlah kunjungan atau jenis pelayanan yang diberikan. Sistem ini mendorong FKTP untuk memprioritaskan upaya promotif dan preventif, karena semakin sehat populasi yang terdaftar, semakin efisien penggunaan dana kapitasi. Besaran tarif kapitasi per peserta ditentukan berdasarkan kriteria tertentu termasuk jumlah dokter, ketersediaan dokter gigi, dan komitmen pelayanan.",
+    "pearl": "Fasilitas kesehatan tingkat pertama (FKTP) seperti puskesmas dalam sistem JKN menerima pembayaran dari BPJS Kesehatan melalui sistem kapitasi."
+  },
+  {
+    "id": "ikm-076",
+    "stase": "IKM",
+    "topic": "Rasio",
+    "vignette": "Seorang dokter di puskesmas melakukan penelitian untuk menilai kadar gula darah puasa pada pasien diabetes melitus tipe 2. Hasil pengukuran dicatat dalam satuan mg/dL. Apakah skala pengukuran data pada penelitian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nominal",
+        "note": "Pilihan ini merupakan skala data yang hanya membedakan kategori tanpa urutan, misalnya golongan darah (A, B, AB, O) atau jenis kelamin. Tidak dapat dilakukan operasi matematis pada data nominal."
+      },
+      {
+        "key": "B",
+        "text": "Rasio",
+        "note": "Tepat: Kadar gula darah puasa dalam satuan mg/dL merupakan data rasio. Data rasio memiliki jarak antar nilai yang setara, urutan yang bermakna, dan titik nol absolut."
+      },
+      {
+        "key": "C",
+        "text": "Kategorik",
+        "note": "Pilihan ini bukan merupakan skala pengukuran tersendiri, melainkan pengelompokan yang mencakup data nominal dan ordinal. Kadar gula darah merupakan data numerik kontinu, bukan data kategorik."
+      },
+      {
+        "key": "D",
+        "text": "Interval",
+        "note": "Pilihan ini merupakan skala data dengan jarak antar nilai yang setara, namun titik nolnya arbitrer. Contoh klasik adalah suhu dalam Celsius: 0°C tidak berarti tidak ada suhu, sehingga tidak dapat dikatakan bahwa 40°C adalah dua kali lipat lebih panas dari 20°C."
+      },
+      {
+        "key": "E",
+        "text": "Ordinal",
+        "note": "Pilihan ini merupakan skala data dengan kategori yang memiliki urutan bermakna, namun jarak antar kategori tidak setara. Contohnya adalah derajat nyeri (ringan, sedang, berat) atau stadium kanker (I, II, III, IV), di mana selisih antar tingkat tidak dapat dikuantifikasi secara pasti."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Rasio",
+    "explanation": "Kadar gula darah puasa dalam satuan mg/dL merupakan data rasio. Data rasio memiliki jarak antar nilai yang setara, urutan yang bermakna, dan titik nol absolut. Nilai 0 mg/dL berarti tidak ada glukosa dalam darah (bukan nilai sembarang), sehingga perbandingan rasio antar nilai bermakna: 200 mg/dL adalah dua kali lipat dari 100 mg/dL.",
+    "pearl": "Kadar gula darah puasa dalam satuan mg/dL merupakan data rasio."
+  },
+  {
+    "id": "ikm-080",
+    "stase": "IKM",
+    "topic": "Anggota DPRD setempat",
+    "vignette": "Seorang dokter puskesmas melaksanakan penyuluhan tentang batasan usia pernikahan di sebuah SMA di wilayah kerjanya. Program ini bertujuan menurunkan angka pernikahan dini di kalangan remaja. Apakah sasaran tersier promosi kesehatan pada program tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Orang tua murid",
+        "note": "Pilihan ini juga merupakan sasaran sekunder karena berperan sebagai figur yang memengaruhi keputusan anak dalam kehidupan sehari-hari, termasuk keputusan terkait pernikahan. Pengaruh mereka bersifat sosial, bukan regulatif."
+      },
+      {
+        "key": "B",
+        "text": "Kepala sekolah",
+        "note": "Pilihan ini merupakan sasaran sekunder. Meskipun memiliki otoritas di lingkungan sekolah, kewenangannya terbatas pada kebijakan internal sekolah dan tidak mencakup pembuatan regulasi daerah tentang batasan usia pernikahan."
+      },
+      {
+        "key": "C",
+        "text": "Anggota DPRD setempat",
+        "note": "Tepat: Sasaran tersier promosi kesehatan adalah pembuat kebijakan dan pengambil keputusan yang memiliki kewenangan untuk membuat regulasi, mengalokasikan anggaran, atau mengeluarkan peraturan yang mendukung."
+      },
+      {
+        "key": "D",
+        "text": "Siswa SMA",
+        "note": "Pilihan ini merupakan sasaran primer, yaitu kelompok yang perilakunya menjadi target langsung program penyuluhan. Mereka adalah pihak yang diharapkan mengubah sikap dan perilaku terkait pernikahan dini, bukan pembuat kebijakan."
+      },
+      {
+        "key": "E",
+        "text": "Guru sekolah",
+        "note": "Pilihan ini merupakan sasaran sekunder karena memiliki pengaruh terhadap siswa melalui proses pendidikan sehari-hari. Guru dapat menyampaikan pesan kesehatan kepada siswa, namun tidak memiliki kewenangan legislatif untuk membuat regulasi."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Anggota DPRD setempat",
+    "explanation": "Sasaran tersier promosi kesehatan adalah pembuat kebijakan dan pengambil keputusan yang memiliki kewenangan untuk membuat regulasi, mengalokasikan anggaran, atau mengeluarkan peraturan yang mendukung program kesehatan. Anggota DPRD termasuk dalam kategori ini karena memiliki kewenangan legislatif untuk membuat peraturan daerah, termasuk regulasi terkait pencegahan pernikahan dini. Pada kasus ini, siswa SMA merupakan sasaran primer karena perilaku merekalah yang menjadi target perubahan. Guru, orang tua murid, dan kepala sekolah merupakan sasaran sekunder karena memiliki pengaruh sosial yang dapat mendorong perubahan perilaku pada remaja, namun tidak memiliki kewenangan membuat kebijakan formal.",
+    "pearl": "Sasaran tersier promosi kesehatan adalah pembuat kebijakan dan pengambil keputusan yang memiliki kewenangan untuk membuat regulasi, mengalokasikan anggaran, atau mengeluarkan peraturan yang mendukung program kesehatan."
+  },
+  {
+    "id": "ikm-081",
+    "stase": "IKM",
+    "topic": "Uji t tidak berpasangan",
+    "vignette": "Seorang dokter di puskesmas ingin membandingkan kadar hemoglobin antara ibu hamil yang mendapat suplementasi tablet tambah darah rutin dan ibu hamil yang tidak mendapat suplementasi. Peneliti mengambil 30 subjek untuk masing-masing kelompok. Data berdistribusi normal. Apakah uji hipotesis yang paling tepat digunakan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Uji chi-square",
+        "note": "Pilihan ini digunakan untuk menganalisis hubungan antara dua variabel kategorik, misalnya membandingkan proporsi anemia (ya/tidak) antara dua kelompok. Pada penelitian ini variabel yang dibandingkan adalah kadar Hb yang merupakan data numerik, bukan kategorik."
+      },
+      {
+        "key": "B",
+        "text": "Uji Mann-Whitney",
+        "note": "Pilihan ini merupakan padanan non-parametrik dari uji t tidak berpasangan, digunakan ketika data numerik tidak berdistribusi normal. Pada penelitian ini distribusi data sudah dinyatakan normal sehingga uji parametrik (uji t tidak berpasangan) lebih tepat."
+      },
+      {
+        "key": "C",
+        "text": "Uji t tidak berpasangan",
+        "note": "Tepat: Penelitian ini membandingkan kadar hemoglobin (data numerik) antara dua kelompok independen (kelompok suplementasi dan kelompok tanpa suplementasi) dengan distribusi data normal."
+      },
+      {
+        "key": "D",
+        "text": "ANOVA",
+        "note": "Pilihan ini digunakan untuk membandingkan rerata data numerik berdistribusi normal pada tiga kelompok atau lebih. Pada penelitian ini hanya terdapat dua kelompok sehingga uji t tidak berpasangan sudah memadai."
+      },
+      {
+        "key": "E",
+        "text": "Uji t berpasangan",
+        "note": "Pilihan ini digunakan untuk membandingkan data numerik berdistribusi normal pada dua pengukuran dari subjek yang sama, misalnya kadar Hb sebelum dan sesudah suplementasi pada kelompok ibu hamil yang sama. Pada penelitian ini kedua kelompok terdiri dari subjek yang berbeda, bukan pengukuran berulang pada subjek yang sama."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Uji t tidak berpasangan",
+    "explanation": "Penelitian ini membandingkan kadar hemoglobin (data numerik) antara dua kelompok independen (kelompok suplementasi dan kelompok tanpa suplementasi) dengan distribusi data normal. Ketiga syarat ini mengarahkan pada uji t tidak berpasangan (independent t-test) sebagai uji hipotesis yang tepat. Pemilihan uji statistik untuk data numerik ditentukan oleh jumlah kelompok, hubungan antar kelompok, dan distribusi data. Dua kelompok independen dengan distribusi normal menggunakan uji t tidak berpasangan; dua kelompok berpasangan dengan distribusi normal menggunakan uji t berpasangan; tiga kelompok atau lebih menggunakan ANOVA. Jika distribusi tidak normal, digunakan padanan non-parametrik masing-masing uji tersebut.",
+    "pearl": "Penelitian ini membandingkan kadar hemoglobin (data numerik) antara dua kelompok independen (kelompok suplementasi dan kelompok tanpa suplementasi) dengan distribusi data normal."
+  },
+  {
+    "id": "ikm-082",
+    "stase": "IKM",
+    "topic": "Common source, point source",
+    "vignette": "Seorang dokter puskesmas menerima laporan dari bidan desa bahwa 15 warga di satu kelurahan datang ke posyandu dengan keluhan mual, muntah, dan diare sejak 6-12 jam yang lalu. Setelah dilakukan investigasi, seluruh pasien diketahui menghadiri resepsi pernikahan yang sama pada hari sebelumnya dan mengonsumsi hidangan nasi dan lauk yang sama. Tidak ditemukan kasus baru setelah 48 jam. Apakah pola epidemiologi yang paling tepat untuk kejadian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Propagated source",
+        "note": "Pilihan ini terjadi ketika penularan berlangsung dari orang ke orang secara berurutan, seperti pada campak atau influenza. Kurva epidemiknya menunjukkan gelombang kasus bertahap dengan interval satu masa inkubasi antar gelombang, bukan lonjakan simultan seperti pada kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Mixed epidemic",
+        "note": "Pilihan ini merupakan kombinasi antara common source dan propagated, di mana paparan awal berasal dari satu sumber kemudian dilanjutkan dengan penularan orang ke orang. Pada kasus ini tidak ditemukan kasus sekunder setelah paparan awal, sehingga tidak ada komponen propagated."
+      },
+      {
+        "key": "C",
+        "text": "Common source, point source",
+        "note": "Tepat: Kejadian ini menunjukkan pola common source, point source epidemic, yaitu sekelompok orang terpapar sumber yang sama pada satu waktu yang sama."
+      },
+      {
+        "key": "D",
+        "text": "Common source, intermittent source",
+        "note": "Pilihan ini terjadi ketika paparan terhadap sumber yang sama terjadi secara berkala dan tidak terus-menerus, misalnya kontaminasi makanan di kantin sekolah yang hanya menyajikan menu tertentu pada hari tertentu. Kurva epidemiknya menunjukkan lonjakan kasus yang berulang secara periodik."
+      },
+      {
+        "key": "E",
+        "text": "Common source, continuous source",
+        "note": "Pilihan ini terjadi ketika paparan terhadap sumber yang sama berlangsung terus-menerus dalam periode waktu yang panjang, misalnya kontaminasi sumber air minum suatu desa. Kasus baru akan terus muncul selama sumber paparan belum dieliminasi, berbeda dengan kasus ini yang berhenti setelah 48 jam."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Common source, point source",
+    "explanation": "Kejadian ini menunjukkan pola common source, point source epidemic, yaitu sekelompok orang terpapar sumber yang sama pada satu waktu yang sama. Seluruh kasus dapat ditelusuri ke satu peristiwa paparan tunggal (konsumsi makanan di resepsi pernikahan), dan onset gejala muncul dalam rentang waktu yang sempit (6-12 jam) sesuai masa inkubasi agen penyebab. Gambaran khas point source epidemic pada kurva epidemik adalah lonjakan kasus yang tajam dalam satu masa inkubasi, kemudian menurun dengan cepat tanpa kasus baru setelahnya. Tidak ditemukannya kasus baru setelah 48 jam mengonfirmasi bahwa paparan bersifat tunggal dan tidak berlanjut.",
+    "pearl": "Kejadian ini menunjukkan pola common source, point source epidemic, yaitu sekelompok orang terpapar sumber yang sama pada satu waktu yang sama."
+  },
+  {
+    "id": "ikm-083",
+    "stase": "IKM",
+    "topic": "Focus group discussion",
+    "vignette": "Seorang dokter puskesmas ingin mengetahui penyebab rendahnya kepatuhan pasien hipertensi dalam mengonsumsi obat. Dokter mengumpulkan 8 orang pasien hipertensi dalam satu ruangan untuk pertemuan kelompok. Selama pertemuan, dokter memberikan beberapa pertanyaan terbuka mengenai pengalaman dan hambatan yang dialami peserta, kemudian memimpin diskusi agar seluruh peserta saling menanggapi dan mengemukakan pendapat. Apakah metode pengumpulan data yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Brainstorming",
+        "note": "Pilihan ini juga merupakan metode kelompok kecil yang bersifat dua arah, namun bertujuan mencari pemecahan masalah dan tidak memiliki pemimpin diskusi sehingga rentan terjadi konflik. Pada kasus ini terdapat moderator yang memimpin diskusi, dan tujuannya adalah menggali pengalaman, bukan mencari solusi."
+      },
+      {
+        "key": "B",
+        "text": "Wawancara mendalam",
+        "note": "Pilihan ini merupakan metode pengumpulan data kualitatif yang dilakukan secara individual (perorangan), biasanya sebagai tindak lanjut apabila seseorang tidak berubah setelah menjalani bimbingan atau konseling. Pada kasus ini peserta dikumpulkan dalam satu kelompok dan saling berdiskusi, bukan diwawancarai satu per satu."
+      },
+      {
+        "key": "C",
+        "text": "Focus group discussion",
+        "note": "Tepat: Kegiatan ini menunjukkan gambaran focus group discussion (FGD), yaitu metode pengumpulan data kualitatif dalam kelompok kecil (umumnya 6-12 peserta) yang dipandu oleh seorang moderator."
+      },
+      {
+        "key": "D",
+        "text": "Ceramah",
+        "note": "Pilihan ini merupakan metode promosi kesehatan kelompok besar (>25 peserta) yang bersifat satu arah dan bergantung pada keahlian pembicara. Tidak ada interaksi antar peserta untuk menggali pendapat, sehingga tidak sesuai untuk pengumpulan data kualitatif."
+      },
+      {
+        "key": "E",
+        "text": "Survei kuesioner",
+        "note": "Pilihan ini merupakan metode pengumpulan data kuantitatif menggunakan daftar pertanyaan terstruktur. Pada kasus ini dokter menggunakan pertanyaan terbuka dan diskusi terpimpin untuk menggali pengalaman, bukan mengumpulkan data melalui formulir isian."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Focus group discussion",
+    "explanation": "Kegiatan ini menunjukkan gambaran focus group discussion (FGD), yaitu metode pengumpulan data kualitatif dalam kelompok kecil (umumnya 6-12 peserta) yang dipandu oleh seorang moderator. Tiga elemen kunci FGD tampak pada kasus ini, yaitu jumlah peserta yang terbatas (8 orang), pertanyaan terbuka yang diarahkan oleh moderator, dan interaksi dua arah antar peserta untuk menggali pengalaman serta pendapat secara mendalam. FGD termasuk dalam metode promosi kesehatan kelompok kecil (<25 peserta) yang bersifat dua arah dengan salah satu peserta atau fasilitator berperan sebagai pemimpin diskusi. Keunggulan FGD dibandingkan wawancara individual adalah kemampuannya memunculkan perspektif yang lebih beragam melalui dinamika kelompok, karena tanggapan satu peserta dapat memicu respons dari peserta lain.",
+    "pearl": "Kegiatan ini menunjukkan gambaran focus group discussion (FGD), yaitu metode pengumpulan data kualitatif dalam kelompok kecil (umumnya 6-12 peserta) yang dipandu oleh seorang moderator."
+  },
+  {
+    "id": "ikm-085",
+    "stase": "IKM",
+    "topic": "Promosi kesehatan",
+    "vignette": "Sebuah puskesmas mengadakan program untuk meningkatkan cakupan ASI eksklusif di wilayah kerjanya. Bidan koordinator memberikan penyuluhan kepada kader PKK, suami ibu hamil dan menyusui, serta tokoh agama setempat mengenai manfaat ASI eksklusif selama 6 bulan pertama kehidupan agar mereka dapat mendorong dan mendampingi ibu menyusui di lingkungannya. Apakah tingkat pencegahan menurut Leavell dan Clark yang sesuai?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembatasan disabilitas",
+        "note": "Pilihan ini juga termasuk pencegahan sekunder yang bertujuan mencegah perburukan dan kecacatan pada individu yang sudah terdiagnosis penyakit. Tidak ada individu sakit yang menjadi sasaran dalam kegiatan ini."
+      },
+      {
+        "key": "B",
+        "text": "Diagnosis dini dan pengobatan segera",
+        "note": "Pilihan ini merupakan komponen pencegahan sekunder yang bertujuan menemukan penyakit sedini mungkin melalui skrining atau deteksi kasus, kemudian memberikan pengobatan segera. Kegiatan dalam skenario ini tidak melibatkan skrining atau penemuan kasus."
+      },
+      {
+        "key": "C",
+        "text": "Proteksi spesifik",
+        "note": "Pilihan ini juga termasuk pencegahan primer, namun berupa tindakan perlindungan tertarget terhadap penyakit tertentu seperti imunisasi, suplementasi vitamin A, atau Inisiasi Menyusu Dini (IMD) sebagai prosedur di ruang bersalin. Penyuluhan umum tentang manfaat ASI kepada masyarakat bukan proteksi spesifik melainkan promosi kesehatan."
+      },
+      {
+        "key": "D",
+        "text": "Promosi kesehatan",
+        "note": "Tepat: Kegiatan ini merupakan promosi kesehatan (health promotion), tingkat pencegahan pertama menurut Leavell dan Clark yang termasuk dalam kelompok pencegahan primer."
+      },
+      {
+        "key": "E",
+        "text": "Rehabilitasi",
+        "note": "Pilihan ini merupakan pencegahan tersier yang bertujuan mengembalikan fungsi optimal pada individu yang telah mengalami kecacatan atau penyakit lanjut agar dapat berintegrasi kembali ke masyarakat. Kegiatan edukasi ASI ditujukan kepada populasi sehat, bukan populasi pasca-sakit."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Promosi kesehatan",
+    "explanation": "Kegiatan ini merupakan promosi kesehatan (health promotion), tingkat pencegahan pertama menurut Leavell dan Clark yang termasuk dalam kelompok pencegahan primer. Promosi kesehatan mencakup pendidikan kesehatan, pemberdayaan masyarakat, dan penciptaan lingkungan yang mendukung perilaku sehat, yang semuanya ditujukan kepada populasi sehat agar tetap sehat dan terhindar dari penyakit. Pada kasus ini, penyuluhan ASI eksklusif diberikan kepada kader PKK, suami, dan tokoh agama sebagai support system ibu menyusui. Tujuannya adalah membentuk lingkungan sosial yang mendukung perilaku menyusui, bukan mendeteksi atau mengobati penyakit yang sudah ada. Sasaran kegiatan adalah masyarakat sehat dalam fase pre-patogenesis, yang merupakan ciri khas pencegahan primer.",
+    "pearl": "Kegiatan ini merupakan promosi kesehatan (health promotion), tingkat pencegahan pertama menurut Leavell dan Clark yang termasuk dalam kelompok pencegahan primer."
+  },
+  {
+    "id": "ikm-087",
+    "stase": "IKM",
+    "topic": "INA-CBGs",
+    "vignette": "Seorang dokter umum di RS tipe B membawa ibunya berobat ke rumah sakit tersebut. Ibu pasien dirawat selama 4 hari dengan diagnosis community-acquired pneumonia dan mendapatkan terapi antibiotik intravena serta pemeriksaan penunjang. Pasien dijamin oleh BPJS Kesehatan dan telah dirujuk dari puskesmas. Saat pasien akan dipulangkan, bagian keuangan rumah sakit memproses klaim pembiayaan kepada BPJS. Apakah sistem pembayaran yang digunakan pada pelayanan tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fee for service",
+        "note": "Pilihan ini merupakan sistem pembayaran di mana setiap jasa medis, tindakan, obat, dan pemeriksaan dihitung terpisah dan ditagihkan sesuai volume pelayanan. Sistem ini lazim digunakan pada pasien umum (non-BPJS), bukan pada klaim JKN di FKRTL."
+      },
+      {
+        "key": "B",
+        "text": "INA-CBGs",
+        "note": "Tepat: Pelayanan rawat inap di rumah sakit (FKRTL) dalam sistem JKN menggunakan sistem pembayaran INA-CBGs (Indonesia Case Based Groups)."
+      },
+      {
+        "key": "C",
+        "text": "Out of pocket",
+        "note": "Pilihan ini merupakan pembayaran langsung oleh pasien tanpa jaminan pihak ketiga. Pada kasus ini pasien dijamin oleh BPJS Kesehatan sehingga pembiayaan tidak ditanggung secara mandiri oleh pasien."
+      },
+      {
+        "key": "D",
+        "text": "Kapitasi",
+        "note": "Pilihan ini merupakan sistem pembayaran per kapita yang digunakan BPJS untuk fasilitas kesehatan tingkat pertama (FKTP) seperti puskesmas dan klinik pratama. Pembayaran diberikan tetap per bulan berdasarkan jumlah peserta terdaftar, bukan berdasarkan diagnosis atau kunjungan."
+      },
+      {
+        "key": "E",
+        "text": "Reimbursement",
+        "note": "Pilihan ini merupakan sistem di mana pasien membayar terlebih dahulu dari kantong pribadi, kemudian mengajukan penggantian biaya kepada penjamin (asuransi atau institusi). Dalam sistem JKN, rumah sakit yang mengajukan klaim langsung ke BPJS, bukan pasien."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "INA-CBGs",
+    "explanation": "Pelayanan rawat inap di rumah sakit (FKRTL) dalam sistem JKN menggunakan sistem pembayaran INA-CBGs (Indonesia Case Based Groups). Sistem ini mengelompokkan diagnosis dan prosedur ke dalam paket tarif berdasarkan kode diagnosis, sehingga rumah sakit menerima pembayaran per episode perawatan sesuai kelompok kasus, bukan berdasarkan rincian setiap tindakan dan obat yang diberikan. Pada kasus ini pasien dirawat di RS tipe B dengan jaminan BPJS dan telah melalui sistem rujukan berjenjang dari puskesmas, sehingga klaim diproses menggunakan tarif INA-CBGs sesuai regulasi JKN.",
+    "pearl": "Pelayanan rawat inap di rumah sakit (FKRTL) dalam sistem JKN menggunakan sistem pembayaran INA-CBGs (Indonesia Case Based Groups)."
+  },
+  {
+    "id": "ikm-090",
+    "stase": "IKM",
+    "topic": "Uji t tidak berpasangan",
+    "vignette": "Seorang dokter ingin mengetahui perbedaan kontrol glikemik antara pasien diabetes melitus tipe 2 yang mendapat metformin monoterapi dan pasien yang mendapat kombinasi metformin-glimepirid- . Masing-masing kelompok terdiri dari 35 subjek. Peneliti mengukur kadar HbA1c pada kedua kelompok. Data berdistribusi normal. Apakah uji hipotesis yang paling tepat digunakan pada penelitian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Uji Kruskal-Wallis",
+        "note": "Pilihan ini merupakan padanan non-parametrik dari ANOVA, digunakan untuk membandingkan data numerik pada tiga kelompok atau lebih dengan distribusi tidak normal. Pada penelitian ini hanya terdapat dua kelompok dan data berdistribusi normal."
+      },
+      {
+        "key": "B",
+        "text": "Uji Wilcoxon",
+        "note": "Pilihan ini merupakan padanan non-parametrik dari uji t berpasangan, digunakan untuk dua pengukuran dari subjek yang sama dengan distribusi data tidak normal. Pada penelitian ini kelompok bersifat independen dan data berdistribusi normal, sehingga tidak sesuai pada dua aspek sekaligus."
+      },
+      {
+        "key": "C",
+        "text": "Uji chi-square",
+        "note": "Pilihan ini digunakan untuk menganalisis hubungan antara dua variabel kategorik, misalnya membandingkan proporsi pasien yang mencapai target HbA1c (tercapai/tidak tercapai) antara kedua kelompok. Pada penelitian ini variabel yang diukur adalah kadar HbA1c sebagai data numerik kontinu, bukan kategorik."
+      },
+      {
+        "key": "D",
+        "text": "Uji t tidak berpasangan",
+        "note": "Tepat: Penelitian ini membandingkan kadar HbA1c (data numerik) antara dua kelompok independen (kelompok metformin monoterapi dan kelompok kombinasi metformin-glimepirid) dengan distribusi data normal."
+      },
+      {
+        "key": "E",
+        "text": "Uji t berpasangan",
+        "note": "Pilihan ini digunakan untuk membandingkan data numerik berdistribusi normal pada dua pengukuran dari subjek yang sama, misalnya kadar HbA1c sebelum dan sesudah pemberian terapi pada satu kelompok pasien. Pada penelitian ini kedua kelompok terdiri dari subjek yang berbeda."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Uji t tidak berpasangan",
+    "explanation": "Penelitian ini membandingkan kadar HbA1c (data numerik) antara dua kelompok independen (kelompok metformin monoterapi dan kelompok kombinasi metformin-glimepirid) dengan distribusi data normal. Kombinasi ketiga syarat ini mengarahkan pada uji t tidak berpasangan (independent t-test). Prinsip pemilihan uji hipotesis untuk data numerik bergantung pada tiga hal: jumlah kelompok, hubungan antar kelompok, dan distribusi data. Dua kelompok independen dengan distribusi normal menggunakan uji t tidak berpasangan. Jika distribusi tidak normal, digunakan padanan non-parame- triknya (Mann-Whitney). Jika kelompok berpasangan, digunakan uji t berpasangan (parametrik) atau Wilcoxon (non-parametrik).",
+    "pearl": "Penelitian ini membandingkan kadar HbA1c (data numerik) antara dua kelompok independen (kelompok metformin monoterapi dan kelompok kombinasi metformin-glimepirid) dengan distribusi data normal."
+  },
+  {
+    "id": "ikm-092",
+    "stase": "IKM",
+    "topic": "Role play",
+    "vignette": "Seorang dokter puskesmas memberikan penyuluhan mengenai komunikasi efektif kepada 15 orang kader kesehatan. Setelah materi selesai disampaikan, peserta diminta mempraktikkan hasil pembelajaran dengan bertukar peran. Salah satu peserta berperan sebagai dokter dan peserta lain berperan sebagai pasien, kemudian dilakukan diskusi dan umpan balik bersama seluruh peserta. Apakah metode pendidikan kesehatan yang paling tepat menggambarkan kegiatan tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Demonstrasi",
+        "note": "Pilihan ini merupakan metode di mana instruktur memperagakan suatu keterampilan atau prosedur kepada peserta untuk ditiru. Pada kasus ini peserta sendiri yang memainkan peran dan berinteraksi satu sama lain, bukan mengamati peragaan dari instruktur."
+      },
+      {
+        "key": "B",
+        "text": "Ceramah",
+        "note": "Pilihan ini merupakan metode kelompok besar (>25 peserta) yang bersifat satu arah dan bergantung pada keahlian pembicara. Pada kasus ini metode yang ditanyakan adalah aktivitas setelah ceramah selesai, yaitu saat peserta mempraktikkan materi secara interaktif."
+      },
+      {
+        "key": "C",
+        "text": "Role play",
+        "note": "Tepat: Kegiatan ini menunjukkan gambaran metode role play, yaitu metode pendidikan kesehatan kelompok kecil (<25 peserta) di mana peserta memainkan peran tertentu sehingga mempraktekkan langsung sesuatu yang."
+      },
+      {
+        "key": "D",
+        "text": "Snowballing",
+        "note": "Pilihan ini merupakan metode diskusi kelompok kecil yang berawal dari diskusi 2 peserta, kemudian bertambah menjadi 4 orang, 8 orang, dan seterusnya. Pada kasus ini tidak ada pola penggabungan kelompok secara bertahap, melainkan simulasi peran langsung."
+      },
+      {
+        "key": "E",
+        "text": "Simposium",
+        "note": "Pilihan ini merupakan metode penyampaian materi oleh beberapa pembicara yang masing-masing menyajikan topik berbeda dalam satu sesi. Tidak ada komponen praktik atau simulasi peran oleh peserta seperti pada kasus ini."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Role play",
+    "explanation": "Kegiatan ini menunjukkan gambaran metode role play, yaitu metode pendidikan kesehatan kelompok kecil (<25 peserta) di mana peserta memainkan peran tertentu sehingga mempraktekkan langsung sesuatu yang telah dipelajari. Pada kasus ini peserta bertukar peran sebagai dokter dan pasien untuk mengaplikasikan materi komunikasi efektif yang baru saja diterima. Keunggulan role play terletak pada proses pembelajaran aktif melalui simulasi situasi nyata. Peserta tidak hanya menerima informasi secara pasif tetapi juga mengalami langsung dinamika interaksi, yang kemudian dievaluasi bersama melalui diskusi dan umpan balik.",
+    "pearl": "Kegiatan ini menunjukkan gambaran metode role play, yaitu metode pendidikan kesehatan kelompok kecil (<25 peserta) di mana peserta memainkan peran tertentu sehingga mempraktekkan langsung sesuatu yang telah dipelajari.",
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
+  },
+  {
+    "id": "ikm-093",
+    "stase": "IKM",
+    "topic": "Kohort retrospektif",
+    "vignette": "Seorang dokter ingin mengetahui hubungan antara berat bayi lahir rendah dan gangguan pertumbuhan pada tahun pertama kehidupan. Peneliti mengambil data berat lahir dari rekam medis RSUD tahun 2020, kemudian menelusuri catatan kunjungan posyandu dalam rekam medis hingga bayi berusia 1 tahun untuk menilai status pertumbuhannya. Apakah jenis desain penelitian yang paling tepat menggambarkan penelitian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kohort prospektif",
+        "note": "Pilihan ini mengharuskan peneliti merekrut subjek saat ini dan mengikuti mereka ke depan secara real-time. Pada penelitian ini seluruh data sudah tersedia dalam rekam medis, tidak ada pengamatan aktif ke depan."
+      },
+      {
+        "key": "B",
+        "text": "Kohort retrospektif",
+        "note": "Tepat: Penelitian ini merupakan kohort retrospektif. Peneliti mengelompokkan subjek berdasarkan paparan (BBLR vs."
+      },
+      {
+        "key": "C",
+        "text": "Studi ekologis",
+        "note": "Pilihan ini menganalisis data pada tingkat populasi atau kelompok, bukan individu. Contohnya adalah membandingkan angka BBLR dan prevalensi stunting antar kabupaten. Pada penelitian ini data dikumpulkan dan dianalisis pada tingkat individu."
+      },
+      {
+        "key": "D",
+        "text": "Cross-sectional",
+        "note": "Pilihan ini mengukur paparan dan outcome pada satu titik waktu yang sama. Pada penelitian ini terdapat jarak waktu antara pengukuran paparan (saat lahir) dan outcome (usia 1 tahun), sehingga bukan potong lintang."
+      },
+      {
+        "key": "E",
+        "text": "Case-control",
+        "note": "Pilihan ini memulai dari outcome: peneliti terlebih dahulu mengidentifikasi bayi dengan gangguan pertumbuhan (kasus) dan tanpa gangguan pertumbuhan (kontrol), kemudian menelusuri riwayat berat lahir. Pada penelitian ini pengelompokan dimulai dari paparan (berat lahir), bukan dari outcome."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Kohort retrospektif",
+    "explanation": "Penelitian ini merupakan kohort retrospektif. Peneliti mengelompokkan subjek berdasarkan paparan (BBLR vs. berat lahir normal) dan menilai outcome (gangguan pertumbuhan pada usia 1 tahun), namun seluruh data bersumber dari rekam medis yang sudah ada. Baik paparan maupun outcome sudah terjadi di masa lalu; peneliti hanya menelusuri data yang telah terekam, bukan mengikuti subjek secara real-time ke depan. Perbedaan antara kohort prospektif dan retrospektif bukan terletak pada arah waktu dalam perjalanan penyakit (keduanya sama-sama dari paparan menuju outcome), melainkan pada kapan data dikumpulkan relatif terhadap dimulainya penelitian. Pada kohort prospektif, peneliti merekrut subjek saat ini dan mengamati outcome yang belum terjadi. Pada kohort retrospektif, peneliti menggunakan data historis untuk paparan dan outcome yang keduanya sudah terjadi.",
+    "pearl": "Penelitian ini merupakan kohort retrospektif.",
+    "image": "images/aug26-p245-1.jpg"
+  },
+  {
+    "id": "ikm-099",
+    "stase": "IKM",
+    "topic": "Sasaran sekunder",
+    "vignette": "Seorang dokter puskesmas melaksanakan program penyuluhan ASI eksklusif untuk ibu menyusui di wilayah kerjanya. Untuk mendukung program tersebut, dokter mengumpulkan ketua RT, ketua RW, ustaz, dan tokoh masyarakat setempat agar turut menyampaikan pentingnya ASI eksklusif kepada para ibu di lingkungannya. Apakah klasifikasi sasaran promosi kesehatan untuk kelompok yang dikumpulkan oleh dokter tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelaksana promosi kesehatan",
+        "note": "Pilihan ini merujuk pada pihak yang menyelenggarakan program, dalam hal ini dokter puskesmas. Tokoh masyarakat pada kasus ini diposisikan sebagai sasaran yang diharapkan memengaruhi perilaku masyarakat, bukan sebagai penyelenggara program."
+      },
+      {
+        "key": "B",
+        "text": "Sasaran sekunder",
+        "note": "Tepat: Ketua RT, ketua RW, ustadz, dan tokoh masyarakat yang dikumpulkan oleh dokter merupakan sasaran sekunder promosi kesehatan, yaitu individu atau kelompok yang memiliki pengaruh sosial terhadap sasaran."
+      },
+      {
+        "key": "C",
+        "text": "Sasaran tersier",
+        "note": "Pilihan ini merujuk pada pembuat kebijakan dan pengambil keputusan formal seperti kepala dinas kesehatan, bupati, atau anggota DPRD. Ketua RT, RW, dan tokoh masyarakat memiliki pengaruh sosial di lingkungannya, namun bukan pembuat kebijakan atau regulasi."
+      },
+      {
+        "key": "D",
+        "text": "Mitra pemberdayaan masyarakat",
+        "note": "Pilihan ini bukan kategori dalam klasifikasi sasaran promosi kesehatan. Pemberdayaan masyarakat merupakan salah satu strategi promosi kesehatan bersama advokasi dan bina suasana, bukan tingkatan sasaran."
+      },
+      {
+        "key": "E",
+        "text": "Sasaran primer",
+        "note": "Pilihan ini merujuk pada kelompok yang perilakunya menjadi target perubahan. Pada kasus ini, sasaran primer adalah ibu menyusui yang dituju oleh program penyuluhan ASI eksklusif, bukan tokoh masyarakat yang diminta membantu menyebarkan pesan kesehatan."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Sasaran sekunder",
+    "explanation": "Ketua RT, ketua RW, ustadz, dan tokoh masyarakat yang dikumpulkan oleh dokter merupakan sasaran sekunder promosi kesehatan, yaitu individu atau kelompok yang memiliki pengaruh sosial terhadap sasaran primer dan diharapkan turut menyampaikan pesan kesehatan. Pada kasus ini, sasaran primer adalah ibu menyusui yang perilakunya menjadi target perubahan. Dalam promosi kesehatan, sasaran dibagi menjadi tiga tingkatan. Sasaran primer adalah kelompok yang perilakunya ingin diubah. Sasaran sekunder adalah kelompok berpengaruh yang dapat mendorong perubahan perilaku pada sasaran primer, seperti tokoh masyarakat, tokoh agama, dan kader kesehatan. Sasaran tersier adalah pembuat kebijakan seperti pejabat pemerintah dan legislatif yang menciptakan regulasi serta alokasi sumber daya pendukung program.",
+    "pearl": "Ketua RT, ketua RW, ustadz, dan tokoh masyarakat yang dikumpulkan oleh dokter merupakan sasaran sekunder promosi kesehatan, yaitu individu atau kelompok yang memiliki pengaruh sosial terhadap sasaran primer dan diharapkan turut menyampaikan pesan kesehatan."
+  },
+  {
+    "id": "ikm-100",
+    "stase": "IKM",
+    "topic": "Kohort prospektif",
+    "vignette": "Seorang dokter ingin mengetahui hubungan antara kebiasaan merokok dan kejadian eksaserbasi akut pada pasien PPOK. Peneliti merekrut 120 pasien PPOK dari poli paru RS dan membagi mereka menjadi kelompok yang masih merokok aktif dan kelompok yang sudah berhenti merokok. Kedua kelompok akan diikuti selama 5 tahun ke depan untuk mencatat frekuensi eksaserbasi akut. Apakah jenis desain penelitian yang paling tepat menggambarkan penelitian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kohort prospektif",
+        "note": "Tepat: Penelitian ini merupakan kohort prospektif. Peneliti mengidentifikasi subjek saat ini berdasarkan status paparan (masih merokok vs."
+      },
+      {
+        "key": "B",
+        "text": "Case-control",
+        "note": "Pilihan ini memulai dari outcome: peneliti mengidentifikasi kelompok yang mengalami eksaserbasi (kasus) dan yang tidak (kontrol), kemudian menelusuri riwayat paparan ke belakang. Arah penelitian berlawanan dengan kohort."
+      },
+      {
+        "key": "C",
+        "text": "Uji klinis acak",
+        "note": "Pilihan ini merupakan desain eksperimental di mana peneliti memberikan intervensi secara acak kepada subjek. Pada penelitian ini tidak ada intervensi yang diberikan; peneliti hanya mengamati paparan yang sudah ada secara alamiah (observasional)."
+      },
+      {
+        "key": "D",
+        "text": "Kohort retrospektif",
+        "note": "Pilihan ini juga mengelompokkan subjek berdasarkan status paparan, namun seluruh data (paparan dan outcome) diambil dari rekam medis atau database yang sudah ada. Pada penelitian ini subjek akan diikuti ke depan, bukan ditelusuri dari data lampau."
+      },
+      {
+        "key": "E",
+        "text": "Cross-sectional",
+        "note": "Pilihan ini mengukur paparan dan outcome secara bersamaan pada satu titik waktu. Tidak ada periode pengamatan ke depan sehingga tidak dapat menilai hubungan temporal antara paparan dan outcome."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Kohort prospektif",
+    "explanation": "Penelitian ini merupakan kohort prospektif. Peneliti mengidentifikasi subjek saat ini berdasarkan status paparan (masih merokok vs. sudah berhenti), kemudian mengikuti mereka ke depan secara real-time selama 5 tahun untuk mengamati outcome (eksaserbasi akut) yang belum terjadi. Arah pengumpulan data dari saat ini menuju masa depan merupakan ciri utama kohort prospektif.",
+    "pearl": "Penelitian ini merupakan kohort prospektif.",
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
+  },
+  {
+    "id": "ikm-104",
+    "stase": "IKM",
+    "topic": "Fortifikasi garam dengan iodin",
+    "vignette": "Seorang dokter baru ditempatkan di puskesmas daerah pegunungan terpencil. Data surveilans puskesmas menunjukkan prevalensi pembesaran kelenjar tiroid pada anak sekolah dasar mencapai 35%. Hasil survei gizi menemukan sebagian besar rumah tangga menggunakan garam curah tanpa fortifikasi iodin. Tidak ditemukan riwayat paparan zat goitrogenik dari lingkungan atau industri. Apakah intervensi kesehatan masyarakat yang paling tepat untuk mencegah kondisi ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fortifikasi garam dengan iodin",
+        "note": "Tepat: Kasus ini menunjukkan gambaran goiter endemik, yang didefinisikan bila prevalensi pembesaran tiroid pada anak usia sekolah di suatu daerah melebihi 5%."
+      },
+      {
+        "key": "B",
+        "text": "Suplementasi selenium pada anak sekolah",
+        "note": "Pilihan ini berperan sebagai kofaktor enzim deiodinase yang mengonversi T4 menjadi T3. Defisiensi selenium dapat memperberat efek kekurangan iodin, namun bukan penyebab utama goiter endemik dan bukan intervensi prioritas bila masalah dasarnya adalah defisiensi iodin."
+      },
+      {
+        "key": "C",
+        "text": "Skrining TSH tahunan pada seluruh masyarakat",
+        "note": "Pilihan ini merupakan langkah deteksi dini, bukan pencegahan primer. Skrining dapat mengidentifikasi individu dengan disfungsi tiroid, namun tanpa intervensi terhadap sumber defisiensi iodin, kasus baru akan terus muncul."
+      },
+      {
+        "key": "D",
+        "text": "Edukasi menghindari konsumsi sayuran goitrogenik",
+        "note": "Pilihan ini menargetkan zat goitrogen alami dalam makanan seperti tiosianat pada kubis dan singkong. Pada kasus ini tidak ditemukan paparan goitrogenik, dan kontribusi sayuran goitrogenik terhadap goiter endemik jauh lebih kecil dibandingkan defisiensi iodin."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian levotiroksin pada anak dengan pembesaran tiroid",
+        "note": "Pilihan ini merupakan terapi individual untuk hipotiroidisme, bukan intervensi pencegahan berbasis populasi. Levotiroksin mengganti hormon tiroid yang kurang, namun tidak mengatasi defisiensi iodin yang menjadi penyebab dasar goiter endemik di komunitas ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Fortifikasi garam dengan iodin",
+    "explanation": "Kasus ini menunjukkan gambaran goiter endemik, yang didefinisikan bila prevalensi pembesaran tiroid pada anak usia sekolah di suatu daerah melebihi 5%. Penyebab tersering di daerah pegunungan adalah defisiensi iodin akibat rendahnya kadar iodin dalam tanah dan air, yang dikonfirmasi oleh temuan bahwa masyarakat tidak mengonsumsi garam beriodin. Fortifikasi garam dengan iodin (universal salt iodization) merupakan strategi utama WHO untuk eliminasi gangguan akibat kekurangan iodin (GAKI). Intervensi ini bersifat populasi-luas, berkelanjutan, dan terbukti efektif menurunkan prevalensi goiter endemik karena langsung mengatasi akar masalah, yaitu asupan iodin yang tidak memadai.",
+    "pearl": "Kasus ini menunjukkan gambaran goiter endemik, yang didefinisikan bila prevalensi pembesaran tiroid pada anak usia sekolah di suatu daerah melebihi 5%."
   }
 ]
