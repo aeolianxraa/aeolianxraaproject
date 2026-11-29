@@ -2421,6 +2421,12 @@ function updateAuthUI() {
 
   const isUnverified = Boolean(currentUser && currentUser.emailVerified === false);
   const isVerifiedSignedIn = isUserVerified(currentUser);
+  const resendLoggedInBtn = $('btnLoggedInResendVerify');
+  if (resendLoggedInBtn) resendLoggedInBtn.classList.toggle('hidden', !isUnverified);
+  const nameInput = $('authDisplayNameInput');
+  if (nameInput && currentUser && !nameInput.value) {
+    nameInput.value = currentUser.displayName || '';
+  }
 
   if (unconfiguredBox) {
     unconfiguredBox.classList.toggle('hidden', configured);
@@ -2430,7 +2436,7 @@ function updateAuthUI() {
   if (topBtn) {
     topBtn.classList.remove('signed-in', 'sync-pending');
     if (isVerifiedSignedIn) {
-      const label = currentUser.email ? currentUser.email.split('@')[0] : 'Akun';
+      const label = (currentUser.displayName || '').trim() || (currentUser.email ? currentUser.email.split('@')[0] : 'Akun');
       if (syncStatus === 'error') {
         topBtn.textContent = '⚠️ Gagal Sync';
         topBtn.title = lastSyncErrorMsg || 'Sinkronisasi Cloud gagal — klik untuk lihat detail';
@@ -2947,6 +2953,7 @@ function initAuthAndSync() {
         const saved = await firebaseClient.updateDisplayName(newName);
         currentUser.displayName = saved;
         if ($('authUserEmail')) $('authUserEmail').textContent = `${saved} (${currentUser.email || ''})`;
+        updateAuthUI();
         showAuthFeedback(`Nama profil diubah menjadi "${saved}" ✅`, 'success');
         if (typeof syncDailyLeaderboard === 'function') syncDailyLeaderboard().catch(() => {});
       } catch (err) {
