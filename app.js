@@ -232,6 +232,19 @@ function loadStateFromLocal() {
   savedBank = safeJsonObject(localStorage.getItem(STORAGE_SAVED_BANK));
 }
 
+// One-time reset cache & Pernah Salah ke 0 di setiap device pengguna
+const ONE_TIME_RESET_KEY = 'uknpdpd_reset_wrong_20261129';
+if (localStorage.getItem(ONE_TIME_RESET_KEY) !== '1') {
+  localStorage.removeItem(STORAGE_WRONG);
+  localStorage.removeItem(STORAGE_WRONG_BANK);
+  localStorage.removeItem(STORAGE_CACHED_LABEL);
+  localStorage.removeItem('uknpdpd_bank_version');
+  localStorage.setItem(ONE_TIME_RESET_KEY, '1');
+  if ('caches' in window) {
+    caches.keys().then((keys) => keys.forEach((k) => caches.delete(k))).catch(() => {});
+  }
+}
+
 loadStateFromLocal();
 
 let timerInterval = null;
