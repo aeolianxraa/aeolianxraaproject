@@ -1,5 +1,5 @@
 import { firebaseConfig } from './firebase-config.js?v=24';
-import { createFirebaseClient, formatAuthError } from './firebase-client.js?v=42';
+import { createFirebaseClient, formatAuthError } from './firebase-client.js?v=44';
 import {
   STORAGE_KEYS,
   normalizeStreak,
@@ -2932,7 +2932,60 @@ function initAuthAndSync() {
   }
 
   if ($('btnAuthLogout')) {
-    const btnResendLoggedIn = $('btnLoggedInResendVerify');
+    const btnSaveName = $('btnSaveDisplayName');
+  if (btnSaveName) {
+    btnSaveName.onclick = async () => {
+      if (!firebaseClient || !currentUser) return;
+      const input = $('authDisplayNameInput');
+      const newName = (input?.value || '').trim();
+      if (!newName) {
+        showAuthFeedback('Masukkan nama profil terlebih dahulu.', 'error');
+        return;
+      }
+      btnSaveName.disabled = true;
+      try {
+        const saved = await firebaseClient.updateDisplayName(newName);
+        currentUser.displayName = saved;
+        if ($('authUserEmail')) $('authUserEmail').textContent = `${saved} (${currentUser.email || ''})`;
+        showAuthFeedback(`Nama profil diubah menjadi "${saved}" ✅`, 'success');
+        if (typeof syncDailyLeaderboard === 'function') syncDailyLeaderboard().catch(() => {});
+      } catch (err) {
+        showAuthFeedback(err?.userMessage || formatAuthError(err), 'error');
+      } finally {
+        btnSaveName.disabled = false;
+      }
+    };
+  }
+
+  const btnChangePwd = $('btnChangePassword');
+  if (btnChangePwd) {
+    btnChangePwd.onclick = async () => {
+      if (!firebaseClient || !currentUser) return;
+      const input = $('authNewPasswordInput');
+      const newPwd = input?.value || '';
+      if (newPwd.length < 6) {
+        showAuthFeedback('Password baru minimal 6 karakter.', 'error');
+        return;
+      }
+      btnChangePwd.disabled = true;
+      try {
+        await firebaseClient.changePassword(newPwd);
+        if (input) input.value = '';
+        showAuthFeedback('Password berhasil diperbarui ✅', 'success');
+      } catch (err) {
+        const code = String(err?.code || '');
+        if (code.includes('requires-recent-login')) {
+          showAuthFeedback('Demi keamanan, silakan Keluar lalu Masuk kembali terlebih dahulu sebelum mengganti password.', 'error');
+        } else {
+          showAuthFeedback(err?.userMessage || formatAuthError(err), 'error');
+        }
+      } finally {
+        btnChangePwd.disabled = false;
+      }
+    };
+  }
+
+  const btnResendLoggedIn = $('btnLoggedInResendVerify');
   if (btnResendLoggedIn) {
     btnResendLoggedIn.onclick = async () => {
       if (!firebaseClient || !currentUser) return;

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=43" />
+  <link rel="stylesheet" href="styles.css?v=44" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -610,6 +610,20 @@
           <p class="auth-hint" style="margin-bottom:14px;">
             Soal dikuasai, riwayat pernah salah, bookmark, streak harian, dan tema otomatis disinkronkan ke akun ini.
           </p>
+          <div class="auth-field" style="margin-bottom:10px;">
+            <label for="authDisplayNameInput" style="font-size:0.78rem;font-weight:700;color:var(--muted);display:block;margin-bottom:4px;">Nama Profil (tampil di Leaderboard)</label>
+            <div style="display:flex;gap:6px;">
+              <input id="authDisplayNameInput" type="text" maxlength="40" placeholder="Nama kamu (mis. dr. Raa)" style="flex:1;min-width:0;padding:9px 12px;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font-family:inherit;font-size:0.86rem;" />
+              <button id="btnSaveDisplayName" type="button" class="btn-secondary" style="white-space:nowrap;padding:9px 12px;font-size:0.82rem;">Simpan</button>
+            </div>
+          </div>
+          <div class="auth-field" style="margin-bottom:14px;">
+            <label for="authNewPasswordInput" style="font-size:0.78rem;font-weight:700;color:var(--muted);display:block;margin-bottom:4px;">Ganti Password (min. 6 karakter)</label>
+            <div style="display:flex;gap:6px;">
+              <input id="authNewPasswordInput" type="password" minlength="6" placeholder="Password baru..." autocomplete="new-password" style="flex:1;min-width:0;padding:9px 12px;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font-family:inherit;font-size:0.86rem;" />
+              <button id="btnChangePassword" type="button" class="btn-secondary" style="white-space:nowrap;padding:9px 12px;font-size:0.82rem;">Ganti</button>
+            </div>
+          </div>
           <div class="auth-actions-stack">
             <button id="btnSyncNow" type="button" class="btn-primary btn-full">🔄 Sinkronkan Sekarang</button>
             <button id="btnLoggedInResendVerify" type="button" class="btn-secondary btn-full">📩 Kirim Ulang Email Verifikasi</button>
@@ -628,6 +642,6 @@
     </div>
   </div>
 
-  <script type="module" src="app.js?v=43"></script>
+  <script type="module" src="app.js?v=44"></script>
 </body>
 </html>

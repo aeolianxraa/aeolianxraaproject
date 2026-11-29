@@ -371,6 +371,37 @@ export function createFirebaseClient(options = {}) {
     return rows.slice(0, maxCount);
   }
 
+  async function updateDisplayName(newName) {
+    const clean = String(newName || '').trim().slice(0, 40);
+    if (!clean) {
+      const err = new Error('Nama profil tidak boleh kosong.');
+      err.userMessage = 'Nama profil tidak boleh kosong.';
+      throw err;
+    }
+    const { authMod } = await requireReady();
+    const user = auth?.currentUser;
+    if (!user) throw new Error('Tidak ada akun yang sedang login.');
+    if (typeof authMod.updateProfile === 'function') {
+      await authMod.updateProfile(user, { displayName: clean });
+    }
+    return clean;
+  }
+
+  async function changePassword(newPassword) {
+    const pwd = String(newPassword || '');
+    if (pwd.length < 6) {
+      const err = new Error('Password minimal 6 karakter.');
+      err.userMessage = 'Password baru minimal 6 karakter.';
+      throw err;
+    }
+    const { authMod } = await requireReady();
+    const user = auth?.currentUser;
+    if (!user) throw new Error('Tidak ada akun yang sedang login.');
+    if (typeof authMod.updatePassword === 'function') {
+      await authMod.updatePassword(user, pwd);
+    }
+  }
+
   return {
     isConfigured,
     isReady,
@@ -382,6 +413,8 @@ export function createFirebaseClient(options = {}) {
     resetPassword,
     resendVerification,
     reloadUser,
+    updateDisplayName,
+    changePassword,
     fetchUserProgress,
     saveUserProgress,
     saveDailyLeaderboardEntry,
