@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=30" />
+  <link rel="stylesheet" href="styles.css?v=34" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -170,9 +170,48 @@
             <button class="mode-card mode-card-serious" data-mode="serious">
               <div class="mode-head">
                 <span class="mode-emoji">🛡️</span>
-                <strong>Mode Serius (120)</strong>
+                <strong>Mode Serius (3 Versi)</strong>
               </div>
-              <span>120 soal acak • 120 menit + Anti-Cheat. Pindah tab 3x = sesi langsung batal!</span>
+              <span>Pilih Lite (20), Medium (50), atau UKNPDPD (150) dengan Anti-Cheat &amp; Highlight.</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="panel-section hidden" id="seriousTierSection">
+          <label class="field-label">Pilih Versi Mode Serius</label>
+          <div class="serious-tier-grid" id="seriousTierGrid">
+            <button type="button" class="tier-card active" data-tier="lite">
+              <div class="tier-head">
+                <span class="tier-badge tier-lite">LITE</span>
+                <strong>20 Soal</strong>
+              </div>
+              <ul class="tier-specs">
+                <li>⏱️ 60 menit</li>
+                <li>🛡️ 10× Anti-Cheat</li>
+                <li>✦ 10× Highlight</li>
+              </ul>
+            </button>
+            <button type="button" class="tier-card" data-tier="medium">
+              <div class="tier-head">
+                <span class="tier-badge tier-medium">MEDIUM</span>
+                <strong>50 Soal</strong>
+              </div>
+              <ul class="tier-specs">
+                <li>⏱️ 100 menit</li>
+                <li>🛡️ 5× Anti-Cheat</li>
+                <li>✦ 5× Highlight</li>
+              </ul>
+            </button>
+            <button type="button" class="tier-card" data-tier="uknpdpd">
+              <div class="tier-head">
+                <span class="tier-badge tier-uknpdpd">UKNPDPD</span>
+                <strong>150 Soal</strong>
+              </div>
+              <ul class="tier-specs">
+                <li>⏱️ 200 menit</li>
+                <li>🛡️ 3× Anti-Cheat</li>
+                <li>✦ 3× Highlight</li>
+              </ul>
             </button>
           </div>
         </div>
@@ -280,14 +319,21 @@
     <!-- RESULT VIEW -->
     <main id="viewResult" class="view hidden">
       <section class="panel result-panel">
+        <div id="resultConfetti" class="result-confetti hidden" aria-hidden="true"></div>
         <div id="sadCheatBanner" class="sad-cheat-banner hidden">
           <div class="sad-face-wrap" aria-hidden="true">
             <span class="sad-face">😢</span>
             <span class="sad-tear tear-1">💧</span>
             <span class="sad-tear tear-2">💧</span>
           </div>
-          <div class="sad-cheat-title">Sesi Dibatalkan — Terdeteksi 3x Pindah Tab</div>
+          <div class="sad-cheat-title" id="sadCheatTitle">Sesi Dibatalkan — Terdeteksi Pindah Tab</div>
           <p class="sad-cheat-sub">Yah, pengerjaan dihentikan otomatis karena kamu tidak serius mengerjakan di Mode Serius. Yuk fokus lagi tanpa buka tab lain!</p>
+        </div>
+
+        <div id="seriousResultBanner" class="serious-result-banner hidden">
+          <div class="srb-emoji" id="srbEmoji" aria-hidden="true">🎉</div>
+          <div class="srb-title" id="srbTitle">Selamat, Kamu Lolos Passing Grade!</div>
+          <p class="srb-sub" id="srbSub"></p>
         </div>
 
         <div class="result-badge" id="resBadge">Sesi Selesai</div>
@@ -316,6 +362,9 @@
         </div>
 
         <div class="result-actions">
+          <button id="btnUpgradeUknpdpd" class="btn-upgrade hidden">🚀 Lanjut ke Versi UKNPDPD (150 Soal) →</button>
+          <button id="btnResultRetryWrong" class="btn-primary hidden">🎯 Kerjakan Ulang Soal Salah (Mode Latihan)</button>
+          <button id="btnResultOpenMateri" class="btn-secondary hidden">📚 Buka Ringkasan Materi</button>
           <button id="btnNextBatch" class="btn-primary hidden">Lanjut Batch Berikutnya →</button>
           <button id="btnReviewAll" class="btn-primary">Review Pembahasan</button>
           <button id="btnBackHome" class="btn-secondary">Kembali ke Beranda</button>
@@ -533,6 +582,6 @@
     </div>
   </div>
 
-  <script type="module" src="app.js?v=33"></script>
+  <script type="module" src="app.js?v=34"></script>
 </body>
 </html>

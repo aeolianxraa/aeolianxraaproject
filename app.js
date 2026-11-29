@@ -39,10 +39,100 @@ const STORAGE_THEME = STORAGE_KEYS.THEME;
 const STORAGE_CACHED_LABEL = STORAGE_KEYS.CACHED_LABEL;
 
 const TRYOUT_TARGET = 100;
-const SERIOUS_TARGET = 120;
-const SERIOUS_DURATION_SECONDS = 120 * 60; // 120 menit
-const SERIOUS_MAX_HIGHLIGHT = 5;
-const MAX_CHEAT_STRIKES = 3;
+const SERIOUS_TIERS = {
+  lite: {
+    key: 'lite',
+    name: 'Versi Lite',
+    count: 20,
+    durationMin: 60,
+    durationSec: 60 * 60,
+    maxCheat: 10,
+    maxHighlight: 10
+  },
+  medium: {
+    key: 'medium',
+    name: 'Versi Medium',
+    count: 50,
+    durationMin: 100,
+    durationSec: 100 * 60,
+    maxCheat: 5,
+    maxHighlight: 5
+  },
+  uknpdpd: {
+    key: 'uknpdpd',
+    name: 'Versi UKNPDPD',
+    count: 150,
+    durationMin: 200,
+    durationSec: 200 * 60,
+    maxCheat: 3,
+    maxHighlight: 3
+  }
+};
+let selectedSeriousTier = 'lite';
+let lastSessionWrongQuestions = [];
+
+function getSeriousTier() {
+  return SERIOUS_TIERS[selectedSeriousTier] || SERIOUS_TIERS.lite;
+}
+
+function playResultAudio(kind) {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    const ctx = new AudioCtx();
+    const now = ctx.currentTime;
+    const playNote = (freq, start, dur, type = 'triangle', vol = 0.14) => {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now + start);
+      gain.gain.setValueAtTime(0.001, now + start);
+      gain.gain.exponentialRampToValueAtTime(vol, now + start + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now + start);
+      osc.stop(now + start + dur + 0.02);
+    };
+    if (kind === 'pass') {
+      // Celebratory major fanfare arpeggio (C5-E5-G5-C6 + chord)
+      playNote(523.25, 0.0, 0.22, 'triangle', 0.16);
+      playNote(659.25, 0.14, 0.22, 'triangle', 0.16);
+      playNote(783.99, 0.28, 0.24, 'triangle', 0.17);
+      playNote(1046.5, 0.44, 0.65, 'triangle', 0.20);
+      playNote(659.25, 0.44, 0.65, 'sine', 0.10);
+      playNote(783.99, 0.44, 0.65, 'sine', 0.10);
+    } else if (kind === 'fail') {
+      // Warm gentle encouraging cadence (A4-G4-E4-G4)
+      playNote(440.0, 0.0, 0.28, 'sine', 0.12);
+      playNote(392.0, 0.22, 0.28, 'sine', 0.12);
+      playNote(329.63, 0.44, 0.32, 'sine', 0.12);
+      playNote(392.0, 0.72, 0.55, 'triangle', 0.13);
+    } else if (kind === 'highlight') {
+      playNote(880.0, 0.0, 0.12, 'sine', 0.09);
+      playNote(1174.66, 0.08, 0.16, 'sine', 0.08);
+    }
+    setTimeout(() => ctx.close().catch(() => {}), 2000);
+  } catch (_) {}
+}
+
+function launchConfetti() {
+  const wrap = $('resultConfetti');
+  if (!wrap) return;
+  wrap.innerHTML = '';
+  wrap.classList.remove('hidden');
+  const colors = ['#38bdf8', '#22c55e', '#f59e0b', '#ec4899', '#a855f7', '#facc15'];
+  for (let i = 0; i < 42; i++) {
+    const piece = document.createElement('span');
+    piece.className = 'confetti-piece';
+    piece.style.left = `${Math.random() * 100}%`;
+    piece.style.background = colors[i % colors.length];
+    piece.style.animationDelay = `${(Math.random() * 0.9).toFixed(2)}s`;
+    piece.style.animationDuration = `${(2.0 + Math.random() * 1.4).toFixed(2)}s`;
+    piece.style.transform = `rotate(${Math.floor(Math.random() * 360)}deg)`;
+    wrap.appendChild(piece);
+  }
+}
 
 let manifest = null;
 let fallbackQuestions = null; // Hanya dipakai jika manifest.json belum ada
@@ -677,16 +767,23 @@ function renderHomeContent() {
     }
   } else {
     $('batchSection').classList.add('hidden');
-    const target = selectedMode === 'serious' ? SERIOUS_TARGET : TRYOUT_TARGET;
+    if ($('seriousTierSection')) {
+      $('seriousTierSection').classList.toggle('hidden', selectedMode !== 'serious');
+    }
+    const tier = getSeriousTier();
+    const target = selectedMode === 'serious' ? tier.count : TRYOUT_TARGET;
     const actualCount = Math.min(target, totalQ);
-    const modeLabel = selectedMode === 'serious' ? 'Mode Serius (Anti-Cheat)' : 'Tryout CBT';
+    const modeLabel = selectedMode === 'serious' ? `Mode Serius ${tier.name}` : 'Tryout CBT';
     $('tryoutInfoText').textContent = selectedMode === 'serious'
-      ? `🛡️ Mengambil ${actualCount} soal acak lintas stase (batas waktu 120 menit). Dilarang berpindah tab/keluar layar — 3x pelanggaran langsung membatalkan sesi.`
+      ? `🛡️ ${tier.name}: ${actualCount} soal acak lintas stase • ${tier.durationMin} menit • Maks ${tier.maxCheat}× Anti-Cheat • ${tier.maxHighlight}× Bantuan Highlight. Passing grade 60%.`
       : `⏱️ Mengambil ${actualCount} soal acak lintas stase (${actualCount} menit). Soal diunduh sekali untuk sesi ini lalu bisa dikerjakan offline.`;
     $('btnStart').textContent = actualCount > 0
       ? `Mulai ${modeLabel} (${actualCount} Soal) →`
       : 'Bank Soal Masih Kosong';
     $('btnStart').disabled = actualCount === 0;
+  }
+  if (isPractice && $('seriousTierSection')) {
+    $('seriousTierSection').classList.add('hidden');
   }
 }
 
@@ -728,8 +825,9 @@ async function startSession(overrideBatch = null) {
         };
       }
     } else {
-      const target = selectedMode === 'serious' ? SERIOUS_TARGET : TRYOUT_TARGET;
-      const label = selectedMode === 'serious' ? `Serius (${target})` : `Tryout (${target})`;
+      const tier = getSeriousTier();
+      const target = selectedMode === 'serious' ? tier.count : TRYOUT_TARGET;
+      const label = selectedMode === 'serious' ? `Serius ${tier.name} (${target})` : `Tryout (${target})`;
       sessionQuestions = await buildRandomCrossStaseSession(target, label);
     }
   } catch (err) {
@@ -760,8 +858,9 @@ async function startSession(overrideBatch = null) {
   seriousHighlightedIds = new Set();
 
   if (selectedMode === 'cbt' || selectedMode === 'serious') {
+    const tier = getSeriousTier();
     secondsLeft = selectedMode === 'serious'
-      ? SERIOUS_DURATION_SECONDS
+      ? tier.durationSec
       : sessionQuestions.length * 60;
     updateTimerDisplay();
     $('timerBadge').classList.remove('hidden');
@@ -777,7 +876,8 @@ async function startSession(overrideBatch = null) {
   }
 
   if (selectedMode === 'serious') {
-    $('cheatBadge').textContent = `🛡️ 0/${MAX_CHEAT_STRIKES}`;
+    const tier = getSeriousTier();
+    $('cheatBadge').textContent = `🛡️ 0/${tier.maxCheat}`;
     $('cheatBadge').classList.remove('hidden');
     $('btnPause').classList.remove('hidden');
   } else {
@@ -801,17 +901,18 @@ function handleCheatViolation() {
   if (now - lastCheatTime < 1200) return; // debounce blur + visibilitychange
   lastCheatTime = now;
 
+  const maxCheat = getSeriousTier().maxCheat;
   cheatStrikes++;
-  $('cheatBadge').textContent = `🛡️ ${cheatStrikes}/${MAX_CHEAT_STRIKES}`;
+  $('cheatBadge').textContent = `🛡️ ${cheatStrikes}/${maxCheat}`;
 
-  if (cheatStrikes >= MAX_CHEAT_STRIKES) {
+  if (cheatStrikes >= maxCheat) {
     $('cheatModal').classList.add('hidden');
     finishSession({ abortedByCheat: true });
     return;
   }
 
-  const remaining = MAX_CHEAT_STRIKES - cheatStrikes;
-  $('cheatCountPill').textContent = `PERINGATAN ${cheatStrikes} / ${MAX_CHEAT_STRIKES}`;
+  const remaining = maxCheat - cheatStrikes;
+  $('cheatCountPill').textContent = `PERINGATAN ${cheatStrikes} / ${maxCheat}`;
   $('cheatWarnNote').textContent = remaining === 1
     ? 'PERINGATAN TERAKHIR! Sekali lagi pindah tab, sesi langsung dibatalkan otomatis.'
     : `Sisa kesempatan: ${remaining}x lagi sebelum sesi dibatalkan otomatis.`;
@@ -872,8 +973,9 @@ function renderQuestion() {
   if (showCombo) $('comboBadge').textContent = `🔥 ${comboCount} beruntun`;
 
   if (isSeriousActive) {
-    const remainingHl = Math.max(0, SERIOUS_MAX_HIGHLIGHT - seriousHighlightedIds.size);
-    $('btnHighlight').textContent = `✦ Highlight (${remainingHl}/${SERIOUS_MAX_HIGHLIGHT})`;
+    const maxHl = getSeriousTier().maxHighlight;
+    const remainingHl = Math.max(0, maxHl - seriousHighlightedIds.size);
+    $('btnHighlight').textContent = `✦ Highlight (${remainingHl}/${maxHl})`;
     $('btnHighlight').disabled = !showHighlight && remainingHl === 0;
   } else {
     $('btnHighlight').textContent = '✦ Highlight';
@@ -957,6 +1059,7 @@ function finishSession(opts = {}) {
   clearInterval(timerInterval);
 
   let correct = 0;
+  lastSessionWrongQuestions = [];
   sessionQuestions.forEach((q) => {
     if (answers[q.id] === q.answer) {
       correct++;
@@ -964,11 +1067,14 @@ function finishSession(opts = {}) {
       delete wrongBank[q.id];
       masteredIds.add(q.id);
       masteredStaseMap[q.id] = q.stase || 'Umum';
-    } else if (answers[q.id]) {
-      wrongIds.add(q.id);
-      wrongBank[q.id] = q;
-      masteredIds.delete(q.id);
-      delete masteredStaseMap[q.id];
+    } else {
+      lastSessionWrongQuestions.push(q);
+      if (answers[q.id]) {
+        wrongIds.add(q.id);
+        wrongBank[q.id] = q;
+        masteredIds.delete(q.id);
+        delete masteredStaseMap[q.id];
+      }
     }
   });
   saveLocal();
@@ -987,27 +1093,77 @@ function finishSession(opts = {}) {
   const ring = $('scoreRing');
   ring.style.setProperty('--pct', `${pct}%`);
 
+  const tier = getSeriousTier();
+  const srb = $('seriousResultBanner');
+  const confetti = $('resultConfetti');
+  const btnUpgrade = $('btnUpgradeUknpdpd');
+  const btnRetryWrong = $('btnResultRetryWrong');
+  const btnOpenMateri = $('btnResultOpenMateri');
+
+  if (confetti) {
+    confetti.innerHTML = '';
+    confetti.classList.add('hidden');
+  }
+  if (srb) {
+    srb.classList.add('hidden');
+    srb.classList.remove('srb-pass', 'srb-fail');
+  }
+  if (btnUpgrade) btnUpgrade.classList.add('hidden');
+  if (btnRetryWrong) btnRetryWrong.classList.add('hidden');
+  if (btnOpenMateri) btnOpenMateri.classList.add('hidden');
+
   if (abortedByCheat) {
     $('sadCheatBanner').classList.remove('hidden');
+    if ($('sadCheatTitle')) {
+      $('sadCheatTitle').textContent = `Sesi Dibatalkan — Terdeteksi ${tier.maxCheat}× Pindah Tab`;
+    }
     ring.style.setProperty('--ring-color', 'var(--danger)');
-    $('resBadge').textContent = 'Sesi Dibatalkan (Anti-Cheat)';
+    $('resBadge').textContent = `Sesi Dibatalkan (${tier.name})`;
     $('resTitle').textContent = 'Yah, Kurang Serius Nih...';
-    $('resSummary').textContent = `Pengerjaan dihentikan pada pelanggaran ke-3. Skor sementara kamu: ${correct} benar dari ${total} soal.`;
+    $('resSummary').textContent = `Pengerjaan dihentikan pada pelanggaran ke-${tier.maxCheat}. Skor sementara kamu: ${correct} benar dari ${total} soal.`;
+    playResultAudio('fail');
   } else {
     $('sadCheatBanner').classList.add('hidden');
     $('resSummary').textContent = `Kamu menjawab benar ${correct} dari ${total} soal pada sesi ini.`;
-    if (pct >= 80) {
+    if (pct >= 60) {
       ring.style.setProperty('--ring-color', 'var(--success)');
-      $('resBadge').textContent = 'Kompeten • Siap One Shot';
-      $('resTitle').textContent = 'Mantap, Pertahankan!';
-    } else if (pct >= 60) {
-      ring.style.setProperty('--ring-color', 'var(--warn)');
-      $('resBadge').textContent = 'Cukup Baik';
-      $('resTitle').textContent = 'Sedikit Lagi Tembus Target!';
+      $('resBadge').textContent = selectedMode === 'serious'
+        ? `LULUS • Mode Serius ${tier.name}`
+        : (pct >= 80 ? 'Kompeten • Siap One Shot' : 'Lulus Passing Grade');
+      $('resTitle').textContent = '🎉 Selamat, Kamu Lolos!';
+      if (srb) {
+        srb.classList.add('srb-pass');
+        srb.classList.remove('hidden');
+        $('srbEmoji').textContent = pct >= 80 ? '🏆' : '🎉';
+        $('srbTitle').textContent = 'Selamat, Kamu Lolos Passing Grade (≥ 60%)!';
+        $('srbSub').textContent = selectedMode === 'serious' && tier.key !== 'uknpdpd'
+          ? `Keren! Kamu menaklukkan Mode Serius ${tier.name} dengan akurasi ${pct}%. Siap naik level ke simulasi penuh Versi UKNPDPD (150 soal)?`
+          : `Mantap! Akurasi ${pct}% sudah menembus batas kelulusan. Pertahankan konsistensinya sampai hari H One Shot!`;
+      }
+      if (selectedMode === 'serious' && (tier.key === 'lite' || tier.key === 'medium') && btnUpgrade) {
+        btnUpgrade.classList.remove('hidden');
+      }
+      launchConfetti();
+      playResultAudio('pass');
     } else {
       ring.style.setProperty('--ring-color', 'var(--danger)');
-      $('resBadge').textContent = 'Perlu Review';
-      $('resTitle').textContent = 'Yuk Bedah Pembahasannya';
+      $('resBadge').textContent = selectedMode === 'serious'
+        ? `Belum Lolos • Mode Serius ${tier.name}`
+        : 'Belum Menyentuh Passing Grade';
+      $('resTitle').textContent = '💪 Tetap Semangat, Kamu Pasti Bisa!';
+      if (srb) {
+        srb.classList.add('srb-fail');
+        srb.classList.remove('hidden');
+        $('srbEmoji').textContent = '💪';
+        $('srbTitle').textContent = 'Belum Menyentuh Passing Grade (60%) — Jangan Menyerah!';
+        $('srbSub').textContent = `Setiap kesalahan hari ini adalah poin aman saat ujian nanti. Yuk buka Ringkasan Materi atau kerjakan ulang ${lastSessionWrongQuestions.length} soal yang salah di Mode Latihan!`;
+      }
+      if (btnOpenMateri) btnOpenMateri.classList.remove('hidden');
+      if (btnRetryWrong && lastSessionWrongQuestions.length > 0) {
+        btnRetryWrong.textContent = `🎯 Kerjakan Ulang ${lastSessionWrongQuestions.length} Soal Salah (Mode Latihan)`;
+        btnRetryWrong.classList.remove('hidden');
+      }
+      playResultAudio('fail');
     }
   }
 
@@ -1152,15 +1308,65 @@ function bindEvents() {
     renderQuestion();
   };
 
+  document.querySelectorAll('.tier-card').forEach((card) => {
+    card.onclick = () => {
+      document.querySelectorAll('.tier-card').forEach((c) => c.classList.remove('active'));
+      card.classList.add('active');
+      selectedSeriousTier = card.dataset.tier || 'lite';
+      renderHomeContent();
+    };
+  });
+
+  if ($('btnUpgradeUknpdpd')) {
+    $('btnUpgradeUknpdpd').onclick = () => {
+      selectedMode = 'serious';
+      selectedSeriousTier = 'uknpdpd';
+      document.querySelectorAll('.mode-card').forEach((c) => c.classList.toggle('active', c.dataset.mode === 'serious'));
+      document.querySelectorAll('.tier-card').forEach((c) => c.classList.toggle('active', c.dataset.tier === 'uknpdpd'));
+      startSession();
+    };
+  }
+
+  if ($('btnResultOpenMateri')) {
+    $('btnResultOpenMateri').onclick = () => {
+      openMateriList();
+    };
+  }
+
+  if ($('btnResultRetryWrong')) {
+    $('btnResultRetryWrong').onclick = () => {
+      if (!lastSessionWrongQuestions.length) return;
+      selectedMode = 'practice';
+      activeBatchMeta = null;
+      sessionQuestions = [...lastSessionWrongQuestions];
+      currentIndex = 0;
+      answers = {};
+      flagged = new Set();
+      isReviewing = false;
+      isSessionActive = true;
+      showHighlight = false;
+      comboCount = 0;
+      cheatStrikes = 0;
+      isPaused = false;
+      $('timerBadge').classList.add('hidden');
+      $('cheatBadge').classList.add('hidden');
+      $('btnPause').classList.add('hidden');
+      showView('viewQuiz');
+      renderQuestion();
+    };
+  }
+
   $('btnHighlight').onclick = () => {
     const q = sessionQuestions[currentIndex];
     if (!q) return;
     if (selectedMode === 'serious' && !isReviewing) {
+      const maxHl = getSeriousTier().maxHighlight;
       if (seriousHighlightedIds.has(q.id)) {
         showHighlight = !showHighlight;
-      } else if (seriousHighlightedIds.size < SERIOUS_MAX_HIGHLIGHT) {
+      } else if (seriousHighlightedIds.size < maxHl) {
         seriousHighlightedIds.add(q.id);
         showHighlight = true;
+        playResultAudio('highlight');
       } else {
         return;
       }
