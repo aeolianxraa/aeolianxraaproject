@@ -1,0 +1,759 @@
+[
+  {
+    "id": "ikm-051",
+    "stase": "IKM",
+    "vignette": "Seorang dokter kepala puskesmas menemukan peningkatan kasus cedera kepala akibat kecelakaan lalu lintas di wilayah kerjanya dalam 3 bulan terakhir. Sebagian besar korban adalah pengendara sepeda motor yang tidak memakai helm. Dokter tersebut kemudian menemui camat dan meminta agar dibuat peraturan serta rambu wajib helm di seluruh jalan wilayah kecamatan. Apakah strategi promosi kesehatan yang dilakukan oleh dokter tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Advokasi",
+        "note": "Tepat: Kasus ini menunjukkan gambaran advokasi, yaitu upaya terencana untuk memperoleh komitmen dan dukungan dari pihak yang berwenang membuat kebijakan. Dokter mendatangi camat sebagai penentu kebijakan di wilayah kecamatan, d"
+      },
+      {
+        "key": "B",
+        "text": "Komunikasi, informasi, dan edukasi",
+        "note": "Pilihan ini merupakan metode penyampaian pesan kesehatan seperti penyuluhan atau pemasangan poster. Metode ini digunakan dalam pemberdayaan dan bukan termasuk strategi promosi kesehatan tersendiri."
+      },
+      {
+        "key": "C",
+        "text": "Kemitraan",
+        "note": "Pilihan ini merupakan kerja sama setara dengan pihak lain yang saling menguntungkan, misalnya dengan kepolisian atau produsen helm. Pada kasus ini dokter meminta dibuatkan aturan, bukan membagi peran dan sumber daya."
+      },
+      {
+        "key": "D",
+        "text": "Pemberdayaan masyarakat",
+        "note": "Pilihan ini merupakan proses pemberian informasi secara terus-menerus agar masyarakat tahu, mau, dan mampu berperilaku sehat, dikenal juga sebagai empowerment. Sasarannya langsung pengendara sepeda motor, bukan pejabat wilayah."
+      },
+      {
+        "key": "E",
+        "text": "Bina suasana",
+        "note": "Pilihan ini merupakan upaya menciptakan lingkungan sosial yang mendorong masyarakat berperilaku sehat, dikenal juga sebagai social support. Contohnya meminta tokoh agama atau ketua RW menjadi panutan dan mengimbau warga memakai helm."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Advokasi",
+    "explanation": "Kasus ini menunjukkan gambaran advokasi, yaitu upaya terencana untuk memperoleh komitmen dan dukungan dari pihak yang berwenang membuat kebijakan. Dokter mendatangi camat sebagai penentu kebijakan di wilayah kecamatan, dan hasil yang diminta berupa peraturan wajib helm. Berdasarkan Kepmenkes No. 1114 Tahun 2005 tentang Pedoman Pelaksanaan Promosi Kesehatan di Daerah, strategi promosi kesehatan dibedakan menurut sasarannya: • Pemberdayaan ditujukan kepada sasaran primer, yaitu individu, keluarga, dan masyarakat yang diharapkan berubah perilakunya. • Bina suasana ditujukan kepada sasaran sekunder, yaitu tokoh masyarakat, tokoh agama, dan media yang membentuk opini lingkungan. • Advokasi ditujukan kepada sasaran tersier, yaitu pembuat kebijakan dan penyandang dana. • Kemitraan memperkuat ketiga strategi tersebut melalui kerja sama dengan pihak lain. Cara membedakannya adalah dengan melihat siapa sasarannya dan apa hasil yang diharapkan. Ha"
+  },
+  {
+    "id": "ikm-052",
+    "stase": "IKM",
+    "vignette": "Perempuan, usia 56 tahun, datang ke puskesmas dengan keluhan luka di pergelangan kaki kiri sisi dalam yang tidak sembuh sejak 3 bulan. Pasien bekerja sebagai pedagang di pasar dan luka serupa di tempat yang sama pernah sembuh satu tahun yang lalu. Pemeriksaan fisik didapatkan ulkus dangkal bertepi ireguler dengan dasar jaringan granulasi di atas maleolus medial. Kulit di sekitar ulkus tampak hiperpigmentasi dan terdapat varises pada tungkai kiri. Pulsasi arteri dorsalis pedis teraba kuat. Apakah edukasi yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Menggunakan balutan kompresi pada tungkai",
+        "note": "Tepat: Pasien menunjukkan gambaran ulkus venosum akibat insufisiensi vena kronik. Adanya ulkus dangkal rekuren di atas maleolus medial dengan hiperpigmentasi kulit dan varises mengarah ke diagnosis ini. Pulsasi arteri yang tera"
+      },
+      {
+        "key": "B",
+        "text": "Menghindari berjalan untuk mencegah varises bertambah",
+        "note": "Pilihan ini keliru karena berjalan mengaktifkan pompa otot betis yang membantu aliran balik vena. Yang perlu dihindari adalah berdiri atau duduk lama tanpa bergerak."
+      },
+      {
+        "key": "C",
+        "text": "Menutup luka dengan kasa kering agar luka tetap kering",
+        "note": "Pilihan ini bertentangan dengan prinsip moist wound healing. Kasa kering melekat pada dasar luka dan merusak jaringan granulasi saat dilepas."
+      },
+      {
+        "key": "D",
+        "text": "Mengganti verban setiap 7 hari",
+        "note": "Pilihan ini bukan edukasi utama karena frekuensi penggantian balutan ditentukan oleh jumlah eksudat dan jenis balutan. Balutan yang basah dan dibiarkan lama menyebabkan maserasi kulit di sekitar ulkus."
+      },
+      {
+        "key": "E",
+        "text": "Minum antibiotik hingga luka sembuh",
+        "note": "Pilihan ini hanya diindikasikan bila terdapat tanda infeksi seperti selulitis, pus, atau demam. Pemberian rutin tidak mempercepat penyembuhan dan meningkatkan risiko resistansi."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Menggunakan balutan kompresi pada tungkai",
+    "explanation": "Pasien menunjukkan gambaran ulkus venosum akibat insufisiensi vena kronik. Adanya ulkus dangkal rekuren di atas maleolus medial dengan hiperpigmentasi kulit dan varises mengarah ke diagnosis ini. Pulsasi arteri yang teraba kuat menyingkirkan ulkus arteri. Inkompetensi katup vena menyebabkan refluks darah, sehingga terjadi hipertensi vena pada tungkai bawah. Akibatnya, eritrosit dan fibrinogen keluar dari kapiler. Deposit hemosiderin menimbulkan hiperpigmentasi, sedangkan fibrin perikapiler menghambat difusi oksigen sehingga kulit mengalami hipoksia dan terbentuk ulkus. Terapi kompresi merupakan tata laksana utama ulkus venosum karena mengatasi hipertensi vena yang mendasarinya. Kompresi mempercepat penyembuhan ulkus dan tetap dilanjutkan setelah ulkus sembuh untuk mencegah rekurensi. Sebelum kompresi diberikan, insufisiensi arteri perlu disingkirkan."
+  },
+  {
+    "id": "ikm-053",
+    "stase": "IKM",
+    "vignette": "Perempuan, usia 66 tahun, datang ke puskesmas dengan keluhan punggung makin membungkuk dan tinggi badan berkurang 4 cm dalam 3 tahun terakhir. Pasien menopause 15 tahun yang lalu. Pemeriksaan fisik menunjukkan kifosis torakal tanpa nyeri tekan. Rontgen vertebra menunjukkan penurunan densitas korpus vertebra dengan fraktur kompresi berbentuk baji pada T8 dan T9, serta celah diskus yang masih baik. Kadar kalsium, fosfat, alkali fosfatase, dan LED dalam batas normal. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Osteoporosis",
+        "note": "Tepat: Pasien menunjukkan gambaran osteoporosis pascamenopause. Adanya kifosis progresif dengan penurunan densitas dan fraktur kompresi vertebra pada perempuan yang sudah lama menopause mengarah ke diagnosis ini. Kifosis toraka"
+      },
+      {
+        "key": "B",
+        "text": "Spondilitis tuberkulosis",
+        "note": "Keadaan ini merusak korpus vertebra bagian anterior beserta diskus, maka celah diskus menyempit. Kifosis yang terbentuk bersudut tajam berupa gibbus, disertai nyeri, gejala konstitusional, dan LED meningkat."
+      },
+      {
+        "key": "C",
+        "text": "Mieloma multipel",
+        "note": "Keadaan ini juga menimbulkan osteopenia dan fraktur kompresi vertebra pada usia lanjut. Pembedanya adalah nyeri tulang, anemia, hiperkalsemia, gangguan ginjal, dan LED yang sangat tinggi."
+      },
+      {
+        "key": "D",
+        "text": "Osteomalasia",
+        "note": "Keadaan ini merupakan gangguan mineralisasi tulang akibat defisiensi vitamin D. Gambaran khasnya adalah nyeri tulang difus dan kelemahan otot proksimal, dengan kalsium dan fosfat rendah serta alkali fosfatase meningkat."
+      },
+      {
+        "key": "E",
+        "text": "Osteoartritis vertebra",
+        "note": "Keadaan ini merupakan proses degeneratif pada sendi dan diskus, dengan keluhan utama nyeri punggung mekanik. Rontgen menunjukkan osteofit, penyempitan celah diskus, dan sklerosis subkondral, bukan penurunan densitas tulang."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Osteoporosis",
+    "explanation": "Pasien menunjukkan gambaran osteoporosis pascamenopause. Adanya kifosis progresif dengan penurunan densitas dan fraktur kompresi vertebra pada perempuan yang sudah lama menopause mengarah ke diagnosis ini. Kifosis torakal pada pasien ini dikenal sebagai Dowager's hump. Defisiensi estrogen meningkatkan aktivitas osteoklas, maka resorpsi tulang melebihi pembentukan, terutama pada tulang trabekular seperti korpus vertebra. Bagian anterior korpus menanggung beban terbesar dan kolaps lebih dulu, akibatnya vertebra berbentuk baji dan tulang belakang melengkung ke depan disertai berkurangnya tinggi badan. Pada osteoporosis massa tulang berkurang tetapi mineralisasinya normal, maka kadar kalsium, fosfat, dan alkali fosfatase tetap normal. Temuan ini menjadi pembeda utama dari penyakit tulang metabolik lain. Diagnosis dipastikan dengan DXA, yaitu T-score -2,5 atau lebih rendah."
+  },
+  {
+    "id": "ikm-054",
+    "stase": "IKM",
+    "vignette": "Anak perempuan, usia 2 tahun, dibawa ibunya ke puskesmas dengan keluhan diare yang sudah berulang 4 kali dalam 3 bulan terakhir. Pemeriksaan antropometri menunjukkan BB/PB di antara -3 SD dan -2 SD. Kunjungan rumah menunjukkan keluarga memakai air sungai yang tidak dimasak untuk minum, tidak memiliki jamban, dan anak sehari-hari makan nasi dengan kuah sayur. Kepala puskesmas kemudian membagi tugas penanganan kasus ini kepada tim lintas profesi. Apakah intervensi yang paling tepat dilakukan oleh tenaga gizi puskesmas?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Melakukan inspeksi kesehatan lingkungan di rumah pasien",
+        "note": "Pilihan ini merupakan tugas tenaga sanitasi lingkungan, yaitu menilai sumber air, jamban, dan pengelolaan limbah di rumah pasien. Hasilnya kemudian menjadi dasar saran perbaikan lingkungan bagi keluarga."
+      },
+      {
+        "key": "B",
+        "text": "Menyediakan sumber air bersih dan pangan bergizi bagi keluarga",
+        "note": "Pilihan ini merupakan intervensi gizi sensitif yang memerlukan anggaran dan pembangunan sarana. Pelaksananya adalah pemerintah desa dan dinas terkait melalui kerja sama lintas sektor, bukan tenaga gizi."
+      },
+      {
+        "key": "C",
+        "text": "Melakukan pemicuan stop buang air besar sembarangan di lingkungan pasien",
+        "note": "Pilihan ini merupakan kegiatan pemberdayaan masyarakat dalam program STBM yang dipimpin oleh tenaga sanitasi lingkungan dan promosi kesehatan. Sasarannya adalah perubahan perilaku satu komunitas, bukan asuhan gizi pada satu anak."
+      },
+      {
+        "key": "D",
+        "text": "Menegakkan diagnosis dan meresepkan zinc serta oralit",
+        "note": "Pilihan ini merupakan kewenangan dokter sebagai bagian dari tata laksana diare pada anak. Tenaga gizi tidak berwenang menegakkan diagnosis atau meresepkan obat."
+      },
+      {
+        "key": "E",
+        "text": "Memberikan konseling pemberian makan kepada orang tua dan memantau pertumbuhan anak",
+        "note": "Tepat: Pasien menunjukkan gambaran gizi kurang dengan diare berulang yang berkaitan dengan sanitasi lingkungan dan pola makan yang buruk. Masalah ini memiliki beberapa penyebab sekaligus, sehingga penanganannya dibagi sesuai ke"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Memberikan konseling pemberian makan kepada orang tua dan memanta",
+    "explanation": "Pasien menunjukkan gambaran gizi kurang dengan diare berulang yang berkaitan dengan sanitasi lingkungan dan pola makan yang buruk. Masalah ini memiliki beberapa penyebab sekaligus, sehingga penanganannya dibagi sesuai kewenangan tiap profesi di puskesmas. Tenaga gizi berwenang atas asuhan gizi, maka intervensinya adalah konseling pemberian makan kepada orang tua dan pemantauan pertumbuhan anak. Diare dan malnutrisi saling memperberat dalam satu siklus. Diare menurunkan asupan makan dan penyerapan zat gizi sehingga berat badan anak turun, kemudian malnutrisi menurunkan daya tahan tubuh dan memperlambat pemulihan mukosa usus. Akibatnya, anak lebih mudah terkena diare berikutnya, sehingga siklus ini harus diputus dari sisi gizi dan dari sisi lingkungan secara bersamaan. Upaya dari sisi gizi yang dilakukan langsung oleh tenaga kesehatan disebut intervensi gizi spesifik, misalnya konseling pemberian makan, pemberian makanan tambahan, dan pem"
+  },
+  {
+    "id": "ikm-055",
+    "stase": "IKM",
+    "vignette": "Seorang dokter puskesmas akan memberikan penyuluhan tentang stroke pada kegiatan posyandu lansia. Dokter ingin menampilkan kasus seorang pasien laki-laki berusia 68 tahun, lengkap dengan nama, diagnosis, dan terapi yang diterima. Pasien dalam kondisi stabil, sadar penuh, dan dapat berkomunikasi dengan baik. Dokter kemudian meminta izin kepada anak pasien yang mendampingi dan disetujui, namun dokter tidak meminta izin kepada pasien. Apakah sikap yang paling tepat terkait penggunaan data pasien tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Data dapat digunakan setelah identitas pasien dihilangkan",
+        "note": "Tepat: Kasus ini menunjukkan gambaran pembukaan rahasia kesehatan tanpa persetujuan pasien, karena izin hanya diperoleh dari anak pasien. Pasien sadar penuh dan dapat berkomunikasi dengan baik, sehingga pasien cakap untuk memut"
+      },
+      {
+        "key": "B",
+        "text": "Data dapat digunakan lengkap karena sudah disetujui oleh anak pasien",
+        "note": "Pilihan ini keliru karena anak baru berwenang memberikan persetujuan bila pasien tidak cakap, misalnya pada penurunan kesadaran atau demensia berat. Pasien ini masih mampu memutuskan sendiri, sehingga izin anak tidak dapat mewakilinya."
+      },
+      {
+        "key": "C",
+        "text": "Data dapat digunakan lengkap setelah disetujui oleh kepala puskesmas",
+        "note": "Pilihan ini keliru karena isi rekam medis merupakan milik pasien, sedangkan fasilitas kesehatan hanya memiliki dokumennya. Pimpinan fasilitas menerima permintaan pembukaan data, tetapi tidak dapat mengganti persetujuan pasien."
+      },
+      {
+        "key": "D",
+        "text": "Data dapat digunakan lengkap asalkan hanya ditampilkan di posyandu lansia",
+        "note": "Pilihan ini tetap membuka identitas pasien kepada orang lain tanpa izinnya. Peserta posyandu justru berasal dari lingkungan yang sama, sehingga pasien mudah dikenali dan berisiko mengalami stigma."
+      },
+      {
+        "key": "E",
+        "text": "Data dapat digunakan lengkap karena bertujuan untuk edukasi",
+        "note": "Pilihan ini hanya benar sebagian, karena tujuan pendidikan memang termasuk pengecualian kerahasiaan. Namun, pengecualian tersebut bersifat terbatas dan mensyaratkan identitas pasien tidak dibuka."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Data dapat digunakan setelah identitas pasien dihilangkan",
+    "explanation": "Kasus ini menunjukkan gambaran pembukaan rahasia kesehatan tanpa persetujuan pasien, karena izin hanya diperoleh dari anak pasien. Pasien sadar penuh dan dapat berkomunikasi dengan baik, sehingga pasien cakap untuk memutuskan sendiri. Oleh karena itu, persetujuan dari anak tidak sah dan data beridentitas tidak boleh ditampilkan. UU No. 17 Tahun 2023 Pasal 4 dan Pasal 301 menjamin hak pasien atas kerahasiaan data kesehatan pribadinya dan mewajibkan dokter menyimpan rahasia tersebut. Permenkes No. 24 Tahun 2022 Pasal 34 kemudian mengatur bahwa keluarga terdekat hanya dapat memberikan persetujuan bila pasien tidak cakap. Dengan demikian, selama pasien masih cakap, hak untuk mengizinkan pembukaan data tetap berada pada pasien sesuai prinsip autonomy. Kerahasiaan data dapat dikecualikan untuk kepentingan pendidikan dan penelitian secara terbatas. Namun, Permenkes No. 24 Tahun 2022 Pasal 35 mensyaratkan pembukaan tersebut dilakukan tanpa memb"
+  },
+  {
+    "id": "ikm-056",
+    "stase": "IKM",
+    "vignette": "Puskesmas menerima laporan 12 kasus campak terkonfirmasi laboratorium pada anak di satu desa dalam 3 minggu terakhir sehingga dinas kesehatan menetapkan status KLB. Cakupan imunisasi campak-rubela di desa tersebut hanya 62%. Kepala puskesmas merencanakan outbreak response immunization bagi seluruh anak usia 9 bulan hingga 15 tahun yang belum sakit di desa tersebut dan desa sekitarnya tanpa melihat status imunisasi sebelumnya. Apakah tingkat pencegahan yang sesuai dengan kegiatan tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Pencegahan primer, health promotion",
+        "note": "Pilihan ini juga berada pada fase prepatogenesis, namun bersifat umum dan tidak ditujukan pada satu penyakit. Contohnya penyuluhan gizi seimbang, PHBS, dan perbaikan sanitasi."
+      },
+      {
+        "key": "B",
+        "text": "Pencegahan sekunder, early diagnosis and prompt treatment",
+        "note": "Pilihan ini ditujukan pada individu yang sudah berada dalam fase patogenesis. Pada KLB campak, bentuknya adalah skrining anak dengan demam dan ruam serta pengobatan segera kasus yang ditemukan."
+      },
+      {
+        "key": "C",
+        "text": "Pencegahan primer, specific protection",
+        "note": "Tepat: Kegiatan pada kasus ini merupakan pencegahan primer berupa specific protection. ORI adalah pemberian imunisasi kepada kelompok rentan di wilayah KLB untuk membentuk kekebalan terhadap satu penyakit tertentu, yaitu campak"
+      },
+      {
+        "key": "D",
+        "text": "Pencegahan primordial",
+        "note": "Pilihan ini bertujuan mencegah munculnya faktor risiko di masyarakat melalui kebijakan dan perubahan kondisi sosial atau lingkungan. Contohnya adalah regulasi kawasan tanpa rokok dan pembatasan kadar garam pada makanan kemasan."
+      },
+      {
+        "key": "E",
+        "text": "Pencegahan tersier, rehabilitation",
+        "note": "Pilihan ini dilakukan setelah penyakit menimbulkan kecacatan untuk memulihkan fungsi. Contohnya rehabilitasi anak dengan gangguan penglihatan atau sekuele neurologis pasca campak."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Pencegahan primer, specific protection",
+    "explanation": "Kegiatan pada kasus ini merupakan pencegahan primer berupa specific protection. ORI adalah pemberian imunisasi kepada kelompok rentan di wilayah KLB untuk membentuk kekebalan terhadap satu penyakit tertentu, yaitu campak. Menurut Leavell dan Clark, tingkat pencegahan ditentukan oleh fase riwayat alamiah penyakit pada sasaran intervensi. Pencegahan primer bekerja pada fase prepatogenesis, yaitu saat individu masih sehat, melalui health promotion dan specific protection. Pencegahan sekunder dan tersier baru berlaku setelah proses penyakit berjalan pada individu tersebut. Adanya KLB tidak mengubah tingkat pencegahan menjadi sekunder karena sasaran ORI adalah anak yang belum sakit. Kegiatan sekunder pada KLB campak adalah penemuan kasus aktif dan pengobatan anak yang sudah sakit, termasuk pemberian vitamin A. Maka, penentu jawabannya adalah status sasaran, bukan situasi wabahnya."
+  },
+  {
+    "id": "ikm-057",
+    "stase": "IKM",
+    "vignette": "Seorang dokter puskesmas melaporkan 24 kasus campak pada balita dalam 1 bulan terakhir ke dinas kesehatan kabupaten, yaitu tiga kali lipat dibandingkan bulan sebelumnya. Hasil penyelidikan epidemiologi memastikan terjadinya KLB campak di kecamatan tersebut. Dinas kesehatan kemudian memberikan imunisasi campak-rubela kepada seluruh balita di wilayah terjangkit tanpa melihat riwayat imunisasi sebelumnya, disertai edukasi kepada semua orang tua balita. Apakah jenis kegiatan imunisasi yang dilakukan pada kasus ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Pekan Imunisasi Nasional",
+        "note": "Pilihan ini juga diberikan tanpa melihat status imunisasi, namun dilakukan secara serentak di seluruh negara dalam waktu singkat. Tujuannya memutus rantai penularan penyakit seperti polio, bukan menanggulangi KLB di satu wilayah."
+      },
+      {
+        "key": "B",
+        "text": "Outbreak response immunization",
+        "note": "Tepat: Kasus ini menunjukkan gambaran outbreak response immunization, yaitu imunisasi tambahan yang diberikan sebagai respons terhadap KLB penyakit yang dapat dicegah dengan imunisasi. Kata kuncinya adalah KLB yang sudah terjad"
+      },
+      {
+        "key": "C",
+        "text": "Crash program",
+        "note": "Pilihan ini ditujukan untuk wilayah yang memerlukan intervensi cepat guna mencegah KLB. Kriterianya antara lain angka kematian bayi akibat PD3I yang tinggi, infrastruktur kurang, atau desa yang 3 tahun berturut-turut tidak mencapai UCI."
+      },
+      {
+        "key": "D",
+        "text": "Catch up campaign",
+        "note": "Pilihan ini merupakan imunisasi massal pada kelompok umur tertentu, misalnya anak usia sekolah, untuk memutus transmisi penyakit. Kegiatan ini direncanakan sebagai kampanye, bukan dipicu oleh KLB."
+      },
+      {
+        "key": "E",
+        "text": "Backlog fighting",
+        "note": "Pilihan ini merupakan upaya aktif melengkapi imunisasi dasar pada anak usia di bawah 3 tahun. Kegiatan ini diprioritaskan di desa yang 2 tahun berturut-turut tidak mencapai UCI, dan hanya menyasar anak yang imunisasinya belum lengkap."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Outbreak response immunization",
+    "explanation": "Kasus ini menunjukkan gambaran outbreak response immunization, yaitu imunisasi tambahan yang diberikan sebagai respons terhadap KLB penyakit yang dapat dicegah dengan imunisasi. Kata kuncinya adalah KLB yang sudah terjadi, wilayah sasaran terbatas pada daerah terjangkit, dan pemberian tanpa melihat status imunisasi. Kenaikan kasus dua kali atau lebih dibandingkan periode sebelumnya memenuhi kriteria KLB. Pada kondisi ini penularan sedang berlangsung, maka kekebalan kelompok harus dinaikkan secepat mungkin untuk memutus rantai penularan. Imunisasi diberikan kepada semua anak pada kelompok umur berisiko tanpa melihat riwayat imunisasi karena pemeriksaan status satu per satu memperlambat respons, sedangkan dosis tambahan tetap aman. Jenis imunisasi tambahan dibedakan dari pemicu dan cakupan wilayahnya. ORI dipicu oleh KLB dan dilakukan di wilayah terjangkit serta sekitarnya, dengan kelompok umur sasaran yang disesuaikan dengan situasi epid"
+  },
+  {
+    "id": "ikm-058",
+    "stase": "IKM",
+    "vignette": "Laki-laki, usia 52 tahun, datang ke puskesmas untuk kontrol diabetes melitus tipe 2 yang diderita sejak 5 tahun dan diterapi dengan metformin. Pada dua kunjungan terakhir TD pasien 146/92 mmHg dan 148/90 mmHg, dan pasien belum pernah mendapat obat antihipertensi. Pemeriksaan laboratorium menunjukkan rasio albumin-kreatinin urin 120 mg/g, kreatinin 0,9 mg/dL, dan kalium 4,2 mEq/L. Apakah terapi antihipertensi yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Hidroklorotiazid",
+        "note": "Obat ini juga dapat dipakai sebagai kombinasi, namun bukan pilihan awal pada kasus ini. Pemakaiannya dapat memperburuk kontrol glukosa dan menimbulkan hipokalemia."
+      },
+      {
+        "key": "B",
+        "text": "Amlodipin",
+        "note": "Obat ini efektif menurunkan tekanan darah dan sering menjadi obat tambahan bila target belum tercapai. Efek proteksi ginjalnya pada pasien dengan albuminuria lebih rendah dibandingkan ACE inhibitor."
+      },
+      {
+        "key": "C",
+        "text": "Bisoprolol",
+        "note": "Obat ini dipilih bila terdapat indikasi khusus seperti penyakit jantung koroner atau gagal jantung. Pada pasien diabetes, golongan ini dapat menutupi gejala hipoglikemia."
+      },
+      {
+        "key": "D",
+        "text": "Lisinopril",
+        "note": "Tepat: Pasien menunjukkan gambaran hipertensi pada diabetes melitus tipe 2 dengan albuminuria. Adanya rasio albumin-kreatinin urin di atas 30 mg/g menandakan nefropati diabetik tahap awal. Hiperglikemia kronik mengaktifkan sist"
+      },
+      {
+        "key": "E",
+        "text": "Klonidin",
+        "note": "Obat ini merupakan antihipertensi kerja sentral yang dicadangkan untuk hipertensi resisten. Penghentian mendadak menimbulkan rebound hypertension."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Lisinopril",
+    "explanation": "Pasien menunjukkan gambaran hipertensi pada diabetes melitus tipe 2 dengan albuminuria. Adanya rasio albumin-kreatinin urin di atas 30 mg/g menandakan nefropati diabetik tahap awal. Hiperglikemia kronik mengaktifkan sistem renin-angiotensin intrarenal, maka angiotensin II menyebabkan konstriksi arteriol eferen. Akibatnya tekanan intraglomerulus meningkat dan terjadi hiperfiltrasi, yang merusak barier filtrasi dan menimbulkan albuminuria. Hipertensi sistemik mempercepat proses ini. ACE inhibitor seperti lisinopril merupakan terapi lini pertama hipertensi pada diabetes dengan albuminuria, dengan ARB sebagai alternatif bila timbul batuk. Golongan ini menurunkan tekanan darah sekaligus memperlambat progresivitas nefropati. Kreatinin dan kalium perlu diperiksa ulang dalam 1 sampai 2 minggu setelah terapi dimulai."
+  },
+  {
+    "id": "ikm-059",
+    "stase": "IKM",
+    "vignette": "Laki-laki, usia 45 tahun, datang ke puskesmas untuk pemeriksaan kesehatan berkala tanpa keluhan. Pasien bekerja sebagai pegawai kantor, jarang berolahraga, dan tidak mengonsumsi obat rutin apa pun. Pemeriksaan fisik menunjukkan TD 135/85 mmHg, IMT 27 kg/m², dan lingkar pinggang 98 cm tanpa striae maupun moon face. Hasil laboratorium menunjukkan GDP 112 mg/dL, trigliserida 140 mg/dL, dan kolesterol HDL 45 mg/dL. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "DM tipe 2",
+        "note": "Pilihan ini ditegakkan apabila GDP ≥ 126 mg/dL, glukosa 2 jam pasca-TTGO ≥ 200 mg/dL, atau HbA1c ≥ 6,5%. GDP 112 mg/dL baru termasuk glukosa darah puasa terganggu."
+      },
+      {
+        "key": "B",
+        "text": "Sindrom Cushing",
+        "note": "Pilihan ini juga menimbulkan obesitas sentral, peningkatan TD, dan hiperglikemia sehingga sering menjadi diagnosis banding. Meskipun demikian, kondisi ini disertai moon face, buffalo hump, striae keunguan, dan kelemahan otot proksimal, biasanya dengan riwayat "
+      },
+      {
+        "key": "C",
+        "text": "Hipertensi derajat 1",
+        "note": "Pilihan ini memerlukan TD sistolik 140-159 mmHg atau diastolik 90-99 mmHg pada minimal dua kali pengukuran. TD pasien belum mencapai batas tersebut, namun sudah memenuhi kriteria komponen sindrom metabolik."
+      },
+      {
+        "key": "D",
+        "text": "Sindrom metabolik",
+        "note": "Tepat: Pasien menunjukkan gambaran sindrom metabolik, ditandai oleh tiga komponen yang terpenuhi sekaligus, yaitu lingkar pinggang 98 cm, TD 135/85 mmHg, dan GDP 112 mg/dL. Diagnosis ditegakkan apabila terdapat minimal 3 dari 5"
+      },
+      {
+        "key": "E",
+        "text": "Dislipidemia",
+        "note": "Pilihan ini ditandai oleh peningkatan kolesterol total, kolesterol LDL, atau trigliserida, maupun penurunan kolesterol HDL. Profil lipid yang diperiksa pada pasien masih normal sehingga diagnosis ini tidak terpenuhi."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Sindrom metabolik",
+    "explanation": "Pasien menunjukkan gambaran sindrom metabolik, ditandai oleh tiga komponen yang terpenuhi sekaligus, yaitu lingkar pinggang 98 cm, TD 135/85 mmHg, dan GDP 112 mg/dL. Diagnosis ditegakkan apabila terdapat minimal 3 dari 5 kriteria NCEP ATP III dengan batas lingkar pinggang untuk populasi Asia. Sementara itu, trigliserida dan kolesterol HDL pasien masih berada dalam batas normal. Kelima kriteria tersebut berakar pada obesitas sentral dan resistensi insulin, dengan batas sebagai berikut: • Lingkar pinggang ≥ 90 cm pada laki-laki atau ≥ 80 cm pada perempuan, yang mencerminkan penumpukan lemak viseral sebagai sumber asam lemak bebas dan sitokin proinflamasi. • TD ≥ 130/85 mmHg atau sedang dalam terapi antihipertensi, karena hiperinsulinemia dapat meningkatkan retensi natrium di ginjal dan aktivitas saraf simpatis. • GDP ≥ 100 mg/dL atau sedang dalam terapi, akibat ambilan glukosa di otot menurun sedangkan produksi glukosa hati meningkat. • T"
+  },
+  {
+    "id": "ikm-060",
+    "stase": "IKM",
+    "vignette": "Bayi perempuan, usia 2 bulan, dibawa ibunya ke puskesmas untuk imunisasi sesuai jadwal. Buku KIA mencatat bayi sudah mendapat HB-0 saat lahir serta BCG dan OPV 1 pada usia 1 bulan. Bayi aktif, menyusu kuat, dan tidak demam. Apakah imunisasi yang paling tepat diberikan pada kunjungan ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "DPT-HB-Hib 1 dan RV 1",
+        "note": "Pilihan ini belum mencakup OPV 2 dan PCV 1. OPV diberikan setiap bulan hingga usia 4 bulan sehingga dosis kedua jatuh pada kunjungan ini."
+      },
+      {
+        "key": "B",
+        "text": "DPT-HB-Hib 1, OPV 2, dan PCV 1",
+        "note": "Pilihan ini merupakan jadwal sebelum RV masuk ke program nasional. Saat ini RV 1 diberikan mulai usia 2 bulan."
+      },
+      {
+        "key": "C",
+        "text": "DPT-HB-Hib 1, OPV 2, IPV 1, dan RV 1",
+        "note": "Pilihan ini keliru karena IPV baru diberikan pada usia 4 dan 9 bulan. Suntikan kedua pada usia 2 bulan adalah PCV, bukan IPV."
+      },
+      {
+        "key": "D",
+        "text": "DPT-HB-Hib 1 saja",
+        "note": "Pilihan ini hanya memuat satu dari empat imunisasi yang dijadwalkan. Bayi kehilangan kesempatan mendapat perlindungan terhadap polio, pneumonia pneumokokus, dan diare rotavirus."
+      },
+      {
+        "key": "E",
+        "text": "DPT-HB-Hib 1, OPV 2, PCV 1, dan RV 1",
+        "note": "Tepat: Bayi ini berada pada jadwal imunisasi usia 2 bulan dengan status imunisasi sebelumnya yang lengkap. Menurut jadwal imunisasi program nasional, pada usia ini diberikan empat jenis imunisasi sekaligus, yaitu DPT-HB-Hib 1, "
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "DPT-HB-Hib 1, OPV 2, PCV 1, dan RV 1",
+    "explanation": "Bayi ini berada pada jadwal imunisasi usia 2 bulan dengan status imunisasi sebelumnya yang lengkap. Menurut jadwal imunisasi program nasional, pada usia ini diberikan empat jenis imunisasi sekaligus, yaitu DPT-HB-Hib 1, OPV 2, PCV 1, dan RV 1. Jadwal imunisasi rutin bayi menurut KMK HK.01.07/MENKES/1098/2024 adalah sebagai berikut: • Usia kurang dari 24 jam: HB-0. • Usia 1 bulan: BCG dan OPV 1. • Usia 2 bulan: DPT-HB-Hib 1, OPV 2, PCV 1, RV 1. • Usia 3 bulan: DPT-HB-Hib 2, OPV 3, PCV 2, RV 2. • Usia 4 bulan: DPT-HB-Hib 3, OPV 4, IPV 1, RV 3. • Usia 9 bulan: MR 1 dan IPV 2, lalu JE pada usia 10 bulan di daerah endemis. PCV dan RV merupakan antigen yang lebih baru dalam program nasional sehingga sering terlewat saat menjawab. PCV diberikan pada usia 2 dan 3 bulan dengan dosis lanjutan pada usia 12 bulan, sedangkan RV diberikan tiga kali pada usia 2, 3, dan 4 bulan. Keempat imunisasi pada usia 2 bulan aman diberikan dalam satu kunjungan, d"
+  },
+  {
+    "id": "ikm-061",
+    "stase": "IKM",
+    "vignette": "Anak laki-laki, usia 8 tahun, dibawa ke IGD puskesmas setelah telapak kaki kanan tertusuk paku berkarat di kandang ternak 6 jam yang lalu. Pemeriksaan menunjukkan luka tusuk sedalam 2 cm yang terkontaminasi tanah. Ibu pasien tidak mengingat riwayat imunisasi anaknya dan buku KIA sudah hilang. Luka telah dibersihkan dan dilakukan debridement. Apakah tata laksana selanjutnya yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Metronidazol dan HTIG",
+        "note": "Pilihan ini memuat metronidazol, yang merupakan antibiotik pilihan pada tetanus yang sudah bermanifestasi. Antibiotik tidak menggantikan vaksin sebagai profilaksis."
+      },
+      {
+        "key": "B",
+        "text": "Vaksin Td dan HTIG",
+        "note": "Pilihan ini cukup untuk luka bersih pada pasien dengan imunisasi tidak diketahui, atau luka kotor pada pasien imunisasi lengkap dengan dosis terakhir lebih dari 5 tahun. Pada luka kotor pasien ini, perlindungan segera belum tercapai."
+      },
+      {
+        "key": "C",
+        "text": "ATS dan antibiotik",
+        "note": "Pilihan ini memakai serum kuda sebagai alternatif bila HTIG tidak tersedia, dengan risiko reaksi hipersensitivitas sehingga perlu uji kulit. Kombinasi ini tidak menyertakan imunisasi aktif."
+      },
+      {
+        "key": "D",
+        "text": "HTIG saja",
+        "note": "Pilihan ini hanya memberikan kekebalan pasif yang bertahan beberapa minggu. Pasien tetap tidak memiliki kekebalan jangka panjang terhadap luka berikutnya."
+      },
+      {
+        "key": "E",
+        "text": "Vaksin Td",
+        "note": "Tepat: Pasien menunjukkan gambaran luka rentan tetanus dengan status imunisasi yang tidak diketahui. Adanya luka tusuk yang dalam dan terkontaminasi tanah mengarah ke risiko tinggi infeksi Clostridium tetani. Riwayat imunisasi "
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Vaksin Td",
+    "explanation": "Pasien menunjukkan gambaran luka rentan tetanus dengan status imunisasi yang tidak diketahui. Adanya luka tusuk yang dalam dan terkontaminasi tanah mengarah ke risiko tinggi infeksi Clostridium tetani. Riwayat imunisasi yang tidak diketahui diperlakukan sama dengan imunisasi kurang dari 3 dosis. Spora Clostridium tetani dari tanah dan kotoran hewan bergerminasi pada luka dalam yang bersifat anaerob, lalu menghasilkan tetanospasmin. Imunisasi aktif memerlukan waktu beberapa minggu untuk membentuk antibodi, maka tidak melindungi pada masa inkubasi. Akibatnya diperlukan antibodi siap pakai untuk menetralkan toksin yang belum terikat pada saraf. Luka kotor dengan imunisasi tidak diketahui atau kurang dari 3 dosis memerlukan imunisasi aktif dan pasif sekaligus. Vaksin Td dipakai pada usia 7 tahun ke atas, dan HTIG 250-500 IU disuntikkan intramuskular di lokasi yang berbeda. Seri vaksin kemudian dilengkapi sampai 3 dosis."
+  },
+  {
+    "id": "ikm-062",
+    "stase": "IKM",
+    "vignette": "Laki-laki, usia 34 tahun, datang ke puskesmas setelah lengan bawah kanannya tersiram larutan soda api di tempat kerja 15 menit yang lalu. Pasien langsung berangkat ke puskesmas dan belum melakukan penanganan apa pun. Pemeriksaan fisik didapatkan eritema dan beberapa bula utuh pada lengan bawah kanan dengan nyeri hebat. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Netralisasi dengan larutan asam asetat encer",
+        "note": "Pilihan ini tidak dianjurkan karena reaksi asam dengan basa bersifat eksotermik. Panas yang dihasilkan menambah luka bakar termal di atas luka bakar kimia."
+      },
+      {
+        "key": "B",
+        "text": "Irigasi luka dengan air mengalir",
+        "note": "Tepat: Pasien menunjukkan gambaran luka bakar kimia akibat basa dengan kedalaman derajat II, ditandai oleh bula. Zat belum dibersihkan dari kulit sehingga kerusakan jaringan masih berlangsung. Munculnya bula dalam 15 menit menu"
+      },
+      {
+        "key": "C",
+        "text": "Pemberian antibiotik oral",
+        "note": "Pilihan ini tidak diberikan sebagai profilaksis rutin pada luka bakar. Antibiotik sistemik baru diperlukan bila terdapat tanda infeksi."
+      },
+      {
+        "key": "D",
+        "text": "Kompres luka dengan kasa lembap",
+        "note": "Pilihan ini dilakukan sebagai penutup luka setelah dekontaminasi selesai. Kompres tidak menghanyutkan zat, maka basa tetap menempel dan luka bertambah dalam."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian krim silver sulfadiazine",
+        "note": "Pilihan ini merupakan bagian dari perawatan luka bakar derajat II untuk mencegah infeksi. Pemberiannya sebelum irigasi akan memerangkap zat kimia di permukaan kulit."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Irigasi luka dengan air mengalir",
+    "explanation": "Pasien menunjukkan gambaran luka bakar kimia akibat basa dengan kedalaman derajat II, ditandai oleh bula. Zat belum dibersihkan dari kulit sehingga kerusakan jaringan masih berlangsung. Munculnya bula dalam 15 menit menunjukkan zat terus menembus ke lapisan yang lebih dalam. Basa menyebabkan nekrosis likuefaktif melalui saponifikasi lemak dan denaturasi protein. Jaringan yang mencair tidak membentuk eskar penghalang, maka ion hidroksil terus berdifusi ke dalam selama zat masih menempel di kulit. Akibatnya luka bakar basa cenderung lebih dalam daripada luka bakar asam dan dapat terus memburuk hingga beberapa jam setelah paparan. Tindakan pertama pada luka bakar kimia adalah dekontaminasi, yaitu melepas pakaian yang terkena dan mengirigasi luka dengan air mengalir dalam jumlah banyak. Irigasi tetap dilakukan walaupun pasien datang terlambat atau sudah timbul bula, dan pada paparan basa diteruskan minimal 30 sampai 60 menit hingga pH kulit"
+  },
+  {
+    "id": "ikm-063",
+    "stase": "IKM",
+    "vignette": "Mayat laki-laki, usia 35 tahun, dibawa penyidik ke instalasi forensik RS dengan surat permintaan visum setelah ditemukan tergantung di kamar kosnya. Penyidik menyimpulkan sementara bahwa korban meninggal akibat gantung diri dan meminta dokter melakukan pemeriksaan luar. Korban diperkirakan telah meninggal 10 jam sebelum ditemukan dan posisinya tidak diubah hingga penyidik datang. Apakah temuan pemeriksaan luar yang paling sesuai dengan kesimpulan penyidik tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Jejas jerat mendatar melingkari leher secara utuh, lebam mayat di ujung tangan dan kaki",
+        "note": "Pilihan ini memiliki distribusi lebam mayat yang sesuai posisi tergantung, tetapi bentuk jejasnya merupakan gambaran penjeratan."
+      },
+      {
+        "key": "B",
+        "text": "Memar berbentuk bulan sabit di kedua sisi leher, lebam mayat di punggung dan bokong",
+        "note": "Pilihan ini merupakan gambaran pencekikan, yaitu luka lecet bekas kuku dan memar akibat tekanan jari pelaku."
+      },
+      {
+        "key": "C",
+        "text": "Jejas jerat mendatar melingkari leher secara utuh, lebam mayat di punggung dan bokong",
+        "note": "Pilihan ini merupakan gambaran penjeratan pada korban yang meninggal dalam posisi telentang. Temuan ini mengarah ke pembunuhan, bukan gantung diri."
+      },
+      {
+        "key": "D",
+        "text": "Jejas jerat miring ke atas dan terputus di daerah simpul, lebam mayat di punggung dan bokong",
+        "note": "Pilihan ini memiliki bentuk jejas yang sesuai gantung, tetapi lebam mayat menunjukkan korban terbaring telentang setelah meninggal. Kombinasi ini tidak sesuai dengan korban yang tergantung selama 10 jam tanpa diubah posisinya."
+      },
+      {
+        "key": "E",
+        "text": "Jejas jerat miring ke atas dan terputus di daerah simpul, lebam mayat di ujung tangan dan kaki",
+        "note": "Tepat: Kasus ini menunjukkan gambaran gantung diri, yang ditandai oleh jejas jerat miring ke atas dan terputus di daerah simpul disertai lebam mayat di ujung tangan dan kaki. Jejas umumnya terletak di atas kartilago tiroid, ber"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Jejas jerat miring ke atas dan terputus di daerah simpul, lebam m",
+    "explanation": "Kasus ini menunjukkan gambaran gantung diri, yang ditandai oleh jejas jerat miring ke atas dan terputus di daerah simpul disertai lebam mayat di ujung tangan dan kaki. Jejas umumnya terletak di atas kartilago tiroid, berwarna cokelat, dan teraba keras seperti kertas perkamen. Pada gantung, berat badan korban menarik tubuh ke bawah sehingga tali tertarik miring menuju titik gantung. Tekanan tali paling kuat di sisi yang berlawanan dengan simpul, sedangkan di daerah simpul tali terangkat menjauhi kulit, maka jejas tampak terputus dan membentuk huruf V. Posisi tubuh yang tegak membuat darah mengendap mengikuti gravitasi ke bagian terendah, yaitu ujung tangan dan kaki. Pembeda utama dengan penjeratan adalah arah dan keutuhan jejas. Pada penjeratan, gaya berasal dari tarikan tali secara melingkar sehingga jejas berjalan mendatar, melingkari leher secara utuh, dan terletak setinggi atau di bawah kartilago tiroid."
+  },
+  {
+    "id": "ikm-064",
+    "stase": "IKM",
+    "vignette": "Seorang dokter puskesmas meneliti pengaruh terapi tawa terhadap skor kecemasan pada 40 lansia di panti wreda. Subjek dibagi secara acak menjadi kelompok yang mendapat terapi tawa dan kelompok yang tidak mendapat terapi, kemudian skor kecemasan diukur sebelum dan sesudah 4 minggu. Peneliti menghitung selisih skor sebelum dan sesudah pada setiap subjek dan ingin membandingkan selisih tersebut antara kedua kelompok. Uji Shapiro-Wilk terhadap selisih skor menunjukkan p = 0,012. Apakah uji statistik yang paling tepat untuk penelitian ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Paired t-test",
+        "note": "Pilihan ini digunakan untuk data berpasangan dengan distribusi normal. Kedua syarat tersebut tidak terpenuhi karena kelompoknya tidak berpasangan dan p uji normalitas kurang dari 0,05."
+      },
+      {
+        "key": "B",
+        "text": "Mann-Whitney",
+        "note": "Tepat: Penelitian ini menunjukkan gambaran uji komparatif variabel numerik pada dua kelompok tidak berpasangan dengan distribusi tidak normal, sehingga uji yang tepat adalah Mann-Whitney. Variabel bebasnya adalah pemberian tera"
+      },
+      {
+        "key": "C",
+        "text": "Independent t-test",
+        "note": "Pilihan ini sesuai dari sisi desain karena membandingkan dua kelompok tidak berpasangan. Namun uji ini mensyaratkan distribusi normal, sehingga harus diganti dengan padanan nonparametriknya."
+      },
+      {
+        "key": "D",
+        "text": "Wilcoxon signed-rank",
+        "note": "Pilihan ini digunakan untuk data numerik berpasangan yang tidak terdistribusi normal, misalnya membandingkan skor sebelum dengan skor sesudah terapi dalam satu kelompok yang sama. Pada penelitian ini yang dibandingkan adalah dua kelompok dengan subjek berbeda."
+      },
+      {
+        "key": "E",
+        "text": "Spearman",
+        "note": "Pilihan ini merupakan uji korelasi antara dua variabel numerik atau ordinal yang tidak terdistribusi normal. Penelitian ini mencari perbedaan antara dua kelompok, bukan hubungan antara dua variabel numerik."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Mann-Whitney",
+    "explanation": "Penelitian ini menunjukkan gambaran uji komparatif variabel numerik pada dua kelompok tidak berpasangan dengan distribusi tidak normal, sehingga uji yang tepat adalah Mann-Whitney. Variabel bebasnya adalah pemberian terapi tawa yang bersifat kategorik dengan dua kelompok, sedangkan variabel terikatnya adalah selisih skor kecemasan yang bersifat numerik. Selain itu, kedua kelompok berisi subjek yang berbeda sehingga datanya tidak berpasangan. Skor memang diukur dua kali pada setiap subjek, namun peneliti sudah merangkum kedua pengukuran tersebut menjadi satu nilai selisih per subjek. Akibatnya, yang dibandingkan bukan lagi skor sebelum dengan skor sesudah, melainkan selisih pada kelompok terapi dengan selisih pada kelompok kontrol. Kemudian nilai p pada uji normalitas kurang dari 0,05 menunjukkan data tidak terdistribusi normal, maka uji parametrik tidak dapat digunakan. Pemilihan uji komparatif numerik dua kelompok ditentukan oleh dua p"
+  },
+  {
+    "id": "ikm-065",
+    "stase": "IKM",
+    "vignette": "Perempuan, usia 27 tahun, diantar polisi ke IGD RS setelah disiram cairan oleh orang tidak dikenal 2 jam yang lalu. Warga di lokasi kejadian telah membilas dada pasien dengan air mengalir selama 30 menit, sedangkan baju yang dikenakan saat kejadian dilepas dan dibawa tanpa dicuci. Pemeriksaan fisik didapatkan eritema dan erosi pada kulit dada anterior. Penyidik menyerahkan surat permintaan visum dan meminta dokter menentukan apakah cairan tersebut bersifat asam atau basa. Apakah pemeriksaan yang paling tepat untuk memenuhi permintaan penyidik tersebut?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Pemeriksaan pH air bekas irigasi",
+        "note": "Pilihan ini berguna bila air ditampung saat irigasi masih berlangsung. Pada kasus ini irigasi dilakukan warga di lokasi kejadian, airnya tidak ditampung, dan zat sudah sangat encer."
+      },
+      {
+        "key": "B",
+        "text": "Biopsi tepi luka untuk pemeriksaan histopatologi",
+        "note": "Pilihan ini dapat memperlihatkan pola nekrosis, namun tidak mengukur pH zat penyebab. Tindakan ini juga invasif dan menambah luka pada korban hidup."
+      },
+      {
+        "key": "C",
+        "text": "Pemeriksaan pH permukaan kulit dada pasien",
+        "note": "Pilihan ini dipakai klinisi untuk menilai apakah irigasi sudah cukup, yaitu ketika pH kulit kembali netral. Hasilnya menggambarkan kondisi setelah pembilasan, bukan sifat zat asal."
+      },
+      {
+        "key": "D",
+        "text": "Penilaian foto klinis luka",
+        "note": "Pilihan ini penting untuk dokumentasi visum, tetapi hanya memberi dugaan dari tampilan luka. Tampilan tersebut sudah berubah setelah irigasi dan tidak dapat memastikan sifat zat."
+      },
+      {
+        "key": "E",
+        "text": "Pemeriksaan pH residu cairan pada baju pasien",
+        "note": "Tepat: Pasien menunjukkan gambaran luka bakar kimia akibat kekerasan. Sifat zat penyebab paling tepat ditentukan dari residu pada baju, karena baju belum dicuci dan masih menyimpan zat dalam kondisi yang mendekati aslinya. Kuli"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Pemeriksaan pH residu cairan pada baju pasien",
+    "explanation": "Pasien menunjukkan gambaran luka bakar kimia akibat kekerasan. Sifat zat penyebab paling tepat ditentukan dari residu pada baju, karena baju belum dicuci dan masih menyimpan zat dalam kondisi yang mendekati aslinya. Kulit pasien sudah dibilas sehingga tidak lagi mewakili zat tersebut. Asam menyebabkan nekrosis koagulatif yang membentuk eskar kering, sedangkan basa menyebabkan nekrosis likuefaktif melalui saponifikasi lemak sehingga menembus lebih dalam. Irigasi bekerja dengan mengencerkan dan menghanyutkan zat dari permukaan kulit. Akibatnya pH kulit kembali mendekati netral dan tidak lagi mencerminkan pH zat penyebab. Dalam pemeriksaan forensik klinik, pakaian korban merupakan barang bukti yang harus diamankan sebelum dicuci atau dibuang. Residu pada kain dapat diperiksa dengan kertas indikator pH, kemudian dilanjutkan dengan pemeriksaan toksikologi untuk mengidentifikasi jenis zat. Baju dikemas, diberi label, dan diserahkan kepada pen"
+  },
+  {
+    "id": "ikm-066",
+    "stase": "IKM",
+    "vignette": "Laki-laki, usia 32 tahun, dibawa ke IGD puskesmas 4 jam setelah lengan bawah kanannya tersengat kabel listrik tegangan tinggi saat bekerja. Pasien mengeluh jari tangan kanan terasa kesemutan dan makin sulit digerakkan. Pemeriksaan fisik didapatkan luka bakar melingkar pada lengan bawah kanan dengan kulit berwarna putih kehitaman, kaku, dan tidak nyeri saat ditusuk. Jari tangan kanan tampak pucat dan dingin dengan CRT 4 detik, serta pulsasi arteri radialis tidak teraba. Resusitasi cairan sudah diberikan melalui dua jalur IV. Apakah tindakan selanjutnya yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Kompres luka dengan NaCl 0,9% dingin",
+        "note": "Pilihan ini merupakan pertolongan pertama untuk menghentikan proses termal pada menit-menit awal luka bakar. Tindakan ini tidak mengurangi jeratan eskar, dan suhu dingin justru memperberat vasokonstriksi pada ekstremitas yang iskemik."
+      },
+      {
+        "key": "B",
+        "text": "Oles silver sulfadiazine dan balut luka secara tertutup",
+        "note": "Pilihan ini merupakan perawatan luka topikal untuk mencegah infeksi. Balutan tidak mengatasi peningkatan tekanan di bawah eskar, dan balutan yang ketat dapat menambah kompresi."
+      },
+      {
+        "key": "C",
+        "text": "Elevasi lengan dan observasi pulsasi tiap jam",
+        "note": "Pilihan ini sesuai untuk luka bakar sirkumferensial yang perfusi distalnya masih baik. Pada kasus ini pulsasi sudah hilang, sehingga observasi hanya menunda dekompresi."
+      },
+      {
+        "key": "D",
+        "text": "Debridement jaringan nekrotik dan pemberian antibiotik IV",
+        "note": "Pilihan ini bukan prioritas pada fase akut. Debridement dikerjakan secara terencana setelah perfusi ekstremitas aman, sedangkan antibiotik sistemik hanya diberikan bila terdapat tanda infeksi."
+      },
+      {
+        "key": "E",
+        "text": "Rujuk segera ke dokter spesialis bedah untuk eskarotomi",
+        "note": "Tepat: Pasien menunjukkan gambaran luka bakar listrik derajat III sirkumferensial dengan gangguan perfusi distal. Adanya parestesia, jari yang pucat dan dingin, CRT memanjang, serta pulsasi arteri radialis yang tidak teraba men"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Rujuk segera ke dokter spesialis bedah untuk eskarotomi",
+    "explanation": "Pasien menunjukkan gambaran luka bakar listrik derajat III sirkumferensial dengan gangguan perfusi distal. Adanya parestesia, jari yang pucat dan dingin, CRT memanjang, serta pulsasi arteri radialis yang tidak teraba mengarah ke iskemia ekstremitas akibat jeratan eskar. Eskar pada luka bakar derajat III bersifat kaku dan tidak elastis. Edema jaringan di bawahnya tidak dapat mengembang ke luar, sehingga tekanan di dalam ekstremitas meningkat hingga melampaui tekanan kapiler, vena, lalu arteri. Pada trauma listrik, arus merambat melalui jaringan dalam sehingga nekrosis dan edema otot di bawah fasia sering lebih berat daripada yang tampak di kulit. Iskemia ekstremitas memerlukan dekompresi segera karena kerusakan otot dan saraf menjadi ireversibel dalam beberapa jam. Eskarotomi dilakukan dengan menyayat eskar hingga jaringan subkutan untuk mengembalikan perfusi distal. Pada trauma listrik, fasiotomi sering ikut diperlukan bila perfusi belu"
+  },
+  {
+    "id": "ikm-067",
+    "stase": "IKM",
+    "vignette": "Perempuan, usia 62 tahun, datang ke puskesmas dengan keluhan nyeri kedua lutut sejak 1 tahun yang memberat dalam 2 bulan terakhir. Nyeri memburuk saat naik tangga dan berkurang dengan istirahat, disertai kaku pada pagi hari selama 10 menit. Pemeriksaan fisik didapatkan IMT 31 kg/m², deformitas varus, dan krepitasi pada kedua lutut tanpa eritema maupun perabaan hangat. Apakah pemeriksaan penunjang yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Foto polos genu AP dan lateral posisi berdiri",
+        "note": "Tepat: Pasien menunjukkan gambaran osteoartritis genu. Nyeri mekanik pada sendi penopang berat badan, kaku pagi hari kurang dari 30 menit, krepitasi, dan deformitas varus pada usia lanjut dengan obesitas mengarah ke diagnosis i"
+      },
+      {
+        "key": "B",
+        "text": "Rheumatoid factor",
+        "note": "Pilihan ini diperiksa pada kecurigaan artritis reumatoid, yang mengenai sendi kecil tangan secara simetris dengan kaku pagi hari lebih dari 1 jam. Pada osteoartritis hasilnya tidak membantu diagnosis."
+      },
+      {
+        "key": "C",
+        "text": "Kadar asam urat serum",
+        "note": "Pilihan ini relevan pada artritis gout, yang berupa serangan monoartritis akut dengan sendi merah, bengkak, dan hangat, paling sering di MTP I."
+      },
+      {
+        "key": "D",
+        "text": "MRI genu",
+        "note": "Pilihan ini unggul untuk menilai jaringan lunak seperti meniskus, ligamen, dan kartilago. Pemeriksaan ini tidak rutin pada osteoartritis karena foto polos sudah cukup untuk diagnosis dan penentuan derajat."
+      },
+      {
+        "key": "E",
+        "text": "Analisis cairan sendi",
+        "note": "Pilihan ini dilakukan bila terdapat efusi dengan kecurigaan artritis septik atau artritis kristal. Pasien ini tidak memiliki efusi maupun tanda inflamasi akut."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Foto polos genu AP dan lateral posisi berdiri",
+    "explanation": "Pasien menunjukkan gambaran osteoartritis genu. Nyeri mekanik pada sendi penopang berat badan, kaku pagi hari kurang dari 30 menit, krepitasi, dan deformitas varus pada usia lanjut dengan obesitas mengarah ke diagnosis ini. Tanpa tanda inflamasi pada sendi, artritis inflamatif dan artritis septik menjadi kurang mungkin. Gambaran radiologis osteoartritis mencerminkan proses degenerasi pada sendi: • Penyempitan celah sendi yang asimetris terjadi akibat penipisan kartilago, terutama di kompartemen medial yang menerima beban lebih besar. • Osteofit terbentuk di tepi sendi sebagai respons perbaikan tulang terhadap beban yang tidak merata. • Sklerosis subkondral muncul karena tulang di bawah kartilago yang menipis menerima tekanan langsung dan menebal. • Kista subkondral terjadi akibat masuknya cairan sinovial melalui celah mikro pada tulang subkondral. Foto polos merupakan pemeriksaan penunjang pilihan pertama pada osteoartritis karena dapat"
+  },
+  {
+    "id": "ikm-068",
+    "stase": "IKM",
+    "vignette": "Laki-laki, usia 45 tahun, datang ke puskesmas dengan keluhan nyeri kepala dan tengkuk terasa berat sejak 1 minggu. Pasien merokok 1,5 bungkus per hari selama 20 tahun dan menyatakan ingin berhenti merokok. Pemeriksaan fisik didapatkan TD 150/90 mmHg, HR 84 kali/menit, RR 18 kali/menit, dan suhu 36,7°C. Penilaian dengan kuesioner Fagerstrom didapatkan skor 3. Apakah tindakan yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Merujuk ke psikiater karena ketergantungan nikotin",
+        "note": "Pilihan ini belum diperlukan karena ketergantungan pasien rendah dan konseling belum dicoba. Rujukan ke FKTL baru dipertimbangkan jika konseling selama 3 bulan gagal, gejala putus nikotin tidak dapat ditangani, atau terdapat komorbid berat."
+      },
+      {
+        "key": "B",
+        "text": "Memberikan motivasi dan menyarankan mengurangi rokok menjadi 5 batang per hari",
+        "note": "Pilihan ini melewatkan penilaian tingkat motivasi dan tidak memiliki rencana tindak lanjut. Cara pengurangan memang diperbolehkan, tetapi tujuannya adalah hari tanpa rokok yang sudah ditetapkan, bukan bertahan pada 5 batang per hari."
+      },
+      {
+        "key": "C",
+        "text": "Memberikan varenicline 1 mg tiap 12 jam",
+        "note": "Pilihan ini langsung memberikan obat tanpa telaah motivasi, konseling, dan tindak lanjut. Selain itu, pedoman menempatkan farmakoterapi di klinik berhenti merokok FKTL dan menyebutkan obat ini belum tersedia di Indonesia."
+      },
+      {
+        "key": "D",
+        "text": "Menelaah motivasi dan menyarankan mengurangi rokok menjadi 5 batang per hari",
+        "note": "Pilihan ini sudah menilai motivasi, tetapi berhenti pada saran pengurangan tanpa tanggal berhenti dan tanpa jadwal kontrol. Akibatnya, keberhasilan dan gejala putus nikotin tidak dapat dipantau."
+      },
+      {
+        "key": "E",
+        "text": "Menelaah motivasi, memberikan tata laksana farmakologi atau nonfarmakologi, dan menyusun rencana tindak lanjut",
+        "note": "Tepat: Pasien menunjukkan gambaran perokok yang sudah berniat berhenti dengan ketergantungan nikotin rendah, yaitu skor Fagerstrom 0-3. Klien dengan tipe ini dapat ditangani di FKTP, sehingga dokter puskesmas perlu menjalankan "
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Menelaah motivasi, memberikan tata laksana farmakologi atau nonfa",
+    "explanation": "Pasien menunjukkan gambaran perokok yang sudah berniat berhenti dengan ketergantungan nikotin rendah, yaitu skor Fagerstrom 0-3. Klien dengan tipe ini dapat ditangani di FKTP, sehingga dokter puskesmas perlu menjalankan seluruh langkah layanan upaya berhenti merokok. Selain itu, hipertensi pada pasien ini merupakan dampak kardiovaskular dari rokok yang dapat digunakan sebagai bahan konseling. Layanan upaya berhenti merokok di FKTP menggunakan metode 4T yang dilakukan secara berurutan: • Tanyakan: menilai tipe klien, profil perokok, dan tingkat ketergantungan nikotin dengan kuesioner Fagerstrom. • Telaah: menilai keinginan dan tingkat motivasi dengan skala 0-10, kemudian menentukan tahap kesiapan klien. • Tolong dan Nasehati: memilih terapi nonfarmakologi atau farmakologi, menetapkan tanggal berhenti, dan melibatkan keluarga. • Tindak Lanjut: menjadwalkan kontrol rutin tiap 2 minggu untuk menilai keberhasilan, motivasi, dan gejala putus "
+  },
+  {
+    "id": "ikm-069",
+    "stase": "IKM",
+    "vignette": "Laki-laki, usia 38 tahun, datang ke puskesmas untuk berkonsultasi mengenai hasil medical check-up. Pasien gemar mengonsumsi gorengan dan jeroan hampir setiap hari serta jarang berolahraga, tanpa riwayat merokok, hipertensi, DM, maupun penyakit jantung. Pemeriksaan fisik menunjukkan IMT 29 kg/m² dan lingkar perut 102 cm. Hasil laboratorium menunjukkan kolesterol total 242 mg/dL, kolesterol LDL 152 mg/dL, kolesterol HDL 42 mg/dL, dan trigliserida 240 mg/dL. Apakah tata laksana nutrisi yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Diet rendah karbohidrat tinggi lemak tanpa pembatasan kalori",
+        "note": "Pilihan ini dapat menurunkan trigliserida dan berat badan dalam jangka pendek. Meskipun demikian, asupan lemak jenuh yang tetap tinggi dapat menaikkan kolesterol LDL, padahal kebiasaan inilah yang perlu dikoreksi pada pasien."
+      },
+      {
+        "key": "B",
+        "text": "Diet tinggi protein hewani tanpa pembatasan kalori",
+        "note": "Pilihan ini tidak menghasilkan defisit energi sehingga berat badan sulit turun. Selain itu, sumber protein hewani seperti daging berlemak dan jeroan justru menambah asupan lemak jenuh dan kolesterol."
+      },
+      {
+        "key": "C",
+        "text": "Diet sangat rendah kalori kurang dari 800 kkal per hari",
+        "note": "Pilihan ini hanya ditujukan bagi obesitas berat yang memerlukan penurunan berat badan cepat, dengan pengawasan medis ketat dan durasi terbatas. Risikonya meliputi batu empedu, kehilangan massa otot, dan gangguan elektrolit, sehingga tidak dipakai sebagai terap"
+      },
+      {
+        "key": "D",
+        "text": "Puasa intermiten tanpa pengaturan komposisi makanan",
+        "note": "Pilihan ini hanya mengatur waktu makan, sedangkan jenis makanan tinggi lemak jenuh tetap dikonsumsi. Akibatnya, perbaikan profil lipid tidak dapat diharapkan meskipun berat badan mungkin sedikit turun."
+      },
+      {
+        "key": "E",
+        "text": "Diet gizi seimbang dengan defisit 500 kkal per hari",
+        "note": "Tepat: Pasien menunjukkan gambaran dislipidemia campuran dengan obesitas sentral, ditandai oleh peningkatan kolesterol LDL dan trigliserida pada pasien dengan IMT 29 kg/m² dan lingkar perut 102 cm. Pasien tidak memiliki PJK mau"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Diet gizi seimbang dengan defisit 500 kkal per hari",
+    "explanation": "Pasien menunjukkan gambaran dislipidemia campuran dengan obesitas sentral, ditandai oleh peningkatan kolesterol LDL dan trigliserida pada pasien dengan IMT 29 kg/m² dan lingkar perut 102 cm. Pasien tidak memiliki PJK maupun faktor risiko mayor lain sehingga termasuk kelompok risiko rendah dengan target kolesterol LDL < 160 mg/dL. Oleh karena itu, tata laksana awal berupa perubahan gaya hidup tanpa obat penurun lipid. Asupan lemak jenuh yang tinggi dapat menurunkan jumlah reseptor LDL di hati sehingga klirens LDL dari darah berkurang dan kadarnya meningkat. Selain itu, obesitas sentral menimbulkan resistensi insulin, kemudian asam lemak bebas dari jaringan adiposa viseral mengalir ke hati dalam jumlah banyak. Akibatnya, produksi VLDL meningkat sehingga trigliserida naik dan kolesterol HDL cenderung turun. Terapi nutrisi medis pada dislipidemia dengan obesitas bertujuan menurunkan berat badan 5-10% dan memperbaiki komposisi lemak makanan."
+  },
+  {
+    "id": "ikm-070",
+    "stase": "IKM",
+    "vignette": "Perempuan, usia 68 tahun, dibawa anaknya kontrol ke puskesmas 3 bulan setelah mengalami stroke iskemik. Sejak pulang dari RS pasien lebih banyak duduk di rumah dan aktivitas hariannya minimal. Pasien dapat makan dan memakai baju sendiri, namun membutuhkan bantuan saat naik tangga. Pasien tinggal bersama anaknya yang bekerja dari rumah, dan pemeriksaan fisik menunjukkan hemiparesis dekstra dengan kekuatan motorik 4. Apakah edukasi yang paling tepat untuk pasien dan keluarga ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Pendampingan keluarga dan latihan fisik terarah",
+        "note": "Tepat: Pasien menunjukkan gambaran ketergantungan sebagian dalam activities of daily living pasca stroke. Pasien masih mandiri untuk perawatan diri seperti makan dan berpakaian, namun memerlukan bantuan pada mobilitas yang lebi"
+      },
+      {
+        "key": "B",
+        "text": "Pelatihan keluarga sebagai asisten penuh untuk seluruh aktivitas pasien",
+        "note": "Pilihan ini sesuai untuk pasien dengan ketergantungan total. Bantuan berlebihan pada pasien yang masih mampu akan menghilangkan kesempatan berlatih, maka kemandirian yang sudah ada dapat menurun."
+      },
+      {
+        "key": "C",
+        "text": "Penitipan pasien di panti werdha",
+        "note": "Pilihan ini dipertimbangkan pada lansia dengan ketergantungan berat yang tidak memiliki caregiver. Pasien ini tinggal bersama anaknya dan masih mandiri untuk perawatan diri."
+      },
+      {
+        "key": "D",
+        "text": "Aktivitas fisik rutin bersama kelompok di posyandu lansia",
+        "note": "Pilihan ini berupa senam umum yang ditujukan untuk lansia mandiri dan tidak disesuaikan dengan defisit motorik pasien. Tanpa pendampingan, pasien dengan hemiparesis berisiko jatuh."
+      },
+      {
+        "key": "E",
+        "text": "Pembatasan aktivitas di rumah untuk mencegah jatuh",
+        "note": "Pilihan ini justru mempercepat deconditioning dan komplikasi imobilisasi. Pencegahan jatuh dilakukan dengan latihan keseimbangan dan modifikasi lingkungan rumah."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Pendampingan keluarga dan latihan fisik terarah",
+    "explanation": "Pasien menunjukkan gambaran ketergantungan sebagian dalam activities of daily living pasca stroke. Pasien masih mandiri untuk perawatan diri seperti makan dan berpakaian, namun memerlukan bantuan pada mobilitas yang lebih berat seperti naik tangga. Kondisi ini berarti pasien masih memiliki kapasitas fungsional yang dapat ditingkatkan. Pemulihan fungsi motorik pasca stroke bergantung pada neuroplastisitas, yang dirangsang oleh latihan berulang dan bertahap. Aktivitas yang minimal menyebabkan deconditioning berupa atrofi otot, kontraktur, dan penurunan keseimbangan. Akibatnya risiko jatuh dan derajat ketergantungan justru meningkat. Prinsip rehabilitasi pada pasien ini adalah mempertahankan kemandirian yang sudah ada dan melatih fungsi yang masih terganggu. Keluarga berperan sebagai pendamping, yaitu membantu hanya pada aktivitas yang belum mampu dilakukan dan mengawasi latihan di rumah sesuai program. Latihan fisik terarah mencakup pengu"
+  },
+  {
+    "id": "ikm-071",
+    "stase": "IKM",
+    "vignette": "Laki-laki, usia 34 tahun, datang ke puskesmas dengan keluhan batuk sejak 1 bulan, disertai demam, keringat malam, dan berat badan turun 6 kg. Pasien terdiagnosis HIV 2 tahun yang lalu dan putus obat. Pemeriksaan laboratorium menunjukkan CD4 85 sel/µL. Pemeriksaan TCM sputum menunjukkan MTB terdeteksi, rifampisin sensitif. Rontgen toraks menunjukkan infiltrat di lapang bawah paru kanan tanpa kavitas. Apakah mekanisme imunitas utama terhadap infeksi tersebut yang terganggu pada pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Degranulasi eosinofil yang dipicu IL-5 dari limfosit Th2",
+        "note": "Pilihan ini merupakan respons terhadap infeksi cacing dan reaksi alergi. Respons Th2 justru menekan respons Th1 yang dibutuhkan untuk melawan tuberkulosis."
+      },
+      {
+        "key": "B",
+        "text": "Aktivasi makrofag oleh IFN-γ dari limfosit T CD4",
+        "note": "Tepat: Pasien menunjukkan gambaran tuberkulosis paru pada infeksi HIV dengan imunodefisiensi berat. Adanya CD4 di bawah 200 sel/µL menjelaskan mengapa pasien rentan terhadap Mycobacterium tuberculosis. Mycobacterium tuberculosi"
+      },
+      {
+        "key": "C",
+        "text": "Netralisasi bakteri oleh IgA sekretorik di mukosa saluran napas",
+        "note": "Pilihan ini mencegah perlekatan patogen pada permukaan mukosa. Mekanisme ini tidak berperan setelah bakteri difagosit oleh makrofag alveolus."
+      },
+      {
+        "key": "D",
+        "text": "Lisis bakteri oleh membrane attack complex komplemen",
+        "note": "Pilihan ini berperan terutama pada infeksi Neisseria. Dinding sel mikobakteri yang tebal dan kaya lipid tahan terhadap lisis komplemen."
+      },
+      {
+        "key": "E",
+        "text": "Opsonisasi bakteri oleh IgG yang diikuti fagositosis neutrofil",
+        "note": "Pilihan ini merupakan pertahanan utama terhadap bakteri ekstraseluler berkapsul seperti Streptococcus pneumoniae. Antibodi tidak dapat menjangkau bakteri yang hidup di dalam makrofag."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Aktivasi makrofag oleh IFN-γ dari limfosit T CD4",
+    "explanation": "Pasien menunjukkan gambaran tuberkulosis paru pada infeksi HIV dengan imunodefisiensi berat. Adanya CD4 di bawah 200 sel/µL menjelaskan mengapa pasien rentan terhadap Mycobacterium tuberculosis. Mycobacterium tuberculosis adalah bakteri intraseluler yang bertahan hidup di dalam makrofag alveolus dengan menghambat fusi fagosom dan lisosom. Makrofag mempresentasikan antigen melalui MHC kelas II dan menghasilkan IL-12, maka limfosit T CD4 berdiferensiasi menjadi Th1. Th1 menghasilkan IFN-γ yang mengaktifkan makrofag untuk membunuh bakteri dan membentuk granuloma. HIV menurunkan jumlah limfosit T CD4, akibatnya aktivasi makrofag dan pembentukan granuloma tidak adekuat. Hal ini menjelaskan gambaran rontgen yang atipikal pada pasien ini, yaitu infiltrat di lapang bawah tanpa kavitas. Risiko TB ekstraparu dan TB milier juga lebih tinggi pada kondisi ini.",
+    "image": "images/nov26-p184-1.jpg"
+  }
+]

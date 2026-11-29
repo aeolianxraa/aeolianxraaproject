@@ -1,0 +1,290 @@
+[
+  {
+    "id": "tht-051",
+    "stase": "THT",
+    "vignette": "Laki-laki, usia 40 tahun, datang ke puskesmas dengan keluhan pendengaran telinga kanan menurun mendadak sejak berenang 1 hari yang lalu, disertai telinga terasa penuh. Tidak ada nyeri maupun riwayat keluar cairan dari telinga. Pemeriksaan menunjukkan nyeri tekan tragus (-). Otoskopi menunjukkan massa cokelat keras yang memenuhi liang telinga sehingga membran timpani tidak dapat dinilai. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Irigasi langsung dengan air hangat",
+        "note": "Pilihan ini mensyaratkan membran timpani yang utuh. Tidak adanya riwayat otore menurunkan kecurigaan perforasi, namun belum memastikannya, dan serumen keras juga sulit keluar dengan irigasi tanpa dilunakkan."
+      },
+      {
+        "key": "B",
+        "text": "Ekstraksi dengan pengait, didahului serumenolitik bila perlu",
+        "note": "Tepat: Pasien menunjukkan gambaran serumen prop. Adanya massa cokelat keras yang menyumbat seluruh liang telinga dengan penurunan pendengaran setelah berenang mengarah ke diagnosis ini. Serumen bersifat higroskopis. Saat berena"
+      },
+      {
+        "key": "C",
+        "text": "Rujuk ke dokter spesialis THT untuk ekstraksi dengan anestesi umum",
+        "note": "Pilihan ini tidak diperlukan karena serumen prop merupakan kompetensi dokter umum. Rujukan dipertimbangkan bila ekstraksi gagal atau pasien tidak kooperatif."
+      },
+      {
+        "key": "D",
+        "text": "Pembersihan dengan kapas lidi",
+        "note": "Pilihan ini dipakai untuk serumen yang lunak. Pada serumen keras, kapas lidi justru mendorong massa lebih dalam ke arah membran timpani."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian tetes telinga ofloksasin",
+        "note": "Pilihan ini merupakan antibiotik topikal untuk otitis eksterna bakterial atau otitis media supuratif dengan perforasi. Pasien ini tanpa nyeri, tanpa otore, dan tanpa nyeri tekan tragus."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Ekstraksi dengan pengait, didahului serumenolitik bila perlu",
+    "explanation": "Pasien menunjukkan gambaran serumen prop. Adanya massa cokelat keras yang menyumbat seluruh liang telinga dengan penurunan pendengaran setelah berenang mengarah ke diagnosis ini. Serumen bersifat higroskopis. Saat berenang, serumen yang sebelumnya belum menutup seluruh lumen menyerap air dan mengembang. Akibatnya liang telinga tersumbat total dan penurunan pendengaran muncul mendadak. Pilihan tindakan ditentukan oleh konsistensi serumen. Serumen keras dikeluarkan dengan pengait, dan bila terlalu keras untuk dikait dilunakkan dulu dengan karbogliserin 10% selama 3 hari. Irigasi hanya dilakukan bila membran timpani dipastikan utuh, sedangkan pada pasien ini membran timpani belum dapat dinilai."
+  },
+  {
+    "id": "tht-052",
+    "stase": "THT",
+    "vignette": "Anak perempuan, usia 10 tahun, dibawa ke puskesmas dengan keluhan mata kiri buram saat melihat papan tulis sejak 6 bulan. Pemeriksaan visus menunjukkan VOD 6/6 dan VOS 6/60 yang terkoreksi dengan lensa S-3,00 menjadi 6/6. Segmen anterior dan funduskopi kedua mata dalam batas normal. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Anisometropia",
+        "note": "Tepat: Pasien menunjukkan gambaran anisometropia, yaitu perbedaan status refraksi antara kedua mata. Mata kanan emetropia sedangkan mata kiri miopia 3 dioptri, maka terdapat selisih 3 dioptri antara kedua mata. Selisih 1 dioptr"
+      },
+      {
+        "key": "B",
+        "text": "Miopia simpleks ODS",
+        "note": "Pilihan ini menyatakan kedua mata miopia. Visus mata kanan 6/6 tanpa koreksi, maka kelainan refraksi hanya ada pada mata kiri."
+      },
+      {
+        "key": "C",
+        "text": "Astigmatisme miopia simpleks OS",
+        "note": "Pilihan ini terjadi bila satu meridian jatuh di depan retina dan meridian lainnya tepat di retina. Koreksinya memerlukan lensa silinder negatif, bukan lensa sferis saja."
+      },
+      {
+        "key": "D",
+        "text": "Aniseikonia",
+        "note": "Pilihan ini merupakan perbedaan ukuran bayangan yang dipersepsikan kedua mata, bukan perbedaan status refraksi. Keadaan ini biasanya muncul setelah anisometropia dikoreksi dengan kacamata, dengan keluhan diplopia, pusing, atau mata lelah."
+      },
+      {
+        "key": "E",
+        "text": "Antimetropia",
+        "note": "Pilihan ini merupakan anisometropia campuran, dengan satu mata miopia dan mata lainnya hipermetropia. Mata kanan pasien ini emetropia."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Anisometropia",
+    "explanation": "Pasien menunjukkan gambaran anisometropia, yaitu perbedaan status refraksi antara kedua mata. Mata kanan emetropia sedangkan mata kiri miopia 3 dioptri, maka terdapat selisih 3 dioptri antara kedua mata. Selisih 1 dioptri atau lebih sudah memenuhi kriteria diagnosis ini. Anisometropia dibagi berdasarkan status refraksi tiap mata: • Simpleks: satu mata emetropia dan mata lainnya miopia atau hipermetropia, seperti pada pasien ini. • Kompositus: kedua mata memiliki kelainan refraksi sejenis dengan derajat berbeda. • Campuran atau antimetropia: satu mata miopia dan mata lainnya hipermetropia. Perbedaan refraksi membuat bayangan di kedua retina tidak sama jelas, maka otak menekan bayangan dari mata yang lebih buram dan timbul risiko ambliopia. Menurut AAO BCSC dan EyeWiki, selisih yang umumnya menimbulkan ambliopia adalah hipermetropia lebih dari 1,50 D, astigmatisme 2,00 D, dan miopia 3,00 D. Selisih miopia pasien ini sudah mencapai batas t"
+  },
+  {
+    "id": "tht-053",
+    "stase": "THT",
+    "vignette": "Seorang dokter puskesmas akan mengadakan penyuluhan tentang MPASI kepada 20 ibu yang memiliki bayi usia 6-12 bulan di sebuah desa terpencil. Sebagian besar ibu di desa tersebut tidak dapat membaca. Dokter berharap setelah penyuluhan para ibu mampu menyiapkan MPASI dengan jenis bahan, tekstur, dan porsi yang sesuai usia anak. Apakah media promosi kesehatan yang paling tepat digunakan?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Siaran radio",
+        "note": "Pilihan ini hanya melibatkan indera pendengaran dan ditujukan untuk sasaran dalam jumlah besar. Tekstur dan porsi MPASI tidak dapat diperlihatkan, dan peserta juga tidak dapat bertanya langsung."
+      },
+      {
+        "key": "B",
+        "text": "Booklet",
+        "note": "Pilihan ini berbentuk buku kecil dengan uraian tertulis yang lebih panjang daripada brosur. Media ini menuntut kemampuan membaca yang lebih baik sehingga paling tidak sesuai dengan sasaran pada kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Benda asli dan benda tiruan bahan makanan",
+        "note": "Tepat: Kegiatan pada kasus ini paling tepat menggunakan benda asli dan benda tiruan bahan makanan sebagai alat peraga. Sasaran penyuluhan tidak dapat membaca sehingga media yang mengandalkan tulisan tidak akan tersampaikan. Sel"
+      },
+      {
+        "key": "D",
+        "text": "Poster",
+        "note": "Pilihan ini memuat gambar dan sedikit tulisan sehingga masih dapat dilihat oleh sasaran yang tidak dapat membaca. Meskipun demikian, poster bersifat satu arah dan lebih sesuai untuk menarik perhatian atau mengingatkan pesan, bukan untuk mengajarkan langkah men"
+      },
+      {
+        "key": "E",
+        "text": "Brosur",
+        "note": "Pilihan ini merupakan media cetak berisi informasi singkat dalam bentuk kalimat untuk dibaca sendiri oleh sasaran. Pesannya tidak akan tersampaikan pada ibu yang tidak dapat membaca."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Benda asli dan benda tiruan bahan makanan",
+    "explanation": "Kegiatan pada kasus ini paling tepat menggunakan benda asli dan benda tiruan bahan makanan sebagai alat peraga. Sasaran penyuluhan tidak dapat membaca sehingga media yang mengandalkan tulisan tidak akan tersampaikan. Selain itu, tujuan penyuluhan adalah keterampilan menyiapkan MPASI, sehingga ibu perlu melihat dan memegang langsung contoh bahan, tekstur, dan porsinya. Pemilihan media ini didasarkan pada kerucut pengalaman Edgar Dale, yang menyusun media dari yang paling abstrak di puncak hingga yang paling konkret di dasar. Urutannya dimulai dari kata-kata, tulisan, rekaman atau radio, film, televisi, pameran, kunjungan lapangan, demonstrasi, sandiwara, benda tiruan, kemudian benda asli. Semakin ke dasar kerucut, semakin banyak indera yang terlibat sehingga pesan lebih mudah dipahami dan diingat. Media dipilih dengan mempertimbangkan karakteristik sasaran, tujuan perubahan perilaku, dan jumlah peserta. Kelompok kecil berjumlah 20 orang "
+  },
+  {
+    "id": "tht-054",
+    "stase": "THT",
+    "vignette": "Perempuan, usia 27 tahun, datang ke poli THT RS dengan keluhan penurunan pendengaran pada kedua telinga yang memberat perlahan sejak 2 tahun disertai telinga berdenging. Pasien merasa lebih jelas mendengar lawan bicara saat berada di tempat ramai, dan ibu pasien memiliki keluhan serupa sejak usia muda. Otoskopi menunjukkan membran timpani utuh dengan bayangan kemerahan di daerah promontorium. Tes penala menunjukkan Rinne (-) pada kedua telinga dan Schwabach memanjang. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Otitis media efusi",
+        "note": "Pilihan ini ditandai oleh membran timpani suram atau retraksi dengan air-fluid level atau gelembung udara. Timpanometri menunjukkan tipe B, dan keluhan sering didahului infeksi saluran napas atas."
+      },
+      {
+        "key": "B",
+        "text": "Otosklerosis",
+        "note": "Tepat: Pasien menunjukkan gambaran otosklerosis, ditandai dengan tuli konduktif bilateral progresif pada usia muda, membran timpani utuh, dan riwayat keluarga. Adanya paracusis Willisii dan Schwartze sign mengarah ke diagnosis "
+      },
+      {
+        "key": "C",
+        "text": "Timpanosklerosis",
+        "note": "Pilihan ini juga menimbulkan tuli konduktif, namun terjadi setelah otitis media berulang atau pemasangan grommet. Otoskopi menunjukkan plak putih seperti kapur pada membran timpani, bukan bayangan kemerahan."
+      },
+      {
+        "key": "D",
+        "text": "Glomus timpanikum",
+        "note": "Pilihan ini tampak sebagai massa merah berdenyut di balik membran timpani yang memucat saat ditekan dengan otoskop pneumatik. Keluhan utamanya tinitus pulsatil unilateral, tanpa riwayat keluarga."
+      },
+      {
+        "key": "E",
+        "text": "Presbikusis",
+        "note": "Pilihan ini merupakan tuli sensorineural bilateral simetris pada usia lanjut, terutama pada frekuensi tinggi. Pasien justru lebih sulit memahami percakapan di tempat ramai, yang disebut cocktail party deafness."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Otosklerosis",
+    "explanation": "Pasien menunjukkan gambaran otosklerosis, ditandai dengan tuli konduktif bilateral progresif pada usia muda, membran timpani utuh, dan riwayat keluarga. Adanya paracusis Willisii dan Schwartze sign mengarah ke diagnosis ini. Otosklerosis merupakan kelainan remodeling tulang pada kapsul otik yang menyebabkan fiksasi footplate stapes di oval window. Pada fase aktif, fokus tulang baru di promontorium memiliki banyak pembuluh darah sehingga tampak sebagai bayangan kemerahan di balik membran timpani, yang disebut Schwartze sign. Paracusis Willisii terjadi karena di tempat ramai lawan bicara mengeraskan suara, sedangkan background noise teredam oleh tuli konduktif pasien. Diagnosis diperkuat oleh audiometri yang menunjukkan tuli konduktif dengan Carhart notch pada 2.000 Hz dan timpanometri tipe As. Refleks stapedius tidak ada pada telinga yang terkena. Pilihan terapinya adalah stapedektomi atau stapedotomi, dengan alat bantu dengar sebagai al"
+  },
+  {
+    "id": "tht-055",
+    "stase": "THT",
+    "vignette": "Laki-laki, usia 35 tahun, datang ke puskesmas dengan keluhan wajah mencong ke kiri sejak bangun tidur 1 hari yang lalu. Pasien sering tidur dengan kipas angin mengarah ke wajah. Pemeriksaan fisik menunjukkan kerutan dahi kanan menghilang, lagoftalmos kanan, dan sudut mulut kanan tertinggal saat tersenyum. Tidak ditemukan vesikel di liang telinga maupun kelemahan anggota gerak. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Prednison 60 mg per hari selama 5 hari",
+        "note": "Tepat: Pasien menunjukkan gambaran Bell palsy, yaitu paralisis nervus facialis perifer akut yang idiopatik. Adanya kelemahan pada dahi, mata, dan mulut di satu sisi wajah mengarah ke lesi tipe perifer. Tanpa vesikel di liang te"
+      },
+      {
+        "key": "B",
+        "text": "Mecobalamin 3x500 mcg",
+        "note": "Pilihan ini sering diresepkan sebagai neurotropik tambahan, namun bukan terapi utama. Pemberiannya tanpa kortikosteroid melewatkan periode 72 jam pertama."
+      },
+      {
+        "key": "C",
+        "text": "Parasetamol 3x500 mg",
+        "note": "Pilihan ini hanya bersifat simtomatik untuk nyeri retroaurikular yang kadang menyertai. Inflamasi saraf tidak teratasi sehingga pemulihan fungsi motorik wajah tidak dipercepat."
+      },
+      {
+        "key": "D",
+        "text": "Karbamazepin 2x200 mg",
+        "note": "Pilihan ini merupakan lini pertama pada neuralgia trigeminal, yang ditandai nyeri wajah paroksismal seperti tersetrum tanpa kelemahan otot wajah."
+      },
+      {
+        "key": "E",
+        "text": "Asiklovir 5x400 mg selama 7 hari",
+        "note": "Pilihan ini tidak terbukti bermanfaat sebagai monoterapi pada Bell palsy. Antivirus hanya dipertimbangkan sebagai tambahan kortikosteroid pada paralisis derajat berat, dan menjadi terapi utama pada Ramsay Hunt syndrome."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Prednison 60 mg per hari selama 5 hari",
+    "explanation": "Pasien menunjukkan gambaran Bell palsy, yaitu paralisis nervus facialis perifer akut yang idiopatik. Adanya kelemahan pada dahi, mata, dan mulut di satu sisi wajah mengarah ke lesi tipe perifer. Tanpa vesikel di liang telinga dan tanpa defisit neurologis lain, penyebab seperti Ramsay Hunt syndrome dan stroke dapat disingkirkan. Bell palsy diduga terjadi akibat inflamasi dan edema nervus facialis di dalam canalis facialis yang sempit, sering dikaitkan dengan reaktivasi HSV-1. Edema menekan saraf dan mengganggu aliran darahnya, maka terjadi iskemia dan demielinisasi. Otot dahi ikut lumpuh karena lesi berada setelah nukleus, sedangkan pada lesi sentral dahi tetap dapat digerakkan berkat persarafan bilateral dari korteks. Kortikosteroid oral merupakan terapi pilihan dan memberikan hasil lebih baik bila dimulai dalam 72 jam pertama. Regimen yang lazim adalah prednison 60 mg per hari selama 5 hari, kemudian diturunkan bertahap selama 5 hari b"
+  },
+  {
+    "id": "tht-056",
+    "stase": "THT",
+    "vignette": "Laki-laki, usia 35 tahun, datang ke IGD dengan keluhan nyeri kepala hebat seperti ditusuk di sekitar mata kanan sejak 40 menit yang lalu. Keluhan serupa muncul hampir setiap malam pada jam yang sama selama 2 minggu terakhir, tiap serangan berlangsung sekitar 1 jam, dan pasien tampak gelisah serta tidak bisa diam selama serangan. Mata kanan tampak merah dan berair, ptosis dan miosis pada mata kanan, rinore dari hidung kanan, serta keringat pada dahi kanan. Pemeriksaan neurologis lain dalam batas normal. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Verapamil 80 mg per oral",
+        "note": "Pilihan ini merupakan terapi profilaksis lini pertama untuk mencegah serangan berulang selama periode cluster. Obat ini tidak menghentikan serangan yang sedang berlangsung."
+      },
+      {
+        "key": "B",
+        "text": "Oksigen 100% 12 L/menit dengan NRM",
+        "note": "Tepat: Pasien menunjukkan gambaran cluster headache dalam serangan akut, ditandai dengan nyeri periorbital unilateral yang hebat, durasi singkat, berulang pada jam yang sama, dan disertai gejala otonom ipsilateral. Pasien yang "
+      },
+      {
+        "key": "C",
+        "text": "Karbamazepin 200 mg per oral",
+        "note": "Pilihan ini merupakan lini pertama pada neuralgia trigeminal, yang ditandai nyeri seperti tersetrum selama beberapa detik dan dipicu sentuhan wajah. Neuralgia trigeminal tidak menimbulkan gejala otonom yang menonjol seperti pada kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Natrium diklofenak 50 mg per oral",
+        "note": "Pilihan ini merupakan terapi akut pada tension type headache dan migrain ringan sampai sedang. Pada cluster headache obat ini tidak efektif karena serangan sudah mereda sebelum obat bekerja."
+      },
+      {
+        "key": "E",
+        "text": "Oksigen 3 L/menit dengan nasal kanul",
+        "note": "Pilihan ini memberikan fraksi oksigen yang terlalu rendah untuk menghentikan serangan. Oksigen harus diberikan dengan aliran tinggi melalui non-rebreathing mask."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Oksigen 100% 12 L/menit dengan NRM",
+    "explanation": "Pasien menunjukkan gambaran cluster headache dalam serangan akut, ditandai dengan nyeri periorbital unilateral yang hebat, durasi singkat, berulang pada jam yang sama, dan disertai gejala otonom ipsilateral. Pasien yang gelisah dan tidak bisa diam selama serangan memperkuat diagnosis ini. Manifestasi klinis pada pasien ini terjadi akibat aktivasi refleks trigeminal-otonom yang dipicu oleh hipotalamus posterior: • Nyeri periorbital terjadi karena aktivasi cabang oftalmika nervus trigeminus. • Lakrimasi, injeksi konjungtiva, dan rinore muncul akibat aktivasi parasimpatis melalui ganglion sfenopalatina. • Ptosis dan miosis terjadi akibat gangguan serabut simpatis di sekitar arteri karotis interna. • Pola serangan pada jam yang sama setiap hari mencerminkan peran hipotalamus sebagai pengatur irama sirkadian. Tata laksana serangan akut cluster headache lini pertama adalah oksigen 100% dengan aliran 12 sampai 15 L/menit melalui non-rebreathin"
+  },
+  {
+    "id": "tht-057",
+    "stase": "THT",
+    "vignette": "Perempuan, usia 34 tahun, datang ke puskesmas dengan keluhan pendengaran telinga kiri menurun sejak 1 minggu, disertai telinga terasa penuh. Pasien memiliki kebiasaan mengorek telinga dengan cotton bud. Otoskopi menunjukkan massa cokelat kehitaman berkonsistensi keras yang menutupi seluruh liang telinga sehingga membran timpani tidak dapat dinilai. Pemeriksaan penala menunjukkan Rinne (-) pada telinga kiri dan Weber lateralisasi ke kiri. Apakah terapi awal yang paling tepat sebelum dilakukan evakuasi pada pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Lidokain tetes telinga",
+        "note": "Pilihan ini merupakan anestesi lokal yang dipakai untuk mematikan serangga hidup di liang telinga sebelum ekstraksi. Obat ini tidak melunakkan serumen."
+      },
+      {
+        "key": "B",
+        "text": "Klotrimazol 1% tetes telinga",
+        "note": "Pilihan ini merupakan antijamur topikal untuk otomikosis, yang ditandai gatal dominan dengan debris berupa hifa putih atau spora kehitaman. Massa pada kasus ini padat dan keras, bukan debris jamur."
+      },
+      {
+        "key": "C",
+        "text": "Ofloksasin tetes telinga",
+        "note": "Pilihan ini merupakan antibiotik topikal untuk otitis eksterna bakterial dan otitis media supuratif dengan perforasi membran timpani. Tidak ada otore maupun tanda infeksi pada pasien ini."
+      },
+      {
+        "key": "D",
+        "text": "Karbogliserin 10% tetes telinga",
+        "note": "Tepat: Pasien menunjukkan gambaran serumen prop, yaitu serumen yang menumpuk dan menyumbat seluruh lumen liang telinga. Adanya massa cokelat kehitaman yang keras dengan tuli konduktif pada sisi yang sama mengarah ke diagnosis i"
+      },
+      {
+        "key": "E",
+        "text": "Hidrokortison tetes telinga",
+        "note": "Pilihan ini merupakan kortikosteroid topikal untuk mengurangi edema dan gatal pada otitis eksterna, biasanya dalam sediaan kombinasi dengan antibiotik. Pada kasus ini kulit liang telinga tidak meradang."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Karbogliserin 10% tetes telinga",
+    "explanation": "Pasien menunjukkan gambaran serumen prop, yaitu serumen yang menumpuk dan menyumbat seluruh lumen liang telinga. Adanya massa cokelat kehitaman yang keras dengan tuli konduktif pada sisi yang sama mengarah ke diagnosis ini. Serumen normalnya keluar sendiri melalui migrasi epitel liang telinga ke arah lateral. Kebiasaan mengorek telinga mendorong serumen ke bagian dalam liang telinga, maka serumen memadat dan mengeras. Akibatnya hantaran suara ke membran timpani terhambat dan timbul tuli konduktif. Serumen yang keras perlu dilunakkan terlebih dahulu dengan karbogliserin 10% selama 3 hari. Evakuasi langsung pada serumen keras menimbulkan nyeri dan berisiko melukai kulit liang telinga maupun membran timpani. Setelah lunak, serumen dikeluarkan dengan pengait, suction, atau irigasi bila membran timpani dipastikan utuh."
+  },
+  {
+    "id": "tht-058",
+    "stase": "THT",
+    "vignette": "Perempuan, usia 54 tahun, seorang penyanyi, datang ke poli THT dengan keluhan suara serak dan leher terasa tercekik sejak 2 hari yang lalu setelah batuk pilek. Pasien meminta agar suaranya segera pulih karena harus tampil bernyanyi 3 hari lagi. Pasien tidak demam dan tidak sesak, kemudian pada pemeriksaan tidak terdengar stridor. Pemeriksaan laringoskopi indirek ditemukan mukosa laring dan plika vokalis edema dengan eritema difus, gerakan plika vokalis simetris, tanpa massa maupun eksudat. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "keywords": [],
+    "options": [
+      {
+        "key": "A",
+        "text": "Vocal rest dan antihistamin oral",
+        "note": "Pilihan ini kurang tepat karena tidak ada dasar alergi pada kasus ini. Selain itu, antihistamin dapat membuat mukosa laring kering, sehingga pemulihan suara justru terhambat."
+      },
+      {
+        "key": "B",
+        "text": "Vocal rest dan inhalasi adrenalin",
+        "note": "Pilihan ini digunakan pada obstruksi jalan napas atas, misalnya croup derajat sedang hingga berat pada anak. Efeknya singkat dan tidak bermanfaat bagi pasien dewasa tanpa stridor."
+      },
+      {
+        "key": "C",
+        "text": "Vocal rest dan metilprednisolon oral 3x8 mg",
+        "note": "Tepat: Pasien menunjukkan gambaran laringitis akut, ditandai dengan suara serak yang timbul setelah infeksi saluran napas atas serta edema dan eritema difus pada mukosa laring. Gerakan plika vokalis yang simetris tanpa massa me"
+      },
+      {
+        "key": "D",
+        "text": "Vocal rest dan amoksisilin oral 2x1 g",
+        "note": "Pilihan ini tidak tepat karena laringitis akut umumnya disebabkan oleh virus. Antibiotik baru dipertimbangkan bila terdapat tanda infeksi bakteri, misalnya demam tinggi dan sekret purulen."
+      },
+      {
+        "key": "E",
+        "text": "Vocal rest dan metilprednisolon intravena 1x125 mg",
+        "note": "Pilihan ini ditujukan untuk edema laring dengan ancaman obstruksi jalan napas, yang ditandai dengan sesak dan stridor. Rasa tercekik pada pasien ini hanya berupa sensasi di leher, sehingga dosis tinggi parenteral berlebihan."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Vocal rest dan metilprednisolon oral 3x8 mg",
+    "explanation": "Pasien menunjukkan gambaran laringitis akut, ditandai dengan suara serak yang timbul setelah infeksi saluran napas atas serta edema dan eritema difus pada mukosa laring. Gerakan plika vokalis yang simetris tanpa massa menyingkirkan paralisis dan tumor laring. Selain itu, pasien tidak sesak dan tidak memiliki stridor, sehingga tidak ada tanda obstruksi jalan napas. Laringitis akut umumnya disebabkan oleh infeksi virus atau penggunaan suara berlebihan. Inflamasi menyebabkan edema pada plika vokalis, sehingga getaran plika vokalis menjadi tidak teratur dan suara terdengar serak. Edema mukosa laring juga menimbulkan rasa mengganjal atau tercekik di leher, namun pada dewasa rima glotis cukup lebar sehingga jalan napas jarang tersumbat. Laringitis akut bersifat swasirna, sehingga terapi utamanya adalah vocal rest, termasuk tidak berbisik, disertai hidrasi dan menghindari iritan. Pada pengguna suara profesional yang membutuhkan pemulihan cepat"
+  }
+]
