@@ -1,5 +1,5 @@
 import { firebaseConfig } from './firebase-config.js?v=24';
-import { createFirebaseClient, formatAuthError } from './firebase-client.js?v=41';
+import { createFirebaseClient, formatAuthError } from './firebase-client.js?v=42';
 import {
   STORAGE_KEYS,
   normalizeStreak,
@@ -334,7 +334,7 @@ async function openLeaderboardModal() {
       `;
     }).join('');
   } catch (err) {
-    wrap.innerHTML = '<p class="subtitle" style="text-align:center;padding:14px;">Belum dapat memuat leaderboard (pastikan Firestore Rules untuk <code>leaderboard_daily</code> sudah dipublikasikan).</p>';
+    wrap.innerHTML = '<p class="subtitle" style="text-align:center;padding:14px;">Leaderboard harian sementara belum dapat dimuat. Pastikan koneksi internet aktif lalu coba beberapa saat lagi.</p>';
   }
 }
 

@@ -65,7 +65,7 @@ export function formatAuthError(err) {
     return err?.userMessage || 'Tunggu beberapa detik sebelum mencoba lagi.';
   }
   if (code.includes('permission-denied')) {
-    return 'Akses ditolak oleh Firestore Security Rules. Pastikan email sudah diverifikasi dan firestore.rules sudah dipublikasikan.';
+    return 'Sinkronisasi cloud sementara belum bisa diakses. Pastikan email sudah diverifikasi atau coba keluar lalu masuk kembali. Progres belajarmu tetap aman tersimpan di perangkat ini.';
   }
   return err?.userMessage || 'Terjadi gangguan autentikasi. Silakan coba lagi.';
 }
