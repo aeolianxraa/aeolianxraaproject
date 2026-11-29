@@ -217,7 +217,7 @@
       },
       {
         "key": "C",
-        "text": "Kejang Rekap UKMPPD Agustus 2024 | 17",
+        "text": "Kejang",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -284,7 +284,7 @@
       },
       {
         "key": "B",
-        "text": "Hiperamonemia Rekap UKMPPD Agustus 2024 | 19",
+        "text": "Hiperamonemia",
         "note": "Tepat sesuai klinis dan pembahasan."
       },
       {
@@ -304,7 +304,7 @@
       }
     ],
     "answer": "B",
-    "diagnosis": "Hiperamonemia Rekap UKMPPD Agustus 2024 | 19",
+    "diagnosis": "Hiperamonemia",
     "explanation": "Pasien pada kasus ini mengalami Reye syndrome. Penyakit ini merupakan ensefalopati hepatikum yang biasanya dicetuskan akibat konsumsi aspirin pada masa kanak-kanak. Hepar pasien belum dapat memetabolisme aspirin sehingga terjadi gangguan hepar yang parah. Hal ini menyebabkan hepar tidak dapat memetabolisme amonia dan menyebabkan peningkatan amonia dalam darah (hyperammonemia). Ammonia yang tinggi dapat menembus sawar darah otak dan menyebabkan ensefalopati."
   },
   {

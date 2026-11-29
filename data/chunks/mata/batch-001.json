@@ -58,7 +58,7 @@
       },
       {
         "key": "D",
-        "text": "Sinekia posterior Rekap UKMPPD Agustus 2024 | 44",
+        "text": "Sinekia posterior",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -110,7 +110,7 @@
   {
     "id": "mat-004",
     "stase": "Mata",
-    "vignette": "Anisomiopia: perbedaan antara kiri dan kanan sebanyak 3 dioptri 2. Anisoastigmatisme: perbedaan antara kiri dan kanan sebanyak 2 dioptri 3. Anisohiperopia: perbedaan antara kiri dan kanan sebanyak 1,5 dioptri Pada kasus ini pasien masih dapat dikembalikan visusnya hingga 6/6 sehingga belum menderita ambliopia. Referensi: Basic and Clinical Science Course, AAO 4. Ny. Graciella, usia 27 tahun datang ke IGD dengan keluhan pembengkakan pada palpebra superotemporal mata kiri yang sulit dibuka sepenuhnya. Keluhan disertai dengan rasa nyeri, demam, dan kemerahan di daerah tersebut. Pasien memiliki riwayat luka robek pada area palpebra kiri akibat kecelakaan 1 minggu yang lalu dan telah dijahit oleh dokter. Diagnosis yang paling tepat pada kasus ini adalah…",
+    "vignette": "Ny. Graciella, usia 27 tahun datang ke IGD dengan keluhan pembengkakan pada palpebra superotemporal mata kiri yang sulit dibuka sepenuhnya. Keluhan disertai dengan rasa nyeri, demam, dan kemerahan di daerah tersebut. Pasien memiliki riwayat luka robek pada area palpebra kiri akibat kecelakaan 1 minggu yang lalu dan telah dijahit oleh dokter. Diagnosis yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -125,7 +125,7 @@
       },
       {
         "key": "C",
-        "text": "Selulitis preseptal Rekap UKMPPD Agustus 2024 | 45",
+        "text": "Selulitis preseptal",
         "note": "Tepat sesuai klinis dan pembahasan."
       },
       {
@@ -140,7 +140,7 @@
       }
     ],
     "answer": "C",
-    "diagnosis": "Selulitis preseptal Rekap UKMPPD Agustus 2024 | 45",
+    "diagnosis": "Selulitis preseptal",
     "explanation": "Selulitis preseptal adalah infeksi pada jaringan yang terletak pada sisi anterior dari septum orbita. Infeksi ini biasanya terjadi akibat inokulasi langsung (seperti pada keadaan trauma), penyebaran dari infeksi lain (seperti dakriosistitis, dakrioadenitis, dll), dan penyebaran hematogen. Luka robekan pada palpebra pasien dapat menjadi pintu masuk infeksi yang dialami oleh pasien pada kasus ini."
   },
   {

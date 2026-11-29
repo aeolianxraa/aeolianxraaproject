@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-full-clean-v2",
+  "version": "2026.11.29-full-clean-v6",
   "batchSize": 50,
-  "totalQuestions": 585,
+  "totalQuestions": 582,
   "stases": [
     {
       "name": "Psikiatri",
@@ -18,7 +18,7 @@
     {
       "name": "Interna",
       "slug": "interna",
-      "total": 144,
+      "total": 141,
       "batches": [
         {
           "index": 1,
@@ -32,7 +32,7 @@
         },
         {
           "index": 3,
-          "count": 44,
+          "count": 41,
           "path": "data/chunks/interna/batch-003.json"
         }
       ]

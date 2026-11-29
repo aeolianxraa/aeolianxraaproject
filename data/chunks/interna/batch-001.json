@@ -457,7 +457,7 @@
       },
       {
         "key": "D",
-        "text": "Levotiroksin Rekap UKMPPD Agustus 2024 | 11",
+        "text": "Levotiroksin",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -534,7 +534,7 @@
       },
       {
         "key": "E",
-        "text": "Syndrome of inappropriate ADH secretion Rekap UKMPPD Agustus 2024 | 12",
+        "text": "Syndrome of inappropriate ADH secretion",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -833,7 +833,7 @@
   {
     "id": "int-023",
     "stase": "Interna",
-    "vignette": "Bila HBV DNA >20.000 IU/mL dan ALT >2 kali batas atas nilai normal: observasi selama tiga bulan, bila tidak serokonversi dapat dimulai terapi 2. Keadaan lainnya: observasi setiap 3 bulan, terapi dimulai bila ditemukan inflamasi sedang-berat atau fibrosis signifikan Referensi: PNPK Hepatitis B 2019, Kemenkes 9. Ny. Emelia, usia 45 tahun datang ke klinik pratama untuk follow up rutin. Pasien memiliki riwayat peningkatan enzim hati pada hasil lab sebelumnya. Pasien tidak memiliki gejala saat ini dan tidak memiliki riwayat muntah darah maupun BAB berdarah. Pemeriksaan fisik tidak menunjukkan jaundice maupun asites. Saat ini pemeriksaan lab menunjukkan SGOT 90 IU/mL, SGPT 150 IU/mL, HBsAg (-), dan anti-HCV (+). Langkah selanjutnya yang paling tepat pada kasus ini adalah…",
+    "vignette": "Ny. Emelia, usia 45 tahun datang ke klinik pratama untuk follow up rutin. Pasien memiliki riwayat peningkatan enzim hati pada hasil lab sebelumnya. Pasien tidak memiliki gejala saat ini dan tidak memiliki riwayat muntah darah maupun BAB berdarah. Pemeriksaan fisik tidak menunjukkan jaundice maupun asites. Saat ini pemeriksaan lab menunjukkan SGOT 90 IU/mL, SGPT 150 IU/mL, HBsAg (-), dan anti-HCV (+). Langkah selanjutnya yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -869,7 +869,7 @@
   {
     "id": "int-024",
     "stase": "Interna",
-    "vignette": "PNPK Hepatitis C 2019, Kemenkes 2. Juknis Pemeriksaan Hepatitis B dan C menggunakan TCM 2022, Kemenkes 10. Tn. Owen, usia 50 tahun datang ke klinik dengan rasa tidak nyaman pada perutnya sejak 6 bulan yang lalu dan diperburuk sejak 2 minggu yang lalu. Pasien juga melaporkan penurunan berat badan padahal makan dengan porsi normal, demam hilang timbul, dan perut sering terasa begah. Pada pemeriksaan ditemukan adanya jaundice disertai dengan abdomen yang cembung. Shifting dullness (+), hepar tidak teraba. Dokter melakukan pemeriksaan lab dan ditemukan anti-HCV (+). Diagnosis yang paling mungkin pada kasus ini adalah…",
+    "vignette": "Tn. Owen, usia 50 tahun datang ke klinik dengan rasa tidak nyaman pada perutnya sejak 6 bulan yang lalu dan diperburuk sejak 2 minggu yang lalu. Pasien juga melaporkan penurunan berat badan padahal makan dengan porsi normal, demam hilang timbul, dan perut sering terasa begah. Pada pemeriksaan ditemukan adanya jaundice disertai dengan abdomen yang cembung. Shifting dullness (+), hepar tidak teraba. Dokter melakukan pemeriksaan lab dan ditemukan anti-HCV (+). Diagnosis yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -1193,7 +1193,7 @@
   {
     "id": "int-033",
     "stase": "Interna",
-    "vignette": "Juknis Pengendalian Leptospirosis 2017, Kemenkes 2. Pedoman Penggunaan Antibiotik 2021, Permenkes 6. Tn. Wyatt, usia 45 tahun datang ke IGD dengan keluhan demam tinggi sejak 5 hari yang lalu. Keluhan disertai dengan kulit yang semakin menguning. Pasien bekerja sebagai pembersih selokan. Pada pemeriksaan fisik kulit pasien tampak menguning dengan sklera ikterik. Pemeriksaan lab menunjukkan peningkatan bilirubin total, AST dan ALT. Tata laksana yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Wyatt, usia 45 tahun datang ke IGD dengan keluhan demam tinggi sejak 5 hari yang lalu. Keluhan disertai dengan kulit yang semakin menguning. Pasien bekerja sebagai pembersih selokan. Pada pemeriksaan fisik kulit pasien tampak menguning dengan sklera ikterik. Pemeriksaan lab menunjukkan peningkatan bilirubin total, AST dan ALT. Tata laksana yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -1580,7 +1580,7 @@
       },
       {
         "key": "E",
-        "text": "Bronkodilator dan kortikosteroid Rekap UKMPPD Agustus 2024 | 57",
+        "text": "Bronkodilator dan kortikosteroid",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -1652,7 +1652,7 @@
       },
       {
         "key": "E",
-        "text": "Zanamivir 4x10 mg/hari Rekap UKMPPD Agustus 2024 | 58",
+        "text": "Zanamivir 4x10 mg/hari",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -1771,7 +1771,7 @@
   {
     "id": "int-049",
     "stase": "Interna",
-    "vignette": "PNPK Tata Laksana Tuberkulosis 2020, Kemenkes 2. Juknis Penatalaksanaan TB Resisten Obat di Indonesia 2020, Kemenkes 3. Surat Edaran HK 02.02/III.1/936/2021 tentang Perubahan Alur Diagnosis dan Pengobatan Tuberkulosis di Indonesia 8. Tn. Desmond, usia 65 tahun datang ke IGD dengan keluhan sesak napas. Ia memiliki riwayat tersedak 1 hari yang lalu. Pasien saat ini batuk berdahak dengan sputum berwarna kehijauan. Pada pemeriksaan tampak adanya distress napas dengan SpO2 85%. Auskultasi menunjukkan penurunan suara napas pada lapang paru kanan bawah. Tata laksana awal yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Desmond, usia 65 tahun datang ke IGD dengan keluhan sesak napas. Ia memiliki riwayat tersedak 1 hari yang lalu. Pasien saat ini batuk berdahak dengan sputum berwarna kehijauan. Pada pemeriksaan tampak adanya distress napas dengan SpO2 85%. Auskultasi menunjukkan penurunan suara napas pada lapang paru kanan bawah. Tata laksana awal yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -1817,7 +1817,7 @@
       },
       {
         "key": "B",
-        "text": "Tension pneumotoraks Rekap UKMPPD Agustus 2024 | 60",
+        "text": "Tension pneumotoraks",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
