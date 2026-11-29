@@ -460,34 +460,55 @@ input, textarea {
 .quiz-tools {
   margin-left: auto;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 6px;
+}
+
+.quiz-tools > .btn-chip {
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  white-space: nowrap;
 }
 
 .font-size-group {
   display: inline-flex;
   align-items: center;
-  gap: 2px;
+  gap: 1px;
   padding: 2px;
   border-radius: 999px;
   background: var(--surface-2);
   border: 1px solid var(--border);
+  flex-shrink: 0;
 }
 
 .font-size-btn {
-  padding: 4px 7px;
+  padding: 4px 6px;
   font-weight: 700;
   line-height: 1;
   border: none;
   background: transparent;
-  min-width: 24px;
+  min-width: 22px;
   justify-content: center;
 }
 
 .font-size-btn[data-font="sm"] { font-size: 0.68rem; }
-.font-size-btn[data-font="md"] { font-size: 0.84rem; }
-.font-size-btn[data-font="lg"] { font-size: 1.02rem; }
+.font-size-btn[data-font="md"] { font-size: 0.82rem; }
+.font-size-btn[data-font="lg"] { font-size: 0.98rem; }
+
+@media (max-width: 520px) {
+  .quiz-tools {
+    width: 100%;
+    margin-left: 0;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 5px;
+  }
+  .quiz-tools > .btn-chip {
+    padding: 6px 8px;
+    font-size: 0.74rem;
+  }
+}
 
 .font-size-btn.active {
   background: var(--accent);
