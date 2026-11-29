@@ -1,0 +1,747 @@
+[
+  {
+    "id": "int-154",
+    "stase": "Interna",
+    "topic": "Asma persisten ringan serangan ringan-sedang",
+    "vignette": "Anak perempuan usia 9 tahun datang ke IGD diantar ayahnya dengan keluhan sesak napas yang memberat sejak 1 hari, disertai demam, batuk, dan pilek. Pasien memiliki riwayat sesak napas berulang dengan wheezing sejak usia 3 tahun. Dalam 3 bulan terakhir, serangan asma terjadi sebanyak 6 kali. Pemeriksaan fisik pasien tampak tenang, HR 98 kali/menit, RR 22 kali/menit, suhu 36,8°C, retraksi minimal, suara napas vesikuler dengan wheezing di kedua lapang paru. Apakah klasifikasi yang paling tepat untuk kondisi pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Asma persisten ringan tanpa serangan",
+        "note": "Pilihan ini tepat untuk derajat kekerapan, namun adanya sesak napas yang memberat, retraksi minimal, dan wheezing bilateral saat pemeriksaan menunjukkan pasien sedang dalam serangan akut."
+      },
+      {
+        "key": "B",
+        "text": "Asma persisten berat tanpa serangan",
+        "note": "Pilihan ini ditandai oleh gejala yang hampir kontinu dengan keterbatasan aktivitas. Frekuensi serangan pada pasien ini jauh di bawah ambang tersebut, dan temuan pemeriksaan fisik justru menunjukkan adanya serangan akut."
+      },
+      {
+        "key": "C",
+        "text": "Asma persisten ringan serangan ringan-sedang",
+        "note": "Tepat: Pasien menunjukkan gambaran asma persisten ringan yang sedang mengalami serangan ringan-sedang. Derajat kekerapan asma dinilai berdasarkan frekuensi serangan. Enam kali serangan dalam 3 bulan (rerata "
+      },
+      {
+        "key": "D",
+        "text": "Asma persisten sedang serangan ringan-sedang",
+        "note": "Pilihan ini tepat dalam menilai derajat serangan akut, namun klasifikasi persisten sedang mensyaratkan frekuensi serangan lebih dari 1 kali per minggu, sementara pasien ini mengalami serangan 2 kali per bulan."
+      },
+      {
+        "key": "E",
+        "text": "Asma persisten sedang tanpa serangan",
+        "note": "Pilihan ini memerlukan frekuensi serangan lebih dari 1 kali per minggu. Frekuensi 2 kali per bulan belum memenuhi kriteria tersebut, dan pasien juga menunjukkan tanda serangan akut saat diperiksa."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Asma persisten ringan serangan ringan-sedang",
+    "explanation": "Pasien menunjukkan gambaran asma persisten ringan yang sedang mengalami serangan ringan-sedang. Derajat kekerapan asma dinilai berdasarkan frekuensi serangan. Enam kali serangan dalam 3 bulan (rerata 2 kali per bulan) termasuk persisten ringan karena frekuensinya lebih dari 1 kali per bulan namun kurang dari 1 kali per minggu. Penilaian derajat serangan akut dilakukan berdasarkan kondisi saat pemeriksaan. Pasien tampak tenang dengan retraksi minimal dan wheezing bilateral tanpa tanda gagal napas, sesuai dengan serangan ringan-sedang. Serangan berat ditandai oleh agitasi, retraksi dalam, HR lebih dari 120 kali/menit, dan kesulitan berbicara, yang tidak ditemukan pada pasien ini.",
+    "pearl": "Pasien menunjukkan gambaran asma persisten ringan yang sedang mengalami serangan ringan-sedang."
+  },
+  {
+    "id": "int-155",
+    "stase": "Interna",
+    "topic": "Furosemid 20-40 mg IV bolus",
+    "vignette": "Seorang laki-laki berusia 58 tahun datang ke Instalasi Gawat Darurat dengan keluhan sesak napas yang memberat sejak 1 hari yang lalu. Sesak napas dirasakan bertambah parah saat pasien berbaring telentang dan sedikit membaik saat posisi duduk tegak. Pasien memiliki riwayat penyakit jantung koroner dan hipertensi. Pada pemeriksaan fisik didapatkan keadaan umum sakit sedang, kesadaran compos mentis. Tekanan darah 125/80 mmHg, denyut nadi 84 x/menit reguler dan kuat, frekuensi napas 24 x/menit, dan SpO2 96% pada udara bebas. Pada pemeriksaan fisik thorax ditemukan ronki basah halus di kedua basal paru, serta terdapat peningkatan JVP (5+2 cmH2O) dan pitting edema minimal pada kedua tungkai bawah. Apakah tatalaksana awal yang paling tepat diberikan pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Furosemid 20-40 mg IV bolus",
+        "note": "Tepat: Pasien ini menunjukkan gejala orthopnea, ronki basah halus di kedua basal paru, peningkatan JVP, dan edema tungkai bawah yang merupakan gambaran dari acute decompensated heart failure dengan profil kl"
+      },
+      {
+        "key": "B",
+        "text": "Spironolakton 25 mg oral",
+        "note": "Pilihan ini merupakan golongan antagonis aldosteron yang diberikan untuk mencegah remodeling jantung jangka panjang. Sediaan oral tidak cocok untuk terapi awal kedaruratan karena onset kerja yang lambat."
+      },
+      {
+        "key": "C",
+        "text": "Oksigenasi via Non-Rebreathing Mask (NRM) 10 L/menit",
+        "note": "Pilihan ini tidak diindikasikan karena saturasi oksigen pasien masih normal pada udara bebas. Pemberian oksigen tanpa hipoksia dapat memicu vasokonstriksi sistemik dan meningkatkan beban kerja jantung."
+      },
+      {
+        "key": "D",
+        "text": "Dobutamin drip 5 mcg/kgBB/menit",
+        "note": "Pilihan ini merupakan agen inotropik yang digunakan pada kondisi hipoperfusi perifer atau syok kardiogenik. Pemberian obat ini tidak tepat karena status hemodinamik pasien masih stabil tanpa hipoperfusi."
+      },
+      {
+        "key": "E",
+        "text": "Dopamin drip 5 mcg/kgBB/menit",
+        "note": "Pilihan ini merupakan inotropik sekaligus vasopresor yang digunakan pada kasus hipotensi berat. Pemberian obat ini pada pasien normotensi dapat memicu takikardia dan meningkatkan kebutuhan oksigen miokardium."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Furosemid 20-40 mg IV bolus",
+    "explanation": "Pasien ini menunjukkan gejala orthopnea, ronki basah halus di kedua basal paru, peningkatan JVP, dan edema tungkai bawah yang merupakan gambaran dari acute decompensated heart failure dengan profil klinis warm and wet. Kondisi ini terjadi akibat kegagalan fungsi pompa jantung yang menyebabkan akumulasi cairan di rongga interstitial paru dan sirkulasi sistemik. Furosemid intravena merupakan pilihan terapi awal untuk meredakan kongestif dengan cepat melalui efek diuresis.",
+    "pearl": "Pasien ini menunjukkan gejala orthopnea, ronki basah halus di kedua basal paru, peningkatan JVP, dan edema tungkai bawah yang merupakan gambaran dari acute decompensated heart failure dengan profil klinis warm and wet."
+  },
+  {
+    "id": "int-156",
+    "stase": "Interna",
+    "topic": "Oksigenasi target SpO2 88-92% + SABA nebulisasi + antibiotik",
+    "vignette": "Thought for 10s Laki-laki usia 62 tahun datang ke IGD dengan keluhan sesak napas yang memberat sejak 3 hari disertai batuk berdahak kental kehijauan. Pasien memiliki riwayat merokok 30 tahun dan sesak napas kronik yang memberat dengan aktivitas. Pemeriksaan fisik ditemukan RR 28 kali/menit, SpO2 88%, ekspirasi memanjang, wheezing bilateral, dan ronki basah kasar di kedua lapang paru. Pemeriksaan penunjang menunjukkan pH 7,33 dan pCO2 55 mmHg. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oksigenasi target SpO2 >95% + SABA nebulisasi + kortikosteroid inhalasi",
+        "note": "Pilihan ini mengandung dua kesalahan. Target SpO2 >95% pada pasien PPOK berisiko menekan hypoxic drive dan memperburuk retensi CO2. Kortikosteroid inhalasi bukan terapi eksaserbasi akut karena onset kerjanya lambat. Pada eksaserbasi akut, kortikosteroid harus diberikan secara sistemik (oral atau intravena) untuk efek antiinflamasi yang cepat."
+      },
+      {
+        "key": "B",
+        "text": "Oksigenasi + SABA nebulisasi + antibiotik tanpa kortikosteroid",
+        "note": "Pilihan ini tidak menyertakan kortikosteroid sistemik yang merupakan komponen penting dalam tata laksana eksaserbasi akut PPOK. Kortikosteroid sistemik terbukti mempercepat perbaikan FEV1, memperbaiki oksigenasi, dan menurunkan risiko kegagalan terapi."
+      },
+      {
+        "key": "C",
+        "text": "Oksigenasi target SpO2 88-92% + SABA nebulisasi + antibiotik + kortikosteroid sistemik",
+        "note": "Tepat: Pasien menunjukkan gambaran eksaserbasi akut PPOK, ditandai dengan perburukan sesak napas akut pada pasien dengan riwayat merokok lama dan sesak napas kronik. Sputum purulen (kehijauan) menunjukkan ke"
+      },
+      {
+        "key": "D",
+        "text": "Oksigenasi target SpO2 88-92% + SABA nebulisasi + ventilasi mekanik invasif",
+        "note": "Pilihan ini melewatkan terapi medikamentosa lini pertama (antibiotik dan kortikosteroid sistemik) dan langsung melakukan intubasi. Ventilasi mekanik invasif diindikasikan pada gagal napas berat (pH <7,25) atau kegagalan NIV. Pada pH 7,33 seperti kasus ini, terapi medikamentosa harus dicoba terlebih dahulu."
+      },
+      {
+        "key": "E",
+        "text": "SABA nebulisasi + mukolitik oral tanpa oksigenasi",
+        "note": "Pilihan ini mengabaikan oksigenasi pada pasien dengan SpO2 88% dan gagal napas tipe II. Mukolitik oral tidak termasuk dalam terapi lini pertama eksaserbasi akut PPOK. Pasien dengan hipoksemia memerlukan suplementasi oksigen segera selain bronkodilator."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Oksigenasi target SpO2 88-92% + SABA nebulisasi + antibiotik + kortikosteroid sistemik",
+    "explanation": "Pasien menunjukkan gambaran eksaserbasi akut PPOK, ditandai dengan perburukan sesak napas akut pada pasien dengan riwayat merokok lama dan sesak napas kronik. Sputum purulen (kehijauan) menunjukkan keterlibatan infeksi bakteri sebagai pencetus eksaserbasi. SpO2 88% dan analisis gas darah menunjukkan asidosis respiratorik kompensasi parsial (pH 7,33 dan pCO2 55 mmHg) yang mengonfirmasi gagal napas tipe II (hiperkapnia). Tata laksana eksaserbasi akut PPOK mencakup empat komponen utama. • Oksigenasi dengan target SpO2 88-92%. Pemberian oksigen berlebihan pada pasien PPOK dapat menekan hypoxic drive dan memperburuk hiperkapnia. • Bronkodilator kerja cepat (SABA seperti salbutamol, dapat dikombinasikan dengan SAMA seperti ipratropium) diberikan via nebulisasi untuk mengatasi bronkospasme. • Antibiotik diindikasikan karena pasien memiliki gejala sputum purulen. • Kortikosteroid sistemik (prednison 40 mg/hari selama 5 hari) mempercepat pemulihan fungsi paru dan mengurangi durasi eksaserbasi. Pada pasien ini, pH 7,33 menunjukkan asidosis respiratorik yang belum berat. Jika kondisi tidak membaik dengan terapi medikamentosa di atas, langkah selanjutnya adalah ventilasi non-invasif (NIV) yang diindikasikan pada pH 7,25-7,35 dengan hiperkapnia. Intubasi dan ventilasi mekanik invasif dipertimbangkan jika pH turun di bawah 7,25 atau terjadi perburukan meskipun telah dilakukan NIV.",
+    "pearl": "Pasien menunjukkan gambaran eksaserbasi akut PPOK, ditandai dengan perburukan sesak napas akut pada pasien dengan riwayat merokok lama dan sesak napas kronik."
+  },
+  {
+    "id": "int-157",
+    "stase": "Interna",
+    "topic": "Resusitasi cairan kristaloid 10-20 ml/kgBB dalam 1 jam",
+    "vignette": "Anak laki-laki usia 7 tahun dibawa ke IGD karena gelisah dan lemas sejak 3 jam. Pasien mengalami demam tinggi sejak 5 hari yang turun mendadak sejak pagi tanpa perbaikan klinis. Pemeriksaan fisik ditemukan TD 100/80 mmHg, HR 130 kali/menit, nadi cepat dan lemah, akral dingin, CRT >2 detik. Pemeriksaan laboratorium menunjukkan Hb 18 g/dL, Ht 48%, trombosit 30.000/µL. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Resusitasi cairan koloid 10-20 ml/kgBB dalam 15-30 menit",
+        "note": "Pilihan ini merupakan lini kedua pada DSS yang tidak merespons kristaloid. Koloid memiliki tekanan onkotik lebih tinggi sehingga bertahan lebih lama di intravaskular, namun bukan pilihan pertama karena risiko efek samping dan biaya lebih tinggi."
+      },
+      {
+        "key": "B",
+        "text": "Pemberian cairan rumatan dan parasetamol",
+        "note": "Pilihan ini merupakan tata laksana DBD derajat I-II tanpa tanda syok. Cairan rumatan tidak memadai untuk mengembalikan volume intravaskular pada pasien dengan tekanan nadi sempit dan gangguan perfusi. Pasien memerlukan bolus cairan dalam waktu singkat, bukan tetesan rumatan."
+      },
+      {
+        "key": "C",
+        "text": "Transfusi packed red cell 10 ml/kgBB",
+        "note": "Pilihan ini diindikasikan pada DSS dengan perdarahan hebat yang menyebabkan penurunan Ht. Pada kasus ini Ht justru meningkat akibat hemokonsentrasi, bukan akibat kehilangan sel darah merah. Pemberian PRC pada kondisi hemokonsentrasi dapat meningkatkan viskositas darah dan memperburuk perfusi jaringan."
+      },
+      {
+        "key": "D",
+        "text": "Transfusi trombosit konsentrat",
+        "note": "Pilihan ini sering dipertimbangkan karena trombositopenia berat, namun transfusi trombosit hanya dipertimbangkan pada perdarahan aktif yang mengancam jiwa atau pada keadaan angka trombosit <10.000 sel/mikroL."
+      },
+      {
+        "key": "E",
+        "text": "Resusitasi cairan kristaloid 10-20 ml/kgBB dalam 1 jam",
+        "note": "Tepat: Pasien menunjukkan gambaran dengue shock syndrome (DSS), yaitu demam berdarah dengue derajat III. Diagnosis ditegakkan berdasarkan demam tinggi selama 5 hari yang turun mendadak tanpa perbaikan klinis"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Resusitasi cairan kristaloid 10-20 ml/kgBB dalam 1 jam",
+    "explanation": "Pasien menunjukkan gambaran dengue shock syndrome (DSS), yaitu demam berdarah dengue derajat III. Diagnosis ditegakkan berdasarkan demam tinggi selama 5 hari yang turun mendadak tanpa perbaikan klinis, diikuti tanda kegagalan sirkulasi berupa nadi cepat dan lemah, akral dingin, dan CRT memanjang. Trombositopenia (30.000/µL) dan hemokonsentrasi (Ht 48%, Hb 18 g/dL) mendukung diagnosis DBD dengan kebocoran plasma. Temuan kunci pada kasus ini adalah tekanan nadi sempit (TD 100/80 mmHg, tekanan nadi = 20 mmHg). Klasifikasi DBD menurut WHO membedakan derajat III dan IV dari derajat I-II berdasarkan adanya tanda syok. Derajat III ditandai oleh tekanan nadi ≤20 mmHg disertai tanda perfusi yang buruk. Hal ini sering menjadi jebakan klinis karena tekanan sistolik yang tampak \"normal\" dapat mengaburkan kondisi syok yang sedang berlangsung. DSS terjadi pada fase kritis dengue, yaitu saat transisi dari fase demam ke fase afebris (hari ke-3 hingga ke-7). Peningkatan permeabilitas kapiler pada fase ini menyebabkan kebocoran plasma ke ruang interstitial dan serosa. Hemokonsentrasi (Ht meningkat ≥20% dari baseline) merupakan penanda objektif kebocoran plasma yang, jika tidak terkompensasi, akan memperberat syok. Tata laksana awal DSS adalah resusitasi cairan kristaloid (RL atau NaCl 0,9%) 10-20 ml/kgBB dalam 1 jam. Respons dinilai berdasarkan perbaikan tanda vital, perfusi perifer, dan penurunan Ht. Jika tidak membaik setelah 2 kali bolus kristaloid, cairan diganti dengan koloid atau dipertimbangkan transfusi komponen darah sesuai indikasi.",
+    "pearl": "Pasien menunjukkan gambaran dengue shock syndrome (DSS), yaitu demam berdarah dengue derajat III."
+  },
+  {
+    "id": "int-158",
+    "stase": "Interna",
+    "topic": "Omeprazol + Klaritromisin + Amoksisilin selama 14 hari",
+    "vignette": "Laki-laki usia 48 tahun datang ke poli penyakit dalam dengan keluhan nyeri ulu hati berulang sejak 3 bulan yang membaik setelah makan namun kambuh 2-3 jam kemudian. Pasien sudah mengonsumsi antasida tanpa perbaikan bermakna. Gastroskopi menunjukkan ulkus pada bulbus duodenum dan rapid urease test dari biopsi menunjukkan hasil (+) Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Omeprazol + Bismut subsalisilat + Metronidazol + Tetrasiklin selama 14 hari",
+        "note": "Pilihan ini merupakan bismuth quadruple therapy yang digunakan sebagai terapi lini kedua apabila triple therapy lini pertama gagal, atau sebagai lini pertama di wilayah dengan tingkat resistensi klaritromisin di atas 15%. Regimen ini memiliki jadwal dosis yang lebih kompleks dan efek samping yang lebih banyak sehingga tidak menjadi pilihan pertama pada sebagian besar kasus."
+      },
+      {
+        "key": "B",
+        "text": "Omeprazol + Sukralfat selama 8 minggu",
+        "note": "Pilihan ini hanya mengatasi supresi asam dan proteksi mukosa tanpa eradikasi H. pylori. Tanpa antibiotik, tingkat rekurensi ulkus mencapai 60-80% dalam satu tahun, dibandingkan kurang dari 10% setelah eradikasi berhasil."
+      },
+      {
+        "key": "C",
+        "text": "Omeprazol + Klaritromisin + Amoksisilin selama 14 hari",
+        "note": "Tepat: Pasien menunjukkan gambaran ulkus duodenum yang terkonfirmasi melalui gastroskopi dengan infeksi Helicobacter pylori berdasarkan rapid urease test positif. Nyeri epigastrium yang membaik setelah makan"
+      },
+      {
+        "key": "D",
+        "text": "Omeprazol + Klaritromisin + Metronidazol selama 14 hari",
+        "note": "Pilihan ini merupakan regimen triple therapy alternatif yang digunakan pada pasien dengan alergi penisilin, karena amoksisilin tidak dapat diberikan. Pada pasien tanpa alergi penisilin, kombinasi dengan amoksisilin tetap menjadi pilihan utama."
+      },
+      {
+        "key": "E",
+        "text": "Omeprazol + Metronidazol + Amoksisilin selama 14 hari",
+        "note": "Pilihan ini bukan merupakan regimen triple therapy standar menurut pedoman Maastricht/ACG. Kombinasi ini memiliki tingkat eradikasi yang lebih rendah dibandingkan regimen berbasis klaritromisin, terutama di wilayah dengan resistensi metronidazol yang tinggi."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Omeprazol + Klaritromisin + Amoksisilin selama 14 hari",
+    "explanation": "Pasien menunjukkan gambaran ulkus duodenum yang terkonfirmasi melalui gastroskopi dengan infeksi Helicobacter pylori berdasarkan rapid urease test positif. Nyeri epigastrium yang membaik setelah makan namun kambuh 2-3 jam kemudian merupakan gambaran khas ulkus duodenum, berbeda dengan ulkus gaster yang nyerinya justru diperberat oleh makan. Rapid urease test (juga dikenal sebagai CLO test) merupakan pemeriksaan berbasis biopsi yang mendeteksi aktivitas urease dari H. pylori. Enzim urease menghidrolisis urea menjadi amonia dan CO₂, yang meningkatkan pH dan menyebabkan perubahan warna indikator pada media tes. Pemeriksaan non-invasif lain untuk H. pylori meliputi urea breath test (mendeteksi CO₂ berlabel isotop dalam napas setelah konsumsi urea berlabel) dan tes antigen tinja. Terapi lini pertama untuk eradikasi H. pylori adalah triple therapy selama 14 hari yang terdiri dari PPI (omeprazol 2x20 mg) + Klaritromisin (2x500 mg) + Amoksisilin (2x1000 mg). Regimen ini dipilih karena tingkat eradikasinya yang tinggi dan profil tolerabilitas yang baik.",
+    "pearl": "Pasien menunjukkan gambaran ulkus duodenum yang terkonfirmasi melalui gastroskopi dengan infeksi Helicobacter pylori berdasarkan rapid urease test positif."
+  },
+  {
+    "id": "int-159",
+    "stase": "Interna",
+    "topic": "Gastroskopi",
+    "vignette": "Laki-laki usia 58 tahun datang ke poli penyakit dalam dengan keluhan nyeri ulu hati seperti terbakar sejak 2 bulan yang memberat setelah makan. Pasien mengonsumsi OAINS rutin untuk nyeri sendi sejak 6 bulan dan mengalami penurunan berat badan sekitar 4 kg. Pemeriksaan fisik ditemukan konjungtiva anemis dan nyeri tekan epigastrium. Apakah pemeriksaan penunjang yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT scan abdomen",
+        "note": "Pilihan ini berguna untuk evaluasi komplikasi ulkus seperti perforasi atau untuk staging keganasan, namun bukan pemeriksaan lini pertama untuk diagnosis ulkus peptik tanpa komplikasi."
+      },
+      {
+        "key": "B",
+        "text": "Urea breath test",
+        "note": "Pilihan ini merupakan pemeriksaan non-invasif untuk mendeteksi infeksi Helicobacter pylori. Meskipun H. pylori merupakan salah satu etiologi utama ulkus peptik, tes ini tidak memvisualisasikan lesi mukosa dan tidak memungkinkan biopsi pada pasien dengan alarm symptoms."
+      },
+      {
+        "key": "C",
+        "text": "Barium meal",
+        "note": "Pilihan ini dapat mendeteksi ulkus melalui gambaran radiologis kontras, namun tidak memungkinkan pengambilan biopsi. Pada pasien dengan alarm symptoms, gastroskopi lebih dipilih karena sekaligus memungkinkan eksklusi keganasan."
+      },
+      {
+        "key": "D",
+        "text": "Gastroskopi",
+        "note": "Tepat: Pasien menunjukkan gambaran ulkus peptik, ditandai dengan nyeri epigastrium seperti terbakar yang memberat setelah makan pada pasien dengan riwayat pemakaian OAINS kronik. Usia di atas 55 tahun, penur"
+      },
+      {
+        "key": "E",
+        "text": "USG abdomen",
+        "note": "Pilihan ini merupakan modalitas utama untuk evaluasi organ hepatobilier dan pankreas. USG tidak dapat memvisualisasikan mukosa lambung sehingga tidak memiliki peran dalam diagnosis ulkus peptik."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Gastroskopi",
+    "explanation": "Pasien menunjukkan gambaran ulkus peptik, ditandai dengan nyeri epigastrium seperti terbakar yang memberat setelah makan pada pasien dengan riwayat pemakaian OAINS kronik. Usia di atas 55 tahun, penurunan berat badan, dan anemia merupakan alarm symptoms yang mengharuskan evaluasi endoskopik, bukan pendekatan empiris. Gastroskopi memungkinkan visualisasi langsung mukosa lambung dan duodenum serta pengambilan biopsi untuk menyingkirkan keganasan dan mendeteksi Helicobacter pylori melalui rapid urease test.",
+    "pearl": "Pasien menunjukkan gambaran ulkus peptik, ditandai dengan nyeri epigastrium seperti terbakar yang memberat setelah makan pada pasien dengan riwayat pemakaian OAINS kronik."
+  },
+  {
+    "id": "int-160",
+    "stase": "Interna",
+    "topic": "Destruksi eritrosit saat skizon matang pecah dan melepaskan ",
+    "vignette": "Laki-laki usia 25 tahun datang ke IGD dengan keluhan demam menggigil sejak 7 hari. Pasien baru kembali dari Papua 2 minggu sebelumnya. Pemeriksaan fisik ditemukan suhu 39,5°C, konjungtiva anemis, sklera ikterik, dan splenomegali. Pemeriksaan laboratorium menunjukkan Hb 8,1 g/dL, retikulosit meningkat, bilirubin indirek meningkat, dan LDH meningkat. Apusan darah tepi menunjukkan gambaran berikut. Apakah mekanisme yang paling mungkin menyebabkan anemia pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Blokade eritropoiesis oleh hipnozoit yang menginvasi sumsum tulang",
+        "note": "Pilihan ini mengandung dua kesalahan. Hipnozoit merupakan bentuk dorman parasit yang hanya terdapat pada P. vivax dan P. ovale, dan lokasinya di hepatosit, bukan di sumsum tulang. Hipnozoit tidak menyebabkan anemia secara langsung. Fungsinya adalah bertahan dalam keadaan laten di hati untuk menyebabkan relaps di kemudian hari."
+      },
+      {
+        "key": "B",
+        "text": "Ruptur hepatosit saat skizon hati melepaskan merozoit ke sirkulasi",
+        "note": "Pilihan ini menggambarkan akhir dari fase eksoeritrosit yang memang terjadi dalam siklus hidup malaria. Namun, ruptur hepatosit tidak menyebabkan anemia karena yang dihancurkan adalah sel hati, bukan eritrosit. Fase ini berlangsung asimtomatik dan jumlah hepatosit yang terlibat relatif sedikit dibandingkan total massa hepar."
+      },
+      {
+        "key": "C",
+        "text": "Invasi sporozoit langsung ke eritrosit di sirkulasi perifer",
+        "note": "Pilihan ini tidak sesuai dengan siklus hidup Plasmodium. Sporozoit yang diinokulasikan oleh nyamuk tidak menginvasi eritrosit secara langsung. Sporozoit memiliki tropisme terhadap hepatosit dan harus menyelesaikan fase eksoeritrosit (skizogoni hati) terlebih dahulu sebelum merozoit yang dihasilkan dapat menginvasi eritrosit."
+      },
+      {
+        "key": "D",
+        "text": "Lisis eritrosit oleh toksin yang dilepaskan gametosit matur di sirkulasi",
+        "note": "Pilihan ini tidak tepat karena gametosit tidak melepaskan toksin yang melisiskan eritrosit. Gametosit merupakan bentuk seksual parasit yang berkembang di dalam eritrosit dan menunggu untuk dihisap oleh nyamuk guna melanjutkan siklus sporogonik. Gametosit bersifat relatif inert di sirkulasi dan tidak menyebabkan destruksi eritrosit di sekitarnya."
+      },
+      {
+        "key": "E",
+        "text": "Destruksi eritrosit saat skizon matang pecah dan melepaskan merozoit",
+        "note": "Tepat: Pasien menunjukkan gambaran anemia hemolitik akibat malaria, ditandai dengan demam menggigil siklik pada pasien dari daerah endemis, disertai tanda hemolisis berupa konjungtiva anemis, sklera ikterik,"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Destruksi eritrosit saat skizon matang pecah dan melepaskan merozoit",
+    "explanation": "Pasien menunjukkan gambaran anemia hemolitik akibat malaria, ditandai dengan demam menggigil siklik pada pasien dari daerah endemis, disertai tanda hemolisis berupa konjungtiva anemis, sklera ikterik, peningkatan bilirubin indirek, peningkatan LDH, retikulositosis, dan splenomegali. Untuk memahami mekanisme anemia pada malaria, perlu diketahui siklus hidup Plasmodium yang terdiri dari dua fase di tubuh manusia. Fase eksoeritrositik (hati) dimulai saat nyamuk Anopheles menginokulasi sporozoit ke aliran darah. Sporozoit menginvasi hepatosit dan bermultiplikasi menjadi skizon hati, yang kemudian pecah melepaskan ribuan merozoit ke sirkulasi. Fase ini berlangsung tanpa gejala dan tidak menyebabkan anemia karena yang dihancurkan adalah hepatosit, bukan eritrosit. Fase eritrositik dimulai saat merozoit dari hati menginvasi eritrosit. Di dalam eritrosit, parasit berkembang dari bentuk cincin (trofozoit muda) menjadi trofozoit matur, lalu skizon. Parasit mengonsumsi hemoglobin eritrosit sebagai sumber nutrisi dan menghasilkan pigmen hemozoin sebagai produk sisa. Saat skizon matang, eritrosit terinfeksi mengalami lisis untuk melepaskan 8-32 merozoit baru yang menginvasi eritrosit lain. Siklus destruksi ini berulang setiap 48-72 jam dan merupakan mekanisme utama anemia pada malaria. Demam paroksismal juga terjadi pada saat ruptur skizon akibat pelepasan merozoit, hemozoin, dan debris seluler yang memicu respons sitokin proinflamasi. Selain destruksi langsung, anemia diperburuk oleh fagositosis eritrosit (terinfeksi dan tidak terinfeksi) di limpa yang menyebabkan splenomegali, serta diseritropoiesis akibat sitokin proinflamasi yang menekan sumsum tulang.",
+    "pearl": "Pasien menunjukkan gambaran anemia hemolitik akibat malaria, ditandai dengan demam menggigil siklik pada pasien dari daerah endemis, disertai tanda hemolisis berupa konjungtiva anemis, sklera ikterik, peningkatan bilirubin indirek, peningkatan LDH, retikulositosis, dan splenomegali.",
+    "image": "images/aug26-p195-1.jpg"
+  },
+  {
+    "id": "int-161",
+    "stase": "Interna",
+    "topic": "Stenosis mitral",
+    "vignette": "Wanita usia 30 tahun datang ke poli jantung dengan keluhan sesak napas saat beraktivitas yang memberat sejak 3 bulan. Pasien memiliki riwayat demam rematik saat usia 12 tahun. Pemeriksaan fisik ditemukan TD 120/80 mmHg, HR 88 kali/menit ireguler. Pada auskultasi jantung terdengar S1 mengeras dan opening snap diikuti bising mid-diastolik bernada rendah yang paling jelas di apeks dengan posisi lateral dekubitus kiri. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Regurgitasi mitral",
+        "note": "Pilihan ini ditandai oleh bising pansistolik (holosistolik) bernada tinggi di apeks yang menjalar ke aksila. Bising terjadi selama fase sistolik karena darah mengalir balik dari ventrikel kiri ke atrium kiri melalui katup mitral yang tidak menutup sempurna, berlawanan dengan fase diastolik pada kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Regurgitasi aorta",
+        "note": "Pilihan ini ditandai oleh bising diastolik awal (early diastolic) bernada tinggi, bersifat decrescendo, paling jelas di tepi sternal kiri dengan posisi duduk condong ke depan. Meskipun bising terjadi pada fase diastolik, karakteristiknya berbeda karena bernada tinggi dan terdengar di tepi sternal, bukan bernada rendah di apeks."
+      },
+      {
+        "key": "C",
+        "text": "Stenosis mitral",
+        "note": "Tepat: Pasien menunjukkan gambaran stenosis mitral, ditandai dengan bising mid-diastolik bernada rendah (low-pitched rumbling) yang paling jelas di apeks pada posisi lateral dekubitus kiri. Riwayat demam rem"
+      },
+      {
+        "key": "D",
+        "text": "Regurgitasi trikuspid",
+        "note": "Pilihan ini ditandai oleh bising pansistolik di tepi sternal kiri bawah yang mengeras saat inspirasi (Carvallo sign). Penguatan saat inspirasi terjadi karena peningkatan venous return ke jantung kanan memperbesar volume regurgitasi melalui katup trikuspid."
+      },
+      {
+        "key": "E",
+        "text": "Stenosis aorta",
+        "note": "Pilihan ini ditandai oleh bising sistolik crescendo-decrescendo (bentuk berlian) yang paling jelas di sela iga II kanan dan menjalar ke arteri karotis. Bising terjadi saat fase sistolik ketika ventrikel kiri memompa darah melalui katup aorta yang menyempit, bukan di apeks pada fase diastolik."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Stenosis mitral",
+    "explanation": "Pasien menunjukkan gambaran stenosis mitral, ditandai dengan bising mid-diastolik bernada rendah (low-pitched rumbling) yang paling jelas di apeks pada posisi lateral dekubitus kiri. Riwayat demam rematik merupakan penyebab tersering stenosis mitral, terutama di negara berkembang. Proses rematik menyebabkan fibrosis dan fusi komisura daun katup mitral sehingga lubang katup menyempit dan menghambat aliran darah dari atrium kiri ke ventrikel kiri saat fase diastolik. Temuan auskultasi pada stenosis mitral memiliki trias khas. S1 mengeras terjadi karena daun katup mitral yang kaku menutup dari posisi yang masih terbuka lebar pada akhir diastol. Opening snap terjadi saat katup mitral yang kaku terbuka secara tiba-tiba pada awal diastol akibat perbedaan tekanan antara atrium dan ventrikel kiri. Bising mid-diastolik bernada rendah dihasilkan oleh aliran turbulen melalui orifisium mitral yang menyempit selama pengisian ventrikel. Irama jantung ireguler pada pasien ini mengindikasikan fibrilasi atrium, yang merupakan komplikasi tersering stenosis mitral. Dilatasi atrium kiri akibat peningkatan tekanan kronik mengubah arsitektur listrik atrium dan mencetuskan fibrilasi.",
+    "pearl": "Pasien menunjukkan gambaran stenosis mitral, ditandai dengan bising mid-diastolik bernada rendah (low-pitched rumbling) yang paling jelas di apeks pada posisi lateral dekubitus kiri."
+  },
+  {
+    "id": "int-162",
+    "stase": "Interna",
+    "topic": "Vaginismus non-organik",
+    "vignette": "Seorang perempuan berusia 25 tahun, baru menikah selama 4 bulan, datang ke poliklinik dengan keluhan belum dapat melakukan hubungan seksual dengan suaminya. Pada pemeriksaan fisik ginekologi, organ genitalia eksterna tampak normal dan tidak ada tanda-tanda infeksi. Namun, saat dokter mencoba melakukan pemeriksaan colok vagina, terjadi spasme involunter yang kuat pada otot-otot dasar panggul dan introitus vagina yang menghalangi masuknya jari pemeriksa. Apakah diagnosis yang paling tepat pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fobia spesifik",
+        "note": "Pilihan ini ditandai dengan ketakutan ekstrem terhadap objek atau situasi tertentu yang tidak rasional. Meskipun kecemasan dapat memicu vaginismus, diagnosis ini tidak menjelaskan keluhan fisik berupa spasme otot pelvis saat penetrasi seksual."
+      },
+      {
+        "key": "B",
+        "text": "Gangguan dorongan seksual hipoaktif",
+        "note": "Pilihan ini ditandai dengan penurunan atau tidak adanya hasrat seksual dan fantasi aktivitas seksual secara persisten. Kondisi ini tidak berhubungan langsung dengan spasme fisik otot dasar panggul saat pemeriksaan fisik."
+      },
+      {
+        "key": "C",
+        "text": "Gangguan bangkitan seksual wanita",
+        "note": "Pilihan ini merujuk pada ketidakmampuan persisten untuk mencapai atau mempertahankan lubrikasi vagina dan respons pembengkakan genitalia yang cukup selama aktivitas seksual. Pasien dengan gangguan ini tidak mengalami refleks spasme otot pelvis yang menghalangi masuknya jari pemeriksa."
+      },
+      {
+        "key": "D",
+        "text": "Dispareunia non-organik",
+        "note": "Pilihan ini merupakan gangguan berupa nyeri genitalia persisten atau berulang yang dirasakan sebelum, selama, atau setelah hubungan seksual. Berbeda dengan vaginismus, pada kondisi ini tidak terjadi spasme involunter otot-otot dasar panggul yang menghalangi penetrasi vagina."
+      },
+      {
+        "key": "E",
+        "text": "Vaginismus non-organik",
+        "note": "Tepat: Pasien pada kasus ini memiliki gambaran vaginismus non-organik, yang ditandai oleh spasme involunter otot sepertiga luar vagina saat dicoba penetrasi. Kondisi ini terjadi tanpa kelainan struktural ata"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Vaginismus non-organik",
+    "explanation": "Pasien pada kasus ini memiliki gambaran vaginismus non-organik, yang ditandai oleh spasme involunter otot sepertiga luar vagina saat dicoba penetrasi. Kondisi ini terjadi tanpa kelainan struktural atau organik pada organ genitalia eksterna. Spasme tersebut menghalangi penetrasi penis, jari, atau instrumen medis ke dalam vagina. Spasme involunter ini terutama melibatkan kelompok otot levator ani, khususnya otot pubococcygeus, serta otot di sekitar introitus vagina. Kontraksi otot ini merupakan respons refleks terhadap ketakutan atau antisipasi rasa nyeri saat berhubungan seksual. Akibatnya, upaya penetrasi akan memicu nyeri hebat atau kegagalan penetrasi total.",
+    "pearl": "Pasien pada kasus ini memiliki gambaran vaginismus non-organik, yang ditandai oleh spasme involunter otot sepertiga luar vagina saat dicoba penetrasi."
+  },
+  {
+    "id": "int-163",
+    "stase": "Interna",
+    "topic": "Pubertas prekoks sentral",
+    "vignette": "Anak perempuan usia 6 tahun dibawa ibunya ke poliklinik anak karena tampak pertumbuhan payudara sejak 3 bulan terakhir. Pemeriksaan fisik ditemukan perkembangan payudara Tanner stage II bilateral tanpa rambut pubis. Bone age menunjukkan percepatan usia tulang dibandingkan usia kronologis. Dokter melakukan uji stimulasi GnRH dan didapatkan peningkatan kadar LH yang mencapai kadar pubertal. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thelarche prematur",
+        "note": "Pilihan ini merupakan perkembangan payudara terisolasi tanpa tanda pubertas lain dan tanpa percepatan bone age. Kondisi ini bersifat jinak (self-limited), dan uji stimulasi GnRH menunjukkan respons LH prepubertal. Pada kasus ini terdapat percepatan bone age dan respons LH pubertal."
+      },
+      {
+        "key": "B",
+        "text": "Pubertas prekoks perifer",
+        "note": "Pilihan ini disebabkan oleh produksi steroid seks secara otonom dari gonad atau adrenal, tanpa aktivasi aksis hipotalamus-hipofisis-gonad. Uji stimulasi GnRH pada tipe perifer menunjukkan LH yang tetap rendah (prepubertal) karena kadar steroid seks yang tinggi menekan sekresi gonadotropin melalui umpan balik negatif."
+      },
+      {
+        "key": "C",
+        "text": "Pubertas normal",
+        "note": "Pilihan ini pada perempuan dimulai pada rentang usia 8-13 tahun, dengan thelarche sebagai tanda pertama. Onset perkembangan payudara pada usia 6 tahun berada di bawah batas normal sehingga memenuhi definisi pubertas prekoks."
+      },
+      {
+        "key": "D",
+        "text": "Pubertas prekoks sentral",
+        "note": "Tepat: Pasien menunjukkan gambaran pubertas prekoks sentral (gonadotropin-dependent), ditandai dengan perkembangan payudara (thelarche) sebelum usia 8 tahun disertai respons LH pubertal terhadap uji stimulas"
+      },
+      {
+        "key": "E",
+        "text": "Adrenarche prematur",
+        "note": "Pilihan ini ditandai oleh munculnya rambut pubis atau aksila sebelum waktunya akibat peningkatan androgen adrenal (DHEA-S), tanpa perkembangan payudara. Pada kasus ini keluhan utama adalah pertumbuhan payudara tanpa rambut pubis, sehingga tidak sesuai."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Pubertas prekoks sentral",
+    "explanation": "Pasien menunjukkan gambaran pubertas prekoks sentral (gonadotropin-dependent), ditandai dengan perkembangan payudara (thelarche) sebelum usia 8 tahun disertai respons LH pubertal terhadap uji stimulasi GnRH. Hasil ini menunjukkan bahwa aksis hipotalamus-hipofisis-gonad telah teraktivasi secara prematur, menyebabkan sekresi gonadotropin yang memicu perkembangan seksual sekunder. Uji stimulasi GnRH merupakan pemeriksaan kunci untuk membedakan pubertas prekoks sentral dari perifer. Pada tipe sentral, pemberian GnRH eksogen akan memicu peningkatan LH ke kadar pubertal karena organ hipofisis sudah aktif. Pada tipe perifer, produksi steroid seks bersifat otonom dan tidak bergantung pada gonadotropin, sehingga LH tetap tersupresi meskipun diberikan stimulasi GnRH.",
+    "pearl": "Pasien menunjukkan gambaran pubertas prekoks sentral (gonadotropin-dependent), ditandai dengan perkembangan payudara (thelarche) sebelum usia 8 tahun disertai respons LH pubertal terhadap uji stimulasi GnRH."
+  },
+  {
+    "id": "int-164",
+    "stase": "Interna",
+    "topic": "Limfedema sekunder",
+    "vignette": "Perempuan usia 52 tahun datang ke poli bedah dengan keluhan lengan kiri yang semakin membesar sejak 6 bulan. Pasien memiliki riwayat mastektomi radikal dan diseksi kelenjar getah bening aksila kiri 2 tahun yang lalu. Pemeriksaan fisik lengan kiri ditemukan edema difus dari lengan atas hingga dorsum manus, pitting edema (-), kulit menebal seperti gambar berikut. Tidak ditemukan eritema maupun nyeri tekan. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sindrom vena kava superior",
+        "note": "Pilihan ini terjadi akibat obstruksi vena kava superior yang menyebabkan kongesti bilateral pada wajah, leher, dan kedua ekstremitas atas disertai dilatasi vena kolateral di dinding dada. Pada kasus ini edema hanya mengenai satu sisi dan terbatas pada ekstremitas atas kiri tanpa keterlibatan wajah atau leher."
+      },
+      {
+        "key": "B",
+        "text": "Trombosis vena dalam ekstremitas superior",
+        "note": "Pilihan ini ditandai oleh pembengkakan akut yang nyeri dengan pitting edema (+), disertai perubahan warna kebiruan dan dilatasi vena superfisial. Onset pada trombosis bersifat akut (hari), sedangkan pada kasus ini pembengkakan berkembang progresif selama 6 bulan dengan edema non-pitting dan tanpa nyeri."
+      },
+      {
+        "key": "C",
+        "text": "Limfedema sekunder",
+        "note": "Tepat: Pasien menunjukkan gambaran limfedema sekunder akibat diseksi kelenjar getah bening aksila pada mastektomi radikal. Pengangkatan kelenjar getah bening aksila mengganggu drainase limfatik dari ekstremi"
+      },
+      {
+        "key": "D",
+        "text": "Selulitis",
+        "note": "Pilihan ini merupakan infeksi jaringan lunak yang ditandai oleh eritema, hangat, nyeri tekan, dan sering disertai demam. Pada kasus ini tidak ditemukan tanda inflamasi lokal maupun sistemik."
+      },
+      {
+        "key": "E",
+        "text": "Lipedema",
+        "note": "Pilihan ini merupakan deposisi lemak patologis yang hampir selalu terjadi bilateral dan simetris, khas mengenai ekstremitas bawah, dan tidak melibatkan tangan atau kaki (Stemmer sign negatif). Pada kasus ini edema bersifat unilateral dan meluas hingga dorsum manus dengan Stemmer sign (+)."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Limfedema sekunder",
+    "explanation": "Pasien menunjukkan gambaran limfedema sekunder akibat diseksi kelenjar getah bening aksila pada mastektomi radikal. Pengangkatan kelenjar getah bening aksila mengganggu drainase limfatik dari ekstremitas atas ipsilateral sehingga cairan limfe terakumulasi di jaringan interstitial. Ciri yang dapat ditemukan juga pada penyakit ini adalah Stemmer sign (+), yaitu ketidakmampuan mencubit lipatan kulit di pangkal jari kedua. Tanda ini terjadi karena akumulasi cairan limfe yang kaya protein menyebabkan fibrosis progresif pada jaringan subkutan dan kulit sehingga kulit menebal dan tidak dapat diangkat. Stemmer sign merupakan tanda patognomonik untuk limfedema yang membedakannya dari penyebab edema lain. Edema pada limfedema bersifat non-pitting karena cairan limfe mengandung protein tinggi yang memicu deposisi kolagen dan fibrosis, berbeda dengan transudat pada edema karena peningkatan tekanan hidrostatik atau penurunan tekanan onkotik.",
+    "pearl": "Pasien menunjukkan gambaran limfedema sekunder akibat diseksi kelenjar getah bening aksila pada mastektomi radikal.",
+    "image": "images/aug26-p219-1.jpg"
+  },
+  {
+    "id": "int-165",
+    "stase": "Interna",
+    "topic": "Natrium bikarbonat",
+    "vignette": "Seorang laki-laki berusia 34 tahun datang ke IGD dengan keluhan nyeri pinggang kanan dan kiri yang sejak 6 jam yang lalu. Pasien juga mengeluhkan BAK terasa tidak tuntas, nyeri berkemih, kemerahan serta berbau sangat menyengat. Berdasarkan anamnesis, pasien mengonsumsi jengkol dalam jumlah banyak sekitar 12 jam yang lalu. Pemeriksaan fisik abdomen menunjukkan nyeri ketok sudut kostovertebra bilateral. Hasil pemeriksaan urinalisis menunjukkan pH urin 5,2 dan ditemukan kristal tajam berbentuk jarum. Apakah tata laksana farmakologis spesifik yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Natrium diklofenak",
+        "note": "Pilihan ini merupakan obat antiinflamasi nonsteroid yang digunakan untuk meredakan nyeri kolik. Namun, penggunaannya harus dihindari pada kondisi ini karena dapat menurunkan aliran darah renal dan memperburuk gangguan fungsi ginjal."
+      },
+      {
+        "key": "B",
+        "text": "Asetazolamid",
+        "note": "Pilihan ini merupakan inhibitor karbonik anhidrase yang dapat mengalkalinasi urin tetapi menyebabkan asidosis metabolik sistemik. Efek samping tersebut berbahaya bagi pasien yang berisiko mengalami gangguan fungsi ginjal akut."
+      },
+      {
+        "key": "C",
+        "text": "Furosemid",
+        "note": "Pilihan ini merupakan diuretik kuat yang tidak dapat melarutkan kristal asam jengkolat. Pemberiannya tanpa hidrasi dapat memperberat dehidrasi dan memicu presipitasi kristal yang lebih berat di tubulus ginjal."
+      },
+      {
+        "key": "D",
+        "text": "Siprofloksasin",
+        "note": "Pilihan ini merupakan antibiotik golongan fluorokuinolon untuk mengatasi infeksi saluran kemih bakteri. Keluhan pasien disebabkan oleh obstruksi mekanis akibat kristal kimia, sehingga tidak memerlukan terapi antimikroba."
+      },
+      {
+        "key": "E",
+        "text": "Natrium bikarbonat",
+        "note": "Tepat: Pasien ini menunjukkan gejala nyeri pinggang bilateral, disuria, dan hematuria setelah mengonsumsi jengkol, yang merupakan gambaran dari keracunan asam jengkolat. Kondisi ini terjadi akibat presipitas"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Natrium bikarbonat",
+    "explanation": "Pasien ini menunjukkan gejala nyeri pinggang bilateral, disuria, dan hematuria setelah mengonsumsi jengkol, yang merupakan gambaran dari keracunan asam jengkolat. Kondisi ini terjadi akibat presipitasi kristal asam jengkolat yang tidak larut dalam suasana urin asam. Penumpukan kristal tajam berbentuk jarum ini menyumbat tubulus ginjal dan saluran kemih sehingga menimbulkan nyeri ketok sudut kostovertebra bilateral. Tata laksana bertujuan meningkatkan pH urin untuk meningkatkan kelarutan kristal asam jengkolat. Natrium bikarbonat merupakan pilihan terapi untuk melakukan alkalinisasi urin hingga mencapai pH target di atas 7,0. Peningkatan pH urin akan melarutkan kembali kristal tersebut sehingga dapat diekskresikan tanpa menyebabkan obstruksi lebih lanjut.",
+    "pearl": "Pasien ini menunjukkan gejala nyeri pinggang bilateral, disuria, dan hematuria setelah mengonsumsi jengkol, yang merupakan gambaran dari keracunan asam jengkolat."
+  },
+  {
+    "id": "int-166",
+    "stase": "Interna",
+    "topic": "Praziquantel",
+    "vignette": "Laki-laki, usia 22 tahun, datang ke poli penyakit dalam dengan keluhan diare berdarah dan nyeri perut sejak 3 minggu. Pasien memiliki riwayat sering berenang di danau di daerah endemis 2 bulan sebelumnya. Pemeriksaan fisik ditemukan hepatosplenomegali. Pemeriksaan mikroskopis tinja ditemukan telur oval berukuran besar dengan duri (spine) yang menonjol di bagian lateral. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ivermektin",
+        "note": "Pilihan ini merupakan terapi pilihan untuk Strongyloides stercoralis dan Onchocerca volvulus, serta digunakan pada skabies dan filariasis. Tidak memiliki aktivitas terhadap Schistosoma yang merupakan trematoda darah."
+      },
+      {
+        "key": "B",
+        "text": "Praziquantel",
+        "note": "Tepat: Pasien menunjukkan gambaran skistosomiasis intestinal yang disebabkan oleh Schistosoma mansoni, ditandai dengan diare berdarah, hepatosplenomegali, dan riwayat kontak air tawar di daerah endemis. Temu"
+      },
+      {
+        "key": "C",
+        "text": "Metronidazol",
+        "note": "Pilihan ini merupakan terapi utama untuk infeksi protozoa seperti Entamoeba histolytica dan Giardia lamblia. Meskipun amebiasis juga dapat menyebabkan diare berdarah dan hepatomegali, temuan telur berukuran besar dengan lateral spine pada tinja mengarah pada skistosomiasis, bukan amebiasis."
+      },
+      {
+        "key": "D",
+        "text": "Mebendazol",
+        "note": "Pilihan ini juga merupakan antihelmintik golongan benzimidazol yang bekerja pada nematoda dengan menghambat polimerisasi mikrotubulus. Seperti albendazol, tidak efektif terhadap trematoda."
+      },
+      {
+        "key": "E",
+        "text": "Albendazol",
+        "note": "Pilihan ini efektif terhadap nematoda usus (cacing gelang) seperti Ascaris lumbricoides, Ancylostoma duodenale, dan Trichuris trichiura. Obat ini tidak memiliki aktivitas terhadap trematoda (cacing pipih) termasuk Schistosoma."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Praziquantel",
+    "explanation": "Pasien menunjukkan gambaran skistosomiasis intestinal yang disebabkan oleh Schistosoma mansoni, ditandai dengan diare berdarah, hepatosplenomegali, dan riwayat kontak air tawar di daerah endemis. Temuan telur dengan lateral spine pada pemeriksaan tinja merupakan gambaran khas S. mansoni, yang membedakannya dari S. haematobium (terminal spine) dan S. japonicum (tanpa spine atau rudimenter). Infeksi terjadi melalui penetrasi serkaria ke kulit saat kontak dengan air tawar yang mengandung siput Biomphalaria sebagai hospes perantara. Cacing dewasa bermigrasi ke vena mesenterika inferior, dan telur yang terperangkap di dinding usus serta hati memicu reaksi granulomatosa yang menyebabkan diare berdarah dan fibrosis hepatik. Praziquantel merupakan terapi pilihan untuk semua spesies Schistosoma. Obat ini bekerja dengan meningkatkan permeabilitas membran sel cacing terhadap kalsium sehingga menyebabkan paralisis dan kematian cacing dewasa.",
+    "pearl": "Pasien menunjukkan gambaran skistosomiasis intestinal yang disebabkan oleh Schistosoma mansoni, ditandai dengan diare berdarah, hepatosplenomegali, dan riwayat kontak air tawar di daerah endemis.",
+    "image": "images/aug26-p233-1.jpg"
+  },
+  {
+    "id": "int-167",
+    "stase": "Interna",
+    "topic": "Skoliosis idiopatik",
+    "vignette": "Anak perempuan, usia 13 tahun, dibawa ke poli ortopedi oleh orangtuanya karena tampak bahu kanan lebih tinggi dari kiri yang disadari sejak 6 bulan. Pasien tidak mengeluhkan nyeri punggung dan tidak ada riwayat trauma. Pemeriksaan fisik dari posterior ditemukan asimetri bahu dan pinggang. Pada Adams forward bend test tampak penonjolan di sisi kanan punggung atas. Tidak ditemukan nyeri tekan tulang belakang, defisit neurologis, maupun tonjolan di garis tengah. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kifosis postural",
+        "note": "Pilihan ini ditandai dengan kurva berlebihan di bidang sagital (depan-belakang) yang menghasilkan postur membungkuk. Pada Adams forward bend test, kifosis menunjukkan kurva dorsal yang merata di garis tengah, bukan rib hump unilateral. Bahu tetap simetris karena tidak ada komponen rotasi vertebra maupun kelengkungan lateral."
+      },
+      {
+        "key": "B",
+        "text": "Skoliosis idiopatik",
+        "note": "Tepat: Pasien menunjukkan gambaran skoliosis idiopatik, ditandai dengan asimetri bahu, asimetri pinggang, dan rib hump unilateral pada Adams forward bend test tanpa nyeri pada remaja perempuan. Skoliosis idi"
+      },
+      {
+        "key": "C",
+        "text": "Spondilitis TB",
+        "note": "Pilihan ini ditandai dengan nyeri punggung kronik, kekakuan, dan gibbus yaitu deformitas angular tajam di garis tengah akibat kolaps korpus vertebra. Sering disertai gejala konstitusional seperti demam subfebris dan penurunan berat badan. Pada kasus ini tidak ditemukan nyeri, gibbus, maupun tonjolan di garis tengah."
+      },
+      {
+        "key": "D",
+        "text": "Spondilolistesis",
+        "note": "Pilihan ini merupakan pergeseran anterior satu vertebra terhadap vertebra di bawahnya, tersering pada L5-S1. Gambaran khasnya berupa nyeri punggung bawah yang memberat dengan aktivitas, step-off yang teraba pada palpasi prosesus spinosus, dan hamstring tightness, bukan asimetri bahu atau rib hump."
+      },
+      {
+        "key": "E",
+        "text": "Penyakit Scheuermann",
+        "note": "Pilihan ini merupakan kifosis struktural akibat wedging anterior pada tiga atau lebih vertebra torakal berturut-turut. Tampak hiperkifosis yang rigid dan tidak terkoreksi pada hiperekstensi, namun kelainan terjadi di bidang sagital sehingga bahu tetap simetris dan Adams test tidak menunjukkan rib hump."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Skoliosis idiopatik",
+    "explanation": "Pasien menunjukkan gambaran skoliosis idiopatik, ditandai dengan asimetri bahu, asimetri pinggang, dan rib hump unilateral pada Adams forward bend test tanpa nyeri pada remaja perempuan. Skoliosis idiopatik tipe adolesen merupakan bentuk tersering, dengan predileksi pada perempuan usia 10-18 tahun pada periode pertumbuhan cepat. Adams forward bend test merupakan pemeriksaan skrining utama untuk skoliosis. Saat pasien membungkuk ke depan, rotasi vertebra yang menyertai kurva lateral akan mendorong tulang iga di sisi konveksitas ke posterior, menghasilkan penonjolan unilateral yang disebut rib hump. Temuan ini membedakan skoliosis struktural dari postural dan tidak ditemukan pada kelainan kurva sagital seperti kifosis.",
+    "pearl": "Pasien menunjukkan gambaran skoliosis idiopatik, ditandai dengan asimetri bahu, asimetri pinggang, dan rib hump unilateral pada Adams forward bend test tanpa nyeri pada remaja perempuan."
+  },
+  {
+    "id": "int-168",
+    "stase": "Interna",
+    "topic": "Delirium tidak dipengaruhi alkohol dan zat psikoaktif lainny",
+    "vignette": "Seorang laki-laki berusia 68 tahun dirawat di bangsal penyakit dalam karena pneumonia sejak 5 hari yang lalu. Sejak 2 hari terakhir, keluarga melaporkan pasien mengalami penurunan kesadaran yang berfluktuasi. Pasien tampak bingung, sering meracau, dan berhalusinasi melihat serangga merayap di dinding kamarnya. Pada pemeriksaan fisik didapatkan TD 120/80 mmHg, HR 94 x/menit, RR 20 x/menit, dan suhu 37,8°C. Pada pemeriksaan status mental, pasien mengalami disorientasi waktu dan tempat, serta sulit mempertahankan perhatian saat diajak berkomunikasi. Apakah diagnosis yang paling tepat pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Demensia vaskular",
+        "note": "Pilihan ini ditandai dengan penurunan fungsi kognitif yang bersifat progresif lambat dengan pola penurunan bertahap. Gangguan ini terjadi akibat penyakit serebrovaskular tanpa fluktuasi kesadaran akut."
+      },
+      {
+        "key": "B",
+        "text": "Gangguan psikotik akut",
+        "note": "Pilihan ini memiliki gejala utama berupa halusinasi atau waham yang muncul mendadak. Kondisi ini terjadi tanpa penurunan kesadaran dan tidak dipicu oleh penyakit sistemik akut."
+      },
+      {
+        "key": "C",
+        "text": "Delirium tidak dipengaruhi alkohol dan zat psikoaktif lainnya",
+        "note": "Tepat: Pasien ini menunjukkan gejala penurunan kesadaran yang berfluktuasi, disorientasi, serta gangguan atensi yang terjadi secara akut, yang merupakan gambaran dari delirium tidak dipengaruhi alkohol dan z"
+      },
+      {
+        "key": "D",
+        "text": "Delirium akibat alkohol dan zat psikoaktif",
+        "note": "Pilihan ini tidak tepat karena tidak ada riwayat konsumsi zat aktif sebelum onset gejala. Gejala delirium pada kondisi tersebut dipicu oleh intoksikasi zat atau reaksi putus zat."
+      },
+      {
+        "key": "E",
+        "text": "Demensia pada penyakit Alzheimer",
+        "note": "Pilihan ini merupakan gangguan kognitif kronis progresif yang onsetnya lambat dan ditandai oleh gangguan memori jangka pendek. Tingkat kesadaran pasien tetap baik hingga stadium lanjut penyakit ini."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Delirium tidak dipengaruhi alkohol dan zat psikoaktif lainnya",
+    "explanation": "Pasien ini menunjukkan gejala penurunan kesadaran yang berfluktuasi, disorientasi, serta gangguan atensi yang terjadi secara akut, yang merupakan gambaran dari delirium tidak dipengaruhi alkohol dan zat psikoaktif lainnya. Kondisi ini dipicu oleh penyakit medis umum mendasari, yaitu pneumonia yang menyebabkan inflamasi sistemik dan hipoksia ringan. Gangguan neurotransmiter berupa penurunan transmisi kolinergik serta peningkatan aktivitas dopaminergik mendasari terjadinya disfungsi serebral difus ini. Manifestasi klinis muncul secara akut dan berfluktuasi tanpa riwayat penggunaan zat kimia luar.",
+    "pearl": "Pasien ini menunjukkan gejala penurunan kesadaran yang berfluktuasi, disorientasi, serta gangguan atensi yang terjadi secara akut, yang merupakan gambaran dari delirium tidak dipengaruhi alkohol dan zat psikoaktif lainnya."
+  },
+  {
+    "id": "int-169",
+    "stase": "Interna",
+    "topic": "Glibenklamid",
+    "vignette": "Seorang wanita berusia 55 tahun dengan riwayat Diabetes Melitus tipe 2 datang ke IGD dengan keluhan pusing, gemetar, dan keringat dingin pada siang hari. Pasien mengaku hanya makan pada sore hari, sementara pada pagi dan siang hari pasien tidak makan. Pasien rutin mengonsumsi Metformin 2 x 500 mg dan satu obat golongan sulfonilurea. Pada pemeriksaan fisik didapatkan kesadaran compos mentis, TD 120/80 mmHg, HR 102 x/menit, dan kulit teraba basah/berkeringat. Pemeriksaan GDS saat tiba di IGD adalah 62 mg/dL. Apakah obat yang paling mungkin menjadi penyebab utama dari keluhan pasien tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Glibenklamid",
+        "note": "Tepat: Pasien pada kasus ini memiliki gambaran hipoglikemia yang dipicu oleh penggunaan obat golongan sulfonilurea. Kondisi ini ditandai dengan kadar glukosa darah sewaktu di bawah 70 mg/dL disertai gejala o"
+      },
+      {
+        "key": "B",
+        "text": "Sitagliptin",
+        "note": "Pilihan ini merupakan penghambat enzim dipeptidyl peptidase-4 yang meningkatkan kadar hormon inkretin secara glukosa-dependen. Karena sekresi insulin hanya dirangsang saat kadar glukosa darah tinggi, obat ini memiliki risiko hipoglikemia yang minimal."
+      },
+      {
+        "key": "C",
+        "text": "Acarbose",
+        "note": "Pilihan ini merupakan penghambat enzim alpha-glucosidase di usus halus yang bekerja memperlambat absorbsi glukosa setelah makan. Obat ini tidak memicu sekresi insulin secara sistemik sehingga tidak menyebabkan hipoglikemia saat pasien melewatkan waktu makan."
+      },
+      {
+        "key": "D",
+        "text": "Metformin",
+        "note": "Pilihan ini merupakan obat golongan biguanid yang bekerja meningkatkan sensitivitas insulin dan menurunkan glukoneogenesis di hati. Obat ini tidak merangsang sekresi insulin dari sel beta pankreas sehingga hampir tidak pernah menyebabkan hipoglikemia."
+      },
+      {
+        "key": "E",
+        "text": "Pioglitazone",
+        "note": "Pilihan ini merupakan golongan tiazolidindion yang bekerja sebagai agonis peroxisome proliferator-activated receptor-gamma untuk meningkatkan sensitivitas insulin di jaringan perifer. Obat ini tidak meningkatkan sekresi insulin sehingga memiliki risiko hipoglikemia yang sangat rendah."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Glibenklamid",
+    "explanation": "Pasien pada kasus ini memiliki gambaran hipoglikemia yang dipicu oleh penggunaan obat golongan sulfonilurea. Kondisi ini ditandai dengan kadar glukosa darah sewaktu di bawah 70 mg/dL disertai gejala otonom seperti takikardia, gemetar, dan kulit basah meskipun kesadaran masih compos mentis. Glibenklamid merupakan obat golongan sulfonilurea yang paling sering menyebabkan hipoglikemia karena memiliki durasi kerja panjang dan efek stimulasi sekresi insulin yang tidak bergantung pada kadar glukosa darah. Glibenklamid bekerja dengan menutup ATP-sensitive potassium channel pada sel beta pankreas sehingga memicu depolarisasi membran dan sekresi insulin. Efek stimulasi ini terus berlangsung meskipun kadar glukosa darah sudah rendah, terutama saat pasien melewatkan waktu makan. Metformin yang dikonsumsi pasien tidak merangsang sekresi insulin secara langsung sehingga tidak menjadi penyebab utama hipoglikemia pada kasus ini.",
+    "pearl": "Pasien pada kasus ini memiliki gambaran hipoglikemia yang dipicu oleh penggunaan obat golongan sulfonilurea."
+  },
+  {
+    "id": "int-170",
+    "stase": "Interna",
+    "topic": "Rasio",
+    "vignette": "Seorang peneliti ingin mengetahui hubungan antara faktor risiko penyakit kardiovaskular dengan kadar gula darah puasa (mg/dL) dan indeks massa tubuh (kg/m²) pada pasien dewasa di sebuah rumah sakit. Kedua variabel tersebut dicatat sebagai data numerik kontinu. Apakah skala pengukuran yang paling tepat untuk kedua variabel tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rasio",
+        "note": "Tepat: Kedua variabel pada penelitian ini menggunakan skala rasio. Skala rasio memiliki semua sifat skala interval (jarak antar nilai bermakna dan setara), ditambah dengan adanya titik nol absolut yang berma"
+      },
+      {
+        "key": "B",
+        "text": "Kategorik",
+        "note": "Pilihan ini bukan merupakan skala pengukuran tersendiri, melainkan pengelompokan jenis data yang mencakup skala nominal dan ordinal. Kadar gula darah dan BMI dicatat sebagai angka kontinu, bukan sebagai kategori."
+      },
+      {
+        "key": "C",
+        "text": "Interval",
+        "note": "Pilihan ini merupakan skala numerik dengan jarak antar nilai yang setara namun tidak memiliki titik nol absolut. Contoh klasik adalah suhu dalam Celsius, di mana 0°C bukan berarti tidak ada suhu. Kadar gula darah dan BMI keduanya memiliki nol absolut sehingga termasuk rasio, bukan interval."
+      },
+      {
+        "key": "D",
+        "text": "Ordinal",
+        "note": "Pilihan ini merupakan skala untuk data yang memiliki urutan atau peringkat namun jarak antar nilainya tidak setara, seperti derajat nyeri (ringan, sedang, berat) atau stadium kanker. Kadar gula darah dan BMI memiliki jarak antar nilai yang setara dan terukur, bukan sekadar peringkat."
+      },
+      {
+        "key": "E",
+        "text": "Nominal",
+        "note": "Pilihan ini merupakan skala pengukuran untuk data yang hanya bersifat kategorik tanpa urutan, seperti jenis kelamin, golongan darah, atau status pernikahan. Kadar gula darah dan BMI merupakan data numerik kontinu yang tidak dapat diklasifikasikan dengan skala ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Rasio",
+    "explanation": "Kedua variabel pada penelitian ini menggunakan skala rasio. Skala rasio memiliki semua sifat skala interval (jarak antar nilai bermakna dan setara), ditambah dengan adanya titik nol absolut yang bermakna. Kadar gula darah puasa 0 mg/dL berarti tidak ada glukosa dalam darah, dan BMI 0 kg/m² secara konseptual berarti tidak ada massa tubuh, sehingga keduanya memenuhi syarat nol absolut. Pada skala rasio, perbandingan antar nilai juga bermakna. Kadar gula darah puasa 200 mg/dL adalah dua kali lipat dari 100 mg/dL. Kemampuan membentuk rasio ini yang membedakan skala rasio dari skala interval.",
+    "pearl": "Kedua variabel pada penelitian ini menggunakan skala rasio."
+  },
+  {
+    "id": "int-171",
+    "stase": "Interna",
+    "topic": "Defibrilasi 200 J",
+    "vignette": "Seorang laki-laki berusia 58 tahun dibawa ke IGD setelah tiba-tiba pingsan saat sedang beraktivitas. Pada pemeriksaan awal, pasien tidak sadar, tidak bernapas spontan, dan tidak teraba denyut nadi karotis. RJP segera dimulai. Setelah monitor EKG dipasang, tampak gambaran sebagai berikut. Apakah tata laksana yang paling tepat dilakukan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Injeksi Adenosin 6 mg IV",
+        "note": "Pilihan ini merupakan terapi lini pertama untuk pasien supraventricular tachycardia stabil yang tidak merespons manuver vagal. Obat ini tidak memiliki peran dalam tata laksana cardiac arrest."
+      },
+      {
+        "key": "B",
+        "text": "Injeksi Epinefrin 1 mg IV",
+        "note": "Pilihan ini diberikan setelah defibrilasi kedua dan siklus RJP berikutnya gagal mengatasi irama shockable. Pemberian yang terlalu dini sebelum tindakan kejut listrik pertama tidak sesuai dengan algoritme resusitasi."
+      },
+      {
+        "key": "C",
+        "text": "Defibrilasi 200 J",
+        "note": "Tepat: Pasien ini menunjukkan kondisi cardiac arrest dengan irama shockable, yang merupakan gambaran dari ventricular fibrillation. Keadaan tanpa denyut nadi dan tanpa napas spontan ini memerlukan tindakan r"
+      },
+      {
+        "key": "D",
+        "text": "Kardioversi tersinkronisasi 100 J",
+        "note": "Pilihan ini diindikasikan untuk pasien takiaritmia tidak stabil dengan nadi teraba. Sinkronisasi tidak dapat dilakukan pada pasien tanpa nadi karena mesin tidak dapat mendeteksi gelombang R, maka energi kejut listrik tidak akan terhantar."
+      },
+      {
+        "key": "E",
+        "text": "Injeksi Amiodaron 300 mg IV",
+        "note": "Pilihan ini diindikasikan sebagai antiaritmia setelah defibrilasi ketiga tetap tidak berhasil mengembalikan sirkulasi spontan. Obat ini tidak digunakan sebagai tata laksana awal tanpa didahului tindakan defibrilasi."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Defibrilasi 200 J",
+    "explanation": "Pasien ini menunjukkan kondisi cardiac arrest dengan irama shockable, yang merupakan gambaran dari ventricular fibrillation. Keadaan tanpa denyut nadi dan tanpa napas spontan ini memerlukan tindakan resusitasi segera untuk mengembalikan sirkulasi. Langkah awal paling krusial setelah mengenali irama ini pada monitor adalah melakukan defibrilasi tanpa menunda RJP. Defibrilasi 200 J menggunakan energi bifasik merupakan pilihan terapi segera untuk mendepolarisasi miokardium secara serentak. Tindakan ini memberikan kesempatan bagi SA node untuk memulihkan irama sinus normal. Keterlambatan melakukan defibrilasi akan menurunkan peluang keberhasilan kembalinya sirkulasi spontan.",
+    "pearl": "Pasien ini menunjukkan kondisi cardiac arrest dengan irama shockable, yang merupakan gambaran dari ventricular fibrillation.",
+    "image": "images/aug26-p286-1.jpg"
+  },
+  {
+    "id": "int-172",
+    "stase": "Interna",
+    "topic": "Ganglion",
+    "vignette": "Perempuan, usia 28 tahun, datang ke poli bedah dengan keluhan benjolan di punggung pergelangan tangan kanan sejak 1 tahun. Benjolan membesar perlahan dan terasa nyeri saat aktivitas pergelangan tangan berulang. Pemeriksaan fisik regio dorsal pergelangan tangan ditemukan massa soliter berdiameter 2 cm, berbentuk bulat, batas tegas, konsistensi kenyal-padat, tidak melekat pada kulit, nyeri tekan ringan, transillumination (+). Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Schwannoma",
+        "note": "Pilihan ini merupakan tumor jinak sel Schwann pada saraf perifer, tidak terbatas di SSP. Schwannoma bersifat solid (transillumination negatif), ditandai oleh Tinel sign positif saat massa diperkusi, serta dapat digerakkan tegak lurus terhadap aksis saraf tetapi tidak sepanjang aksis saraf."
+      },
+      {
+        "key": "B",
+        "text": "Ganglion",
+        "note": "Tepat: Pasien menunjukkan gambaran ganglion, yaitu massa kistik berisi cairan musinosa yang berasal dari kapsul sendi atau selubung tendon. Ganglion merupakan tumor jaringan lunak tersering di tangan dan per"
+      },
+      {
+        "key": "C",
+        "text": "Kista epidermoid",
+        "note": "Pilihan ini merupakan kista subkutan yang melekat pada kulit dan sering memiliki punktum di permukaannya. Tidak memiliki hubungan dengan kapsul sendi dan transillumination negatif."
+      },
+      {
+        "key": "D",
+        "text": "Tenosynovitis",
+        "note": "Pilihan ini merupakan inflamasi selubung tendon yang menimbulkan pembengkakan difus sepanjang tendon, bukan massa soliter berbatas tegas. Nyeri diprovokasi oleh gerakan tendon yang terlibat, seperti pada tes Finkelstein untuk de Quervain tenosynovitis."
+      },
+      {
+        "key": "E",
+        "text": "Lipoma",
+        "note": "Pilihan ini merupakan tumor jinak jaringan lemak subkutan dengan konsistensi lunak dan mudah digerakkan. Transillumination negatif karena berisi jaringan solid, dan umumnya tidak nyeri."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Ganglion",
+    "explanation": "Pasien menunjukkan gambaran ganglion, yaitu massa kistik berisi cairan musinosa yang berasal dari kapsul sendi atau selubung tendon. Ganglion merupakan tumor jaringan lunak tersering di tangan dan pergelangan tangan, dengan lokasi paling umum di dorsal pergelangan tangan. Temuan kunci pada kasus ini adalah massa berbatas tegas, konsistensi kenyal-padat, dan transillumination positif yang menunjukkan isi cairan. Ganglion dapat menimbulkan nyeri tekan, terutama jika berukuran cukup besar untuk mengompresi struktur di sekitarnya atau saat aktivitas berulang yang meningkatkan tekanan intra-artikuler.",
+    "pearl": "Pasien menunjukkan gambaran ganglion, yaitu massa kistik berisi cairan musinosa yang berasal dari kapsul sendi atau selubung tendon."
+  },
+  {
+    "id": "int-173",
+    "stase": "Interna",
+    "topic": "Manuver Valsava",
+    "vignette": "Perempuan usia 30 tahun datang ke IGD dengan keluhan berdebar-debar yang timbul mendadak sejak 1 jam yang lalu disertai rasa tidak nyaman di dada. Pasien masih sadar penuh dan mampu berkomunikasi dengan baik. Pemeriksaan fisik ditemukan TD 150/70 mmHg, HR 200 kali/menit reguler, RR 20 kali/menit, SpO₂ 98%. EKG menunjukkan gambaran sebagai berikut. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Verapamil 5 mg IV",
+        "note": "Pilihan ini merupakan calcium channel blocker yang dapat digunakan untuk SVT stabil apabila manuver vagal dan adenosin gagal. Verapamil memperlambat konduksi nodus AV namun memiliki efek inotropik negatif dan vasodilatasi sehingga bukan pilihan awal. Obat ini juga dikontraindikasikan pada takikardia kompleks lebar dan pada pasien yang sudah menerima beta blocker IV."
+      },
+      {
+        "key": "B",
+        "text": "Manuver Valsava",
+        "note": "Tepat: Pasien menunjukkan gambaran takikardia supraventrikular (SVT), ditandai oleh takikardia kompleks sempit (QRS kurang dari 0,12 detik) yang reguler dengan laju ventrikel di atas 150 kali/menit dan tanpa"
+      },
+      {
+        "key": "C",
+        "text": "Amiodaron 150 mg IV drip",
+        "note": "Pilihan ini merupakan antiaritmia yang digunakan pada takikardia kompleks lebar reguler (VT monomorfik stabil), bukan pada SVT kompleks sempit. Amiodaron tidak termasuk dalam algoritma tata laksana SVT menurut panduan AHA."
+      },
+      {
+        "key": "D",
+        "text": "Adenosin 6 mg IV bolus cepat",
+        "note": "Pilihan ini merupakan terapi farmakologis lini pertama untuk SVT stabil, namun diberikan hanya setelah manuver vagal gagal. Adenosin bekerja dengan memblokade konduksi nodus AV secara sementara (waktu paruh kurang dari 10 detik) sehingga harus diberikan sebagai bolus cepat melalui akses IV proksimal diikuti flush segera."
+      },
+      {
+        "key": "E",
+        "text": "Kardioversi tersinkronisasi 100 J",
+        "note": "Pilihan ini merupakan tata laksana SVT yang tidak stabil secara hemodinamik, ditandai oleh hipotensi, penurunan kesadaran, nyeri dada iskemik, atau tanda syok. Pada kasus ini pasien stabil sehingga kardioversi elektrik bukan langkah awal yang tepat."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Manuver Valsava",
+    "explanation": "Pasien menunjukkan gambaran takikardia supraventrikular (SVT), ditandai oleh takikardia kompleks sempit (QRS kurang dari 0,12 detik) yang reguler dengan laju ventrikel di atas 150 kali/menit dan tanpa gelombang P yang dapat diidentifikasi. Langkah pertama dalam tata laksana SVT menurut algoritma ACLS adalah menilai stabilitas hemodinamik pasien. Pada kasus ini pasien stabil secara hemodinamik, ditunjukkan oleh tekanan darah tinggi, kesadaran penuh, tanpa tanda syok. Pada SVT stabil dengan kompleks sempit reguler, tata laksana awal yang direkomendasikan AHA adalah manuver vagal sebelum terapi farmakologis. Manuver Valsava dilakukan dengan meminta pasien mengejan (seperti saat mengejan BAB) selama 15 detik dalam posisi semi-rekumben, kemudian segera diposisikan terlentang dengan tungkai diangkat 45 derajat selama 15 detik (modified Valsalva). Teknik ini meningkatkan tonus parasimpatis melalui stimulasi baroreseptor sehingga memperlambat konduksi nodus AV dan dapat memutus sirkuit re-entry yang mendasari SVT. Apabila dua kali percobaan manuver vagal gagal mengonversi irama, langkah berikutnya adalah pemberian adenosin 6 mg IV bolus cepat diikuti flush NaCl 0,9% 20 mL. Jika dosis pertama tidak efektif, adenosin 12 mg dapat diulang satu kali.",
+    "pearl": "Pasien menunjukkan gambaran takikardia supraventrikular (SVT), ditandai oleh takikardia kompleks sempit (QRS kurang dari 0,12 detik) yang reguler dengan laju ventrikel di atas 150 kali/menit dan tanpa gelombang P yang dapat diidentifikasi.",
+    "image": "images/aug26-p304-1.jpg"
+  }
+]

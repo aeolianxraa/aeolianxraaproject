@@ -612,5 +612,526 @@
     "answer": "D",
     "diagnosis": "Vaksin hepatitis B sebelum usia 24 jam",
     "explanation": "Pasien ini menunjukkan kondisi bugar, cukup bulan, dan berat lahir 2.500 g, yang merupakan gambaran dari neonatus sehat yang memenuhi syarat imunisasi hepatitis B dosis lahir. Selain itu, ibu memiliki HBsAg nonreaktif, sehingga bayi tidak memerlukan imunisasi pasif. Oleh karena itu, bayi cukup mendapatkan vaksin hepatitis B monovalen. Infeksi hepatitis B pada masa perinatal memiliki risiko menjadi kronis yang jauh lebih tinggi daripada infeksi pada usia dewasa. Hasil skrining ibu yang nonreaktif tidak menghilangkan risiko sepenuhnya, karena ibu dapat berada pada masa jendela dan bayi dapat tertular dari anggota keluarga lain. Oleh karena itu, dosis lahir tetap diberikan kepada semua bayi sehingga perlindungan dapat terbentuk sedini mungkin. Vaksin hepatitis B sebelum usia 24 jam diberikan secara intramuskular di paha anterolateral, minimal 30 menit setelah injeksi vitamin K1. Penundaan hanya dipertimbangkan pada bayi dengan berat lahir "
+  },
+  {
+    "id": "obg-018",
+    "stase": "Obgyn",
+    "topic": "Posisi miring kiri dan pemberian oksigen",
+    "vignette": "Perempuan usia 28 tahun G2P1A0 dengan usia kehamilan 34 minggu dibawa ke puskesmas dengan keluhan keluar cairan dari jalan lahir sejak 4 jam yang lalu. Cairan berwarna kehijauan. Pemeriksaan fisik ditemukan TD 110/70 mmHg, HR 88 kali/menit, suhu 36,8°C. DJJ 100 kali/menit dengan deselerasi lambat berulang. Lakmus test (+). Puskesmas memutuskan untuk merujuk pasien ke rumah sakit. Apakah tindakan yang paling tepat dilakukan sebelum merujuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Augmentasi persalinan dengan oksitosin drip",
+        "note": "Pilihan ini bertujuan memperkuat kontraksi uterus untuk mempercepat persalinan. Pada gawat janin dengan deselerasi lambat berulang, penambahan oksitosin akan meningkatkan frekuensi dan intensitas kontraksi sehingga semakin mengurangi perfusi uteroplasenta dan memperberat hipoksia janin."
+      },
+      {
+        "key": "B",
+        "text": "Pemberian nifedipin oral sebagai tokolitik",
+        "note": "Pilihan ini merupakan tokolitik yang bertujuan menghambat kontraksi uterus pada persalinan preterm. Pada kasus ini, tokolitik dikontraindikasi- kan karena terdapat gawat janin dan air ketuban bercampur mekonium. Pemberian tokolitik akan menunda persalinan dan memperpanjang paparan janin terhadap kondisi hipoksia."
+      },
+      {
+        "key": "C",
+        "text": "Pemberian deksametason intramuskular",
+        "note": "Pilihan ini merupakan kortikosteroid antenatal yang diberikan untuk mempercepat pematangan paru janin pada kehamilan preterm. Efek pematangan paru baru tercapai setelah 24-48 jam, sehingga tidak menjawab kondisi gawat janin akut yang memerlukan tindakan segera."
+      },
+      {
+        "key": "D",
+        "text": "Pemberian antibiotik dan observasi di puskesmas",
+        "note": "Pilihan ini merupakan bagian dari tata laksana KPD untuk mencegah korioamnionitis, namun tidak mengatasi gawat janin yang sedang berlangsung. Observasi di puskesmas juga tidak tepat karena kasus ini memerlukan terminasi kehamilan segera di fasilitas yang memiliki kemampuan operasi sesar."
+      },
+      {
+        "key": "E",
+        "text": "Posisi miring kiri dan pemberian oksigen",
+        "note": "Tepat: Pasien menunjukkan gambaran gawat janin pada kehamilan preterm dengan ketuban pecah dini (KPD). Gambaran ini ditandai oleh DJJ yang bradikardia (100 kali/menit) disertai deselerasi lambat berulang, da"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Posisi miring kiri dan pemberian oksigen",
+    "explanation": "Pasien menunjukkan gambaran gawat janin pada kehamilan preterm dengan ketuban pecah dini (KPD). Gambaran ini ditandai oleh DJJ yang bradikardia (100 kali/menit) disertai deselerasi lambat berulang, dan diperkuat oleh keluarnya air ketuban berwarna kehijauan yang menunjukkan adanya mekonium. Mekonium dalam cairan ketuban terjadi akibat relaksasi sfingter ani janin sebagai respons terhadap hipoksia. Tindakan yang paling tepat sebelum merujuk adalah resusitasi intrauterin, yaitu memposisikan ibu dalam posisi miring kiri dan memberikan oksigen. Posisi miring kiri mengurangi kompresi aorta dan vena kava inferior oleh uterus gravid sehingga memperbaiki aliran balik vena, curah jantung, dan perfusi uteroplasenta. Pemberian oksigen pada ibu meningkatkan saturasi oksigen darah yang mengalir ke plasenta. Kedua tindakan ini merupakan langkah awal yang dapat dilakukan di fasilitas primer tanpa memerlukan peralatan khusus.",
+    "pearl": "Pasien menunjukkan gambaran gawat janin pada kehamilan preterm dengan ketuban pecah dini (KPD)."
+  },
+  {
+    "id": "obg-019",
+    "stase": "Obgyn",
+    "topic": "Rujuk ke rumah sakit",
+    "vignette": "Perempuan usia 25 tahun baru menjalani persalinan spontan pervaginam di puskesmas. Bayi lahir dengan berat 4100 gram dan persalinan berlangsung dengan fase ekspulsi memanjang. Pemeriksaan perineum ditemukan laserasi dalam yang menembus otot sfingter ani eksterna, dan mukosa rektum tampak robek. Perdarahan dari luka sudah terkontrol dengan tampon sementara. Apakah tindakan selanjutnya yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Eksplorasi luka segera di puskesmas",
+        "note": "Pilihan ini bertujuan menilai luas cedera, namun pada kasus ini diagnosis sudah jelas dengan ditemukannya robekan mukosa rektum. Eksplorasi tanpa kemampuan repair definitif hanya menunda tata laksana yang tepat."
+      },
+      {
+        "key": "B",
+        "text": "Rujuk ke rumah sakit",
+        "note": "Tepat: Pasien menunjukkan gambaran ruptur perineum derajat 4, ditandai dengan laserasi yang melibatkan seluruh kompleks sfingter ani eksterna hingga mukosa rektum. Faktor risiko pada kasus ini meliputi makro"
+      },
+      {
+        "key": "C",
+        "text": "Pemberian antibiotik profilaksis",
+        "note": "Pilihan ini merupakan terapi adjuvan untuk mencegah infeksi luka, namun bukan tindakan utama. Tanpa repair bedah, antibiotik saja tidak mengatasi kerusakan anatomis sfingter dan rektum."
+      },
+      {
+        "key": "D",
+        "text": "Pemasangan tampon vagina",
+        "note": "Pilihan ini merupakan tindakan sementara untuk mengendalikan perdarahan, bukan tata laksana definitif ruptur perineum. Tampon tidak mengatasi defek anatomis pada sfingter ani dan mukosa rektum."
+      },
+      {
+        "key": "E",
+        "text": "Jahit luka primer di puskesmas",
+        "note": "Pilihan ini tidak tepat karena repair derajat 4 memerlukan teknik penjahitan berlapis dengan visualisasi yang baik di kamar operasi. Penjahitan di puskesmas tanpa anestesi dan instrumen yang memadai berisiko menimbulkan kegagalan repair dan komplikasi jangka panjang."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Rujuk ke rumah sakit",
+    "explanation": "Pasien menunjukkan gambaran ruptur perineum derajat 4, ditandai dengan laserasi yang melibatkan seluruh kompleks sfingter ani eksterna hingga mukosa rektum. Faktor risiko pada kasus ini meliputi makrosomia dan fase ekspulsi yang memanjang. Repair ruptur perineum derajat 4 memerlukan penjahitan berlapis pada mukosa rektum, sfingter ani interna, sfingter ani eksterna, dan perineal body di kamar operasi dengan anestesi regional atau umum. Fasilitas ini tidak tersedia di puskesmas sehingga pasien harus dirujuk ke rumah sakit setelah stabilisasi awal. Repair yang tidak tepat berisiko menimbulkan inkontinensia ani dan fistula rektovaginal.",
+    "pearl": "Pasien menunjukkan gambaran ruptur perineum derajat 4, ditandai dengan laserasi yang melibatkan seluruh kompleks sfingter ani eksterna hingga mukosa rektum."
+  },
+  {
+    "id": "obg-020",
+    "stase": "Obgyn",
+    "topic": "Gangguan invasi trofoblas pada arteri spiralis",
+    "vignette": "Perempuan usia 30 tahun G2P1A0 hamil 34 minggu datang ke poli obstetri untuk kontrol kehamilan. Pasien memiliki riwayat hipertensi sejak 3 tahun namun jarang kontrol dan tidak rutin minum obat. TD 160/100 mmHg, HR 88 kali/menit. Pemeriksaan USG obstetri menunjukkan taksiran berat janin 1500 gram (di bawah persentil 10 untuk usia gestasi), indeks cairan amnion 3 cm, dan Doppler arteri umbilikalis menunjukkan peningkatan resistensi. Proteinuria (-). Apakah mekanisme yang mendasari kondisi janin pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gangguan invasi trofoblas pada arteri spiralis",
+        "note": "Tepat: Pasien menunjukkan gambaran insufisiensi uteroplasenta akibat hipertensi kronis tidak terkontrol, ditandai dengan pertumbuhan janin terhambat (taksiran berat janin di bawah persentil 10), oligohidramn"
+      },
+      {
+        "key": "B",
+        "text": "Peningkatan volume plasma maternal",
+        "note": "Pilihan ini merupakan adaptasi fisiologis normal pada kehamilan, di mana volume plasma meningkat hingga 40-50% untuk memenuhi kebutuhan perfusi plasenta. Peningkatan ini justru bersifat protektif, bukan patologis. Pada hipertensi kronis, masalahnya terletak pada kegagalan remodeling arteri spiralis, bukan pada volume plasma maternal."
+      },
+      {
+        "key": "C",
+        "text": "Vasodilatasi arteri spiralis berlebihan",
+        "note": "Pilihan ini merupakan kebalikan dari patofisiologi yang terjadi. Pada kehamilan normal, vasodilatasi arteri spiralis merupakan hasil remodeling fisiologis oleh trofoblas yang justru meningkatkan perfusi plasenta. Pada hipertensi kronis, yang terjadi adalah kegagalan vasodilatasi akibat gangguan invasi trofoblas, sehingga arteri spiralis tetap dalam kondisi vasokonstriksi dengan resistensi tinggi."
+      },
+      {
+        "key": "D",
+        "text": "Trombosis vena umbilikalis",
+        "note": "Pilihan ini merupakan kejadian akut yang jarang terjadi dan biasanya menyebabkan gawat janin mendadak atau kematian janin intrauterin. Pada kasus ini, pertumbuhan janin terhambat bersifat kronis dan progresif sesuai dengan insufisiensi plasenta yang berlangsung bertahap sepanjang kehamilan."
+      },
+      {
+        "key": "E",
+        "text": "Defisiensi surfaktan paru janin",
+        "note": "Pilihan ini merupakan penyebab respiratory distress syndrome pada neonatus prematur akibat imaturitas pneumosit tipe II. Defisiensi surfaktan tidak menyebabkan pertumbuhan janin terhambat atau oligohidramnion, melainkan bermanifestasi setelah bayi lahir berupa gangguan napas."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Gangguan invasi trofoblas pada arteri spiralis",
+    "explanation": "Pasien menunjukkan gambaran insufisiensi uteroplasenta akibat hipertensi kronis tidak terkontrol, ditandai dengan pertumbuhan janin terhambat (taksiran berat janin di bawah persentil 10), oligohidramnion (indeks cairan amnion <5 cm), dan peningkatan resistensi Doppler arteri umbilikalis. Tanpa proteinuria menunjukkan bahwa ini merupakan komplikasi hipertensi kronis, bukan superimposed preeklamsia. Pada kehamilan normal, trofoblas menginvasi dinding arteri spiralis uterina pada trimester pertama dan kedua. Invasi ini menggantikan lapisan otot polos dan endotel arteri spiralis, mengubahnya dari pembuluh darah sempit dengan resistensi tinggi menjadi pembuluh darah yang berdilatasi permanen dengan resistensi rendah. Transformasi ini menjamin aliran darah yang cukup ke plasenta untuk pertumbuhan janin. Pada hipertensi kronis, arteri spiralis sudah mengalami kerusakan endotel dan aterosklerosis sebelum kehamilan. Akibatnya, invasi trofoblas terganggu dan arteri spiralis gagal mengalami remodeling fisiologis. Pembuluh darah tetap sempit dengan resistensi tinggi sehingga perfusi plasenta berkurang. Insufisiensi uteroplasenta ini menyebabkan pasokan oksigen dan nutrisi ke janin menurun, yang bermanifestasi sebagai pertumbuhan janin terhambat. Oligohidramnion terjadi karena perfusi ginjal janin yang berkurang menyebabkan penurunan produksi urin janin, yang merupakan komponen utama cairan amnion pada trimester ketiga.",
+    "pearl": "Pasien menunjukkan gambaran insufisiensi uteroplasenta akibat hipertensi kronis tidak terkontrol, ditandai dengan pertumbuhan janin terhambat (taksiran berat janin di bawah persentil 10), oligohidramnion (indeks cairan amnion <5 cm), dan peningkatan resistensi Doppler arteri umbilikalis.",
+    "image": "images/aug26-p127-1.jpg"
+  },
+  {
+    "id": "obg-021",
+    "stase": "Obgyn",
+    "topic": "Gambaran snowstorm tanpa janin di dalam kavum uteri",
+    "vignette": "Wanita usia 28 tahun, G1P0A0 hamil 8 minggu, datang ke IGD dengan keluhan perdarahan pervaginam sejak 2 hari disertai mual dan muntah hebat. Pemeriksaan fisik ditemukan TD 130/90 mmHg, HR 100 kali/menit, konjungtiva anemis. Tinggi fundus uteri setinggi antara umbilikus dan prosesus xifoideus, tidak teraba bagian janin. Pemeriksaan laboratorium menunjukkan kadar beta-hCG 250.000 mIU/mL. Apakah gambaran USG yang paling mungkin ditemukan pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Massa adneksa kompleks dengan cairan bebas di kavum Douglas",
+        "note": "Pilihan ini merupakan gambaran khas kehamilan ektopik terganggu. Massa adneksa merupakan kehamilan di tuba, dan cairan bebas mencerminkan perdarahan intraperitoneal akibat ruptur. Pada kehamilan ektopik, uterus berukuran lebih kecil dari usia kehamilan, bukan lebih besar."
+      },
+      {
+        "key": "B",
+        "text": "Uterus kosong dengan penebalan endometrium",
+        "note": "Pilihan ini dapat ditemukan pada kehamilan ektopik (uterus kosong karena hasil konsepsi berada di luar kavum uteri) atau pada fase awal abortus komplit. Penebalan endometrium merupakan reaksi desidua akibat stimulasi hormonal. Pada kasus ini, kavum uteri tidak kosong melainkan terisi massa trofoblastik yang menghasilkan gambaran snowstorm."
+      },
+      {
+        "key": "C",
+        "text": "Kantong gestasi intrauterin dengan fetal pole dan denyut jantung janin (+)",
+        "note": "Pilihan ini merupakan gambaran kehamilan intrauterin normal. Pada kehamilan 8 minggu, fetal pole dan denyut jantung janin sudah dapat terdeteksi. Gambaran ini tidak sesuai karena pada mola komplit tidak terdapat janin, dan ukuran uterus yang jauh melebihi usia kehamilan dengan beta-hCG sangat tinggi tidak konsisten dengan kehamilan normal."
+      },
+      {
+        "key": "D",
+        "text": "Kantong gestasi intrauterin kolaps tanpa fetal pole",
+        "note": "Pilihan ini merupakan gambaran blighted ovum (kehamilan anembrionik), di mana kantong gestasi terbentuk namun embrio tidak berkembang. Ukuran uterus sesuai atau lebih kecil dari usia kehamilan, dan kadar beta-hCG rendah atau tidak meningkat sesuai harapan, berlawanan dengan temuan pada kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Gambaran snowstorm tanpa janin di dalam kavum uteri",
+        "note": "Tepat: Pasien menunjukkan gambaran mola hidatidosa komplit, ditandai dengan tiga temuan kunci. Pertama, ukuran uterus jauh lebih besar dari usia kehamilan. Pada kehamilan 8 minggu, fundus uteri normalnya bar"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Gambaran snowstorm tanpa janin di dalam kavum uteri",
+    "explanation": "Pasien menunjukkan gambaran mola hidatidosa komplit, ditandai dengan tiga temuan kunci. Pertama, ukuran uterus jauh lebih besar dari usia kehamilan. Pada kehamilan 8 minggu, fundus uteri normalnya baru setinggi simfisis pubis, namun pada pasien ini sudah setinggi antara umbilikus dan prosesus xifoideus (setara kehamilan 24-28 minggu). Kedua, kadar beta-hCG sangat tinggi (250.000 mIU/mL), jauh melampaui kadar normal pada usia kehamilan 8 minggu. Ketiga, tidak teraba bagian janin meskipun ukuran uterus besar. Mola hidatidosa komplit terjadi akibat fertilisasi ovum kosong (tanpa materi genetik maternal) oleh satu atau dua spermatozoa, menghasilkan kariotipe 46,XX atau 46,XY yang seluruhnya berasal dari paternal. Tanpa komponen maternal, jaringan trofoblas berproliferasi tanpa terkendali membentuk vili korialis yang mengalami degenerasi hidropik (membengkak berisi cairan) tanpa pembentukan janin. Pada USG, vili korialis hidropik ini tampak sebagai gambaran snowstorm (badai salju), yaitu pola ekhogenik heterogen difus yang memenuhi kavum uteri tanpa struktur janin. Hiperemesis pada mola lebih berat dibandingkan kehamilan normal karena kadar beta-hCG yang sangat tinggi menstimulasi pusat muntah secara berlebihan. TD 130/90 mmHg perlu diwaspadai sebagai tanda preeklamsia dini, yang merupakan komplikasi khas mola hidatidosa pada trimester pertama (pada kehamilan normal, preeklamsia umumnya baru terjadi setelah 20 minggu).",
+    "pearl": "Pasien menunjukkan gambaran mola hidatidosa komplit, ditandai dengan tiga temuan kunci.",
+    "image": "images/aug26-p130-1.jpg"
+  },
+  {
+    "id": "obg-022",
+    "stase": "Obgyn",
+    "topic": "Pemeriksaan dan pengobatan pasangan seksual",
+    "vignette": "Perempuan usia 28 tahun sudah menikah datang ke poli obstetri dan ginekologi dengan keluhan keputihan berwarna kuning kehijauan disertai nyeri saat berkemih sejak 1 minggu. Pasien tidak sedang hamil dan mengaku hanya berhubungan seksual dengan suaminya. Pemeriksaan inspekulo ditemukan discharge mukopurulen dari ostium uteri eksternum dengan serviks tampak eritematosa. Pewarnaan Gram dari sekret serviks menunjukkan diplokokus gram negatif intraselular. Apakah edukasi yang paling penting untuk diberikan kepada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pemeriksaan Pap smear dalam 6 bulan",
+        "note": "Pilihan ini merupakan skrining kanker serviks yang tidak berhubungan langsung dengan tata laksana gonore. Pap smear diindikasikan sesuai jadwal skrining berdasarkan usia, bukan sebagai respons terhadap IMS."
+      },
+      {
+        "key": "B",
+        "text": "Menghindari hubungan seksual sampai gejala hilang",
+        "note": "Pilihan ini merupakan anjuran yang tepat selama masa terapi, namun bukan edukasi yang paling penting. Abstinence bersifat sementara dan tidak mengatasi sumber infeksi pada pasangan yang belum diobati."
+      },
+      {
+        "key": "C",
+        "text": "Penggunaan cairan pembersih vagina setiap hari",
+        "note": "Pilihan ini justru tidak dianjurkan karena douching vagina mengganggu flora normal dan meningkatkan risiko infeksi ascending seperti penyakit radang panggul."
+      },
+      {
+        "key": "D",
+        "text": "Pemberian terapi antibiotik profilaksis berkala",
+        "note": "Pilihan ini tidak direkomendasikan pada gonore. Pencegahan reinfeksi dilakukan melalui pengobatan pasangan dan penggunaan kondom, bukan antibiotik profilaksis yang justru berisiko menimbulkan resistansi."
+      },
+      {
+        "key": "E",
+        "text": "Pemeriksaan dan pengobatan pasangan seksual",
+        "note": "Tepat: Pasien menunjukkan gambaran servisitis gonore, ditandai dengan discharge mukopurulen dari serviks dan diplokokus gram negatif intraselular pada pewarnaan Gram yang merupakan gambaran khas Neisseria go"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Pemeriksaan dan pengobatan pasangan seksual",
+    "explanation": "Pasien menunjukkan gambaran servisitis gonore, ditandai dengan discharge mukopurulen dari serviks dan diplokokus gram negatif intraselular pada pewarnaan Gram yang merupakan gambaran khas Neisseria gonorrhoeae. Gonore merupakan infeksi menular seksual (IMS) sehingga sumber penularan harus ditatalaksana bersamaan dengan pasien. Edukasi terpenting pada IMS adalah pemeriksaan dan pengobatan pasangan seksual. Tanpa pengobatan pasangan, pasien akan mengalami reinfeksi setelah terapi selesai (fenomena ping-pong). Suami pasien harus menjalani pemeriksaan dan menerima pengobatan meskipun tidak bergejala, karena infeksi gonore pada laki-laki dapat bersifat asimtomatik.",
+    "pearl": "Pasien menunjukkan gambaran servisitis gonore, ditandai dengan discharge mukopurulen dari serviks dan diplokokus gram negatif intraselular pada pewarnaan Gram yang merupakan gambaran khas Neisseria gonorrhoeae."
+  },
+  {
+    "id": "obg-023",
+    "stase": "Obgyn",
+    "topic": "Nifedipin",
+    "vignette": "Perempuan, G2P1A0, usia kehamilan 31 minggu, datang ke IGD dengan keluhan mulas-mulas teratur sejak 4 jam. Pada PF didapatkan kontraksi uterus 3 kali dalam 10 menit, durasi 30-40 detik. Pemeriksaan dalam menunjukkan pembukaan serviks 2 cm, ketuban (+), presentasi kepala. DJJ 142 kali/menit, reguler. Apakah tata laksana yang paling tepat untuk mencegah persalinan preterm pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "MgSO4",
+        "note": "Pilihan ini pada kehamilan preterm <32 minggu diberikan sebagai neuroprotektor janin untuk menurunkan risiko cerebral palsy, bukan sebagai tokolitik lini pertama. Meskipun memiliki efek relaksasi otot polos, efektivitasnya sebagai tokolitik lebih rendah dibanding nifedipin."
+      },
+      {
+        "key": "B",
+        "text": "Deksametason",
+        "note": "Pilihan ini merupakan kortikosteroid untuk pematangan paru janin, bukan tokolitik. Deksametason diberikan bersamaan dengan tokolitik pada ancaman persalinan preterm (6 mg IM setiap 12 jam, total 4 dosis), namun tidak menghambat kontraksi uterus."
+      },
+      {
+        "key": "C",
+        "text": "Misoprostol",
+        "note": "Pilihan ini merupakan analog prostaglandin yang menyebabkan pematangan serviks dan kontraksi uterus, digunakan untuk induksi persalinan atau penanganan perdarahan pascasalin. Kontraindikasi pada kasus yang memerlukan penundaan persalinan."
+      },
+      {
+        "key": "D",
+        "text": "Oksitosin",
+        "note": "Pilihan ini merupakan uterotonika yang justru merangsang kontraksi uterus dan digunakan untuk induksi atau augmentasi persalinan. Pemberiannya pada kasus ini akan mempercepat persalinan preterm."
+      },
+      {
+        "key": "E",
+        "text": "Nifedipin",
+        "note": "Tepat: Pasien menunjukkan gambaran ancaman persalinan preterm, ditandai dengan kontraksi uterus reguler disertai perubahan serviks (pembukaan 2 cm) pada usia kehamilan 31 minggu. Pada kehamilan preterm denga"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Nifedipin",
+    "explanation": "Pasien menunjukkan gambaran ancaman persalinan preterm, ditandai dengan kontraksi uterus reguler disertai perubahan serviks (pembukaan 2 cm) pada usia kehamilan 31 minggu. Pada kehamilan preterm dengan janin viabel, tujuan utama tata laksana adalah menunda persalinan minimal 48 jam untuk memberikan waktu bagi kortikosteroid mematangkan paru janin. Nifedipin merupakan tokolitik lini pertama yang bekerja sebagai calcium channel blocker, menghambat masuknya kalsium ke sel otot polos uterus sehingga kontraksi uterus berkurang. Nifedipin dipilih karena efektivitasnya sebanding dengan tokolitik lain namun memiliki profil efek samping maternal yang lebih baik dan dapat diberikan secara oral.",
+    "pearl": "Pasien menunjukkan gambaran ancaman persalinan preterm, ditandai dengan kontraksi uterus reguler disertai perubahan serviks (pembukaan 2 cm) pada usia kehamilan 31 minggu."
+  },
+  {
+    "id": "obg-024",
+    "stase": "Obgyn",
+    "topic": "Ampisilin dan gentamisin intravena",
+    "vignette": "Perempuan, usia 26 tahun, G2P1A0, usia kehamilan 37 minggu, datang ke puskesmas PONED dengan keluhan demam dan cairan pervaginam berbau sejak 8 jam. Ketuban pecah spontan 28 jam sebelumnya. TD 110/70 mmHg, HR 116 kali/menit, RR 22 kali/menit, suhu 38.9°C. DJJ 174 kali/menit. Pemeriksaan obstetri ditemukan nyeri tekan fundus uteri dan cairan ketuban keruh berbau busuk. Apakah tata laksana awal yang paling tepat sebelum merujuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Parasetamol 500 mg oral",
+        "note": "Pilihan ini hanya bersifat antipiretik dan tidak mengatasi proses infeksi yang mendasari. Parasetamol dapat diberikan sebagai terapi suportif, namun bukan merupakan tata laksana utama karena tanpa antibiotik, infeksi akan terus berlangsung dan meningkatkan risiko sepsis maternal serta neonatal."
+      },
+      {
+        "key": "B",
+        "text": "Bilasan vagina dengan larutan antiseptik",
+        "note": "Pilihan ini justru kontraindikasi pada korioamnionitis karena dapat mendorong bakteri lebih dalam ke kavum uteri dan memperberat infeksi. Manipulasi vaginal yang tidak perlu pada ketuban pecah harus dihindari."
+      },
+      {
+        "key": "C",
+        "text": "Ampisilin dan gentamisin intravena",
+        "note": "Tepat: Pasien menunjukkan gambaran korioamnionitis, ditandai dengan demam maternal, takikardia maternal, takikardia janin (DJJ >160 kali/menit), nyeri tekan uterus, dan cairan ketuban berbau busuk setelah ke"
+      },
+      {
+        "key": "D",
+        "text": "Laparotomi emergensi",
+        "note": "Pilihan ini bukan tindakan yang tepat di puskesmas PONED dan bukan langkah awal pada korioamnionitis. Terminasi kehamilan memang diperlukan, namun keputusan mengenai rute persalinan (pervaginam atau seksio sesarea) ditentukan berdasarkan indikasi obstetri di fasilitas rujukan."
+      },
+      {
+        "key": "E",
+        "text": "Nifedipin oral",
+        "note": "Pilihan ini merupakan tokolitik yang digunakan untuk menghambat kontraksi pada persalinan preterm. Pada korioamnionitis, tokolitik dikontraindikasikan karena infeksi intrauterin merupakan indikasi untuk mempercepat terminasi kehamilan, bukan menundanya."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Ampisilin dan gentamisin intravena",
+    "explanation": "Pasien menunjukkan gambaran korioamnionitis, ditandai dengan demam maternal, takikardia maternal, takikardia janin (DJJ >160 kali/menit), nyeri tekan uterus, dan cairan ketuban berbau busuk setelah ketuban pecah lebih dari 24 jam. Ketuban pecah yang berkepanjangan memungkinkan bakteri dari vagina menginfeksi selaput ketuban dan cairan amnion secara asendens. Tata laksana awal korioamnionitis di fasilitas primer sebelum rujukan adalah pemberian ampisilin intravena dikombinasikan dengan gentamisin intravena. Kombinasi ini memberikan cakupan terhadap bakteri Gram positif dan Gram negatif yang paling sering terlibat. Pemberian antibiotik intrapartum terbukti menurunkan morbiditas maternal dan neonatal sehingga tidak boleh ditunda menunggu rujukan.",
+    "pearl": "Pasien menunjukkan gambaran korioamnionitis, ditandai dengan demam maternal, takikardia maternal, takikardia janin (DJJ >160 kali/menit), nyeri tekan uterus, dan cairan ketuban berbau busuk setelah ketuban pecah lebih dari 24 jam."
+  },
+  {
+    "id": "obg-025",
+    "stase": "Obgyn",
+    "topic": "Tirah baring dan suportif progesteron",
+    "vignette": "Perempuan, 28 tahun, G2P1A0, hamil 12 minggu, datang ke poli kebidanan dengan keluhan keluar flek kecoklatan dari jalan lahir sejak 2 hari. Pasien tidak merasakan nyeri perut dan tidak ada jaringan yang keluar saat perdarahan. Pemeriksaan fisik ditemukan OUE tertutup. USG menunjukkan janin intrauterin tunggal hidup sesuai usia kehamilan dengan denyut jantung janin positif. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rawat jalan tanpa medikamentosa, kontrol jika keluhan memberat",
+        "note": "Pilihan ini terlalu pasif untuk abortus imminens. Meskipun prognosis bervariasi, pasien memerlukan tirah baring dan suportif progesteron untuk memaksimalkan peluang mempertahankan kehamilan, bukan observasi tanpa terapi."
+      },
+      {
+        "key": "B",
+        "text": "Induksi oksitosin drip",
+        "note": "Pilihan ini digunakan untuk evakuasi hasil konsepsi pada missed abortion usia kehamilan di atas 12 minggu atau induksi persalinan. Tidak diindikasikan pada abortus imminens karena akan merangsang kontraksi dan memperburuk kondisi."
+      },
+      {
+        "key": "C",
+        "text": "Tirah baring dan suportif progesteron",
+        "note": "Tepat: Pasien menunjukkan gambaran abortus imminens, ditandai dengan perdarahan pervaginam trimester pertama tanpa nyeri perut, OUE tertutup, dan janin intrauterin viable dengan denyut jantung janin positif."
+      },
+      {
+        "key": "D",
+        "text": "Kuretase",
+        "note": "Pilihan ini merupakan tindakan evakuasi hasil konsepsi yang diindikasikan pada abortus inkompletus atau missed abortion, yaitu kondisi dengan janin yang sudah tidak viable. Pada abortus imminens janin masih hidup sehingga kuretase merupakan kontraindikasi."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian misoprostol pervaginam",
+        "note": "Pilihan ini merupakan analog prostaglandin yang digunakan untuk pematangan serviks dan evakuasi hasil konsepsi pada missed abortion atau blighted ovum. Pemberian pada abortus imminens justru akan menginduksi kontraksi uterus dan memperberat perdarahan."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Tirah baring dan suportif progesteron",
+    "explanation": "Pasien menunjukkan gambaran abortus imminens, ditandai dengan perdarahan pervaginam trimester pertama tanpa nyeri perut, OUE tertutup, dan janin intrauterin viable dengan denyut jantung janin positif. Kondisi ini merupakan ancaman keguguran dengan kehamilan yang masih dapat dipertahankan. Tata laksana abortus imminens bersifat konservatif. Tirah baring dan suportif progesteron merupakan terapi utama, disertai pantang sanggama dan pemantauan USG berkala untuk menilai viabilitas janin.",
+    "pearl": "Pasien menunjukkan gambaran abortus imminens, ditandai dengan perdarahan pervaginam trimester pertama tanpa nyeri perut, OUE tertutup, dan janin intrauterin viable dengan denyut jantung janin positif.",
+    "image": "images/aug26-p163-1.jpg"
+  },
+  {
+    "id": "obg-026",
+    "stase": "Obgyn",
+    "topic": "Histerektomi",
+    "vignette": "Perempuan, usia 32 tahun, G3P2A0, mengalami perdarahan pervaginam profus segera setelah melahirkan bayi secara spontan di RS. Pada palpasi ditemukan uterus teraba lembek dan membesar di atas umbilikus. Perdarahan tidak membaik setelah masase uterus, pemberian oksitosin drip, injeksi metilergonovin, misoprostol per rektal, kompresi bimanual interna, dan pemasangan balon intrauterin. Perdarahan tetap berlangsung dengan estimasi kehilangan darah mencapai 2500 mL dan hemodinamik pasien mulai tidak stabil. Apakah tindakan selanjutnya yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ligasi arteri uterina",
+        "note": "Pilihan ini merupakan intervensi bedah konservatif yang dapat dipertimbangkan sebelum histerektomi untuk mempertahankan fertilitas. Namun pada kasus dengan kehilangan darah 2500 mL dan hemodinamik tidak stabil setelah seluruh upaya konservatif gagal, tindakan definitif berupa histerektomi lebih diprioritaskan karena ligasi arteri tidak menjamin perdarahan berhenti pada atonia berat."
+      },
+      {
+        "key": "B",
+        "text": "Histerektomi",
+        "note": "Tepat: Pasien menunjukkan gambaran perdarahan pascapersalinan akibat atonia uteri yang refrakter terhadap seluruh tata laksana konservatif. Manajemen atonia uteri mengikuti pendekatan bertahap dari non-invas"
+      },
+      {
+        "key": "C",
+        "text": "Injeksi oksitosin dosis tambahan",
+        "note": "Pilihan ini sudah diberikan sebagai bagian dari uterotonika lini pertama. Pada atonia yang tidak merespons kombinasi tiga uterotonika, penambahan dosis oksitosin tidak efektif dan berisiko menimbulkan efek samping seperti intoksikasi air dan hiponatremia."
+      },
+      {
+        "key": "D",
+        "text": "Pemasangan tampon vagina",
+        "note": "Pilihan ini tidak mengatasi sumber perdarahan yang berasal dari kavum uteri. Tampon vagina hanya menyumbat vagina tanpa memberikan tekanan langsung pada pembuluh darah uterus, berbeda dengan tamponade balon intrauterin yang sudah gagal pada pasien ini."
+      },
+      {
+        "key": "E",
+        "text": "Kompresi bimanual interna ulang",
+        "note": "Pilihan ini sudah dilakukan pada pasien dan tidak berhasil. Mengulang tindakan yang sama pada atonia refrakter tidak akan memberikan hasil berbeda dan hanya menunda intervensi definitif sementara perdarahan terus berlangsung."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Histerektomi",
+    "explanation": "Pasien menunjukkan gambaran perdarahan pascapersalinan akibat atonia uteri yang refrakter terhadap seluruh tata laksana konservatif. Manajemen atonia uteri mengikuti pendekatan bertahap dari non-invasif ke invasif, dimulai dari masase uterus, uterotonika (oksitosin, metilergonovin, misoprostol), kompresi bimanual interna, dan tamponade balon intrauterin. Pada kasus ini, seluruh langkah tersebut telah dilakukan tanpa keberhasilan dan perdarahan terus berlangsung dengan kehilangan darah mencapai 2.500 mL disertai instabilitas hemodinamik. Histerektomi merupakan tindakan definitif terakhir (last resort) pada atonia uteri refrakter ketika nyawa pasien terancam. Tindakan ini menghilangkan sumber perdarahan secara permanen dan menjadi pilihan mutlak bila semua upaya lain gagal.",
+    "pearl": "Pasien menunjukkan gambaran perdarahan pascapersalinan akibat atonia uteri yang refrakter terhadap seluruh tata laksana konservatif."
+  },
+  {
+    "id": "obg-027",
+    "stase": "Obgyn",
+    "topic": "Prolaps uteri",
+    "vignette": "Perempuan, usia 50 tahun, P5A0, datang ke poli obsgin dengan keluhan benjolan yang keluar dari jalan lahir sejak 6 bulan. Benjolan semakin menonjol saat mengejan atau mengangkat beban berat dan dapat didorong masuk kembali. Pasien bekerja sebagai buruh angkut. Pemeriksaan fisik ditemukan massa bulat menonjol dari introitus vagina, permukaan licin, tidak rapuh, tidak berdarah, disertai keputihan. Pada pemeriksaan bimanual, porsio teraba setinggi introitus. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Polip serviks",
+        "note": "Pilihan ini merupakan pertumbuhan jinak dari mukosa endoserviks yang tampak sebagai massa kecil bertangkai di ostium serviks. Ukurannya umumnya kecil (beberapa milimeter hingga beberapa sentimeter) dan sering menyebabkan perdarahan saat tersentuh sesuatu atau spotting intermenstrual, bukan massa besar yang menonjol dari introitus."
+      },
+      {
+        "key": "B",
+        "text": "Mioma geburt",
+        "note": "Pilihan ini merupakan mioma submukosa yang prolaps melalui ostium serviks. Gambaran khasnya adalah massa yang menonjol dari kanalis servikalis dengan tangkai (pedikel) yang dapat ditelusuri ke kavum uteri, bersifat irreponibel, dan hampir selalu disertai perdarahan per vaginam akibat ulserasi permukaan. Pada kasus ini tidak ditemukan perdarahan dan massa bersifat reponibel."
+      },
+      {
+        "key": "C",
+        "text": "Karsinoma serviks",
+        "note": "Pilihan ini ditandai oleh massa pada serviks yang bersifat rapuh (friable), mudah berdarah saat kontak, dan ireguler. Pada kasus ini permukaan massa licin, tidak rapuh, dan tidak berdarah, sehingga tidak sesuai dengan keganasan serviks."
+      },
+      {
+        "key": "D",
+        "text": "Sistokel",
+        "note": "Pilihan ini merupakan prolaps dinding anterior vagina akibat herniasi vesika urinaria. Massa teraba lunak di dinding anterior vagina dan sering disertai gejala urinari seperti inkontinensia stres atau kesulitan berkemih. Pada pemeriksaan, porsio tetap pada posisi normal karena yang turun adalah dinding vagina, bukan uterus."
+      },
+      {
+        "key": "E",
+        "text": "Prolaps uteri",
+        "note": "Tepat: Pasien menunjukkan gambaran prolaps uteri, ditandai dengan massa yang menonjol dari introitus vagina dan bersifat reponibel (dapat didorong masuk kembali saat tidak mengejan). Faktor risiko utama pada"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Prolaps uteri",
+    "explanation": "Pasien menunjukkan gambaran prolaps uteri, ditandai dengan massa yang menonjol dari introitus vagina dan bersifat reponibel (dapat didorong masuk kembali saat tidak mengejan). Faktor risiko utama pada kasus ini adalah multiparitas tinggi (P5) dan pekerjaan mengangkat beban berat secara berulang, yang menyebabkan kelemahan otot dasar panggul dan ligamen penyangga uterus. Permukaan massa yang licin, tidak rapuh, dan tidak berdarah menunjukkan mukosa vagina yang masih intak, sesuai dengan prolaps uteri. Keputihan terjadi akibat iritasi dan paparan kronik mukosa vagina terhadap lingkungan luar. Posisi porsio setinggi introitus pada pemeriksaan bimanual sesuai dengan prolaps uteri derajat II menurut klasifikasi POP-Q.",
+    "pearl": "Pasien menunjukkan gambaran prolaps uteri, ditandai dengan massa yang menonjol dari introitus vagina dan bersifat reponibel (dapat didorong masuk kembali saat tidak mengejan)."
+  },
+  {
+    "id": "obg-028",
+    "stase": "Obgyn",
+    "topic": "Nitrofurantoin 2x100 mg selama 5 hari",
+    "vignette": "Perempuan, usia 28 tahun, G2P1A0 usia kehamilan 22 minggu, datang ke poli kebidanan dengan keluhan nyeri saat berkemih dan frekuensi berkemih meningkat sejak 3 hari. Pasien tidak demam dan menyangkal adanya nyeri pinggang. Riwayat alergi penisilin berupa urtikaria. Urinalisis ditemukan leukosit esterase (+), nitrit (+), dan leukosit 30/LPB. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amoksisilin 3x500 mg selama 5 hari",
+        "note": "Pilihan ini memiliki dua alasan untuk tidak dipilih pada kasus ini. Pertama, PNPK menyatakan amoksisilin dan ampisilin harus dihindari sebagai terapi empiris ISK pada kehamilan karena tingkat resistensi E. coli yang tinggi. Kedua, pasien ini memiliki riwayat alergi penisilin berupa urtikaria yang merupakan reaksi IgE-mediated."
+      },
+      {
+        "key": "B",
+        "text": "Nitrofurantoin 2x100 mg selama 3 hari",
+        "note": "Pilihan ini menggunakan antibiotik dan dosis yang tepat namun dengan durasi yang terlalu pendek. PNPK menyatakan tidak cukup bukti untuk merekomendasikan terapi 3 hari pada sistitis akut dalam kehamilan, dan merekomendasikan durasi 5-7 hari."
+      },
+      {
+        "key": "C",
+        "text": "Siprofloksasin 2x250 mg selama 3 hari",
+        "note": "Pilihan ini merupakan fluorokuinolon yang dikontraindikas- ikan pada kehamilan karena efek toksik terhadap kartilago sendi janin. Durasi 3 hari juga merupakan regimen untuk sistitis nonkomplikata pada perempuan tidak hamil."
+      },
+      {
+        "key": "D",
+        "text": "Nitrofurantoin 2x100 mg selama 5 hari",
+        "note": "Tepat: Pasien menunjukkan gambaran sistitis pada kehamilan, ditandai dengan disuria dan peningkatan frekuensi berkemih tanpa tanda ISK atas, dengan urinalisis yang mendukung infeksi bakteri. ISK pada wanita "
+      },
+      {
+        "key": "E",
+        "text": "Doksisiklin 2x100 mg selama 5 hari",
+        "note": "Pilihan ini merupakan antibiotik golongan tetrasiklin yang dikontraindikasikan pada kehamilan trimester kedua dan ketiga karena menyebabkan diskolorasi permanen pada gigi janin dan gangguan pertumbuhan tulang."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Nitrofurantoin 2x100 mg selama 5 hari",
+    "explanation": "Pasien menunjukkan gambaran sistitis pada kehamilan, ditandai dengan disuria dan peningkatan frekuensi berkemih tanpa tanda ISK atas, dengan urinalisis yang mendukung infeksi bakteri. ISK pada wanita hamil diklasifikasikan sebagai ISK komplikata karena risiko progresi ke pielonefritis dan komplikasi obstetrik. Nitrofurantoin merupakan pilihan lini pertama untuk sistitis pada kehamilan berdasarkan PNPK ISK Kemenkes 2025. Bahkan tanpa adanya alergi penisilin, nitrofurantoin tetap lebih dipilih dibandingkan amoksisilin dan amoksisilin-klavulanat karena kedua obat tersebut memiliki tingkat resistensi E. coli yang tinggi sehingga tidak direkomendasikan sebagai terapi empiris. Dosis nitrofurantoin untuk ISK pada kehamilan adalah 100 mg PO setiap 12 jam selama 5-7 hari. Durasi 3 hari secara tegas tidak direkomendasikan untuk sistitis akut pada kehamilan. Nitrofurantoin pada trimester kedua dan ketiga aman sebagai lini pertama, namun harus dihindari bila terdapat kecurigaan pielonefritis karena tidak mencapai konsentrasi terapeutik di jaringan ginjal.",
+    "pearl": "Pasien menunjukkan gambaran sistitis pada kehamilan, ditandai dengan disuria dan peningkatan frekuensi berkemih tanpa tanda ISK atas, dengan urinalisis yang mendukung infeksi bakteri."
+  },
+  {
+    "id": "obg-029",
+    "stase": "Obgyn",
+    "topic": "Resusitasi cairan intravena",
+    "vignette": "Wanita usia 30 tahun, G2P1A0 hamil 12 minggu, datang ke puskesmas dengan keluhan perdarahan pervaginam disertai nyeri perut bawah sejak 1 hari. Pemeriksaan fisik ditemukan TD 90/60 mmHg, HR 112 kali/menit, konjungtiva anemis. Pada pemeriksaan dalam, ostium uteri eksternum terbuka dan tampak jaringan di kanalis servikalis. Apakah tindakan awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perujukan",
+        "note": "Pilihan ini mengabaikan prinsip stabilisasi sebelum rujukan. Merujuk pasien dalam kondisi syok hipovolemik tanpa resusitasi cairan terlebih dahulu meningkatkan risiko perburukan selama transportasi."
+      },
+      {
+        "key": "B",
+        "text": "Resusitasi cairan intravena",
+        "note": "Tepat: Pasien menunjukkan gambaran abortus inkomplet, ditandai dengan perdarahan pervaginam pada kehamilan 12 minggu, ostium uteri eksternum terbuka, dan tampak sisa jaringan di kanalis servikalis. TD 90/60 "
+      },
+      {
+        "key": "C",
+        "text": "Observasi dan pemberian progesteron",
+        "note": "Pilihan ini merupakan tata laksana abortus iminens, di mana perdarahan terjadi namun ostium uteri eksternum masih tertutup dan janin masih viabel. Pada kasus ini ostium sudah terbuka dengan sisa jaringan sehingga observasi tidak lagi tepat."
+      },
+      {
+        "key": "D",
+        "text": "Kuretase segera",
+        "note": "Pilihan ini merupakan tata laksana definitif abortus inkomplet. Namun, prosedur invasif pada pasien dengan hemodinamik tidak stabil meningkatkan risiko komplikasi, dan stabilisasi harus dilakukan terlebih dahulu."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian misoprostol sublingual",
+        "note": "Pilihan ini merupakan alternatif medikamentosa untuk evakuasi sisa konsepsi. Prioritas pada pasien tidak stabil tetap resusitasi cairan, bukan evakuasi uterus."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Resusitasi cairan intravena",
+    "explanation": "Pasien menunjukkan gambaran abortus inkomplet, ditandai dengan perdarahan pervaginam pada kehamilan 12 minggu, ostium uteri eksternum terbuka, dan tampak sisa jaringan di kanalis servikalis. TD 90/60 mmHg dengan takikardia dan konjungtiva anemis menunjukkan kondisi syok hipovolemik akibat kehilangan darah. Pada pasien dengan hemodinamik tidak stabil, tindakan awal yang paling tepat adalah resusitasi cairan intravena untuk memulihkan volume sirkulasi. Tata laksana definitif abortus inkomplet adalah evakuasi sisa konsepsi melalui kuretase atau aspirasi vakum manual, namun prosedur ini baru dilakukan setelah pasien stabil. Pada fasilitas puskesmas, pasien dirujuk ke rumah sakit setelah stabilisasi.",
+    "pearl": "Pasien menunjukkan gambaran abortus inkomplet, ditandai dengan perdarahan pervaginam pada kehamilan 12 minggu, ostium uteri eksternum terbuka, dan tampak sisa jaringan di kanalis servikalis."
+  },
+  {
+    "id": "obg-030",
+    "stase": "Obgyn",
+    "topic": "Dexametasone 6 mg IM setiap 12 jam sebanyak 4 dosis",
+    "vignette": "Perempuan, usia 28 tahun, G2P1A0, hamil 30 minggu, datang ke IGD dengan keluhan keluar cairan jernih dari jalan lahir sejak 6 jam yang lalu tanpa mules. Pemeriksaan inspekulo tampak pooling cairan jernih di forniks posterior, tes nitrazin (+). Kontraksi uterus tidak ada, DJJ 148 kali/menit. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dexametasone 6 mg IM setiap 12 jam sebanyak 4 dosis",
+        "note": "Tepat: Pasien menunjukkan gambaran ketuban pecah dini (KPD) preterm pada usia kehamilan 30 minggu, ditandai dengan keluarnya cairan jernih pervaginam, pooling di forniks posterior, dan tes nitrazin positif t"
+      },
+      {
+        "key": "B",
+        "text": "Betametason 12 mg IV diulang setelah 12 jam",
+        "note": "Pilihan ini salah dalam dua aspek: jalur pemberian seharusnya IM (bukan IV) dan interval pengulangan betametason yang benar adalah 24 jam (bukan 12 jam)."
+      },
+      {
+        "key": "C",
+        "text": "MgSO4 loading dose 4 g IV dilanjutkan drip 1 g/jam",
+        "note": "Pilihan ini merupakan terapi neuroprotektor janin pada persalinan preterm di bawah 32 minggu atau terapi preeklampsia berat/eklampsia. Pada kasus ini belum terjadi persalinan aktif dan MgSO4 bukan pengganti kortikosteroid untuk pematangan paru."
+      },
+      {
+        "key": "D",
+        "text": "Dexametasone 12 mg IV dosis tunggal",
+        "note": "Pilihan ini salah dalam tiga aspek: dosis per pemberian seharusnya 6 mg (bukan 12 mg), jalur seharusnya IM (bukan IV), dan pemberian dilakukan sebanyak 4 dosis (bukan dosis tunggal)."
+      },
+      {
+        "key": "E",
+        "text": "Betametason 12 mg IM diulang setelah 12 jam",
+        "note": "Pilihan ini menggunakan jalur pemberian yang tepat, namun interval yang benar untuk betametason adalah 24 jam, bukan 12 jam. Kesalahan interval ini menyebabkan total dosis diberikan terlalu cepat dan tidak sesuai dengan farmakokinetik obat."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Dexametasone 6 mg IM setiap 12 jam sebanyak 4 dosis",
+    "explanation": "Pasien menunjukkan gambaran ketuban pecah dini (KPD) preterm pada usia kehamilan 30 minggu, ditandai dengan keluarnya cairan jernih pervaginam, pooling di forniks posterior, dan tes nitrazin positif tanpa kontraksi uterus. Pada KPD preterm di bawah 34 minggu tanpa tanda infeksi dan tanpa gawat janin, tata laksana bersifat konservatif dengan komponen utama kortikosteroid antenatal untuk pematangan paru janin. Terdapat dua regimen yang direkomendasikan: betametason 12 mg IM diulang setelah 24 jam (total 2 dosis) atau dexametasone 6 mg IM setiap 12 jam sebanyak 4 dosis (total 24 mg selama 48 jam). Kedua regimen diberikan secara intramuskular karena jalur ini menghasilkan pelepasan obat bertahap dan mempertahankan kadar terapeutik yang stabil di sirkulasi fetal.",
+    "pearl": "Pasien menunjukkan gambaran ketuban pecah dini (KPD) preterm pada usia kehamilan 30 minggu, ditandai dengan keluarnya cairan jernih pervaginam, pooling di forniks posterior, dan tes nitrazin positif tanpa kontraksi uterus."
+  },
+  {
+    "id": "obg-031",
+    "stase": "Obgyn",
+    "topic": "Kehamilan ektopik",
+    "vignette": "Perempuan, usia 27 tahun, datang ke poli obstetri-ginekologi bersama suaminya untuk konsultasi pranikah. Pasien didiagnosis salpingitis 2 bulan lalu namun belum menyelesaikan pengobatan karena ingin segera merencanakan kehamilan. Suami meminta penjelasan mengenai risiko kehamilan jika infeksi belum ditangani tuntas. Apakah komplikasi kehamilan yang paling mungkin terjadi pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kehamilan ektopik",
+        "note": "Tepat: Pasien menunjukkan gambaran salpingitis yang belum ditangani tuntas. Inflamasi kronik pada tuba menyebabkan kerusakan mukosa, perlengketan intraluminal, dan gangguan motilitas silia tuba. Akibatnya, o"
+      },
+      {
+        "key": "B",
+        "text": "Inkompetensi serviks",
+        "note": "Pilihan ini ditandai dengan dilatasi serviks tanpa nyeri pada trimester kedua yang menyebabkan abortus berulang. Faktor risikonya meliputi riwayat konisasi, dilatasi serviks traumatik, atau kelainan jaringan ikat, bukan infeksi tuba."
+      },
+      {
+        "key": "C",
+        "text": "Plasenta previa",
+        "note": "Pilihan ini merupakan implantasi plasenta yang menutupi ostium uteri internum. Faktor risikonya meliputi riwayat seksio sesarea, kuretase berulang, dan multiparitas, bukan patologi tuba."
+      },
+      {
+        "key": "D",
+        "text": "Mola hidatidosa",
+        "note": "Pilihan ini merupakan penyakit trofoblas gestasional akibat fertilisasi abnormal yang menghasilkan proliferasi vili korialis tanpa janin viabel. Tidak berhubungan dengan kerusakan tuba atau riwayat salpingitis."
+      },
+      {
+        "key": "E",
+        "text": "Solusio plasenta",
+        "note": "Pilihan ini merupakan pelepasan plasenta prematur dari dinding uterus sebelum persalinan. Faktor risikonya meliputi hipertensi, trauma abdomen, dan penggunaan kokain, bukan kelainan struktural tuba."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Kehamilan ektopik",
+    "explanation": "Pasien menunjukkan gambaran salpingitis yang belum ditangani tuntas. Inflamasi kronik pada tuba menyebabkan kerusakan mukosa, perlengketan intraluminal, dan gangguan motilitas silia tuba. Akibatnya, ovum yang telah dibuahi tidak dapat ditranspor ke kavum uteri dan berimplantasi di dalam tuba, sehingga terjadi kehamilan ektopik. Salpingitis, terutama yang disebabkan oleh Chlamydia trachomatis dan Neisseria gonorrhoeae- , merupakan salah satu faktor risiko utama kehamilan ektopik. Infeksi ini memicu respons inflamasi kronis yang menyebabkan kerusakan silia epitel tuba, pembentukan jaringan parut (fibrosis), dan perlengketan intraluminal, sehingga menghambat transportasi embrio menuju kavum uteri. Semakin berat kerusakan tuba dan semakin sering episode infeksi berulang, semakin tinggi risiko implantasi ektopik pada kehamilan berikutnya.",
+    "pearl": "Pasien menunjukkan gambaran salpingitis yang belum ditangani tuntas."
   }
 ]

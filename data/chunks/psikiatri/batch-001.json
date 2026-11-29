@@ -1700,5 +1700,116 @@
     "answer": "C",
     "diagnosis": "Gangguan hipokondrik",
     "explanation": "Pasien menunjukkan gambaran gangguan hipokondrik, ditandai dengan keyakinan menetap menderita satu penyakit serius meskipun pemeriksaan berulang tidak menemukan kelainan. Riwayat berobat ke banyak dokter menunjukkan bahwa hasil normal tidak mampu menghilangkan keyakinan tersebut. Gangguan ini didasari oleh amplifikasi somatosensorik, yaitu kecenderungan merasakan sensasi tubuh normal secara berlebihan lalu menafsirkannya sebagai tanda penyakit berat. Tafsiran tersebut memicu ansietas, maka pasien makin sering memeriksa tubuhnya dan mencari kepastian medis. Akibatnya, hasil normal hanya menenangkan sesaat dan siklus kecemasan berulang kembali. Pembeda utama dari gangguan somatoform lain adalah fokus pasien pada penyakit yang ditakuti, bukan pada gejala yang dirasakan. Dalam DSM-5, kondisi dengan gejala somatik minimal seperti ini disebut illness anxiety disorder. Tata laksana pilihan adalah CBT disertai kunjungan terjadwal pada satu dokt"
+  },
+  {
+    "id": "psi-048",
+    "stase": "Psikiatri",
+    "topic": "Risperidon 2x2 mg",
+    "vignette": "Laki-laki, usia 32 tahun, dibawa keluarga ke poli psikiatri karena sering berbicara sendiri dan mengurung diri di kamar sejak 3 bulan. Pasien yakin tetangga memasang kamera tersembunyi di rumahnya dan berencana meracuninya. Pasien juga mengaku mendengar suara-suara yang mengomentari perilakunya meskipun tidak ada orang di sekitarnya. Pemeriksaan status mental ditemukan afek sesuai, pembicaraan koheren, orientasi baik, waham kejar (+), halusinasi auditorik (+). Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Asam valproat 2x250 mg",
+        "note": "Pilihan ini merupakan mood stabilizer dan antiepilepsi yang digunakan pada gangguan bipolar dan epilepsi. Meskipun kadang digunakan sebagai adjuvan pada skizofrenia dengan agresivitas, asam valproat bukan terapi utama skizofrenia."
+      },
+      {
+        "key": "B",
+        "text": "Fluoksetin 1x20 mg",
+        "note": "Pilihan ini merupakan antidepresan golongan SSRI yang digunakan pada gangguan depresif mayor, gangguan cemas, dan OCD. Antidepresan tidak memiliki efek antipsikotik dan bukan terapi utama skizofrenia."
+      },
+      {
+        "key": "C",
+        "text": "Litium karbonat 2x400 mg",
+        "note": "Pilihan ini merupakan mood stabilizer lini pertama untuk gangguan bipolar, terutama pada episode manik. Litium tidak memiliki efek antipsikotik dan tidak diindikasikan sebagai monoterapi pada skizofrenia."
+      },
+      {
+        "key": "D",
+        "text": "Risperidon 2x2 mg",
+        "note": "Tepat: Pasien didiagnosis skizofrenia paranoid berdasarkan PPDGJ-III, ditandai dengan waham kejar dan halusinasi auditorik yang berlangsung lebih dari 1 bulan. Tata laksana utama skizofrenia adalah antipsiko"
+      },
+      {
+        "key": "E",
+        "text": "Diazepam 2x5 mg",
+        "note": "Pilihan ini merupakan benzodiazepin yang digunakan untuk ansietas akut, insomnia, dan status epileptikus. Pada skizofrenia, benzodiazepin hanya berperan sebagai terapi adjuvan untuk agitasi akut, bukan terapi utama."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Risperidon 2x2 mg",
+    "explanation": "Pasien didiagnosis skizofrenia paranoid berdasarkan PPDGJ-III, ditandai dengan waham kejar dan halusinasi auditorik yang berlangsung lebih dari 1 bulan. Tata laksana utama skizofrenia adalah antipsikotik. Risperidon merupakan antipsikotik atipikal (generasi kedua) yang menjadi pilihan lini pertama untuk skizofrenia. Dosis awal yang direkomendasikan adalah 2 mg/hari (dapat diberikan dalam dosis terbagi, misalnya 2x1 mg), dengan dosis pemeliharaan (rumatan) efektif berkisar antara 4–6 mg/hari (misalnya 2x2 mg).. Risperidon bekerja sebagai antagonis dopamin D2 dan serotonin 5-HT2A. Blokade ganda ini efektif mengurangi gejala positif (waham dan halusinasi) dengan risiko efek samping ekstrapiramidal yang lebih rendah dibandingkan antipsikotik tipikal.",
+    "pearl": "Pasien didiagnosis skizofrenia paranoid berdasarkan PPDGJ-III, ditandai dengan waham kejar dan halusinasi auditorik yang berlangsung lebih dari 1 bulan."
+  },
+  {
+    "id": "psi-049",
+    "stase": "Psikiatri",
+    "topic": "Kurangnya atau hilangnya nafsu seksual",
+    "vignette": "Perempuan, usia 38 tahun, datang ke poli diantar suaminya dengan keluhan berkurangnya keinginan untuk berhubungan seksual sejak 8 bulan. Pasien mengaku hanya bersedia berhubungan sekitar sekali sebulan untuk menjaga hubungan dengan suaminya, bukan karena dorongan dari dirinya sendiri. Tidak ada nyeri saat berhubungan dan pasien tidak merasa takut atau jijik terhadap aktivitas seksual. Hubungan rumah tangga dirasakan harmonis. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dispareunia nonorganik",
+        "note": "Pilihan ini ditandai oleh nyeri pada area genital yang terjadi selama hubungan seksual dan tidak disebabkan oleh kondisi medis lokal. Pada kasus ini pasien secara tegas menyangkal adanya nyeri saat berhubungan."
+      },
+      {
+        "key": "B",
+        "text": "Vaginismus nonorganik",
+        "note": "Pilihan ini ditandai oleh spasme involunter otot perivagina yang terjadi saat ada upaya penetrasi sehingga hubungan seksual menjadi sulit atau tidak mungkin dilakukan. Pada kasus ini pasien masih dapat melakukan hubungan seksual tanpa hambatan fisik."
+      },
+      {
+        "key": "C",
+        "text": "Kurangnya kenikmatan seksual",
+        "note": "Pilihan ini ditandai oleh respons seksual yang masih normal (termasuk dorongan seksual dan orgasme) namun tanpa rasa nikmat yang sesuai. Perbedaan utamanya adalah pada F52.11 nafsu seksual masih ada, sedangkan pada kasus ini keluhan utama justru berkurangnya nafsu itu sendiri."
+      },
+      {
+        "key": "D",
+        "text": "Penolakan seksual",
+        "note": "Pilihan ini ditandai oleh penolakan aktif terhadap aktivitas seksual yang disertai perasaan takut, cemas, atau jijik sehingga pasien menghindari kontak seksual sepenuhnya. Pada kasus ini pasien tidak merasa takut atau jijik dan masih bersedia berhubungan meskipun tanpa dorongan pribadi."
+      },
+      {
+        "key": "E",
+        "text": "Kurangnya atau hilangnya nafsu seksual",
+        "note": "Tepat: Pasien menunjukkan gambaran kurangnya atau hilangnya nafsu seksual (F52.0, PPDGJ-III), ditandai oleh berkurangnya keinginan untuk berhubungan seksual sebagai keluhan utama. Pasien masih bersedia berhu"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Kurangnya atau hilangnya nafsu seksual",
+    "explanation": "Pasien menunjukkan gambaran kurangnya atau hilangnya nafsu seksual (F52.0, PPDGJ-III), ditandai oleh berkurangnya keinginan untuk berhubungan seksual sebagai keluhan utama. Pasien masih bersedia berhubungan namun bukan atas dorongan sendiri melainkan demi menjaga hubungan pernikahan. Penyebab organik telah disingkirkan dengan pemeriksaan ginekologi dan hormonal yang normal, sehingga diklasifikasikan sebagai disfungsi seksual nonorganik. Berdasarkan PPDGJ-III, diagnosis ini ditegakkan bila rendahnya nafsu seksual tidak disebabkan oleh gangguan seksual lain (seperti dispareunia atau vaginismus yang sekunder menurunkan minat akibat nyeri atau ketakutan), bukan bagian dari gangguan depresif, dan bukan akibat kondisi medis atau efek obat.",
+    "pearl": "Pasien menunjukkan gambaran kurangnya atau hilangnya nafsu seksual (F52."
+  },
+  {
+    "id": "psi-050",
+    "stase": "Psikiatri",
+    "topic": "Lorazepam",
+    "vignette": "Seorang wanita berusia 34 tahun datang ke poliklinik dengan keluhan utama sangat sulit untuk memulai tidur dan mempertahankan tidurnya sejak 1 bulan terakhir. Pasien mengaku hanya bisa tidur selama kurang lebih 1 jam dalam sehari. Akibat keluhan ini, pasien merasa sangat lela dan sulit berkonsentrasi saat bekerja sebagai staf administrasi. Riwayat penyakit medis umum, gangguan mood berat, dan penggunaan zat adiktif disangkal. Apakah tatalaksana farmakologis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lorazepam",
+        "note": "Tepat: Pasien ini menunjukkan gejala sulit memulai dan mempertahankan tidur yang disertai penurunan fungsi siang hari, yang merupakan gambaran dari insomnia. Kondisi ini telah berlangsung selama satu bulan d"
+      },
+      {
+        "key": "B",
+        "text": "Aripiprazole",
+        "note": "Pilihan ini merupakan antipsikotik atipikal generasi baru dengan efek agonis parsial pada reseptor dopamin D2. Obat ini cenderung bersifat mengaktivasi dan dapat menyebabkan akatisia atau insomnia, bukan menginduksi tidur."
+      },
+      {
+        "key": "C",
+        "text": "Fluoxetine",
+        "note": "Pilihan ini merupakan golongan selective serotonin reuptake inhibitor yang digunakan untuk mengatasi gangguan depresi mayor atau gangguan cemas. Efek samping obat ini justru dapat menyebabkan insomnia dan agitasi, sehingga tidak tepat diberikan pada pasien ini."
+      },
+      {
+        "key": "D",
+        "text": "Risperidone",
+        "note": "Pilihan ini merupakan antipsikotik atipikal yang diindikasikan untuk skizofrenia atau gangguan bipolar. Obat ini tidak digunakan sebagai terapi primer untuk insomnia tanpa adanya gangguan psikiatrik penyerta."
+      },
+      {
+        "key": "E",
+        "text": "Quetiapin",
+        "note": "Pilihan ini merupakan antipsikotik atipikal yang sering menyebabkan efek samping sedasi akibat blokade reseptor histamin H1. Meskipun sering digunakan secara off-label, obat ini tidak direkomendasikan sebagai terapi lini pertama untuk insomnia primer karena risiko efek samping metabolik."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Lorazepam",
+    "explanation": "Pasien ini menunjukkan gejala sulit memulai dan mempertahankan tidur yang disertai penurunan fungsi siang hari, yang merupakan gambaran dari insomnia. Kondisi ini telah berlangsung selama satu bulan dan menyebabkan kelelahan serta gangguan konsentrasi saat bekerja. Tata laksana farmakologis untuk insomnia jangka pendek bertujuan untuk memperbaiki kualitas tidur dan fungsi siang hari. Lorazepam merupakan golongan benzodiazepine yang efektif untuk memicu onset tidur dan mempertahankan tidur karena bekerja meningkatkan transmisi asam gamma-aminobutirat di otak. Penggunaan obat ini sebaiknya dibatasi dalam jangka pendek untuk menghindari risiko toleransi dan efek adiksi.",
+    "pearl": "Pasien ini menunjukkan gejala sulit memulai dan mempertahankan tidur yang disertai penurunan fungsi siang hari, yang merupakan gambaran dari insomnia."
   }
 ]

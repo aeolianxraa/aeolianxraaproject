@@ -1,0 +1,151 @@
+[
+  {
+    "id": "neu-101",
+    "stase": "Neurologi",
+    "topic": "Fenofibrat",
+    "vignette": "Laki-laki usia 50 tahun datang ke poli penyakit dalam untuk pemeriksaan kesehatan rutin. Pasien tidak memiliki keluhan. Riwayat penyakit jantung, diabetes melitus, dan stroke disangkal. Pasien merokok sejak 20 tahun dan jarang berolahraga. Pemeriksaan fisik ditemukan IMT 29 kg/m², TD 135/85 mmHg, tidak ditemukan xantoma maupun xantelasma. Pemeriksaan laboratorium menunjukkan kolesterol total 260 mg/dL, LDL 195 mg/dL, HDL 55 mg/dL, dan trigliserida 520 mg/dL. Apakah tata laksana farmakologis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ezetimib",
+        "note": "Pilihan ini menghambat absorpsi kolesterol di usus melalui blokade transporter NPC1L1 dan digunakan sebagai terapi tambahan pada statin untuk menurunkan LDL lebih lanjut. Ezetimib tidak memiliki efek bermakna terhadap kadar trigliserida sehingga bukan pilihan untuk hipertriglis- eridemia berat."
+      },
+      {
+        "key": "B",
+        "text": "Omega-3",
+        "note": "Pilihan ini dapat menurunkan trigliserida melalui penghambatan sintesis VLDL di hepar. Omega-3 dapat digunakan sebagai terapi tambahan pada fenofibrat untuk hipertrigliseridemia berat. Namun, omega-3 sebagai monoterapi memiliki efek penurunan trigliserida yang lebih rendah dibandingkan fenofibrat sehingga bukan pilihan utama pada kadar trigliserida ≥500 mg/dL."
+      },
+      {
+        "key": "C",
+        "text": "Asam nikotinat",
+        "note": "Pilihan ini merupakan hipolipidemik yang dapat menurunkan trigliserida, meningkatkan HDL, dan menurunkan LDL. Namun, asam nikotinat bukan lini pertama untuk hipert- rigliseridemia berat karena efek samping berupa flushing, hepatotoksisitas, dan hiperglikemia yang membatasi penggunaannya. Fenofibrat lebih efektif dan memiliki profil keamanan yang lebih baik."
+      },
+      {
+        "key": "D",
+        "text": "Fenofibrat",
+        "note": "Tepat: Pasien menunjukkan gambaran dislipidemia campuran dengan peningkatan LDL (195 mg/dL), kolesterol total (260 mg/dL), dan trigliserida yang sangat tinggi (520 mg/dL). Pada pasien dengan profil lipid sep"
+      },
+      {
+        "key": "E",
+        "text": "Simvastatin",
+        "note": "Pilihan ini merupakan terapi lini pertama untuk menurunkan kadar LDL melalui penghambatan enzim HMG-CoA reduktase. Statin menjadi prioritas utama jika trigliserida <500 mg/dL. Pada trigliserida ≥500 mg/dL, statin bukan pilihan awal karena efek penurunan trigliseridanya terbatas (hanya 10-20%) dan tidak cukup untuk mencegah risiko pankreatitis akut."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Fenofibrat",
+    "explanation": "Pasien menunjukkan gambaran dislipidemia campuran dengan peningkatan LDL (195 mg/dL), kolesterol total (260 mg/dL), dan trigliserida yang sangat tinggi (520 mg/dL). Pada pasien dengan profil lipid seperti ini, pertanyaan klinis utama adalah menentukan prioritas terapi karena terdapat dua target yang perlu dikoreksi. Prinsip penentuan prioritas bergantung pada kadar trigliserida. Jika trigliserida ≥500 mg/dL, tujuan utama terapi adalah menurunkan trigliserida terlebih dahulu untuk mencegah pankreatitis akut, bukan menurunkan LDL. Hipertrigliseridemia berat menyebabkan peningkatan kilomikron dalam sirkulasi yang dapat menyumbat kapiler pankreas dan mengaktivasi lipase pankreas secara prematur, menyebabkan autodigesti jaringan pankreas. Fenofibrat merupakan agonis PPAR-alfa yang menjadi terapi pilihan utama untuk hipertrigliseridemia berat. Fenofibrat bekerja dengan menurunkan regulasi gen apoC-III sehingga meningkatkan katabolisme trigliserida oleh lipoprotein lipase, mengurangi pembentukan VLDL, dan meningkatkan pembersihan kilomikron. Setelah trigliserida terkontrol (<500 mg/dL), terapi dilanjutkan dengan menilai kadar LDL dan mempertimbangkan penambahan statin untuk mencapai target LDL sesuai kategori risiko kardiovaskular pasien.",
+    "pearl": "Pasien menunjukkan gambaran dislipidemia campuran dengan peningkatan LDL (195 mg/dL), kolesterol total (260 mg/dL), dan trigliserida yang sangat tinggi (520 mg/dL)."
+  },
+  {
+    "id": "neu-102",
+    "stase": "Neurologi",
+    "topic": "Health promotion",
+    "vignette": "Perempuan, usia 55 tahun, datang ke klinik pratama untuk konsultasi persiapan keberangkatan ibadah haji. Dokter menjelaskan bahwa perbedaan iklim di Tanah Suci dapat meningkatkan risiko ISPA, kemudian menyampaikan informasi mengenai manfaat vaksinasi influenza dan meningitis sebagai bagian dari persiapan kesehatan sebelum keberangkatan. Tindakan dokter tersebut termasuk dalam tingkat pencegahan apa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Disability limitation",
+        "note": "Pilihan ini merupakan upaya membatasi kecacatan atau komplikasi pada pasien yang sudah terdiagnosis dan sedang dalam pengobatan. Tidak relevan karena pasien belum menderita penyakit."
+      },
+      {
+        "key": "B",
+        "text": "Early diagnosis and prompt treatment",
+        "note": "Pilihan ini merupakan tingkat pencegahan sekunder yang bertujuan mendeteksi penyakit sedini mungkin pada fase asimtomatik, misalnya melalui skrining. Tidak sesuai karena pasien dalam kondisi sehat dan belum dilakukan upaya deteksi dini terhadap penyakit apa pun."
+      },
+      {
+        "key": "C",
+        "text": "Rehabilitation",
+        "note": "Pilihan ini merupakan upaya memulihkan fungsi dan reintegrasi sosial pada pasien yang telah mengalami kecacatan atau penurunan fungsi. Tidak ada penyakit maupun disabilitas pada kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Specific protection",
+        "note": "Pilihan ini mencakup tindakan yang secara langsung melindungi individu dari agen penyakit tertentu, misalnya vaksinasi, penggunaan alat pelindung diri, atau suplementasi nutrisi. Pada kasus ini dokter baru menyampaikan informasi tentang manfaat vaksin dan belum memberikan vaksinnya."
+      },
+      {
+        "key": "E",
+        "text": "Health promotion",
+        "note": "Tepat: Tindakan dokter pada kasus ini termasuk dalam health promotion, yaitu tingkat pertama dalam pencegahan primer menurut klasifikasi Leavell dan Clark. Yang dilakukan dokter adalah menyampaikan informasi"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Health promotion",
+    "explanation": "Tindakan dokter pada kasus ini termasuk dalam health promotion, yaitu tingkat pertama dalam pencegahan primer menurut klasifikasi Leavell dan Clark. Yang dilakukan dokter adalah menyampaikan informasi mengenai risiko ISPA akibat perbedaan iklim serta manfaat vaksinasi, bukan melakukan vaksinasi itu sendiri. Pembeda utama antara health promotion dan specific protection terletak pada sifat intervensinya. Health promotion mencakup edukasi, konseling, dan penyampaian informasi yang bertujuan meningkatkan pengetahuan dan kesadaran individu terhadap suatu risiko kesehatan. Specific protection baru berlaku ketika dilakukan intervensi yang secara langsung memberikan perlindungan terhadap agen penyakit tertentu, seperti pemberian vaksin.",
+    "pearl": "Tindakan dokter pada kasus ini termasuk dalam health promotion, yaitu tingkat pertama dalam pencegahan primer menurut klasifikasi Leavell dan Clark."
+  },
+  {
+    "id": "neu-103",
+    "stase": "Neurologi",
+    "topic": "Asam asetilsalisilat 80 mg per hari",
+    "vignette": "Perempuan usia 63 tahun datang ke IGD RS dengan keluhan kelemahan lengan dan tungkai kiri mendadak 6 jam yang lalu disertai bicara pelo. Saat diperiksa seluruh gejala sudah menghilang dan pasien kembali normal. Pasien memiliki riwayat hipertensi dan dislipidemia. Pemeriksaan fisik ditemukan TD 150/90 mmHg dan HR 78 kali/menit reguler. CT scan kepala tidak menunjukkan lesi infark maupun perdarahan. Apakah terapi pencegahan sekunder jangka panjang yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Asam asetilsalisilat 80 mg per hari",
+        "note": "Tepat: Pasien menunjukkan gambaran Transient Ischemic Attack (TIA), ditandai dengan defisit neurologis fokal mendadak berupa hemiparesis kiri dan disartria yang seluruhnya membaik dalam 24 jam tanpa bukti in"
+      },
+      {
+        "key": "B",
+        "text": "Asam asetilsalisilat 325 mg per hari",
+        "note": "Pilihan ini menggunakan dosis yang melebihi rekomendasi PNPK untuk pencegahan sekunder jangka panjang (75-150 mg per hari). Dosis 160-325 mg hanya digunakan sebagai dosis awal pada stroke iskemik akut dalam 24-48 jam pertama, bukan sebagai terapi rumatan karena meningkatkan risiko perdarahan gastrointestinal."
+      },
+      {
+        "key": "C",
+        "text": "Rivaroksaban 20 mg per hari",
+        "note": "Pilihan ini merupakan direct oral anticoagulant (DOAC) yang juga digunakan pada fibrilasi atrial sebagai alternatif warfarin. Antikoagulan tidak diindikasikan pada stroke atau TIA non-kardioembolik seperti pada kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Nimodipin 60 mg setiap 4 jam",
+        "note": "Pilihan ini merupakan calcium channel blocker yang diindikasikan untuk mencegah vasospasme serebral pada perdarahan subaraknoid. Nimodipin tidak memiliki peran dalam pencegahan sekunder TIA atau stroke iskemik."
+      },
+      {
+        "key": "E",
+        "text": "Warfarin dengan target INR 2-3",
+        "note": "Pilihan ini merupakan antikoagulan yang diindikasikan untuk pencegahan stroke pada fibrilasi atrial (stroke kardioembolik). Pada kasus ini HR reguler tanpa aritmia sehingga etiologinya bukan kardioembolik dan antiplatelet lebih tepat dibandingkan antikoagulan."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Asam asetilsalisilat 80 mg per hari",
+    "explanation": "Pasien menunjukkan gambaran Transient Ischemic Attack (TIA), ditandai dengan defisit neurologis fokal mendadak berupa hemiparesis kiri dan disartria yang seluruhnya membaik dalam 24 jam tanpa bukti infark pada pencitraan otak. TIA disebabkan oleh iskemia serebral sementara akibat trombus atau emboli yang mengalami lisis spontan sebelum menyebabkan kerusakan jaringan permanen. TIA merupakan prediktor kuat terjadinya stroke iskemik, dengan risiko tertinggi dalam 48 jam pertama. Berdasarkan PNPK Stroke 2026, tata laksana antiplatelet pada TIA terbagi dalam dua fase. Pada fase akut, diberikan dual antiplatelet berupa aspirin dan klopidogrel dalam 24 jam pertama selama 21 hari (Kelas II, Peringkat Bukti B). Kombinasi ini tidak digunakan secara permanen karena meningkatkan risiko perdarahan tanpa manfaat tambahan dalam jangka panjang. Setelah 21 hari, terapi dilanjutkan dengan monoterapi jangka panjang. Asam asetilsalisilat (aspirin) 75-150 mg per hari merupakan antiplatelet lini pertama untuk pencegahan sekunder (Kelas I, Peringkat Bukti A). Dosis 80 mg per hari berada dalam rentang yang direkomendasikan. Jika pasien tidak toleran terhadap aspirin, klopidogrel dapat diberikan sebagai alternatif.",
+    "pearl": "Pasien menunjukkan gambaran Transient Ischemic Attack (TIA), ditandai dengan defisit neurologis fokal mendadak berupa hemiparesis kiri dan disartria yang seluruhnya membaik dalam 24 jam tanpa bukti infark pada pencitraan otak.",
+    "image": "images/aug26-p293-1.jpg"
+  },
+  {
+    "id": "neu-104",
+    "stase": "Neurologi",
+    "topic": "Ensefalitis virus",
+    "vignette": "Laki-laki usia 24 tahun dibawa keluarganya ke IGD karena demam disertai penurunan kesadaran sejak 1 hari. Pasien sempat mengalami kejang satu kali di rumah. Pemeriksaan fisik didapatkan TD 120/80 mmHg, HR 102 kali/menit, RR 20 kali/menit, suhu 39,0°C, GCS E3V4M5. Tidak ditemukan kaku kuduk, tanda Kernig dan Brudzinski negatif. Pemeriksaan cairan serebrospinal menunjukkan warna jernih, pleositosis 120 sel/µL (N 0-5), dominan limfosit, protein 80 mg/dL (N 15-45), glukosa 65 mg/dL (N 45-80). Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meningitis tuberkulosis",
+        "note": "Pilihan ini memiliki onset subakut (beberapa minggu) dengan tanda rangsang meningeal dan profil cairan serebrospinal dominan limfosit, namun disertai glukosa yang rendah dan protein yang sangat tinggi. Pada kasus ini glukosa normal (65 mg/dL) dan tidak ada tanda meningeal."
+      },
+      {
+        "key": "B",
+        "text": "Meningitis virus",
+        "note": "Pilihan ini memiliki profil cairan serebrospinal yang serupa (limfositik, glukosa normal), namun manifestasi utamanya adalah nyeri kepala hebat dengan tanda rangsang meningeal positif tanpa penurunan kesadaran yang bermakna. Pada kasus ini gambaran klinis didominasi oleh gangguan fungsi serebral (GCS 12, kejang) tanpa tanda meningeal, yang lebih mengarah ke ensefalitis."
+      },
+      {
+        "key": "C",
+        "text": "Meningitis bakterialis",
+        "note": "Pilihan ini ditandai oleh tanda rangsang meningeal yang jelas (kaku kuduk, Kernig/Brudzinski positif) dengan profil cairan serebrospinal berupa cairan keruh, dominan neutrofil, protein yang sangat tinggi, dan glukosa rendah. Pada kasus ini tidak ditemukan tanda meningeal dan profil cairan serebrospinal menunjukkan pola limfositik dengan glukosa normal."
+      },
+      {
+        "key": "D",
+        "text": "Ensefalitis virus",
+        "note": "Tepat: Pasien menunjukkan gambaran ensefalitis virus, ditandai dengan penurunan kesadaran (GCS 12), kejang, dan demam tanpa tanda rangsang meningeal. Ensefalitis merupakan inflamasi parenkim otak yang manife"
+      },
+      {
+        "key": "E",
+        "text": "Ensefalitis tuberkulosis",
+        "note": "Pilihan ini merupakan komplikasi dari meningitis tuberkulosis yang meluas ke parenkim otak, dengan onset subakut dan perjalanan penyakit yang progresif dalam hitungan minggu. Profil cairan serebrospinal tuberkulosis menunjukkan glukosa yang rendah, berbeda dengan glukosa normal pada kasus ini. Onset akut (1 hari) juga lebih mendukung etiologi virus."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Ensefalitis virus",
+    "explanation": "Pasien menunjukkan gambaran ensefalitis virus, ditandai dengan penurunan kesadaran (GCS 12), kejang, dan demam tanpa tanda rangsang meningeal. Ensefalitis merupakan inflamasi parenkim otak yang manifestasi utamanya berupa gangguan fungsi serebral (penurunan kesadaran, kejang, perubahan perilaku), berbeda dengan meningitis yang didominasi tanda iritasi meningeal seperti kaku kuduk dan tanda Kernig/Brudzinski positif. Profil cairan serebrospinal mendukung etiologi virus. Cairan jernih dengan pleositosis dominan limfosit, protein yang meningkat ringan, dan glukosa normal merupakan gambaran khas infeksi virus pada susunan saraf pusat. Pada infeksi bakteri, cairan serebrospinal umumnya keruh dengan dominan neutrofil, protein yang sangat tinggi, dan glukosa rendah.",
+    "pearl": "Pasien menunjukkan gambaran ensefalitis virus, ditandai dengan penurunan kesadaran (GCS 12), kejang, dan demam tanpa tanda rangsang meningeal."
+  }
+]

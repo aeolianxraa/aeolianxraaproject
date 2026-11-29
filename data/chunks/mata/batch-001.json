@@ -1337,5 +1337,487 @@
     "answer": "B",
     "diagnosis": "OD S-1,00 dan OS S-1,50",
     "explanation": "Pasien menunjukkan gambaran miopia simpleks ODS derajat ringan. Adanya penglihatan jauh buram yang membaik dengan memicingkan mata dan terkoreksi penuh dengan lensa sferis negatif mengarah ke diagnosis ini. Pada miopia, sinar sejajar difokuskan di depan retina karena sumbu bola mata terlalu panjang atau daya bias terlalu kuat. Lensa sferis negatif memundurkan titik fokus tepat ke retina. Lensa yang terlalu kuat memindahkan fokus ke belakang retina, yang masih dapat dikompensasi dengan akomodasi sehingga visus tetap 6/6, namun menimbulkan astenopia. Prinsip koreksi miopia adalah lensa sferis negatif terkecil yang memberikan visus terbaik. Pada mata kanan lensa terkecil yang mencapai 6/6 adalah S-1,00, dan pada mata kiri S-1,50. Prinsip ini berkebalikan dengan hipermetropia, yang dikoreksi dengan lensa sferis positif terbesar."
+  },
+  {
+    "id": "mat-038",
+    "stase": "Mata",
+    "topic": "OD S -1.75, OS S -1.00",
+    "vignette": "Anak perempuan usia 8 tahun dibawa orang tuanya ke poli mata karena sulit melihat tulisan di papan tulis sejak 3 bulan. Visus tanpa koreksi VOD 6/15 dan VOS 6/12. Hasil trial lensa pada OD didapatkan S -1.50 → 6/9, S -1.75 → 6/6, S -2.00 → 6/6, dan S -2.25 → 6/6. Pada OS didapatkan S -0.75 → 6/9, S -1.00 → 6/6, dan S -1.25 → 6/6. Apakah koreksi lensa yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "OD S -1.50, OS S -0.75",
+        "note": "Pilihan ini merupakan koreksi yang belum mencukupi (undercorrection) karena pada trial hanya mencapai visus 6/9 di kedua mata. Pasien tetap akan kesulitan melihat papan tulis dengan resep ini."
+      },
+      {
+        "key": "B",
+        "text": "OD S -2.25, OS S -1.25",
+        "note": "Pilihan ini merupakan overcorrection maksimal dari seluruh hasil trial. Semakin besar kelebihan koreksi minus, semakin berat beban akomodasi yang ditanggung, terutama pada anak yang masih dalam masa pertumbuhan bola mata."
+      },
+      {
+        "key": "C",
+        "text": "OD S -2.00, OS S -1.25",
+        "note": "Pilihan ini memberikan visus 6/6 namun merupakan overcorrection karena bukan koreksi negatif terkecil yang mencapai 6/6. Kelebihan minus akan memaksa akomodasi yang tidak perlu dan menimbulkan keluhan pegal pada mata."
+      },
+      {
+        "key": "D",
+        "text": "OD S +1.75, OS S +1.00",
+        "note": "Pilihan ini menggunakan lensa sferis positif (konveks) yang justru menambah konvergensi cahaya. Lensa positif digunakan untuk koreksi hipermetropia, bukan miopia, dan pemberiannya pada miopia akan semakin memperburuk visus jauh."
+      },
+      {
+        "key": "E",
+        "text": "OD S -1.75, OS S -1.00",
+        "note": "Tepat: Pasien menunjukkan gambaran miopia bilateral, ditandai dengan penurunan visus jauh yang dapat dikoreksi dengan lensa sferis negatif. Pada miopia, bayangan jatuh di depan retina akibat bola mata yang t"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "OD S -1.75, OS S -1.00",
+    "explanation": "Pasien menunjukkan gambaran miopia bilateral, ditandai dengan penurunan visus jauh yang dapat dikoreksi dengan lensa sferis negatif. Pada miopia, bayangan jatuh di depan retina akibat bola mata yang terlalu panjang (miopia aksial) atau daya refraksi yang terlalu kuat (miopia refraktif), sehingga memerlukan lensa konkaf untuk mendivergensi cahaya. Prinsip koreksi miopia adalah memilih lensa sferis negatif terkecil yang mencapai visus 6/6. Koreksi berlebihan memaksa mata berakomodasi untuk mengompensasi kelebihan minus, sehingga menyebabkan astenopia dan dapat mempercepat progresi miopia pada anak. Pada kasus ini, S -1.75 pada OD dan S -1.00 pada OS merupakan koreksi negatif terkecil yang sudah mencapai visus 6/6. Prinsip sebaliknya berlaku pada hipermetropia, di mana dipilih lensa sferis positif terbesar yang masih memberikan visus 6/6 untuk membantu akomodasi secara maksimal.",
+    "pearl": "Pasien menunjukkan gambaran miopia bilateral, ditandai dengan penurunan visus jauh yang dapat dikoreksi dengan lensa sferis negatif."
+  },
+  {
+    "id": "mat-039",
+    "stase": "Mata",
+    "topic": "Katarak senilis imatur",
+    "vignette": "Laki-laki, usia 65 tahun, datang ke poli mata dengan keluhan penglihatan mata kiri semakin kabur sejak 8 bulan tanpa nyeri dan tanpa riwayat trauma. Visus mata kiri 5/60. Pemeriksaan slit lamp mata kiri menunjukkan lensa keruh sebagian, shadow test (+). Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Katarak senilis imatur",
+        "note": "Tepat: Pasien menunjukkan gambaran katarak senilis imatur, ditandai dengan penurunan visus bertahap tanpa nyeri pada usia lanjut, lensa keruh sebagian, dan shadow test (+). Katarak senilis merupakan katarak "
+      },
+      {
+        "key": "B",
+        "text": "Katarak senilis matur",
+        "note": "Pilihan ini ditandai oleh kekeruhan seluruh lensa sehingga shadow test menjadi negatif. Visus biasanya turun hingga hanya persepsi cahaya atau 1/300. Pada kasus ini lensa keruh sebagian dengan shadow test positif, bukan gambaran matur."
+      },
+      {
+        "key": "C",
+        "text": "Katarak senilis hipermatur",
+        "note": "Pilihan ini merupakan stadium lanjut di mana korteks lensa mengalami likuefaksi. Kapsul anterior tampak keriput, dan pada tipe Morgagnian, nukleus tenggelam ke inferior di dalam korteks yang mencair. Shadow test dapat menunjukkan hasil pseudopositif."
+      },
+      {
+        "key": "D",
+        "text": "Katarak traumatika",
+        "note": "Pilihan ini terjadi akibat trauma tumpul atau penetrasi pada mata dan dapat ditemukan pada semua usia. Gambaran khasnya berupa kekeruhan berbentuk stellate atau rosette pada kapsul posterior. Pada kasus ini tidak ada riwayat trauma."
+      },
+      {
+        "key": "E",
+        "text": "Katarak senilis insipien",
+        "note": "Pilihan ini merupakan stadium paling awal katarak senilis, dengan kekeruhan minimal yang umumnya dimulai di korteks perifer. Visus masih relatif baik dan shadow test juga positif, namun derajat kekeruhan serta penurunan visus jauh lebih ringan dibandingkan kasus ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Katarak senilis imatur",
+    "explanation": "Pasien menunjukkan gambaran katarak senilis imatur, ditandai dengan penurunan visus bertahap tanpa nyeri pada usia lanjut, lensa keruh sebagian, dan shadow test (+). Katarak senilis merupakan katarak yang terjadi akibat proses degeneratif pada usia di atas 50 tahun. Shadow test dilakukan dengan menyorotkan cahaya secara oblik ke pupil. Pada katarak imatur, lensa belum seluruhnya opak sehingga iris memproyeksikan bayangan berbentuk bulan sabit pada bagian korteks yang keruh (shadow test positif). Pada katarak matur, seluruh korteks sudah opak sehingga tidak terbentuk bayangan iris (shadow test negatif). Klasifikasi katarak senilis berdasarkan maturitas menentukan gambaran klinis dan tata laksana. Pada kasus ini, visus 5/60 dengan kekeruhan parsial lensa sesuai dengan stadium imatur, bukan insipien yang masih memiliki visus relatif baik dengan kekeruhan minimal.",
+    "pearl": "Pasien menunjukkan gambaran katarak senilis imatur, ditandai dengan penurunan visus bertahap tanpa nyeri pada usia lanjut, lensa keruh sebagian, dan shadow test (+)."
+  },
+  {
+    "id": "mat-040",
+    "stase": "Mata",
+    "topic": "Kontrol gula darah dan pemeriksaan HbA1c berkala",
+    "vignette": "Laki-laki usia 52 tahun datang ke puskesmas dengan keluhan pandangan mata kanan mulai kabur sejak 3 bulan terakhir. Pasien memiliki riwayat DM tipe 2 sejak 8 tahun dan mengonsumsi metformin secara tidak teratur. Pemeriksaan visus mata kanan 6/18, mata kiri 6/9. Pemeriksaan slit lamp mata kanan ditemukan kekeruhan lensa di korteks posterior. Funduskopi dalam batas normal pada kedua mata. GDS 285 mg/dL. Apakah edukasi yang paling tepat untuk mencegah progresivitas penyakit pasien?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penggunaan kacamata anti-UV secara rutin",
+        "note": "Pilihan ini dapat mengurangi faktor risiko katarak senilis akibat paparan sinar ultraviolet. Namun, pada katarak diabetika, faktor pendorong utama adalah hiperglikemia kronik, bukan paparan UV, sehingga proteksi UV bukan intervensi primer yang paling tepat."
+      },
+      {
+        "key": "B",
+        "text": "Pemberian tetes mata antioksidan",
+        "note": "Pilihan ini belum memiliki bukti klinis yang kuat untuk menghambat progresivitas katarak. Tidak ada tetes mata yang terbukti mengatasi mekanisme dasar akumulasi sorbitol akibat hiperglikemia kronik."
+      },
+      {
+        "key": "C",
+        "text": "Pemeriksaan lapang pandang berkala",
+        "note": "Pilihan ini merupakan pemeriksaan untuk mendeteksi defek lapang pandang pada glaukoma atau lesi neurologis. Katarak menyebabkan penurunan visus difus, bukan defek lapang pandang fokal, sehingga perimetri bukan pemantauan yang tepat untuk kondisi ini."
+      },
+      {
+        "key": "D",
+        "text": "Konsumsi suplemen vitamin A dosis tinggi",
+        "note": "Pilihan ini tidak memiliki bukti klinis yang cukup dalam mencegah progresivitas katarak diabetika. Vitamin A berperan pada fungsi retina dan penglihatan malam, bukan pada mekanisme kekeruhan lensa akibat jalur poliol."
+      },
+      {
+        "key": "E",
+        "text": "Kontrol gula darah dan pemeriksaan HbA1c berkala",
+        "note": "Tepat: Pasien menunjukkan gambaran katarak diabetika, ditandai dengan kekeruhan lensa di korteks posterior pada pasien DM tipe 2 yang tidak terkontrol (GDS 285 mg/dL) selama 8 tahun. Hiperglikemia kronik men"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Kontrol gula darah dan pemeriksaan HbA1c berkala",
+    "explanation": "Pasien menunjukkan gambaran katarak diabetika, ditandai dengan kekeruhan lensa di korteks posterior pada pasien DM tipe 2 yang tidak terkontrol (GDS 285 mg/dL) selama 8 tahun. Hiperglikemia kronik menyebabkan akumulasi sorbitol di lensa melalui jalur poliol, sehingga terjadi peningkatan tekanan osmotik intralentikular yang merusak serat lensa dan mempercepat pembentukan katarak. Berdasarkan PNPK Retinopati Diabetika 2023, kontrol glikemik merupakan langkah utama untuk mencegah progresivitas komplikasi mata pada pasien DM. Target HbA1c kurang dari 7% terbukti menurunkan risiko komplikasi okular dan memperlambat progresivitas kekeruhan lensa. Edukasi kepada pasien mencakup kepatuhan minum obat, kontrol gula darah puasa (80-130 mg/dL), dan pemeriksaan HbA1c berkala untuk memantau kendali glikemik jangka panjang.",
+    "pearl": "Pasien menunjukkan gambaran katarak diabetika, ditandai dengan kekeruhan lensa di korteks posterior pada pasien DM tipe 2 yang tidak terkontrol (GDS 285 mg/dL) selama 8 tahun."
+  },
+  {
+    "id": "mat-041",
+    "stase": "Mata",
+    "topic": "Hepatitis B akut",
+    "vignette": "Laki-laki, usia 27 tahun, datang ke poli penyakit dalam dengan keluhan mata kuning dan nyeri di RUQ sejak 3 hari. Pasien juga mengeluhkan mual dan urin berwarna gelap. Tiga bulan sebelumnya, pasien tertusuk jarum suntik saat bekerja di laboratorium klinik. Pemeriksaan fisik ditemukan sklera ikterik dan hepatomegali dengan nyeri tekan. Hasil laboratorium: HBsAg (+), HBeAg (+), anti-HBs (-), IgM anti-HBc (+), IgG anti-HBc (-). Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reaktivasi hepatitis B",
+        "note": "Pilihan ini terjadi pada pasien yang sebelumnya sudah mengalami resolusi infeksi HBV kemudian HBsAg muncul kembali, biasanya dipicu oleh imunosupresi. IgG anti-HBc seharusnya tetap (+) karena menandakan riwayat infeksi terdahulu."
+      },
+      {
+        "key": "B",
+        "text": "Hepatitis B akut",
+        "note": "Tepat: Pasien menunjukkan gambaran hepatitis B akut, ditandai dengan ikterus, nyeri RUQ, hepatomegali, dan riwayat paparan perkutan 3 bulan sebelumnya yang sesuai dengan masa inkubasi HBV (6 minggu hingga 6 "
+      },
+      {
+        "key": "C",
+        "text": "Hepatitis B kronik aktif",
+        "note": "Pilihan ini ditegakkan bila HBsAg menetap selama lebih dari 6 bulan. Penanda fase kronik adalah IgG anti-HBc (+) dengan IgM anti-HBc yang sudah negatif, berbeda dengan profil serologi pada kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Karier HBsAg inaktif",
+        "note": "Pilihan ini ditandai dengan HBsAg (+) namun HBeAg (-), anti-HBe (+), viral load rendah, dan ALT normal. Pasien umumnya asimtomatik, berbeda dengan presentasi klinis akut pada kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Eksaserbasi akut hepatitis B kronik",
+        "note": "Pilihan ini merupakan flare pada pasien yang sudah dalam fase kronik, sehingga IgG anti-HBc seharusnya (+) dan IgM anti-HBc (-) atau hanya positif lemah. Profil IgM anti-HBc (+) dengan IgG anti-HBc (-) pada kasus ini menunjukkan infeksi baru, bukan eksaserbasi infeksi kronik."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Hepatitis B akut",
+    "explanation": "Pasien menunjukkan gambaran hepatitis B akut, ditandai dengan ikterus, nyeri RUQ, hepatomegali, dan riwayat paparan perkutan 3 bulan sebelumnya yang sesuai dengan masa inkubasi HBV (6 minggu hingga 6 bulan). Penanda serologi kunci adalah IgM anti-HBc (+), yang merupakan marker fase akut infeksi HBV, sementara IgG anti-HBc (-) menunjukkan belum terjadi transisi ke fase kronik. HBeAg (+) menunjukkan replikasi virus aktif dengan infektivitas tinggi. Anti-HBs (-) menunjukkan belum terbentuk imunitas, yang pada perjalanan alamiah hepatitis B akut baru muncul setelah HBsAg menghilang pada fase konvalesens.",
+    "pearl": "Pasien menunjukkan gambaran hepatitis B akut, ditandai dengan ikterus, nyeri RUQ, hepatomegali, dan riwayat paparan perkutan 3 bulan sebelumnya yang sesuai dengan masa inkubasi HBV (6 minggu hingga 6 bulan)."
+  },
+  {
+    "id": "mat-042",
+    "stase": "Mata",
+    "topic": "Anemia hemolitik",
+    "vignette": "Laki-laki, usia 28 tahun, datang ke IGD RS dengan keluhan lemas dan mata menguning sejak 3 hari. Pemeriksaan fisik ditemukan konjungtiva anemis, sklera ikterik, dan splenomegali. Hasil laboratorium menunjukkan Hb 7,2 g/dL, MCV 88 fL, MCH 30 pg, retikulosit 8%, bilirubin indirek meningkat, dan LDH meningkat. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anemia defisiensi besi",
+        "note": "Pilihan ini merupakan anemia mikrositik hipokrom (MCV dan MCH rendah) dengan gambaran khas berupa penurunan feritin serum dan peningkatan TIBC. Tidak disertai peningkatan bilirubin indirek maupun retikulositosis karena bukan proses destruktif."
+      },
+      {
+        "key": "B",
+        "text": "Anemia penyakit kronis",
+        "note": "Pilihan ini juga bersifat normokrom normositer, namun terjadi pada pasien dengan penyakit inflamasi, infeksi, atau keganasan yang berlangsung lama. Retikulosit pada anemia penyakit kronis cenderung rendah karena gangguan utilisasi besi, dan tidak ditemukan peningkatan bilirubin indirek atau LDH."
+      },
+      {
+        "key": "C",
+        "text": "Anemia hemolitik",
+        "note": "Tepat: Pasien menunjukkan gambaran anemia hemolitik, ditandai oleh anemia normokrom normositer (MCV dan MCH normal) dengan bukti destruksi eritrosit berupa peningkatan bilirubin indirek, peningkatan LDH, ikt"
+      },
+      {
+        "key": "D",
+        "text": "Anemia aplastik",
+        "note": "Pilihan ini disebabkan oleh kegagalan sumsum tulang sehingga retikulosit sangat rendah, bukan meningkat seperti pada kasus ini. Gambaran khasnya adalah pansitopenia (anemia, leukopenia, trombositopenia) tanpa ikterus atau splenomegali."
+      },
+      {
+        "key": "E",
+        "text": "Anemia megaloblastik",
+        "note": "Pilihan ini merupakan anemia makrositer (MCV tinggi, umumnya >100 fL) akibat defisiensi vitamin B12 atau folat yang mengganggu sintesis DNA. Retikulosit pada anemia megaloblastik rendah karena eritropoiesis inefektif, dan meskipun LDH dapat meningkat, MCV pada kasus ini normal sehingga tidak sesuai."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Anemia hemolitik",
+    "explanation": "Pasien menunjukkan gambaran anemia hemolitik, ditandai oleh anemia normokrom normositer (MCV dan MCH normal) dengan bukti destruksi eritrosit berupa peningkatan bilirubin indirek, peningkatan LDH, ikterus, dan splenomegali. Retikulosit yang meningkat (8%) menunjukkan respons kompensasi sumsum tulang terhadap hilangnya eritrosit secara prematur. Ikterus pada anemia hemolitik terjadi karena pemecahan hemoglobin menghasilkan bilirubin indirek (unconjugated) dalam jumlah yang melebihi kapasitas konjugasi hepar. Splenomegali terjadi akibat peningkatan aktivitas fagositik limpa sebagai lokasi utama destruksi eritrosit ekstravaskular.",
+    "pearl": "Pasien menunjukkan gambaran anemia hemolitik, ditandai oleh anemia normokrom normositer (MCV dan MCH normal) dengan bukti destruksi eritrosit berupa peningkatan bilirubin indirek, peningkatan LDH, ikterus, dan splenomegali."
+  },
+  {
+    "id": "mat-043",
+    "stase": "Mata",
+    "topic": "Ensefalopati hipertensi",
+    "vignette": "Laki-laki usia 55 tahun dibawa ke IGD karena penurunan kesadaran yang didahului nyeri kepala hebat sejak 4 jam sebelumnya. Pasien memiliki riwayat hipertensi tidak terkontrol. Pemeriksaan fisik ditemukan TD 230/130 mmHg, HR 104 kali/menit, GCS E3M5V3, tanpa defisit neurologis fokal dan tanpa tanda rangsang meningeal. Funduskopi menunjukkan penyempitan arteriol difus. CT scan kepala tanpa kontras tidak menunjukkan perdarahan intrakranial maupun lesi iskemik. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Status migrainosus",
+        "note": "Pilihan ini merupakan serangan migren yang berlangsung lebih dari 72 jam. Meskipun migren dapat menyebabkan nyeri kepala hebat, penurunan kesadaran dengan hipertensi berat dan penyempitan arteriol difus pada funduskopi tidak konsisten dengan diagnosis ini."
+      },
+      {
+        "key": "B",
+        "text": "Perdarahan subarakhnoid",
+        "note": "Pilihan ini khas dengan nyeri kepala thunderclap yang mendadak dan berat, disertai tanda rangsang meningeal seperti kaku kuduk. CT scan menunjukkan hiperdens pada sulkus dan sisterna basalis, yang keduanya tidak ditemukan pada kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Stroke hemoragik",
+        "note": "Pilihan ini ditandai oleh defisit neurologis fokal akut sesuai lokasi perdarahan. CT scan kepala menunjukkan lesi hiperdens intraparenkim, yang tidak ditemukan pada kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Ensefalopati hipertensi",
+        "note": "Tepat: Pasien menunjukkan gambaran ensefalopati hipertensi, ditandai dengan nyeri kepala hebat yang diikuti penurunan kesadaran pada latar hipertensi berat, tanpa defisit neurologis fokal dan tanpa tanda ran"
+      },
+      {
+        "key": "E",
+        "text": "Stroke iskemik",
+        "note": "Pilihan ini juga menunjukkan defisit neurologis fokal sesuai teritori vaskular yang terganggu. Pada kasus ini tidak ditemukan defisit fokal, dan CT scan tidak menunjukkan lesi iskemik."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Ensefalopati hipertensi",
+    "explanation": "Pasien menunjukkan gambaran ensefalopati hipertensi, ditandai dengan nyeri kepala hebat yang diikuti penurunan kesadaran pada latar hipertensi berat, tanpa defisit neurologis fokal dan tanpa tanda rangsang meningeal. Funduskopi menunjukkan penyempitan arteriol difus yang mencerminkan vasospasme sebagai respons terhadap peningkatan tekanan darah akut. CT scan yang bersih menyingkirkan perdarahan intrakranial dan infark. Ensefalopati hipertensi terjadi ketika tekanan darah melampaui batas autoregulasi serebral, menyebabkan hiperperfusi dan kebocoran sawar darah otak sehingga timbul edema serebral. Gambaran khas meliputi nyeri kepala, penurunan kesadaran, gangguan visus, dan kejang, tanpa defisit fokal. Tata laksana berupa penurunan TD secara bertahap dengan antihipertensi intravena.",
+    "pearl": "Pasien menunjukkan gambaran ensefalopati hipertensi, ditandai dengan nyeri kepala hebat yang diikuti penurunan kesadaran pada latar hipertensi berat, tanpa defisit neurologis fokal dan tanpa tanda rangsang meningeal.",
+    "image": "images/aug26-p146-1.jpg"
+  },
+  {
+    "id": "mat-044",
+    "stase": "Mata",
+    "topic": "Sindrom mata kering",
+    "vignette": "Seorang perempuan berusia 48 tahun datang ke poliklinik dengan keluhan kedua mata merah, terasa perih, dan seperti berpasir sejak 3 bulan terakhir. Keluhan dirasakan semakin memberat terutama saat bekerja di ruangan ber-AC atau setelah membaca lama di depan layar komputer. Pada pemeriksaan oftalmologis didapatkan visus ODS 6/6, terdapat injeksi konjungtiva ringan pada kedua mata, kornea jernih, dan tidak ditemukan sekret purulen. Hasil pemeriksaan tes Schirmer I menunjukkan nilai 5 mm pada mata kanan dan 6 mm pada mata kiri. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Episkleritis",
+        "note": "Pilihan ini merupakan inflamasi lokal pada jaringan episklera yang umumnya bersifat unilateral dan tidak nyeri. Pemeriksaan fisik menunjukkan injeksi episklera sektoral atau difus yang memucat setelah pemberian tetes mata phenylephrine."
+      },
+      {
+        "key": "B",
+        "text": "Konjungtivitis alergi",
+        "note": "Pilihan ini ditandai dengan keluhan utama berupa gatal yang dominan pada kedua mata, sering kali disertai riwayat atopi. Pada pemeriksaan fisik biasanya ditemukan sekret mukoid dan papil pada konjungtiva tarsal."
+      },
+      {
+        "key": "C",
+        "text": "Sindrom mata kering",
+        "note": "Tepat: Pasien ini menunjukkan gejala kedua mata merah, perih, dan terasa berpasir yang diperberat oleh paparan pendingin ruangan serta membaca lama, yang merupakan gambaran dari sindrom mata kering. Kondisi "
+      },
+      {
+        "key": "D",
+        "text": "Konjungtivitis viral",
+        "note": "Pilihan ini umumnya bermanifestasi sebagai mata merah unilateral yang kemudian menjadi bilateral, disertai sekret serous dalam jumlah banyak. Temuan fisik yang sering didapatkan meliputi folikel pada konjungtiva tarsal inferior dan limfadenopati preaurikular."
+      },
+      {
+        "key": "E",
+        "text": "Blefaritis anterior",
+        "note": "Pilihan ini merupakan inflamasi pada tepi kelopak mata bagian depan yang melibatkan basis bulu mata. Kondisi ini ditandai dengan adanya krusta, skuama, atau eritema pada margo palpebra."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Sindrom mata kering",
+    "explanation": "Pasien ini menunjukkan gejala kedua mata merah, perih, dan terasa berpasir yang diperberat oleh paparan pendingin ruangan serta membaca lama, yang merupakan gambaran dari sindrom mata kering. Kondisi ini terjadi akibat instabilitas film air mata yang memicu hiperosmolalitas dan inflamasi pada permukaan okular. Tes Schirmer I digunakan untuk mengukur produksi air mata tanpa anestesi topikal, dengan hasil kurang dari 10 mm dalam waktu 5 menit mengonfirmasi adanya defisiensi sekresi air mata fase akuos. Penurunan frekuensi berkedip saat menatap layar komputer dan aliran udara kering dari pendingin ruangan semakin mempercepat evaporasi air mata sehingga memperberat keluhan pasien.",
+    "pearl": "Pasien ini menunjukkan gejala kedua mata merah, perih, dan terasa berpasir yang diperberat oleh paparan pendingin ruangan serta membaca lama, yang merupakan gambaran dari sindrom mata kering."
+  },
+  {
+    "id": "mat-045",
+    "stase": "Mata",
+    "topic": "Modifikasi diet rendah lemak jenuh",
+    "vignette": "Perempuan usia 45 tahun datang ke poli kulit dengan keluhan bercak kekuningan di kelopak mata kiri atas yang perlahan membesar sejak 6 bulan. Pasien tidak memiliki riwayat penyakit jantung maupun diabetes melitus. Pemeriksaan fisik ditemukan plak kekuningan berukuran 0,5 x 0,3 cm pada palpebra superior sinistra dengan konsistensi lunak dan tidak nyeri. Pemeriksaan laboratorium menunjukkan kolesterol total 235 mg/dL dan LDL 148 mg/dL. Apakah tindakan pencegahan non-farmakologis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghindari pajanan sinar matahari pada wajah",
+        "note": "Pilihan ini relevan untuk pencegahan kerusakan kulit akibat radiasi UV seperti pada keratosis aktinik atau melanoma. Xanthelasma terbentuk akibat proses metabolik deposisi lipid, bukan akibat fotodamage."
+      },
+      {
+        "key": "B",
+        "text": "Suplementasi minyak ikan",
+        "note": "Pilihan ini mengandung asam lemak omega-3 (EPA dan DHA) yang efektif menurunkan trigliserida namun memiliki efek minimal terhadap kadar LDL. Pada beberapa studi, suplementasi omega-3 dosis tinggi justru dapat sedikit meningkatkan kadar LDL."
+      },
+      {
+        "key": "C",
+        "text": "Pembatasan asupan karbohidrat",
+        "note": "Pilihan ini lebih berperan pada pengendalian trigliserida dan resistensi insulin. Xanthelasma berkaitan erat dengan kadar LDL dan kolesterol total, sehingga pembatasan lemak jenuh memberikan dampak lebih langsung terhadap penurunan LDL dibandingkan restriksi karbohidrat."
+      },
+      {
+        "key": "D",
+        "text": "Kompres hangat pada palpebra",
+        "note": "Pilihan ini merupakan tata laksana untuk disfungsi kelenjar Meibom (meibomian gland dysfunction) dan blefaritis posterior, yang bertujuan mencairkan sekresi lipid yang menyumbat kelenjar. Tidak memiliki peran terhadap deposit kolesterol intradermal pada xanthelasma."
+      },
+      {
+        "key": "E",
+        "text": "Modifikasi diet rendah lemak jenuh",
+        "note": "Tepat: Pasien menunjukkan gambaran xanthelasma palpebrarum, yaitu deposit kolesterol di dermis palpebra yang terbentuk akibat fagositosis LDL teroksidasi oleh makrofag yang menjadi foam cells. Meskipun sekit"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Modifikasi diet rendah lemak jenuh",
+    "explanation": "Pasien menunjukkan gambaran xanthelasma palpebrarum, yaitu deposit kolesterol di dermis palpebra yang terbentuk akibat fagositosis LDL teroksidasi oleh makrofag yang menjadi foam cells. Meskipun sekitar 50% kasus xanthelasma ditemukan pada individu dengan profil lipid normal, pada pasien ini terdapat dislipidemia ringan (LDL 148 mg/dL) tanpa faktor risiko kardiovaskular mayor lainnya. Pada dislipidemia ringan tanpa penyakit kardiovaskular, diabetes, atau faktor risiko mayor lainnya, modifikasi diet rendah lemak jenuh merupakan langkah non-farmakologis lini pertama sebelum mempertimbangkan farmakoterapi. Diet ini meliputi pembatasan lemak jenuh di bawah 7% dari total kalori harian, peningkatan konsumsi serat larut, dan penggantian lemak jenuh dengan lemak tidak jenuh. Modifikasi diet secara konsisten dapat menurunkan LDL sekitar 10-15%.",
+    "pearl": "Pasien menunjukkan gambaran xanthelasma palpebrarum, yaitu deposit kolesterol di dermis palpebra yang terbentuk akibat fagositosis LDL teroksidasi oleh makrofag yang menjadi foam cells."
+  },
+  {
+    "id": "mat-046",
+    "stase": "Mata",
+    "topic": "Kacamata dengan lensa sferis (+)",
+    "vignette": "Perempuan usia 55 tahun datang ke poli mata dengan keluhan sulit membaca buku sejak 6 bulan terakhir. Pasien harus menjauhkan buku dari mata agar tulisan terlihat jelas. Visus jauh VODS 6/6. Pemeriksaan segmen anterior dalam batas normal dan lensa jernih. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kacamata dengan lensa silindris",
+        "note": "Pilihan ini digunakan untuk mengoreksi astigmatisme, yaitu kelainan refraksi akibat perbedaan kurvatur kornea pada meridian yang berbeda. Pada kasus ini kelainan terletak pada elastisitas lensa, bukan pada kurvatur kornea."
+      },
+      {
+        "key": "B",
+        "text": "Fakoemulsifikasi dengan implantasi lensa intraokular",
+        "note": "Pilihan ini merupakan tindakan bedah untuk katarak, di mana lensa yang keruh dihancurkan dengan ultrasound dan diganti dengan lensa intraokular. Pada pasien ini lensa masih jernih dan visus jauh normal sehingga tidak ada indikasi operasi."
+      },
+      {
+        "key": "C",
+        "text": "Kacamata dengan lensa sferis (-)",
+        "note": "Pilihan ini merupakan lensa konkaf yang berfungsi menyebarkan cahaya, digunakan untuk koreksi miopia. Pada presbiopia, penggunaan lensa minus akan memperburuk penglihatan dekat karena semakin menjauhkan titik fokus dari retina."
+      },
+      {
+        "key": "D",
+        "text": "Kacamata dengan lensa sferis (+)",
+        "note": "Tepat: Pasien menunjukkan gambaran presbiopia, ditandai dengan gangguan penglihatan dekat pada usia di atas 40 tahun tanpa penurunan visus jauh. Kondisi ini terjadi akibat penurunan elastisitas lensa secara "
+      },
+      {
+        "key": "E",
+        "text": "Kacamata dengan lensa prisma",
+        "note": "Pilihan ini digunakan untuk mengompensasi deviasi mata pada strabismus atau diplopia dengan menggeser bayangan ke aksis visual. Tidak memiliki peran dalam koreksi gangguan akomodasi."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Kacamata dengan lensa sferis (+)",
+    "explanation": "Pasien menunjukkan gambaran presbiopia, ditandai dengan gangguan penglihatan dekat pada usia di atas 40 tahun tanpa penurunan visus jauh. Kondisi ini terjadi akibat penurunan elastisitas lensa secara fisiologis seiring bertambahnya usia, sehingga kemampuan akomodasi untuk memfokuskan objek dekat berkurang. Koreksi presbiopia dilakukan dengan lensa sferis positif yang menambah daya konvergensi cahaya sehingga bayangan objek dekat jatuh tepat di retina. Kekuatan adisi yang dibutuhkan meningkat sesuai usia, umumnya mulai dari +1.00 D pada usia sekitar 40 tahun hingga mencapai +3.00 D pada usia 60 tahun.",
+    "pearl": "Pasien menunjukkan gambaran presbiopia, ditandai dengan gangguan penglihatan dekat pada usia di atas 40 tahun tanpa penurunan visus jauh."
+  },
+  {
+    "id": "mat-047",
+    "stase": "Mata",
+    "topic": "Toxic epidermal necrolysis",
+    "vignette": "Laki-laki usia 32 tahun datang ke IGD dengan keluhan kulit melepuh di hampir seluruh tubuh sejak 2 hari yang lalu. Keluhan diawali dengan demam, nyeri tenggorokan, dan mata terasa perih 3 hari sebelum lepuh muncul. Lima hari sebelumnya pasien mulai mengonsumsi amoksisilin untuk keluhan batuk. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 108 kali/menit, RR 22 kali/menit, suhu 38,6°C. Pemeriksaan dermatologis menunjukkan bula kendur dan erosi luas dengan epidermolisis pada dada, punggung, abdomen, dan kedua lengan, mencakup lebih dari 40% luas permukaan tubuh. Nikolsky sign (+). Tampak erosi hemoragik pada mukosa oral dan konjungtiva hiperemis bilateral. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Eritroderma",
+        "note": "Pilihan ini ditandai dengan eritema dan deskuamasi yang mengenai ≥90% permukaan kulit. Meskipun luas, eritroderma tidak menunjukkan nekrolisis epidermal dengan pembentukan bula kendur dan Nikolsky sign (+). Deskuamasi pada eritroderma bersifat superfisial tanpa erosi basah."
+      },
+      {
+        "key": "B",
+        "text": "Fixed drug eruption",
+        "note": "Pilihan ini ditandai dengan lesi eritematosa bulat berbatas tegas yang muncul berulang di lokasi yang sama setiap kali terpapar obat pencetus. Lesi biasanya soliter atau sedikit, bukan epidermolisis luas yang melibatkan >30% BSA seperti pada kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Erupsi makulopapular",
+        "note": "Pilihan ini merupakan bentuk erupsi obat paling sering, ditandai dengan makula dan papula eritematosa yang simetris tanpa pembentukan bula atau epidermolisis. Lesi bersifat ringan dan tidak melibatkan mukosa."
+      },
+      {
+        "key": "D",
+        "text": "Stevens-Johnson syndrome",
+        "note": "Pilihan ini merupakan spektrum yang sama dengan TEN dan juga melibatkan epidermolisis serta keterlibatan mukosa. Perbedaannya terletak pada luas epidermal detachment yang <10% BSA. Pada kasus ini keterlibatan sudah >40% BSA sehingga melampaui batas klasifikasi SJS."
+      },
+      {
+        "key": "E",
+        "text": "Toxic epidermal necrolysis",
+        "note": "Tepat: Pasien menunjukkan gambaran toxic epidermal necrolysis (TEN), ditandai dengan epidermolisis luas mencakup >30% luas permukaan tubuh disertai keterlibatan mukosa (oral dan konjungtiva) setelah paparan "
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Toxic epidermal necrolysis",
+    "explanation": "Pasien menunjukkan gambaran toxic epidermal necrolysis (TEN), ditandai dengan epidermolisis luas mencakup >30% luas permukaan tubuh disertai keterlibatan mukosa (oral dan konjungtiva) setelah paparan obat. Amoksisilin termasuk golongan antibiotik yang diketahui dapat memicu reaksi ini. SJS dan TEN merupakan spektrum penyakit yang sama, keduanya melibatkan nekrolisis epidermal dan dapat disertai keterlibatan mukosa. Pembeda utama adalah luas permukaan tubuh yang mengalami epidermolisis. SJS didefinisikan dengan keterlibatan <10% BSA, SJS-TEN overlap 10-30% BSA, dan TEN >30% BSA. Pada kasus ini epidermolisis mencakup >40% BSA sehingga memenuhi kriteria TEN. Nikolsky sign (+) menunjukkan mudahnya epidermis terlepas dari dermis akibat nekrosis keratinosit yang luas, dan ditemukan pada keduanya.",
+    "pearl": "Pasien menunjukkan gambaran toxic epidermal necrolysis (TEN), ditandai dengan epidermolisis luas mencakup >30% luas permukaan tubuh disertai keterlibatan mukosa (oral dan konjungtiva) setelah paparan obat."
+  },
+  {
+    "id": "mat-048",
+    "stase": "Mata",
+    "topic": "Keratitis",
+    "vignette": "Wanita usia 60 tahun datang ke poli kulit dengan keluhan bintil-bintil berair yang terasa nyeri dan panas terbakar pada dahi kiri hingga hidung sejak 5 hari. Sebagian bintil sudah mengering dan berkrusta. Keluhan hanya mengenai sisi kiri wajah. Pemeriksaan fisik ditemukan vesikel berkelompok di atas dasar eritematosa dengan distribusi dermatomal sepanjang dahi kiri, kelopak mata atas kiri, dan ujung hidung kiri. Apakah komplikasi yang paling ditakutkan pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Neuralgia pascaherpes",
+        "note": "Pilihan ini merupakan komplikasi kronis herpes zoster berupa nyeri neuropatik yang menetap lebih dari 90 hari setelah awitan ruam. Meskipun merupakan komplikasi tersering secara umum, neuralgia pascaherpes tidak menyebabkan kebutaan sehingga bukan komplikasi yang paling ditakutkan pada herpes zoster oftalmikus."
+      },
+      {
+        "key": "B",
+        "text": "Selulitis preseptal",
+        "note": "Pilihan ini merupakan infeksi bakteri pada jaringan lunak kelopak mata di anterior septum orbita. Ditandai oleh eritema, edema, dan hangat pada kelopak mata, bukan vesikel dermatomal. Selulitis preseptal merupakan superinfeksi bakterial yang jarang terjadi pada herpes zoster."
+      },
+      {
+        "key": "C",
+        "text": "Bell palsy",
+        "note": "Pilihan ini merupakan paralisis nervus fasialis (N. VII) yang menyebabkan kelemahan otot wajah unilateral. Keterlibatan N. VII oleh VZV disertai vesikel pada telinga dikenal sebagai Ramsay Hunt syndrome, bukan herpes zoster oftalmikus yang melibatkan N. V1."
+      },
+      {
+        "key": "D",
+        "text": "Keratitis",
+        "note": "Tepat: Pasien menunjukkan gambaran herpes zoster oftalmikus, yaitu reaktivasi varicella-zoster virus (VZV) pada ganglion sensorik nervus trigeminus cabang oftalmikus (V1). Gambaran khas meliputi vesikel berk"
+      },
+      {
+        "key": "E",
+        "text": "Konjungtivitis bakterial",
+        "note": "Pilihan ini ditandai dengan mata merah, sekret purulen, dan kelopak mata lengket. Merupakan infeksi bakteri pada konjungtiva yang tidak berhubungan langsung dengan reaktivasi VZV di ganglion trigeminal."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Keratitis",
+    "explanation": "Pasien menunjukkan gambaran herpes zoster oftalmikus, yaitu reaktivasi varicella-zoster virus (VZV) pada ganglion sensorik nervus trigeminus cabang oftalmikus (V1). Gambaran khas meliputi vesikel berkelompok di atas dasar eritematosa dengan distribusi dermatomal unilateral pada dahi, kelopak mata atas, dan hidung, disertai nyeri neuropatik berupa sensasi terbakar. Temuan kunci pada kasus ini adalah keterlibatan ujung hidung, yang dikenal sebagai Hutchinson sign. Ujung hidung dipersarafi oleh cabang nasosiliaris dari nervus V1. Cabang nasosiliaris yang sama juga mempersarafi kornea, sehingga keterlibatan ujung hidung merupakan prediktor kuat terjadinya komplikasi okular, terutama keratitis. Penurunan visus pada mata kiri memperkuat adanya keterlibatan kornea. Keratitis herpes dapat menyebabkan ulserasi kornea, pembentukan jaringan parut, dan kebutaan permanen jika tidak ditangani. Pasien dengan Hutchinson sign memerlukan pemeriksaan mata dengan slit lamp dan tata laksana antiviral sistemik (asiklovir intravena atau valasiklovir oral dosis tinggi) serta rujukan segera ke oftalmologi.",
+    "pearl": "Pasien menunjukkan gambaran herpes zoster oftalmikus, yaitu reaktivasi varicella-zoster virus (VZV) pada ganglion sensorik nervus trigeminus cabang oftalmikus (V1)."
+  },
+  {
+    "id": "mat-049",
+    "stase": "Mata",
+    "topic": "Rotavirus",
+    "vignette": "Anak laki-laki, usia 2 tahun, dibawa ibunya ke puskesmas dengan keluhan diare cair sejak 3 hari dengan frekuensi 6-8 kali per hari. Feses berbau tengik tanpa lendir dan darah. Beberapa anak di tempat penitipan anak yang sama juga mengalami keluhan serupa dalam minggu yang sama. Pemeriksaan fisik ditemukan mata cekung, turgor kulit menurun, dan mukosa bibir kering. Pemeriksaan feses ditemukan eritrosit (-) dan leukosit (-). Apakah penyebab paling mungkin dari kondisi pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Norovirus",
+        "note": "Pilihan ini juga menyebabkan wabah gastroenteritis akut di tempat komunal, namun manifestasi yang dominan adalah muntah proyektil dengan diare yang relatif lebih ringan dan durasi lebih singkat (1-3 hari). Pada kasus ini, keluhan utama adalah diare cair profus selama 3 hari tanpa penekanan pada muntah."
+      },
+      {
+        "key": "B",
+        "text": "Vibrio cholerae",
+        "note": "Pilihan ini menyebabkan diare cair profus yang khas berupa rice-water stool (cairan keruh keputihan tanpa bau tengik) dan dapat menyebabkan dehidrasi berat dalam hitungan jam. Kolera jarang menyerang anak usia 2 tahun secara terisolasi di tempat penitipan anak dan lebih sering terjadi sebagai wabah terkait kontaminasi sumber air."
+      },
+      {
+        "key": "C",
+        "text": "Escherichia coli enterotoksigenik",
+        "note": "Pilihan ini merupakan penyebab tersering traveler's diarrhea melalui produksi enterotoksin yang merangsang sekresi cairan usus. Lebih sering menyerang dewasa yang berpergian ke daerah endemis dan bukan penyebab utama wabah diare pada anak balita di tempat penitipan anak."
+      },
+      {
+        "key": "D",
+        "text": "Shigella dysenteriae",
+        "note": "Pilihan ini menyebabkan diare inflamatorik (disentri) yang ditandai dengan feses berlendir dan berdarah, tenesmus, serta ditemukan eritrosit dan leukosit pada pemeriksaan feses. Gambaran ini bertolak belakang dengan kasus ini yang menunjukkan diare cair tanpa komponen inflamasi."
+      },
+      {
+        "key": "E",
+        "text": "Rotavirus",
+        "note": "Tepat: Pasien menunjukkan gambaran diare akut cair tanpa darah dan lendir pada anak usia balita, dengan pemeriksaan feses yang tidak menunjukkan eritrosit maupun leukosit, konsisten dengan diare non-inflamat"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Rotavirus",
+    "explanation": "Pasien menunjukkan gambaran diare akut cair tanpa darah dan lendir pada anak usia balita, dengan pemeriksaan feses yang tidak menunjukkan eritrosit maupun leukosit, konsisten dengan diare non-inflamatorik (sekretorik/osmotik). Adanya kejadian luar biasa di tempat penitipan anak mengarahkan pada etiologi virus dengan transmisi fekal-oral. Rotavirus merupakan penyebab tersering diare akut cair pada anak di bawah 5 tahun, terutama pada kelompok usia 6 bulan hingga 2 tahun. Virus ini menyebabkan kerusakan vili usus halus sehingga terjadi gangguan absorpsi dan peningkatan osmolaritas lumen usus yang menghasilkan diare cair profus berbau tengik. Penyebaran di tempat penitipan anak terjadi sangat cepat karena Rotavirus memiliki dosis infektif rendah dan mampu bertahan lama di permukaan benda.",
+    "pearl": "Pasien menunjukkan gambaran diare akut cair tanpa darah dan lendir pada anak usia balita, dengan pemeriksaan feses yang tidak menunjukkan eritrosit maupun leukosit, konsisten dengan diare non-inflamatorik (sekretorik/osmotik)."
+  },
+  {
+    "id": "mat-050",
+    "stase": "Mata",
+    "topic": "Etambutol",
+    "vignette": "Laki-laki, usia 35 tahun, datang ke poli mata dengan keluhan pandangan kabur pada kedua mata sejak 2 minggu. Pasien sedang menjalani pengobatan OAT kategori 1 fase intensif bulan kedua. Pemeriksaan oftalmologi menunjukkan penurunan visus bilateral, gangguan penglihatan warna merah-hijau, dan skotoma sentral pada pemeriksaan lapang pandang. Apakah obat yang paling mungkin menyebabkan keluhan pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pirazinamid",
+        "note": "Pilihan ini paling sering menyebabkan hiperurisemia yang dapat memicu artritis gout, serta hepatotoksisitas. Tidak memiliki efek toksik terhadap saraf optik."
+      },
+      {
+        "key": "B",
+        "text": "Isoniazid",
+        "note": "Pilihan ini paling sering menyebabkan neuropati perifer akibat defisiensi piridoksin, bukan gangguan penglihatan. Efek samping lainnya meliputi hepatotoksisitas dan reaksi lupus-like."
+      },
+      {
+        "key": "C",
+        "text": "Streptomisin",
+        "note": "Pilihan ini merupakan aminoglikosida yang bersifat ototoksik terhadap CN VIII, menyebabkan gangguan pendengaran dan keseimbangan. Gangguan penglihatan bukan efek samping khasnya."
+      },
+      {
+        "key": "D",
+        "text": "Rifampisin",
+        "note": "Pilihan ini dapat menyebabkan perubahan warna cairan tubuh menjadi oranye-kemerahan dan hepatotoksisitas. Tidak menyebabkan neuritis optik."
+      },
+      {
+        "key": "E",
+        "text": "Etambutol",
+        "note": "Tepat: Keluhan pada pasien ini merupakan manifestasi neuritis optik retrobulbar akibat toksisitas etambutol- . Etambutol bersifat toksik terhadap saraf optik, terutama pada serabut papillomacular bundle yang"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Etambutol",
+    "explanation": "Keluhan pada pasien ini merupakan manifestasi neuritis optik retrobulbar akibat toksisitas etambutol- . Etambutol bersifat toksik terhadap saraf optik, terutama pada serabut papillomacular bundle yang berperan dalam ketajaman penglihatan sentral dan persepsi warna. Efek samping ini bersifat dose-dependent dan umumnya reversibel jika obat segera dihentikan setelah gejala muncul. Gambaran khas neuritis optik akibat etambutol meliputi penurunan visus, diskromatopsia merah-hijau, dan skotoma sentral. Pemeriksaan visus dan tes penglihatan warna secara berkala direkomendasikan selama penggunaan etambutol.",
+    "pearl": "Keluhan pada pasien ini merupakan manifestasi neuritis optik retrobulbar akibat toksisitas etambutol- ."
   }
 ]

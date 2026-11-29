@@ -1,24 +1,29 @@
 {
-  "version": "2026.11.29-full-clean-v6",
+  "version": "2026.11.29-aug26",
   "batchSize": 50,
-  "totalQuestions": 582,
+  "totalQuestions": 760,
   "stases": [
     {
       "name": "Psikiatri",
       "slug": "psikiatri",
-      "total": 47,
+      "total": 57,
       "batches": [
         {
           "index": 1,
-          "count": 47,
+          "count": 50,
           "path": "data/chunks/psikiatri/batch-001.json"
+        },
+        {
+          "index": 2,
+          "count": 7,
+          "path": "data/chunks/psikiatri/batch-002.json"
         }
       ]
     },
     {
       "name": "Interna",
       "slug": "interna",
-      "total": 141,
+      "total": 170,
       "batches": [
         {
           "index": 1,
@@ -32,31 +37,41 @@
         },
         {
           "index": 3,
-          "count": 41,
+          "count": 50,
           "path": "data/chunks/interna/batch-003.json"
+        },
+        {
+          "index": 4,
+          "count": 20,
+          "path": "data/chunks/interna/batch-004.json"
         }
       ]
     },
     {
       "name": "Bedah",
       "slug": "bedah",
-      "total": 41,
+      "total": 57,
       "batches": [
         {
           "index": 1,
-          "count": 41,
+          "count": 50,
           "path": "data/chunks/bedah/batch-001.json"
+        },
+        {
+          "index": 2,
+          "count": 7,
+          "path": "data/chunks/bedah/batch-002.json"
         }
       ]
     },
     {
       "name": "Anak",
       "slug": "anak",
-      "total": 29,
+      "total": 36,
       "batches": [
         {
           "index": 1,
-          "count": 29,
+          "count": 36,
           "path": "data/chunks/anak/batch-001.json"
         }
       ]
@@ -64,7 +79,7 @@
     {
       "name": "Neurologi",
       "slug": "neurologi",
-      "total": 91,
+      "total": 104,
       "batches": [
         {
           "index": 1,
@@ -73,27 +88,37 @@
         },
         {
           "index": 2,
-          "count": 41,
+          "count": 50,
           "path": "data/chunks/neurologi/batch-002.json"
+        },
+        {
+          "index": 3,
+          "count": 4,
+          "path": "data/chunks/neurologi/batch-003.json"
         }
       ]
     },
     {
       "name": "Kulit",
       "slug": "kulit",
-      "total": 50,
+      "total": 66,
       "batches": [
         {
           "index": 1,
           "count": 50,
           "path": "data/chunks/kulit/batch-001.json"
+        },
+        {
+          "index": 2,
+          "count": 16,
+          "path": "data/chunks/kulit/batch-002.json"
         }
       ]
     },
     {
       "name": "IKM",
       "slug": "ikm",
-      "total": 71,
+      "total": 107,
       "batches": [
         {
           "index": 1,
@@ -102,27 +127,37 @@
         },
         {
           "index": 2,
-          "count": 21,
+          "count": 50,
           "path": "data/chunks/ikm/batch-002.json"
+        },
+        {
+          "index": 3,
+          "count": 7,
+          "path": "data/chunks/ikm/batch-003.json"
         }
       ]
     },
     {
       "name": "Mata",
       "slug": "mata",
-      "total": 37,
+      "total": 60,
       "batches": [
         {
           "index": 1,
-          "count": 37,
+          "count": 50,
           "path": "data/chunks/mata/batch-001.json"
+        },
+        {
+          "index": 2,
+          "count": 10,
+          "path": "data/chunks/mata/batch-002.json"
         }
       ]
     },
     {
       "name": "THT",
       "slug": "tht",
-      "total": 58,
+      "total": 72,
       "batches": [
         {
           "index": 1,
@@ -131,7 +166,7 @@
         },
         {
           "index": 2,
-          "count": 8,
+          "count": 22,
           "path": "data/chunks/tht/batch-002.json"
         }
       ]
@@ -139,11 +174,11 @@
     {
       "name": "Obgyn",
       "slug": "obgyn",
-      "total": 17,
+      "total": 31,
       "batches": [
         {
           "index": 1,
-          "count": 17,
+          "count": 31,
           "path": "data/chunks/obgyn/batch-001.json"
         }
       ]

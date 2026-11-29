@@ -1508,5 +1508,342 @@
     "answer": "E",
     "diagnosis": "Imunoglobulin intravena",
     "explanation": "Pasien menunjukkan gambaran Guillain-Barre syndrome, yaitu kelemahan tipe LMN yang simetris dan bersifat ascending setelah infeksi. Adanya refleks fisiologis yang menurun dan hipestesia pola glove and stocking mengarah ke diagnosis ini karena menunjukkan lesi pada saraf tepi. Selain itu, tidak ada gangguan BAK dan BAB sehingga lesi medula spinalis dapat disingkirkan. Penyakit ini terjadi melalui mekanisme molecular mimicry, yaitu antigen patogen seperti Campylobacter jejuni memiliki struktur yang mirip dengan gangliosida pada saraf tepi. Akibatnya, antibodi yang terbentuk saat infeksi kemudian menyerang selubung mielin atau akson sehingga hantaran saraf terganggu. Kerusakan ini umumnya dimulai dari serabut saraf yang lebih panjang, maka kelemahan muncul lebih dahulu di tungkai dan kemudian naik ke lengan. Oleh karena itu, terapi ditujukan untuk menghentikan proses autoimun, yaitu dengan imunoglobulin intravena atau plasmaferesis yang me"
+  },
+  {
+    "id": "neu-092",
+    "stase": "Neurologi",
+    "topic": "Amitriptilin",
+    "vignette": "Laki-laki, usia 38 tahun, datang ke poli saraf dengan keluhan nyeri seperti terbakar pada kedua telapak kaki dan tungkai bawah yang memberat di malam hari hingga mengganggu tidur sejak 2 bulan. Pasien terdiagnosis HIV sejak 3 tahun dan rutin mengonsumsi ARV. Pemeriksaan fisik ditemukan hipestesi pola stocking pada kedua tungkai bawah, allodinia pada telapak kaki bilateral, refleks Achilles menurun bilateral, dan kekuatan motorik dalam batas normal. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amitriptilin",
+        "note": "Tepat: Pasien menunjukkan gambaran polineuropati sensorik distal terkait HIV, ditandai dengan nyeri neuropatik berupa rasa terbakar pada kedua tungkai bawah dalam distribusi stocking pattern, hipestesi, allo"
+      },
+      {
+        "key": "B",
+        "text": "Ibuprofen",
+        "note": "Pilihan ini merupakan NSAID yang bekerja melalui inhibisi siklooksigenase dan efektif untuk nyeri nosiseptif serta inflamasi. Nyeri neuropatik tidak dimediasi oleh jalur inflamasi perifer sehingga NSAID tidak memberikan respons yang memadai pada kondisi ini."
+      },
+      {
+        "key": "C",
+        "text": "Deksametason",
+        "note": "Pilihan ini merupakan glukokortikoid yang digunakan pada kondisi inflamasi atau edema serebri. Tidak memiliki peran pada nyeri neuropatik perifer akibat kerusakan small fiber seperti pada polineuropati terkait HIV."
+      },
+      {
+        "key": "D",
+        "text": "Diazepam",
+        "note": "Pilihan ini merupakan benzodiazepin yang mungkin tampak logis karena keluhan gangguan tidur. Namun obat ini tidak memiliki efek analgesik neuropatik dan penggunaan jangka panjang berisiko menimbulkan ketergantungan, sehingga bukan solusi untuk insomnia yang disebabkan oleh nyeri."
+      },
+      {
+        "key": "E",
+        "text": "Tramadol",
+        "note": "Pilihan ini merupakan analgesik opioid lemah yang bukan terapi lini pertama untuk nyeri neuropatik kronik. Penggunaan jangka panjang berisiko menimbulkan toleransi dan ketergantungan, serta memiliki potensi interaksi dengan ARV melalui metabolisme CYP."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Amitriptilin",
+    "explanation": "Pasien menunjukkan gambaran polineuropati sensorik distal terkait HIV, ditandai dengan nyeri neuropatik berupa rasa terbakar pada kedua tungkai bawah dalam distribusi stocking pattern, hipestesi, allodinia, dan refleks Achilles menurun bilateral dengan fungsi motorik yang masih baik. Kondisi ini merupakan neuropati tersering pada pasien HIV akibat kerusakan serabut saraf sensorik kecil (small fiber) oleh virus maupun neurotoksisitas ARV. Amitriptilin merupakan terapi lini pertama untuk nyeri neuropatik pada pasien HIV. Selain efek analgesik neuropatik melalui inhibisi reuptake norepinefrin dan serotonin, amitriptilin memiliki efek sedatif yang membantu mengatasi gangguan tidur akibat nyeri nokturnal seperti pada kasus ini.",
+    "pearl": "Pasien menunjukkan gambaran polineuropati sensorik distal terkait HIV, ditandai dengan nyeri neuropatik berupa rasa terbakar pada kedua tungkai bawah dalam distribusi stocking pattern, hipestesi, allodinia, dan refleks Achilles menurun bilateral dengan fungsi motorik yang masih baik."
+  },
+  {
+    "id": "neu-093",
+    "stase": "Neurologi",
+    "topic": "Injeksi dexametason intravena",
+    "vignette": "Laki-laki, usia 58 tahun, datang ke IGD dengan keluhan kedua tungkai terasa lemah dan memberat sejak 2 minggu. Pasien mengeluhkan nyeri punggung hebat yang memberat pada malam hari sejak 2 bulan disertai penurunan berat badan 8 kg dalam 3 bulan terakhir. Pemeriksaan neurologis ditemukan paraparesis pada kedua tungkai, hilangnya sensasi dari setinggi umbilikus ke bawah, refleks patella meningkat bilateral, dan refleks Babinski (+) bilateral. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ketorolak intravena",
+        "note": "Pilihan ini merupakan NSAID parenteral yang dapat mengurangi nyeri, namun hanya bersifat simtomatik. Pemberian analgesik tanpa mengatasi kompresi medula akan membiarkan kerusakan neurologis berlanjut."
+      },
+      {
+        "key": "B",
+        "text": "Injeksi dexametason intravena",
+        "note": "Tepat: Pasien menunjukkan gambaran kompresi medula spinalis setinggi T10, ditandai dengan paraparesis, hilangnya sensasi dari umbilikus ke bawah, hiperrefleksia, dan refleks Babinski bilateral yang merupakan"
+      },
+      {
+        "key": "C",
+        "text": "Injeksi citicoline",
+        "note": "Pilihan ini merupakan agen neuroprotektif yang kadang digunakan pada stroke iskemik atau gangguan kognitif. Tidak memiliki peran dalam kompresi medula spinalis akibat keganasan karena tidak mengatasi edema peritumoral atau efek massa yang menyebabkan defisit neurologis."
+      },
+      {
+        "key": "D",
+        "text": "Metilprednisolon oral",
+        "note": "Pilihan ini bukan pilihan pada kompresi medula spinalis neoplastik. Dexametason lebih dipilih karena potensi antiinflamasi yang lebih tinggi dengan efek mineralokorti- koid minimal. Selain itu, jalur oral tidak tepat pada kondisi emergensi neurologis yang membutuhkan onset cepat."
+      },
+      {
+        "key": "E",
+        "text": "Asam mefenamat oral",
+        "note": "Pilihan ini juga merupakan NSAID yang hanya mengatasi nyeri tanpa efek terhadap edema peritumoral atau progresi kompresi. Pada kondisi emergensi neurologis dengan ancaman paralisis permanen, analgesik oral bukan prioritas tata laksana awal."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Injeksi dexametason intravena",
+    "explanation": "Pasien menunjukkan gambaran kompresi medula spinalis setinggi T10, ditandai dengan paraparesis, hilangnya sensasi dari umbilikus ke bawah, hiperrefleksia, dan refleks Babinski bilateral yang merupakan tanda lesi upper motor neuron. Nyeri punggung hebat yang memberat pada malam hari disertai penurunan berat badan mengarahkan etiologi pada proses keganasan, baik tumor primer maupun metastasis ke vertebra. Pada kompresi medula spinalis akibat keganasan, dexametason intravena dosis tinggi merupakan tata laksana awal untuk mengurangi edema peritumoral dan mencegah perburukan neurologis lebih lanjut. Pemberian dexametason tidak dibatasi oleh jendela waktu tertentu dan diberikan segera setelah diagnosis dicurigai, sambil menunggu pencitraan definitif dan perencanaan terapi lanjutan seperti radioterapi atau dekompresi bedah. Catatan penting: jendela waktu 8 jam yang sering dirujuk berlaku untuk protokol metilprednisolon dosis tinggi pada cedera medula spinalis traumatik (protokol NASCIS), yang merupakan entitas klinis berbeda dari kompresi medula spinalis akibat keganasan. Pada kasus ini tidak ada riwayat trauma, dan gambaran klinis mengarah pada proses neoplastik, sehingga aturan 8 jam tersebut tidak berlaku.",
+    "pearl": "Pasien menunjukkan gambaran kompresi medula spinalis setinggi T10, ditandai dengan paraparesis, hilangnya sensasi dari umbilikus ke bawah, hiperrefleksia, dan refleks Babinski bilateral yang merupakan tanda lesi upper motor neuron."
+  },
+  {
+    "id": "neu-094",
+    "stase": "Neurologi",
+    "topic": "Karbamazepin oral",
+    "vignette": "Perempuan usia 55 tahun datang ke poli saraf dengan keluhan nyeri hebat seperti tersengat listrik pada pipi dan rahang kanan yang muncul saat menggosok gigi, mengunyah, dan mencuci muka. Nyeri berlangsung beberapa detik lalu hilang, namun dapat terjadi berulang kali dalam sehari. Keluhan dirasakan sejak 3 bulan dan semakin sering. Pemeriksaan neurologis di antara episode nyeri dalam batas normal. Tidak ditemukan defisit sensorik maupun motorik pada wajah. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tramadol oral",
+        "note": "Pilihan ini merupakan analgesik opioid lemah yang bekerja pada reseptor mu-opioid dan menghambat reuptake serotonin-norepinefrin. Opioid tidak direkomendasikan sebagai terapi utama nyeri neuropatik dan tidak mengatasi mekanisme patologis neuralgia trigeminal."
+      },
+      {
+        "key": "B",
+        "text": "Gabapentin oral",
+        "note": "Pilihan ini merupakan antikonvulsan yang bekerja pada subunit alfa-2-delta kanal kalsium presinaptik. Gabapentin efektif untuk nyeri neuropatik kontinu seperti neuralgia pascaherpetik dan neuropati diabetik, namun merupakan terapi lini kedua atau adjuvan untuk neuralgia trigeminal dengan efikasi yang lebih rendah dibanding karbamazepin."
+      },
+      {
+        "key": "C",
+        "text": "Asam mefenamat oral",
+        "note": "Pilihan ini merupakan NSAID yang bekerja menghambat siklooksigenase untuk mengurangi nyeri nosiseptif (inflamasi). Nyeri pada neuralgia trigeminal bersifat neuropatik, bukan nosiseptif, sehingga NSAID tidak efektif karena tidak menargetkan discharge ektopik pada serabut saraf yang mengalami demielinisasi."
+      },
+      {
+        "key": "D",
+        "text": "Karbamazepin oral",
+        "note": "Tepat: Pasien menunjukkan gambaran neuralgia trigeminal, ditandai dengan nyeri paroksismal unilateral seperti tersengat listrik pada distribusi nervus trigeminus (cabang V2 dan V3) yang berlangsung singkat ("
+      },
+      {
+        "key": "E",
+        "text": "Amitriptilin oral",
+        "note": "Pilihan ini merupakan antidepresan trisiklik yang menjadi lini pertama untuk nyeri neuropatik lain seperti neuropati diabetik dan nyeri pascaherpetik kronik. Amitriptilin bekerja melalui inhibisi reuptake serotonin dan norepinefrin pada jalur modulasi nyeri desenden, namun mekanisme ini kurang efektif terhadap discharge paroksismal pada neuralgia trigeminal."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Karbamazepin oral",
+    "explanation": "Pasien menunjukkan gambaran neuralgia trigeminal, ditandai dengan nyeri paroksismal unilateral seperti tersengat listrik pada distribusi nervus trigeminus (cabang V2 dan V3) yang berlangsung singkat (detik hingga 2 menit) dan dicetuskan oleh rangsangan taktil ringan seperti menggosok gigi, mengunyah, dan mencuci muka. Pemeriksaan neurologis yang normal di antara episode nyeri merupakan gambaran khas neuralgia trigeminal klasik, yang membedakannya dari neuralgia trigeminal sekunder akibat lesi struktural. Stimulus ringan yang mencetuskan serangan nyeri hebat terjadi karena demielinisasi fokal pada radiks nervus trigeminus, paling sering akibat kompresi oleh lengkung arteri serebelaris superior. Hilangnya selubung mielin menyebabkan transmisi efaptik (hubungan silang) antara serabut sensorik berdiameter besar (sentuhan ringan) dan serabut nosiseptif berdiameter kecil, sehingga sentuhan biasa pada zona pemicu menghasilkan discharge nyeri paroksismal. Karbamazepin merupakan terapi lini pertama untuk neuralgia trigeminal. Obat ini bekerja dengan memblokade kanal natrium voltage-gated pada serabut saraf yang mengalami demielinisasi sehingga menekan discharge ektopik paroksismal yang mendasari serangan nyeri. Dosis awal 100-200 mg dua kali sehari, dititrasi bertahap berdasarkan respons klinis. Pemantauan darah lengkap dan fungsi hati diperlukan karena risiko agranulositosis dan hepatotoksisitas.",
+    "pearl": "Pasien menunjukkan gambaran neuralgia trigeminal, ditandai dengan nyeri paroksismal unilateral seperti tersengat listrik pada distribusi nervus trigeminus (cabang V2 dan V3) yang berlangsung singkat (detik hingga 2 menit) dan dicetuskan oleh rangsangan taktil ringan seperti menggosok gigi, mengunyah, dan mencuci muka."
+  },
+  {
+    "id": "neu-095",
+    "stase": "Neurologi",
+    "topic": "Injeksi kortikosteroid lokal",
+    "vignette": "Perempuan usia 42 tahun datang ke poli ortopedi dengan keluhan nyeri seperti terbakar dan kesemutan pada telapak kaki kanan yang memberat sejak 2 bulan. Keluhan bertambah berat saat berdiri lama dan membaik dengan istirahat. Pasien sudah mengonsumsi ibuprofen selama 4 minggu tanpa perbaikan. Pemeriksaan fisik ditemukan Tinel sign (+) di posterior maleolus medialis dan hipoestesi pada permukaan plantar pedis. Tidak ditemukan kelemahan motorik. Apakah tata laksana selanjutnya yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Karbamazepin",
+        "note": "Pilihan ini merupakan antikonvulsan yang menjadi terapi lini pertama untuk neuralgia trigeminal, bukan untuk neuropati jepitan perifer. Mekanisme nyeri pada neuralgia trigeminal melibatkan discharge ektopik paroksismal yang berbeda dari kompresi mekanik pada tarsal tunnel syndrome."
+      },
+      {
+        "key": "B",
+        "text": "Amitriptilin",
+        "note": "Pilihan ini merupakan antidepresan trisiklik yang digunakan untuk nyeri neuropatik difus seperti pada neuropati diabetik. Pada tarsal tunnel syndrome, patologi utama adalah kompresi mekanik pada saraf, sehingga tata laksana harus menargetkan penyebab jepitan, bukan hanya menekan sinyal nyeri neuropatik secara sistemik."
+      },
+      {
+        "key": "C",
+        "text": "Prednison oral",
+        "note": "Pilihan ini merupakan kortikosteroid sistemik yang tidak diindikasikan untuk neuropati jepitan lokal. Pemberian kortikosteroid pada tarsal tunnel syndrome diberikan secara injeksi lokal agar efek antiinflamasi terkonsentrasi pada lokasi jepitan tanpa efek samping sistemik."
+      },
+      {
+        "key": "D",
+        "text": "Dekompresi tarsal tunnel",
+        "note": "Pilihan ini merupakan tindakan bedah berupa pelepasan fleksor retinakulum untuk membebaskan nervus tibialis posterior. Tindakan ini diindikasikan apabila seluruh terapi konservatif termasuk injeksi kortikosteroid lokal telah gagal. Pada kasus ini pasien belum menjalani injeksi lokal sehingga dekompresi bedah belum diindikasikan."
+      },
+      {
+        "key": "E",
+        "text": "Injeksi kortikosteroid lokal",
+        "note": "Tepat: Pasien menunjukkan gambaran tarsal tunnel syndrome, yaitu neuropati jepitan nervus tibialis posterior saat melewati tarsal tunnel di posterior maleolus medialis. Tinel sign (+) pada lokasi tersebut di"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Injeksi kortikosteroid lokal",
+    "explanation": "Pasien menunjukkan gambaran tarsal tunnel syndrome, yaitu neuropati jepitan nervus tibialis posterior saat melewati tarsal tunnel di posterior maleolus medialis. Tinel sign (+) pada lokasi tersebut disertai nyeri seperti terbakar dan hipoestesi pada distribusi plantar merupakan gambaran khas kondisi ini. Tata laksana tarsal tunnel syndrome bersifat bertahap. Lini pertama meliputi istirahat, NSAID, dan orthotic support. Apabila lini pertama gagal seperti pada kasus ini (ibuprofen 4 minggu tanpa respons), langkah selanjutnya adalah injeksi kortikosteroid lokal ke dalam tarsal tunnel. Injeksi ini mengurangi inflamasi dan edema di sekitar nervus tibialis posterior sehingga mengurangi tekanan pada saraf di dalam terowongan. Dekompresi bedah baru dipertimbangkan jika terapi konservatif termasuk injeksi tidak memberikan perbaikan.",
+    "pearl": "Pasien menunjukkan gambaran tarsal tunnel syndrome, yaitu neuropati jepitan nervus tibialis posterior saat melewati tarsal tunnel di posterior maleolus medialis."
+  },
+  {
+    "id": "neu-096",
+    "stase": "Neurologi",
+    "topic": "Epidural hematoma",
+    "vignette": "Laki-laki usia 28 tahun dibawa ke IGD setelah mengalami kecelakaan sepeda motor 2 jam yang lalu. Menurut saksi, pasien sempat sadar dan berbicara di lokasi kejadian namun kemudian mengalami penurunan kesadaran secara progresif. Pemeriksaan fisik ditemukan GCS E2M4V2, pupil anisokor dengan dilatasi pupil kiri, dan hemiparesis kanan. CT scan kepala tanpa kontras menunjukkan lesi hiperdens bentuk bikonveks di regio temporal kiri. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kontusio serebri",
+        "note": "Pilihan ini merupakan memar pada parenkim otak yang tampak sebagai lesi campuran hiperdens dan hipodens (salt and pepper appearance) di dalam parenkim, terutama di lobus frontal dan temporal. Gambaran ini berbeda dengan lesi ekstra-aksial bikonveks pada EDH."
+      },
+      {
+        "key": "B",
+        "text": "Perdarahan subaraknoid traumatik",
+        "note": "Pilihan ini ditandai dengan gambaran hiperdens yang mengisi sulkus dan sisterna pada CT scan, bukan lesi fokal bikonveks. Manifestasi klinis yang dominan berupa nyeri kepala hebat dan kaku kuduk."
+      },
+      {
+        "key": "C",
+        "text": "Subdural hematoma akut",
+        "note": "Pilihan ini menunjukkan gambaran CT scan berupa lesi hiperdens berbentuk bulan sabit (crescent shape) yang menyebar mengikuti kontur permukaan otak, bukan bikonveks. Perdarahan berasal dari robekan bridging veins di ruang subdural dan lebih sering terjadi pada usia lanjut atau pasien dengan atrofi serebri."
+      },
+      {
+        "key": "D",
+        "text": "Perdarahan intraserebral",
+        "note": "Pilihan ini menunjukkan lesi hiperdens di dalam parenkim otak dengan bentuk ireguler, bukan di ruang epidural. Pada konteks trauma, perdarahan intraserebral umumnya merupakan ekstensi dari kontusio serebri yang berat."
+      },
+      {
+        "key": "E",
+        "text": "Epidural hematoma",
+        "note": "Tepat: Pasien menunjukkan gambaran epidural hematoma (EDH), ditandai dengan riwayat lucid interval (sempat sadar lalu mengalami penurunan kesadaran progresif), pupil anisokor akibat herniasi transtentorial, "
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Epidural hematoma",
+    "explanation": "Pasien menunjukkan gambaran epidural hematoma (EDH), ditandai dengan riwayat lucid interval (sempat sadar lalu mengalami penurunan kesadaran progresif), pupil anisokor akibat herniasi transtentorial, dan gambaran CT scan berupa lesi hiperdens bikonveks. Pola bikonveks terjadi karena perdarahan berada di antara tabula interna tulang tengkorak dan duramater, di mana perlekatan dura yang erat pada tulang membatasi penyebaran darah sehingga membentuk gambaran lentikular. EDH paling sering disebabkan oleh ruptur arteri meningea media akibat fraktur tulang temporal. Karena sumber perdarahan adalah arteri, akumulasi darah berlangsung cepat dan menyebabkan peningkatan tekanan intrakranial yang progresif. Herniasi unkus lobus temporal menekan nervus okulomotorius ipsilateral sehingga terjadi dilatasi pupil di sisi lesi, dan menekan pedunkulus serebri kontralateral sehingga terjadi hemiparesis di sisi berlawanan.",
+    "pearl": "Pasien menunjukkan gambaran epidural hematoma (EDH), ditandai dengan riwayat lucid interval (sempat sadar lalu mengalami penurunan kesadaran progresif), pupil anisokor akibat herniasi transtentorial, dan gambaran CT scan berupa lesi hiperdens bikonveks.",
+    "image": "images/aug26-p177-1.jpg"
+  },
+  {
+    "id": "neu-097",
+    "stase": "Neurologi",
+    "topic": "Isoniazid selama 6 bulan",
+    "vignette": "Anak perempuan, usia 3 tahun, dibawa ibunya ke puskesmas untuk pemeriksaan karena ayahnya saat ini sedang menjalani pengobatan TB paru dengan OAT. Anak tidak memiliki keluhan batuk, demam, atau penurunan berat badan. Pemeriksaan fisik dalam batas normal, berat badan sesuai kurva pertumbuhan. Foto toraks tidak menunjukkan kelainan. Uji tuberkulin: indurasi 3 mm. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Isoniazid selama 6 bulan",
+        "note": "Tepat: Pasien merupakan anak usia di bawah 5 tahun yang merupakan kontak erat dengan pasien TB dan tidak menunjukkan gejala maupun bukti penyakit TB aktif. Menurut pedoman nasional, anak di bawah 5 tahun yan"
+      },
+      {
+        "key": "B",
+        "text": "Isoniazid dan rifampisin selama 1 bulan",
+        "note": "Pilihan ini bukan regimen TPT yang diakui. Regimen kombinasi isoniazid-rifampisin yang ada dalam pedoman adalah 3HR (3 bulan), bukan 1 bulan. Durasi 1 bulan tidak cukup untuk eradikasi basil TB laten."
+      },
+      {
+        "key": "C",
+        "text": "Etambutol selama 6 bulan",
+        "note": "Pilihan ini tidak memiliki peran sebagai monoterapi profilaksis. Etambutol digunakan sebagai bagian dari regimen OAT kombinasi pada pengobatan TB aktif, bukan untuk pencegahan."
+      },
+      {
+        "key": "D",
+        "text": "Rifampisin selama 6 bulan",
+        "note": "Pilihan ini bukan regimen TPT standar pada anak di Indonesia. Rifampisin sebagai monoterapi preventif (regimen 4R selama 4 bulan) merupakan alternatif yang direkomendasikan WHO untuk dewasa, bukan lini pertama pada anak kontak TB di pedoman nasional."
+      },
+      {
+        "key": "E",
+        "text": "Isoniazid dan rifampisin selama 6 bulan",
+        "note": "Pilihan ini merupakan kombinasi dua obat yang lebih tepat sebagai bagian dari pengobatan TB aktif, bukan profilaksis. Penggunaan dua OAT secara bersamaan untuk TPT meningkatkan risiko hepatotoksisitas tanpa keunggulan dibandingkan monoterapi isoniazid pada kasus ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Isoniazid selama 6 bulan",
+    "explanation": "Pasien merupakan anak usia di bawah 5 tahun yang merupakan kontak erat dengan pasien TB dan tidak menunjukkan gejala maupun bukti penyakit TB aktif. Menurut pedoman nasional, anak di bawah 5 tahun yang merupakan kontak serumah pasien TB dewasa harus mendapatkan Terapi Pencegahan Tuberkulosis (TPT) berupa isoniazid 10 mg/kgBB/hari selama 6 bulan, terlepas dari hasil uji tuberkulin. Tujuan TPT adalah mencegah progresi infeksi laten menjadi TB aktif. Anak di bawah 5 tahun memiliki risiko lebih tinggi untuk progresi cepat, termasuk ke bentuk berat seperti TB milier dan meningitis TB, sehingga pemberian TPT tidak boleh ditunda. Pada kontak dengan pasien TB yang resisten obat (MDR-TB), regimen TPT diganti menjadi levofloxacin selama 6 bulan.",
+    "pearl": "Pasien merupakan anak usia di bawah 5 tahun yang merupakan kontak erat dengan pasien TB dan tidak menunjukkan gejala maupun bukti penyakit TB aktif.",
+    "image": "images/aug26-p181-1.jpg"
+  },
+  {
+    "id": "neu-098",
+    "stase": "Neurologi",
+    "topic": "Dihidroartemisinin-piperakuin oral",
+    "vignette": "Anak laki-laki usia 7 tahun dibawa ke IGD RS kabupaten dengan keluhan demam tinggi dan penurunan kesadaran sejak 6 jam yang lalu. Sebelumnya pasien mengalami demam naik turun selama 5 hari. Keluarga tinggal di daerah endemis malaria dan tidak menggunakan kelambu. Pemeriksaan fisik ditemukan GCS E2V3M4, suhu 39,8°C, hepatomegali 3 cm di bawah arkus kosta. Selama di IGD pasien mengalami satu episode kejang tonik-klonik umum. Pemeriksaan apusan darah tepi ditemukan ring form dan gametosit berbentuk pisang dengan parasitemia 8%. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dihidroartemisinin-piperakuin oral",
+        "note": "Tepat: Pasien menunjukkan gambaran malaria berat (malaria serebral) akibat infeksi Plasmodium falciparum. Diagnosis ditegakkan berdasarkan penurunan kesadaran (GCS 9), kejang, dan ditemukannya ring form sert"
+      },
+      {
+        "key": "B",
+        "text": "Klorokuin fosfat",
+        "note": "Pilihan ini tidak lagi digunakan untuk malaria falsiparum karena resistensi P. falciparum terhadap klorokuin sudah meluas di Indonesia dan sebagian besar daerah endemis di dunia. Klorokuin masih menjadi lini pertama hanya untuk malaria vivaks tanpa komplikasi di daerah yang belum mengalami resistensi."
+      },
+      {
+        "key": "C",
+        "text": "Kina dihidroklorida drip intravena",
+        "note": "Pilihan ini merupakan alternatif terakhir apabila artesunat dan artemeter tidak tersedia. Kina memiliki indeks terapeutik sempit, memerlukan infus lambat (4 jam per dosis), dan berisiko menyebabkan hipoglikemia serta kardiotoksisitas (pemanjangan QT). Mortalitas pada kelompok kina juga lebih tinggi dibanding artesunat pada uji klinis."
+      },
+      {
+        "key": "D",
+        "text": "Primakuin oral",
+        "note": "Pilihan ini merupakan obat gametosidal yang diberikan sebagai dosis tunggal untuk mengurangi transmisi P. falciparum, dan sebagai terapi radikal 14 hari untuk eradikasi hipnozoit pada P. vivax. Primakuin tidak memiliki peran dalam tata laksana akut malaria berat dan berisiko menyebabkan anemia hemolitik pada pasien dengan defisiensi G6PD."
+      },
+      {
+        "key": "E",
+        "text": "Artemisinin",
+        "note": "Pilihan ini merupakan ACT lini pertama untuk malaria tanpa komplikasi di Indonesia. Pada malaria berat, sediaan oral tidak tepat karena pasien mengalami penurunan kesadaran sehingga tidak dapat menelan obat dan absorpsi oral tidak dapat diandalkan. DHP oral diberikan sebagai terapi lanjutan setelah minimal 24 jam terapi parenteral."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Dihidroartemisinin-piperakuin oral",
+    "explanation": "Pasien menunjukkan gambaran malaria berat (malaria serebral) akibat infeksi Plasmodium falciparum. Diagnosis ditegakkan berdasarkan penurunan kesadaran (GCS 9), kejang, dan ditemukannya ring form serta gametosit berbentuk pisang yang patognomonik untuk P. falciparum pada apusan darah tepi. Parasitemia 8% juga termasuk dalam kriteria malaria berat. Riwayat tinggal di daerah endemis tanpa kelambu mendukung paparan terhadap vektor Anopheles. Artemisinin dan turunannya merupakan pilihan utama untuk malaria berat sesuai pedoman WHO dan Kemenkes RI. Dalam praktik klinis, turunan artemisinin yang digunakan untuk malaria berat adalah artesunat intravena, yang bersifat larut air sehingga dapat diberikan secara parenteral untuk efek kerja cepat. Artesunat diberikan dengan dosis 2,4 mg/kgBB IV pada jam ke-0, 12, dan 24, dilanjutkan setiap 24 jam hingga pasien mampu menerima obat oral. Apabila artesunat tidak tersedia, artemeter intramuskular (turunan artemisinin lainnya) menjadi alternatif. Uji klinis SEAQUAMAT dan AQUAMAT menunjukkan artesunat IV menurunkan mortalitas malaria berat sebesar 35% dibanding kina. Golongan artemisinin bekerja melalui jembatan endoperoksida yang bereaksi dengan ion besi (Fe²⁺) di dalam vakuola digestif parasit, menghasilkan radikal bebas yang merusak membran dan protein parasit. Mekanisme ini memungkinkan artemisinin bekerja pada semua stadium eritrositik P. falciparum, termasuk stadium muda (ring form), sehingga menurunkan parasitemia dengan cepat.",
+    "pearl": "Pasien menunjukkan gambaran malaria berat (malaria serebral) akibat infeksi Plasmodium falciparum.",
+    "image": "images/aug26-p188-1.jpg"
+  },
+  {
+    "id": "neu-099",
+    "stase": "Neurologi",
+    "topic": "Cluster headache",
+    "vignette": "Laki-laki, usia 34 tahun, datang ke IGD dengan keluhan nyeri kepala sebelah kanan yang sangat hebat di sekitar mata sejak 1 jam. Keluhan serupa berulang setiap malam selama 2 minggu terakhir dan sering membangunkan pasien dari tidur dengan durasi sekitar 60-90 menit per episode. Saat serangan, mata kanan berair dan merah disertai hidung tersumbat di sisi yang sama. Pasien tampak gelisah dan tidak bisa duduk diam. Pemeriksaan fisik ditemukan injeksi konjungtiva, lakrimasi, rinore ipsilateral, dan ptosis parsial pada mata kanan. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tension-type headache",
+        "note": "Pilihan ini ditandai dengan nyeri kepala bilateral seperti diikat atau ditekan dengan intensitas ringan hingga sedang, tanpa gejala otonom kranial. Tidak bersifat periorbital unilateral dan tidak menyebabkan agitasi psikomotor."
+      },
+      {
+        "key": "B",
+        "text": "Migrain tanpa aura",
+        "note": "Pilihan ini ditandai dengan nyeri kepala unilateral berdenyut yang berlangsung 4-72 jam, disertai mual, fotofobia, dan fonofobia. Pasien migrain umumnya memilih berbaring diam di ruangan gelap, bukan gelisah, dan tidak disertai gejala otonom kranial seperti injeksi konjungtiva atau ptosis."
+      },
+      {
+        "key": "C",
+        "text": "Glaukoma akut sudut tertutup",
+        "note": "Pilihan ini ditandai dengan nyeri mata hebat disertai penglihatan kabur, halo di sekitar cahaya, dan mata teraba keras pada palpasi. Pupil middilatasi dan tidak reaktif terhadap cahaya, berbeda dengan ptosis dan miosis yang ditemukan pada kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Neuralgia trigeminal",
+        "note": "Pilihan ini ditandai dengan nyeri seperti tersengat listrik yang sangat singkat (beberapa detik hingga 2 menit) pada distribusi nervus trigeminus, sering dipicu oleh sentuhan ringan, mengunyah, atau berbicara. Tidak disertai gejala otonom dan tidak memiliki pola sirkadian nokturnal."
+      },
+      {
+        "key": "E",
+        "text": "Cluster headache",
+        "note": "Tepat: Pasien menunjukkan gambaran cluster headache, ditandai dengan nyeri periorbital unilateral yang sangat hebat disertai gejala otonom ipsilateral berupa injeksi konjungtiva, lakrimasi, rinore, dan ptosi"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Cluster headache",
+    "explanation": "Pasien menunjukkan gambaran cluster headache, ditandai dengan nyeri periorbital unilateral yang sangat hebat disertai gejala otonom ipsilateral berupa injeksi konjungtiva, lakrimasi, rinore, dan ptosis parsial. Pola serangan yang berulang setiap malam selama beberapa minggu mencerminkan periodisitas sirkadian yang khas untuk kondisi ini. Ptosis parsial dan miosis (sindrom Horner inkomplit) pada sisi nyeri terjadi akibat disfungsi simpatis perikarotid selama serangan. Ciri penting yang membedakan cluster headache dari nyeri kepala primer lain adalah agitasi psikomotor, di mana pasien tampak gelisah dan mondar-mandir, berbeda dengan pasien migrain yang cenderung mencari tempat gelap dan tenang.",
+    "pearl": "Pasien menunjukkan gambaran cluster headache, ditandai dengan nyeri periorbital unilateral yang sangat hebat disertai gejala otonom ipsilateral berupa injeksi konjungtiva, lakrimasi, rinore, dan ptosis parsial."
+  },
+  {
+    "id": "neu-100",
+    "stase": "Neurologi",
+    "topic": "Sumatriptan",
+    "vignette": "Perempuan usia 30 tahun datang ke poli saraf dengan keluhan nyeri kepala berdenyut di sisi kiri sejak 6 jam yang lalu. Nyeri disertai mual, muntah, dan fotofobia. Pasien memiliki riwayat keluhan serupa yang hilang timbul sejak 2 tahun terakhir dengan frekuensi sekitar 1 kali per bulan. Pemeriksaan neurologis dalam batas normal. Apakah tata laksana serangan yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Propranolol",
+        "note": "Pilihan ini merupakan beta blocker non-selektif yang termasuk terapi profilaksis migrain lini pertama. Propranolol diberikan harian dan memerlukan waktu beberapa minggu untuk mencapai efek pencegahan, sehingga tidak berperan dalam menghentikan serangan akut."
+      },
+      {
+        "key": "B",
+        "text": "Asam valproat",
+        "note": "Pilihan ini merupakan antikonvulsan yang memiliki peran sebagai terapi profilaksis migrain. Diberikan secara rutin untuk menurunkan frekuensi serangan, bukan sebagai terapi abortif saat serangan akut."
+      },
+      {
+        "key": "C",
+        "text": "Sumatriptan",
+        "note": "Tepat: Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun. S"
+      },
+      {
+        "key": "D",
+        "text": "Amitriptilin",
+        "note": "Pilihan ini merupakan antidepresan trisiklik yang digunakan sebagai terapi profilaksis migrain, bukan terapi abortif. Amitriptilin diberikan secara rutin setiap hari untuk mengurangi frekuensi dan intensitas serangan, dan diindikasikan bila serangan terjadi lebih dari 4 kali per bulan atau mengganggu aktivitas."
+      },
+      {
+        "key": "E",
+        "text": "Flunarizin",
+        "note": "Pilihan ini merupakan calcium channel blocker yang juga digunakan sebagai terapi profilaksis migrain. Seperti amitriptilin, flunarizin diberikan harian jangka panjang untuk mencegah serangan, bukan untuk menghentikan serangan yang sedang berlangsung."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Sumatriptan",
+    "explanation": "Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun. Soal secara eksplisit menanyakan tata laksana serangan akut (terapi abortif), bukan pencegahan. Terapi abortif migrain mengikuti pendekatan bertahap. Pada serangan ringan hingga sedang, lini pertama adalah analgesik nonspesifik seperti NSAID (ibuprofen, naproksen) atau parasetamol, yang dapat dikombinasikan dengan antiemetik bila disertai mual. Bila serangan sedang hingga berat, atau bila analgesik nonspesifik tidak memberikan respons, digunakan terapi spesifik migrain yaitu golongan triptan. Sumatriptan merupakan golongan triptan yang menjadi pilihan utama terapi abortif spesifik untuk serangan migrain. Obat ini bekerja sebagai agonis reseptor serotonin (5-HT1B/1D) yang menyebabkan vasokonstriksi pembuluh darah kranial dan menghambat pelepasan neuropeptida proinflamasi. Pemberian paling efektif bila diberikan di awal serangan.",
+    "pearl": "Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun.",
+    "image": "images/aug26-p242-1.jpg"
   }
 ]

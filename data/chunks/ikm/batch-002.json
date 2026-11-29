@@ -755,5 +755,1083 @@
     "diagnosis": "Aktivasi makrofag oleh IFN-γ dari limfosit T CD4",
     "explanation": "Pasien menunjukkan gambaran tuberkulosis paru pada infeksi HIV dengan imunodefisiensi berat. Adanya CD4 di bawah 200 sel/µL menjelaskan mengapa pasien rentan terhadap Mycobacterium tuberculosis. Mycobacterium tuberculosis adalah bakteri intraseluler yang bertahan hidup di dalam makrofag alveolus dengan menghambat fusi fagosom dan lisosom. Makrofag mempresentasikan antigen melalui MHC kelas II dan menghasilkan IL-12, maka limfosit T CD4 berdiferensiasi menjadi Th1. Th1 menghasilkan IFN-γ yang mengaktifkan makrofag untuk membunuh bakteri dan membentuk granuloma. HIV menurunkan jumlah limfosit T CD4, akibatnya aktivasi makrofag dan pembentukan granuloma tidak adekuat. Hal ini menjelaskan gambaran rontgen yang atipikal pada pasien ini, yaitu infiltrat di lapang bawah tanpa kavitas. Risiko TB ekstraparu dan TB milier juga lebih tinggi pada kondisi ini.",
     "image": "images/nov26-p184-1.jpg"
+  },
+  {
+    "id": "ikm-072",
+    "stase": "IKM",
+    "topic": "Pekerja Bukan Penerima Upah (PBPU)",
+    "vignette": "Laki-laki usia 40 tahun datang ke kantor BPJS Kesehatan bersama istri dan ketiga anaknya untuk mendaftarkan kepesertaan JKN. Pasien bekerja sebagai pengusaha mebel yang dikelola sendiri dan tidak memiliki hubungan kerja dengan perusahaan atau pemberi kerja mana pun. Ia ingin mendaftarkan seluruh anggota keluarganya secara mandiri dan memilih kelas perawatan sesuai kemampuan. Apakah jenis kepesertaan BPJS Kesehatan yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bukan Pekerja (BP)",
+        "note": "Pilihan ini diperuntukkan bagi peserta yang bukan termasuk kategori pekerja, seperti investor, pensiunan, veteran, atau perintis kemerdekaan. Pasien ini aktif bekerja sebagai pengusaha mebel sehingga tidak termasuk kategori ini."
+      },
+      {
+        "key": "B",
+        "text": "Pekerja Penerima Upah (PPU)",
+        "note": "Pilihan ini mencakup pekerja yang bekerja pada pemberi kerja (perusahaan, instansi pemerintah, atau badan usaha) dan menerima gaji atau upah. Iuran ditanggung bersama antara pemberi kerja dan pekerja. Pasien ini tidak memiliki hubungan kerja dengan perusahaan mana pun."
+      },
+      {
+        "key": "C",
+        "text": "Pekerja Bukan Penerima Upah (PBPU)",
+        "note": "Tepat: Pasien menunjukkan gambaran peserta Pekerja Bukan Penerima Upah (PBPU). Kategori ini mencakup pekerja mandiri yang memiliki penghasilan namun tidak bekerja pada pemberi kerja, sehingga tidak menerima "
+      },
+      {
+        "key": "D",
+        "text": "PPU dengan tambahan anggota keluarga",
+        "note": "Pilihan ini merupakan skema perluasan kepesertaan bagi pekerja yang sudah terdaftar sebagai PPU. Karena pasien tidak memiliki hubungan kerja dengan pemberi kerja mana pun, ia tidak memenuhi syarat sebagai PPU sejak awal."
+      },
+      {
+        "key": "E",
+        "text": "Penerima Bantuan Iuran (PBI)",
+        "note": "Pilihan ini merupakan kepesertaan bagi masyarakat miskin dan tidak mampu yang iurannya dibayarkan oleh pemerintah. Peserta PBI ditetapkan melalui data terpadu kesejahteraan sosial, bukan mendaftar mandiri dan memilih kelas perawatan sendiri seperti pada kasus ini."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Pekerja Bukan Penerima Upah (PBPU)",
+    "explanation": "Pasien menunjukkan gambaran peserta Pekerja Bukan Penerima Upah (PBPU). Kategori ini mencakup pekerja mandiri yang memiliki penghasilan namun tidak bekerja pada pemberi kerja, sehingga tidak menerima upah dari perusahaan atau institusi. Sebagai pengusaha mebel tanpa hubungan kerja dengan perusahaan mana pun, iuran JKN ditanggung sendiri oleh peserta dan didaftarkan secara mandiri ke BPJS Kesehatan. Dalam sistem JKN, peserta PBPU dapat mendaftarkan anggota keluarga inti (istri/suami dan anak) dalam satu kepesertaan. Kelas perawatan dipilih sendiri oleh peserta sesuai kemampuan membayar iuran.",
+    "pearl": "Pasien menunjukkan gambaran peserta Pekerja Bukan Penerima Upah (PBPU)."
+  },
+  {
+    "id": "ikm-073",
+    "stase": "IKM",
+    "topic": "Diagram fishbone",
+    "vignette": "Kepala puskesmas ingin menganalisis penyebab tingginya angka kunjungan ulang pasien TB yang tidak terjadwal di puskesmasnya untuk dilaporkan ke dinas kesehatan. Tim mutu mengadakan sesi diskusi dan memetakan seluruh kemungkinan penyebab masalah tersebut ke dalam beberapa kategori yaitu faktor tenaga kesehatan, metode pelayanan, sarana prasarana, dan lingkungan. Hasil analisis disajikan dalam bentuk diagram visual yang menghubungkan seluruh faktor penyebab tersebut ke masalah utama. Apakah metode analisis masalah yang digunakan oleh tim tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diagram fishbone",
+        "note": "Tepat: Tim menggunakan diagram fishbone (diagram Ishikawa / diagram sebab-akibat) untuk menganalisis masalah tersebut. Diagram ini memetakan seluruh kemungkinan penyebab suatu masalah ke dalam kategori yang "
+      },
+      {
+        "key": "B",
+        "text": "Analisis SWOT",
+        "note": "Pilihan ini merupakan alat perencanaan strategis yang memetakan strengths (kekuatan), weaknesses (kelemahan), opportunities (peluang), dan threats (ancaman) suatu organisasi. SWOT menilai posisi organisasi secara keseluruhan, bukan menganalisis hubungan sebab-akibat dari suatu masalah tertentu."
+      },
+      {
+        "key": "C",
+        "text": "Failure mode and effect analysis",
+        "note": "Pilihan ini merupakan metode proaktif yang menganalisis potensi kegagalan suatu proses sebelum terjadi, dengan menghitung skor risk priority number (RPN) berdasarkan severity, occurrence, dan detection. FMEA menghasilkan tabel numerik, bukan diagram visual kategori penyebab."
+      },
+      {
+        "key": "D",
+        "text": "Pohon masalah",
+        "note": "Pilihan ini juga digunakan untuk analisis sebab-akibat, namun strukturnya berbeda. Pohon masalah memetakan secara hierarkis vertikal dengan akar pohon sebagai penyebab, batang sebagai masalah utama, dan cabang sebagai dampak/akibat. Ciri khasnya adalah adanya pemetaan dampak di bagian atas, sedangkan pada skenario ini tim hanya memetakan penyebab yang dikategorikan ke masalah utama tanpa memetakan dampak."
+      },
+      {
+        "key": "E",
+        "text": "Root cause analysis dengan metode 5 Whys",
+        "note": "Pilihan ini merupakan teknik yang menggali akar penyebab dengan bertanya \"mengapa\" secara berulang (hingga lima kali) terhadap satu rantai kausal. Metode 5 Whys bersifat linear mengikuti satu jalur penyebab secara mendalam, bukan mengelompokkan banyak penyebab ke dalam beberapa kategori secara simultan seperti pada skenario."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Diagram fishbone",
+    "explanation": "Tim menggunakan diagram fishbone (diagram Ishikawa / diagram sebab-akibat) untuk menganalisis masalah tersebut. Diagram ini memetakan seluruh kemungkinan penyebab suatu masalah ke dalam kategori yang terstruktur, dengan masalah utama di \"kepala ikan\" dan faktor-faktor penyebab di \"tulang-tulang\" ikan. Kategori standar yang digunakan dikenal sebagai 5M+1E, yaitu man (manusia/SDM), method (metode kerja), machine (mesin/alat), material (bahan), measurement (pengukuran), dan environment (lingkungan). Pada skenario kasus, tim mutu mengelompokkan penyebab ke dalam faktor tenaga kesehatan (man), metode pelayanan (method), sarana prasarana (machine), dan lingkungan (environment), lalu menghubungkan semuanya ke masalah utama dalam diagram visual. Pola kategorisasi penyebab ini merupakan ciri khas diagram fishbone.",
+    "pearl": "Tim menggunakan diagram fishbone (diagram Ishikawa / diagram sebab-akibat) untuk menganalisis masalah tersebut."
+  },
+  {
+    "id": "ikm-074",
+    "stase": "IKM",
+    "topic": "Rekomendasi pencabutan SIP",
+    "vignette": "Seorang dokter umum di sebuah rumah sakit diketahui mengambil sediaan psikotropika dari instalasi farmasi rumah sakit untuk digunakan secara pribadi. Selisih stok obat psikotropika terdeteksi saat audit internal farmasi selama 3 bulan berturut-turut. Setelah dilakukan investigasi, dokter tersebut mengakui penyalahgunaan tersebut. Kasus ini dilaporkan ke Majelis Disiplin Profesi. Apakah sanksi disiplin terberat yang dapat dijatuhkan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pencabutan STR permanen",
+        "note": "Pilihan ini tidak termasuk dalam kewenangan MDP berdasarkan Pasal 306 UU No. 17 Tahun 2023. MDP hanya dapat menonaktifkan STR untuk sementara waktu, bukan mencabut secara permanen. Pencabutan STR permanen bukan merupakan sanksi disiplin yang diatur dalam undang-undang ini."
+      },
+      {
+        "key": "B",
+        "text": "Penonaktifan STR untuk sementara waktu",
+        "note": "Pilihan ini merupakan sanksi disiplin tingkat ketiga. Penonaktifan STR menyebabkan dokter tidak dapat berpraktik di seluruh tempat praktiknya selama periode penonaktifan. Meskipun dampaknya luas, sanksi ini bersifat sementara dan masih di bawah rekomendasi pencabutan SIP dalam hierarki sanksi Pasal 306."
+      },
+      {
+        "key": "C",
+        "text": "Peringatan tertulis",
+        "note": "Pilihan ini merupakan sanksi disiplin teringan yang dapat dijatuhkan oleh MDP. Peringatan tertulis diberikan pada pelanggaran disiplin yang bersifat ringan dan tidak menimbulkan dampak langsung terhadap keselamatan pasien atau masyarakat. Pada kasus penyalahgunaan psikotropika yang berlangsung selama 3 bulan, sanksi ini tidak proporsional."
+      },
+      {
+        "key": "D",
+        "text": "Rekomendasi pencabutan SIP",
+        "note": "Tepat: Kasus ini merupakan pelanggaran disiplin profesi berat yang melibatkan penyalahgunaan sediaan psikotropika oleh seorang dokter. Majelis Disiplin Profesi (MDP), yang dibentuk oleh Menteri Kesehatan ber"
+      },
+      {
+        "key": "E",
+        "text": "Kewajiban mengikuti pendidikan atau pelatihan",
+        "note": "Pilihan ini merupakan sanksi disiplin tingkat kedua yang bertujuan memperbaiki kompetensi atau perilaku profesional dokter yang melanggar. Meskipun dapat dijatuhkan bersamaan dengan sanksi lain, pilihan ini bukan merupakan sanksi terberat dalam hierarki sanksi MDP."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Rekomendasi pencabutan SIP",
+    "explanation": "Kasus ini merupakan pelanggaran disiplin profesi berat yang melibatkan penyalahgunaan sediaan psikotropika oleh seorang dokter. Majelis Disiplin Profesi (MDP), yang dibentuk oleh Menteri Kesehatan berdasarkan Pasal 304 UU No. 17 Tahun 2023 tentang Kesehatan dan dijabarkan dalam Pasal 712-720 PP No. 28 Tahun 2024, bertugas menentukan ada atau tidaknya pelanggaran disiplin profesi oleh tenaga medis dan tenaga kesehatan. Berdasarkan Pasal 306 ayat (1) UU No. 17 Tahun 2023, sanksi disiplin yang dapat dijatuhkan oleh MDP terdiri atas empat tingkatan yang bersifat hierarkis: • Peringatan tertulis • Kewajiban mengikuti pendidikan atau pelatihan di penyelenggara pendidikan bidang Kesehatan atau Rumah Sakit pendidikan terdekat yang memiliki kompetensi melakukan pelatihan tersebut • Penonaktifan STR untuk sementara waktu • Rekomendasi pencabutan SIP Sanksi-sanksi ini dapat dijatuhkan secara tersendiri atau dikombinasikan (dan/atau). Rekomendasi pencabutan SIP merupakan sanksi disiplin terberat yang dapat dijatuhkan oleh MDP karena berakibat dokter tidak dapat melakukan praktik di tempat praktik yang tercantum dalam SIP tersebut. Perlu dicatat bahwa MDP hanya memberikan rekomendasi pencabutan, sedangkan pencabutan SIP itu sendiri dilaksanakan oleh pejabat yang berwenang menerbitkan SIP.",
+    "pearl": "Kasus ini merupakan pelanggaran disiplin profesi berat yang melibatkan penyalahgunaan sediaan psikotropika oleh seorang dokter."
+  },
+  {
+    "id": "ikm-075",
+    "stase": "IKM",
+    "topic": "Kapitasi",
+    "vignette": "Seorang dokter umum baru ditugaskan sebagai kepala puskesmas di sebuah kecamatan dengan jumlah peserta BPJS Kesehatan terdaftar sebanyak 8.000 orang. Setiap bulan puskesmas menerima pembayaran tetap dari BPJS berdasarkan jumlah peserta tersebut, terlepas dari berapa banyak pasien yang datang berobat. Dokter tersebut ingin memahami sistem pembiayaan yang berlaku di fasilitas kerjanya. Apakah sistem pembayaran yang digunakan pada fasilitas tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "INA-CBGs",
+        "note": "Pilihan ini merupakan sistem pembayaran berbasis paket diagnosis yang digunakan di fasilitas kesehatan rujukan tingkat lanjut (FKRTL) seperti rumah sakit. Pembayaran dihitung per episode perawatan berdasarkan kelompok diagnosis, bukan per jumlah peserta terdaftar seperti di puskesmas."
+      },
+      {
+        "key": "B",
+        "text": "Global budget",
+        "note": "Pilihan ini merupakan sistem di mana fasilitas kesehatan menerima anggaran total tetap untuk satu periode tertentu yang mencakup seluruh pelayanan. Berbeda dengan kapitasi yang dihitung berdasarkan jumlah peserta terdaftar, global budget ditentukan berdasarkan proyeksi kebutuhan institusi secara keseluruhan."
+      },
+      {
+        "key": "C",
+        "text": "Reimbursement",
+        "note": "Pilihan ini merupakan mekanisme di mana pasien membayar terlebih dahulu kemudian mengajukan penggantian biaya kepada penjamin. Dalam JKN, pembayaran dilakukan langsung dari BPJS ke fasilitas kesehatan tanpa melalui pasien."
+      },
+      {
+        "key": "D",
+        "text": "Fee for service",
+        "note": "Pilihan ini merupakan sistem pembayaran berdasarkan volume pelayanan di mana setiap tindakan, obat, dan pemeriksaan dihitung dan ditagihkan terpisah. Sistem ini lazim digunakan pada praktik non-BPJS dan tidak diterapkan pada FKTP dalam skema JKN."
+      },
+      {
+        "key": "E",
+        "text": "Kapitasi",
+        "note": "Tepat: Fasilitas kesehatan tingkat pertama (FKTP) seperti puskesmas dalam sistem JKN menerima pembayaran dari BPJS Kesehatan melalui sistem kapitasi. Pembayaran diberikan di muka setiap bulan berdasarkan jum"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Kapitasi",
+    "explanation": "Fasilitas kesehatan tingkat pertama (FKTP) seperti puskesmas dalam sistem JKN menerima pembayaran dari BPJS Kesehatan melalui sistem kapitasi. Pembayaran diberikan di muka setiap bulan berdasarkan jumlah peserta BPJS yang terdaftar di puskesmas tersebut, bukan berdasarkan jumlah kunjungan atau jenis pelayanan yang diberikan. Sistem ini mendorong FKTP untuk memprioritaskan upaya promotif dan preventif, karena semakin sehat populasi yang terdaftar, semakin efisien penggunaan dana kapitasi. Besaran tarif kapitasi per peserta ditentukan berdasarkan kriteria tertentu termasuk jumlah dokter, ketersediaan dokter gigi, dan komitmen pelayanan.",
+    "pearl": "Fasilitas kesehatan tingkat pertama (FKTP) seperti puskesmas dalam sistem JKN menerima pembayaran dari BPJS Kesehatan melalui sistem kapitasi."
+  },
+  {
+    "id": "ikm-076",
+    "stase": "IKM",
+    "topic": "Rasio",
+    "vignette": "Seorang dokter di puskesmas melakukan penelitian untuk menilai kadar gula darah puasa pada pasien diabetes melitus tipe 2. Hasil pengukuran dicatat dalam satuan mg/dL. Apakah skala pengukuran data pada penelitian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nominal",
+        "note": "Pilihan ini merupakan skala data yang hanya membedakan kategori tanpa urutan, misalnya golongan darah (A, B, AB, O) atau jenis kelamin. Tidak dapat dilakukan operasi matematis pada data nominal."
+      },
+      {
+        "key": "B",
+        "text": "Rasio",
+        "note": "Tepat: Kadar gula darah puasa dalam satuan mg/dL merupakan data rasio. Data rasio memiliki jarak antar nilai yang setara, urutan yang bermakna, dan titik nol absolut. Nilai 0 mg/dL berarti tidak ada glukosa "
+      },
+      {
+        "key": "C",
+        "text": "Kategorik",
+        "note": "Pilihan ini bukan merupakan skala pengukuran tersendiri, melainkan pengelompokan yang mencakup data nominal dan ordinal. Kadar gula darah merupakan data numerik kontinu, bukan data kategorik."
+      },
+      {
+        "key": "D",
+        "text": "Interval",
+        "note": "Pilihan ini merupakan skala data dengan jarak antar nilai yang setara, namun titik nolnya arbitrer. Contoh klasik adalah suhu dalam Celsius: 0°C tidak berarti tidak ada suhu, sehingga tidak dapat dikatakan bahwa 40°C adalah dua kali lipat lebih panas dari 20°C."
+      },
+      {
+        "key": "E",
+        "text": "Ordinal",
+        "note": "Pilihan ini merupakan skala data dengan kategori yang memiliki urutan bermakna, namun jarak antar kategori tidak setara. Contohnya adalah derajat nyeri (ringan, sedang, berat) atau stadium kanker (I, II, III, IV), di mana selisih antar tingkat tidak dapat dikuantifikasi secara pasti."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Rasio",
+    "explanation": "Kadar gula darah puasa dalam satuan mg/dL merupakan data rasio. Data rasio memiliki jarak antar nilai yang setara, urutan yang bermakna, dan titik nol absolut. Nilai 0 mg/dL berarti tidak ada glukosa dalam darah (bukan nilai sembarang), sehingga perbandingan rasio antar nilai bermakna: 200 mg/dL adalah dua kali lipat dari 100 mg/dL.",
+    "pearl": "Kadar gula darah puasa dalam satuan mg/dL merupakan data rasio."
+  },
+  {
+    "id": "ikm-077",
+    "stase": "IKM",
+    "topic": "DHP selama 3 hari + primakuin selama 14 hari",
+    "vignette": "Laki-laki usia 28 tahun datang ke puskesmas dengan keluhan demam menggigil berulang sejak 5 hari. Demam muncul setiap 48 jam, didahului menggigil lalu berkeringat banyak. Pasien baru kembali dari bekerja di Papua selama 3 bulan. Pemeriksaan fisik ditemukan suhu 39,2°C, konjungtiva anemis, splenomegali Schuffner II. Apusan darah tepi menunjukkan eritrosit membesar dengan titik-titik Schüffner dan trofozoit berbentuk ameboid. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHP selama 3 hari tanpa primakuin",
+        "note": "Pilihan ini merupakan regimen untuk malaria malariae, yang juga tidak membentuk hipnozoit. P. malariae ditandai oleh demam kuartana (setiap 72 jam) dan gambaran apusan darah berupa trofozoit bentuk pita (band form) tanpa titik Schüffner, berbeda dengan temuan pada kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "DHP selama 3 hari + primakuin dosis tunggal hari pertama",
+        "note": "Pilihan ini merupakan regimen untuk malaria falsiparum tanpa komplikasi. Primakuin dosis tunggal pada P. falciparum berfungsi sebagai gametosid karena spesies ini tidak membentuk hipnozoit di hati. Regimen ini tidak cukup untuk eradikasi hipnozoit P. vivax sehingga pasien berisiko mengalami relaps."
+      },
+      {
+        "key": "C",
+        "text": "Kina selama 7 hari + primakuin dosis tunggal hari pertama",
+        "note": "Pilihan ini merupakan bagian dari regimen lini kedua malaria falsiparum yang dikombinasikan dengan doksisiklin atau tetrasiklin. Kina bukan lini pertama pada malaria vivaks tanpa komplikasi di Indonesia, dan durasi primakuin satu hari tidak memadai untuk eradikasi hipnozoit."
+      },
+      {
+        "key": "D",
+        "text": "DHP selama 3 hari + primakuin selama 14 hari",
+        "note": "Tepat: Pasien menunjukkan gambaran malaria vivaks tanpa komplikasi, ditandai dengan demam paroksismal setiap 48 jam (demam tersiana) pada pasien dengan riwayat tinggal di daerah endemis (Papua). Apusan darah"
+      },
+      {
+        "key": "E",
+        "text": "Artesunat intravena + DHP oral setelah stabil",
+        "note": "Pilihan ini merupakan tata laksana malaria berat. Artesunat intravena diberikan pada pasien dengan tanda bahaya seperti penurunan kesadaran, anemia berat, gangguan napas, atau syok. Pasien ini sadar penuh tanpa tanda malaria berat sehingga cukup diterapi dengan regimen oral."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "DHP selama 3 hari + primakuin selama 14 hari",
+    "explanation": "Pasien menunjukkan gambaran malaria vivaks tanpa komplikasi, ditandai dengan demam paroksismal setiap 48 jam (demam tersiana) pada pasien dengan riwayat tinggal di daerah endemis (Papua). Apusan darah tepi menunjukkan temuan khas Plasmodium vivax berupa eritrosit yang membesar, titik-titik Schüffner, dan trofozoit berbentuk ameboid. Tata laksana lini pertama malaria vivaks tanpa komplikasi menurut pedoman nasional adalah DHP (dihidroartemisinin-piperakuin) selama 3 hari dikombinasikan dengan primakuin 0,25 mg/kgBB/hari selama 14 hari. DHP berfungsi membunuh parasit dalam bentuk aseksual di eritrosit (skizon darah). Primakuin selama 14 hari berfungsi sebagai hipnozoitosid, yaitu membunuh bentuk dorman P. vivax (hipnozoit) yang bersembunyi di hepatosit. Tanpa primakuin 14 hari, hipnozoit akan tetap hidup dan menyebabkan relaps berminggu hingga berbulan-bulan kemudian. Perbedaan terapi malaria falsiparum terletak pada durasi primakuin. P. falciparum tidak membentuk hipnozoit di hati, sehingga primakuin hanya diberikan dosis tunggal pada hari pertama sebagai gametosid untuk memutus rantai penularan. Sebaliknya, P. vivax dan P. ovale membentuk hipnozoit, sehingga memerlukan primakuin 14 hari untuk eradikasi lengkap.",
+    "pearl": "Pasien menunjukkan gambaran malaria vivaks tanpa komplikasi, ditandai dengan demam paroksismal setiap 48 jam (demam tersiana) pada pasien dengan riwayat tinggal di daerah endemis (Papua).",
+    "image": "images/aug26-p107-1.jpg"
+  },
+  {
+    "id": "ikm-078",
+    "stase": "IKM",
+    "topic": "Menekankan kedisiplinan jadwal pola makan dan mempertimbangk",
+    "vignette": "Seorang laki-laki berusia 58 tahun dibawa ke IGD dengan keluhan lemas, keringat dingin, dan gemetar sejak 2 jam yang lalu. Pasien memiliki riwayat DMT2 sejak 3 tahun lalu dan rutin mengonsumsi Metformin 2x500 mg dan Glimepiride 2 mg sekali sehari. Hari ini pasien mengaku terlambat makan siang karena kesibukan pekerjaan. Pada pemeriksaan fisik didapatkan tekanan darah 110/70 mmHg, denyut nadi 102 x/menit, frekuensi napas 18 x/menit, dan suhu 36,2°C. Pemeriksaan GDS saat masuk adalah 45 mg/dL. Setelah diberikan bolus Dextrose 40% intravena, kondisi pasien membaik, sadar penuh, dan nilai GDS naik menjadi 110 mg/dL. Edukasi yang paling tepat untuk mencegah berulangnya kondisi tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menekankan kedisiplinan jadwal pola makan dan mempertimbangkan penggantian glimepirid",
+        "note": "Tepat: Pasien pada kasus ini memiliki gambaran hipoglikemia iatrogenik yang dipicu oleh keterlambatan makan di tengah penggunaan obat golongan sulfonilurea, yaitu glimepiride. Glimepiride bekerja dengan mera"
+      },
+      {
+        "key": "B",
+        "text": "Menghentikan penggunaan metformin dan melanjutkan glimepirid dengan dosis yang sama",
+        "note": "Pilihan ini keliru karena menghentikan metformin tidak menyelesaikan masalah utama, sementara mempertahankan glimepiride dengan dosis sama tetap berisiko memicu hipoglikemia."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan makan siang tidak terlambat dan meningkatkan dosis glimepirid",
+        "note": "Pilihan ini tidak tepat karena meningkatkan dosis glimepiride justru akan memperbesar risiko kejadian hipoglikemia berulang yang lebih berat."
+      },
+      {
+        "key": "D",
+        "text": "Menganjurkan konsumsi karbohidrat sederhana setiap jam dan mempertahankan rejimen obat saat ini",
+        "note": "Pilihan ini salah karena konsumsi karbohidrat sederhana setiap jam akan menyebabkan hiperglikemia yang sulit dikontrol. Karbohidrat sederhana hanya digunakan untuk mengatasi episode akut, bukan sebagai pencegahan rutin harian."
+      },
+      {
+        "key": "E",
+        "text": "Mengurangi frekuensi makan harian dan mengganti glimepirid dengan terapi insulin basal",
+        "note": "Pilihan ini tidak tepat karena mengurangi frekuensi makan akan memperburuk fluktuasi glukosa darah, serta penggunaan insulin basal belum diindikasikan pada pasien ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Menekankan kedisiplinan jadwal pola makan dan mempertimbangkan penggantian glimepirid",
+    "explanation": "Pasien pada kasus ini memiliki gambaran hipoglikemia iatrogenik yang dipicu oleh keterlambatan makan di tengah penggunaan obat golongan sulfonilurea, yaitu glimepiride. Glimepiride bekerja dengan merangsang sekresi insulin dari sel beta pankreas secara terus-menerus tanpa bergantung pada kadar glukosa darah. Hal ini menyebabkan risiko penurunan kadar glukosa darah menjadi sangat tinggi apabila pasien melewatkan waktu makan. Langkah pencegahan terbaik adalah mengedukasi pasien untuk disiplin menjaga jadwal makan guna mengimbangi efek sekresi insulin tersebut. Selain itu, dokter perlu mempertimbangkan untuk mengganti glimepiride dengan obat antidiabetes lain yang memiliki risiko hipoglikemia lebih rendah. Metformin tetap dilanjutkan karena obat ini bekerja meningkatkan sensitivitas insulin tanpa merangsang sekresi insulin, sehingga risiko hipoglikemianya minimal.",
+    "pearl": "Pasien pada kasus ini memiliki gambaran hipoglikemia iatrogenik yang dipicu oleh keterlambatan makan di tengah penggunaan obat golongan sulfonilurea, yaitu glimepiride."
+  },
+  {
+    "id": "ikm-079",
+    "stase": "IKM",
+    "topic": "Dokter mengabaikan kewajiban menjaga keselamatan diri sendir",
+    "vignette": "Seorang dokter di IGD melihat pasien datang dengan perdarahan aktif dari luka terbuka di lengan kanan akibat kecelakaan lalu lintas. Dokter langsung melakukan penekanan pada luka untuk menghentikan perdarahan tanpa menggunakan sarung tangan. Setelah perdarahan terkontrol, hasil pemeriksaan laboratorium menunjukkan HBsAg positif. Apakah evaluasi etik yang paling tepat terhadap dokter tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dokter melanggar prinsip non-maleficence terhadap pasien",
+        "note": "Pilihan ini tidak tepat karena tindakan dokter justru menguntungkan pasien dengan menghentikan perdarahan. Non-maleficence berarti tidak merugikan pasien, sedangkan yang dirugikan dalam kasus ini adalah dokter sendiri akibat paparan darah tanpa proteksi."
+      },
+      {
+        "key": "B",
+        "text": "Tindakan dokter sudah tepat karena mengutamakan prinsip beneficence",
+        "note": "Pilihan ini benar bahwa dokter menerapkan beneficence dengan menghentikan perdarahan. Namun beneficence tidak menghapus kewajiban proteksi diri, karena menolong pasien dan memakai sarung tangan dapat dilakukan bersamaan tanpa menunda pertolongan."
+      },
+      {
+        "key": "C",
+        "text": "Dokter mengabaikan kewajiban menjaga keselamatan diri sendiri",
+        "note": "Tepat: Dokter pada kasus ini memang bertindak untuk menyelamatkan pasien sesuai dengan KODEKI Pasal 17 tentang kewajiban dokter melakukan pertolongan darurat. Namun, melakukan penekanan luka tanpa sarung tan"
+      },
+      {
+        "key": "D",
+        "text": "Dokter melanggar kewajiban informed consent terhadap pasien",
+        "note": "Pilihan ini mengacu pada kewajiban memberikan informasi dan memperoleh persetujuan pasien sebelum tindakan. Pada situasi darurat dengan perdarahan aktif, tindakan life-saving dapat dilakukan tanpa informed consent tertulis berdasarkan prinsip implied consent."
+      },
+      {
+        "key": "E",
+        "text": "Tindakan dokter sudah tepat karena menerapkan prinsip justice",
+        "note": "Pilihan ini mengacu pada prinsip keadilan dalam distribusi pelayanan kesehatan, yaitu memberikan pelayanan yang setara tanpa diskriminasi. Prinsip ini tidak relevan dengan permasalahan utama kasus, yaitu kelalaian proteksi diri."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Dokter mengabaikan kewajiban menjaga keselamatan diri sendiri",
+    "explanation": "Dokter pada kasus ini memang bertindak untuk menyelamatkan pasien sesuai dengan KODEKI Pasal 17 tentang kewajiban dokter melakukan pertolongan darurat. Namun, melakukan penekanan luka tanpa sarung tangan berarti mengabaikan KODEKI Pasal 20 yang mewajibkan dokter untuk selalu memelihara kesehatannya supaya dapat bekerja dengan baik. Kewajiban ini mencakup penerapan universal precautions termasuk penggunaan sarung tangan saat kontak dengan darah dan cairan tubuh. Kedua pasal ini tidak saling bertentangan. Dokter tetap dapat memenuhi kewajiban pertolongan darurat (Pasal 17) sambil mengenakan sarung tangan untuk melindungi diri (Pasal 20), bahkan dalam situasi gawat darurat. Mengabaikan proteksi diri justru berpotensi merugikan dokter melalui penularan hepatitis B, dan secara tidak langsung merugikan pasien lain yang membutuhkan dokter tersebut di kemudian hari.",
+    "pearl": "Dokter pada kasus ini memang bertindak untuk menyelamatkan pasien sesuai dengan KODEKI Pasal 17 tentang kewajiban dokter melakukan pertolongan darurat."
+  },
+  {
+    "id": "ikm-080",
+    "stase": "IKM",
+    "topic": "Anggota DPRD setempat",
+    "vignette": "Seorang dokter puskesmas melaksanakan penyuluhan tentang batasan usia pernikahan di sebuah SMA di wilayah kerjanya. Program ini bertujuan menurunkan angka pernikahan dini di kalangan remaja. Apakah sasaran tersier promosi kesehatan pada program tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Orang tua murid",
+        "note": "Pilihan ini juga merupakan sasaran sekunder karena berperan sebagai figur yang memengaruhi keputusan anak dalam kehidupan sehari-hari, termasuk keputusan terkait pernikahan. Pengaruh mereka bersifat sosial, bukan regulatif."
+      },
+      {
+        "key": "B",
+        "text": "Kepala sekolah",
+        "note": "Pilihan ini merupakan sasaran sekunder. Meskipun memiliki otoritas di lingkungan sekolah, kewenangannya terbatas pada kebijakan internal sekolah dan tidak mencakup pembuatan regulasi daerah tentang batasan usia pernikahan."
+      },
+      {
+        "key": "C",
+        "text": "Anggota DPRD setempat",
+        "note": "Tepat: Sasaran tersier promosi kesehatan adalah pembuat kebijakan dan pengambil keputusan yang memiliki kewenangan untuk membuat regulasi, mengalokasikan anggaran, atau mengeluarkan peraturan yang mendukung "
+      },
+      {
+        "key": "D",
+        "text": "Siswa SMA",
+        "note": "Pilihan ini merupakan sasaran primer, yaitu kelompok yang perilakunya menjadi target langsung program penyuluhan. Mereka adalah pihak yang diharapkan mengubah sikap dan perilaku terkait pernikahan dini, bukan pembuat kebijakan."
+      },
+      {
+        "key": "E",
+        "text": "Guru sekolah",
+        "note": "Pilihan ini merupakan sasaran sekunder karena memiliki pengaruh terhadap siswa melalui proses pendidikan sehari-hari. Guru dapat menyampaikan pesan kesehatan kepada siswa, namun tidak memiliki kewenangan legislatif untuk membuat regulasi."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Anggota DPRD setempat",
+    "explanation": "Sasaran tersier promosi kesehatan adalah pembuat kebijakan dan pengambil keputusan yang memiliki kewenangan untuk membuat regulasi, mengalokasikan anggaran, atau mengeluarkan peraturan yang mendukung program kesehatan. Anggota DPRD termasuk dalam kategori ini karena memiliki kewenangan legislatif untuk membuat peraturan daerah, termasuk regulasi terkait pencegahan pernikahan dini. Pada kasus ini, siswa SMA merupakan sasaran primer karena perilaku merekalah yang menjadi target perubahan. Guru, orang tua murid, dan kepala sekolah merupakan sasaran sekunder karena memiliki pengaruh sosial yang dapat mendorong perubahan perilaku pada remaja, namun tidak memiliki kewenangan membuat kebijakan formal.",
+    "pearl": "Sasaran tersier promosi kesehatan adalah pembuat kebijakan dan pengambil keputusan yang memiliki kewenangan untuk membuat regulasi, mengalokasikan anggaran, atau mengeluarkan peraturan yang mendukung program kesehatan."
+  },
+  {
+    "id": "ikm-081",
+    "stase": "IKM",
+    "topic": "Uji t tidak berpasangan",
+    "vignette": "Seorang dokter di puskesmas ingin membandingkan kadar hemoglobin antara ibu hamil yang mendapat suplementasi tablet tambah darah rutin dan ibu hamil yang tidak mendapat suplementasi. Peneliti mengambil 30 subjek untuk masing-masing kelompok. Data berdistribusi normal. Apakah uji hipotesis yang paling tepat digunakan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Uji chi-square",
+        "note": "Pilihan ini digunakan untuk menganalisis hubungan antara dua variabel kategorik, misalnya membandingkan proporsi anemia (ya/tidak) antara dua kelompok. Pada penelitian ini variabel yang dibandingkan adalah kadar Hb yang merupakan data numerik, bukan kategorik."
+      },
+      {
+        "key": "B",
+        "text": "Uji Mann-Whitney",
+        "note": "Pilihan ini merupakan padanan non-parametrik dari uji t tidak berpasangan, digunakan ketika data numerik tidak berdistribusi normal. Pada penelitian ini distribusi data sudah dinyatakan normal sehingga uji parametrik (uji t tidak berpasangan) lebih tepat."
+      },
+      {
+        "key": "C",
+        "text": "Uji t tidak berpasangan",
+        "note": "Tepat: Penelitian ini membandingkan kadar hemoglobin (data numerik) antara dua kelompok independen (kelompok suplementasi dan kelompok tanpa suplementasi) dengan distribusi data normal. Ketiga syarat ini men"
+      },
+      {
+        "key": "D",
+        "text": "ANOVA",
+        "note": "Pilihan ini digunakan untuk membandingkan rerata data numerik berdistribusi normal pada tiga kelompok atau lebih. Pada penelitian ini hanya terdapat dua kelompok sehingga uji t tidak berpasangan sudah memadai."
+      },
+      {
+        "key": "E",
+        "text": "Uji t berpasangan",
+        "note": "Pilihan ini digunakan untuk membandingkan data numerik berdistribusi normal pada dua pengukuran dari subjek yang sama, misalnya kadar Hb sebelum dan sesudah suplementasi pada kelompok ibu hamil yang sama. Pada penelitian ini kedua kelompok terdiri dari subjek yang berbeda, bukan pengukuran berulang pada subjek yang sama."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Uji t tidak berpasangan",
+    "explanation": "Penelitian ini membandingkan kadar hemoglobin (data numerik) antara dua kelompok independen (kelompok suplementasi dan kelompok tanpa suplementasi) dengan distribusi data normal. Ketiga syarat ini mengarahkan pada uji t tidak berpasangan (independent t-test) sebagai uji hipotesis yang tepat. Pemilihan uji statistik untuk data numerik ditentukan oleh jumlah kelompok, hubungan antar kelompok, dan distribusi data. Dua kelompok independen dengan distribusi normal menggunakan uji t tidak berpasangan; dua kelompok berpasangan dengan distribusi normal menggunakan uji t berpasangan; tiga kelompok atau lebih menggunakan ANOVA. Jika distribusi tidak normal, digunakan padanan non-parametrik masing-masing uji tersebut.",
+    "pearl": "Penelitian ini membandingkan kadar hemoglobin (data numerik) antara dua kelompok independen (kelompok suplementasi dan kelompok tanpa suplementasi) dengan distribusi data normal."
+  },
+  {
+    "id": "ikm-082",
+    "stase": "IKM",
+    "topic": "Common source, point source",
+    "vignette": "Seorang dokter puskesmas menerima laporan dari bidan desa bahwa 15 warga di satu kelurahan datang ke posyandu dengan keluhan mual, muntah, dan diare sejak 6-12 jam yang lalu. Setelah dilakukan investigasi, seluruh pasien diketahui menghadiri resepsi pernikahan yang sama pada hari sebelumnya dan mengonsumsi hidangan nasi dan lauk yang sama. Tidak ditemukan kasus baru setelah 48 jam. Apakah pola epidemiologi yang paling tepat untuk kejadian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Propagated source",
+        "note": "Pilihan ini terjadi ketika penularan berlangsung dari orang ke orang secara berurutan, seperti pada campak atau influenza. Kurva epidemiknya menunjukkan gelombang kasus bertahap dengan interval satu masa inkubasi antar gelombang, bukan lonjakan simultan seperti pada kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Mixed epidemic",
+        "note": "Pilihan ini merupakan kombinasi antara common source dan propagated, di mana paparan awal berasal dari satu sumber kemudian dilanjutkan dengan penularan orang ke orang. Pada kasus ini tidak ditemukan kasus sekunder setelah paparan awal, sehingga tidak ada komponen propagated."
+      },
+      {
+        "key": "C",
+        "text": "Common source, point source",
+        "note": "Tepat: Kejadian ini menunjukkan pola common source, point source epidemic, yaitu sekelompok orang terpapar sumber yang sama pada satu waktu yang sama. Seluruh kasus dapat ditelusuri ke satu peristiwa paparan"
+      },
+      {
+        "key": "D",
+        "text": "Common source, intermittent source",
+        "note": "Pilihan ini terjadi ketika paparan terhadap sumber yang sama terjadi secara berkala dan tidak terus-menerus, misalnya kontaminasi makanan di kantin sekolah yang hanya menyajikan menu tertentu pada hari tertentu. Kurva epidemiknya menunjukkan lonjakan kasus yang berulang secara periodik."
+      },
+      {
+        "key": "E",
+        "text": "Common source, continuous source",
+        "note": "Pilihan ini terjadi ketika paparan terhadap sumber yang sama berlangsung terus-menerus dalam periode waktu yang panjang, misalnya kontaminasi sumber air minum suatu desa. Kasus baru akan terus muncul selama sumber paparan belum dieliminasi, berbeda dengan kasus ini yang berhenti setelah 48 jam."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Common source, point source",
+    "explanation": "Kejadian ini menunjukkan pola common source, point source epidemic, yaitu sekelompok orang terpapar sumber yang sama pada satu waktu yang sama. Seluruh kasus dapat ditelusuri ke satu peristiwa paparan tunggal (konsumsi makanan di resepsi pernikahan), dan onset gejala muncul dalam rentang waktu yang sempit (6-12 jam) sesuai masa inkubasi agen penyebab. Gambaran khas point source epidemic pada kurva epidemik adalah lonjakan kasus yang tajam dalam satu masa inkubasi, kemudian menurun dengan cepat tanpa kasus baru setelahnya. Tidak ditemukannya kasus baru setelah 48 jam mengonfirmasi bahwa paparan bersifat tunggal dan tidak berlanjut.",
+    "pearl": "Kejadian ini menunjukkan pola common source, point source epidemic, yaitu sekelompok orang terpapar sumber yang sama pada satu waktu yang sama."
+  },
+  {
+    "id": "ikm-083",
+    "stase": "IKM",
+    "topic": "Focus group discussion",
+    "vignette": "Seorang dokter puskesmas ingin mengetahui penyebab rendahnya kepatuhan pasien hipertensi dalam mengonsumsi obat. Dokter mengumpulkan 8 orang pasien hipertensi dalam satu ruangan untuk pertemuan kelompok. Selama pertemuan, dokter memberikan beberapa pertanyaan terbuka mengenai pengalaman dan hambatan yang dialami peserta, kemudian memimpin diskusi agar seluruh peserta saling menanggapi dan mengemukakan pendapat. Apakah metode pengumpulan data yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Brainstorming",
+        "note": "Pilihan ini juga merupakan metode kelompok kecil yang bersifat dua arah, namun bertujuan mencari pemecahan masalah dan tidak memiliki pemimpin diskusi sehingga rentan terjadi konflik. Pada kasus ini terdapat moderator yang memimpin diskusi, dan tujuannya adalah menggali pengalaman, bukan mencari solusi."
+      },
+      {
+        "key": "B",
+        "text": "Wawancara mendalam",
+        "note": "Pilihan ini merupakan metode pengumpulan data kualitatif yang dilakukan secara individual (perorangan), biasanya sebagai tindak lanjut apabila seseorang tidak berubah setelah menjalani bimbingan atau konseling. Pada kasus ini peserta dikumpulkan dalam satu kelompok dan saling berdiskusi, bukan diwawancarai satu per satu."
+      },
+      {
+        "key": "C",
+        "text": "Focus group discussion",
+        "note": "Tepat: Kegiatan ini menunjukkan gambaran focus group discussion (FGD), yaitu metode pengumpulan data kualitatif dalam kelompok kecil (umumnya 6-12 peserta) yang dipandu oleh seorang moderator. Tiga elemen ku"
+      },
+      {
+        "key": "D",
+        "text": "Ceramah",
+        "note": "Pilihan ini merupakan metode promosi kesehatan kelompok besar (>25 peserta) yang bersifat satu arah dan bergantung pada keahlian pembicara. Tidak ada interaksi antar peserta untuk menggali pendapat, sehingga tidak sesuai untuk pengumpulan data kualitatif."
+      },
+      {
+        "key": "E",
+        "text": "Survei kuesioner",
+        "note": "Pilihan ini merupakan metode pengumpulan data kuantitatif menggunakan daftar pertanyaan terstruktur. Pada kasus ini dokter menggunakan pertanyaan terbuka dan diskusi terpimpin untuk menggali pengalaman, bukan mengumpulkan data melalui formulir isian."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Focus group discussion",
+    "explanation": "Kegiatan ini menunjukkan gambaran focus group discussion (FGD), yaitu metode pengumpulan data kualitatif dalam kelompok kecil (umumnya 6-12 peserta) yang dipandu oleh seorang moderator. Tiga elemen kunci FGD tampak pada kasus ini, yaitu jumlah peserta yang terbatas (8 orang), pertanyaan terbuka yang diarahkan oleh moderator, dan interaksi dua arah antar peserta untuk menggali pengalaman serta pendapat secara mendalam. FGD termasuk dalam metode promosi kesehatan kelompok kecil (<25 peserta) yang bersifat dua arah dengan salah satu peserta atau fasilitator berperan sebagai pemimpin diskusi. Keunggulan FGD dibandingkan wawancara individual adalah kemampuannya memunculkan perspektif yang lebih beragam melalui dinamika kelompok, karena tanggapan satu peserta dapat memicu respons dari peserta lain.",
+    "pearl": "Kegiatan ini menunjukkan gambaran focus group discussion (FGD), yaitu metode pengumpulan data kualitatif dalam kelompok kecil (umumnya 6-12 peserta) yang dipandu oleh seorang moderator."
+  },
+  {
+    "id": "ikm-084",
+    "stase": "IKM",
+    "topic": "Riwayat diabetes melitus tipe 1",
+    "vignette": "Laki-laki usia 22 tahun dengan riwayat diabetes melitus tipe 1 datang ke IGD dengan keluhan demam tinggi mendadak, nyeri otot seluruh tubuh, batuk kering, dan pilek sejak 2 hari. Pasien mengeluh badan terasa sangat lemas. Di lingkungan kampus pasien sedang terjadi wabah influenza. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 102 kali/menit, RR 20 kali/menit, suhu 39,2°C, faring hiperemis tanpa eksudat, dan auskultasi paru vesikuler tanpa ronki. Apakah alasan utama pemberian oseltamivir pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Riwayat diabetes melitus tipe 1",
+        "note": "Tepat: Pasien menunjukkan gambaran influenza, ditandai dengan onset mendadak demam tinggi, mialgia, batuk kering, dan lemas pada konteks wabah influenza di lingkungan sekitar. Gejala sistemik yang dominan me"
+      },
+      {
+        "key": "B",
+        "text": "Suhu tubuh di atas 39°C",
+        "note": "Pilihan ini merupakan temuan klinis yang umum pada influenza dan tidak dengan sendirinya menjadi indikasi pemberian antiviral. Demam tinggi merupakan bagian dari respons imun normal terhadap infeksi virus. Pada pasien tanpa faktor risiko tinggi dengan influenza tanpa komplikasi, terapi bersifat suportif (antipiretik dan hidrasi) meskipun suhu di atas 39°C."
+      },
+      {
+        "key": "C",
+        "text": "Demam lebih dari 48 jam",
+        "note": "Pilihan ini justru bertentangan dengan prinsip terapi antiviral. Oseltamivir paling efektif bila diberikan dalam 48 jam pertama dari onset gejala. Durasi demam yang lama bukan merupakan indikasi pemberian antiviral. Pada pasien tanpa faktor risiko tinggi, pemberian oseltamivir setelah 48 jam memberikan manfaat yang terbatas. Pada pasien risiko tinggi seperti kasus ini, oseltamivir tetap diberikan meskipun sudah melewati 48 jam, namun alasannya adalah status risiko tinggi, bukan lamanya demam."
+      },
+      {
+        "key": "D",
+        "text": "Usia lebih dari 20 tahun",
+        "note": "Pilihan ini tidak termasuk kriteria risiko tinggi komplikasi influenza. Kelompok usia yang dianggap berisiko tinggi adalah anak di bawah 5 tahun (terutama di bawah 2 tahun) dan lansia 65 tahun ke atas. Usia 22 tahun justru termasuk kelompok usia dewasa muda yang umumnya tidak memerlukan antiviral tanpa faktor risiko lain."
+      },
+      {
+        "key": "E",
+        "text": "Adanya kontak erat dengan penderita influenza",
+        "note": "Pilihan ini merupakan pertimbangan untuk profilaksis pascapajanan, bukan untuk terapi. Riwayat kontak membantu menegakkan diagnosis influenza secara klinis, namun bukan alasan untuk memulai terapi antiviral. Terapi ditentukan oleh derajat keparahan dan ada tidaknya faktor risiko tinggi komplikasi."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Riwayat diabetes melitus tipe 1",
+    "explanation": "Pasien menunjukkan gambaran influenza, ditandai dengan onset mendadak demam tinggi, mialgia, batuk kering, dan lemas pada konteks wabah influenza di lingkungan sekitar. Gejala sistemik yang dominan membedakan influenza dari rhinitis viral (common cold), yang didominasi gejala nasal tanpa demam tinggi dan mialgia. Oseltamivir (penghambat neuraminidase) diindikasikan pada influenza terutama pada pasien dengan faktor risiko rentan komplikasi. Diabetes melitus tipe 1 termasuk dalam kelompok risiko tinggi karena gangguan respons imun terkait hiperglikemia meningkatkan kerentanan terhadap pneumonia sekunder, ARDS, dan dekompensasi metabolik berupa ketoasidosis diabetikum yang dipicu oleh stres infeksi. Pada pasien risiko tinggi, oseltamivir diberikan meskipun onset gejala sudah melewati 48 jam, karena manfaat dalam mengurangi komplikasi dan mortalitas tetap bermakna. Kelompok risiko tinggi komplikasi influenza yang memerlukan terapi antiviral meliputi: • Penyakit kronis (DM, asma, penyakit jantung, penyakit ginjal kronik, penyakit hati kronik) • Imunosupresi (HIV/AIDS, keganasan, terapi imunosupresan) • Kehamilan dan hingga 2 minggu pascapersalinan • Usia ekstrem (anak <5 tahun, terutama <2 tahun, dan lansia ≥65 tahun) • Obesitas dengan IMT ≥40 kg/m2 • Penghuni fasilitas perawatan jangka panjang",
+    "pearl": "Pasien menunjukkan gambaran influenza, ditandai dengan onset mendadak demam tinggi, mialgia, batuk kering, dan lemas pada konteks wabah influenza di lingkungan sekitar."
+  },
+  {
+    "id": "ikm-085",
+    "stase": "IKM",
+    "topic": "Promosi kesehatan",
+    "vignette": "Sebuah puskesmas mengadakan program untuk meningkatkan cakupan ASI eksklusif di wilayah kerjanya. Bidan koordinator memberikan penyuluhan kepada kader PKK, suami ibu hamil dan menyusui, serta tokoh agama setempat mengenai manfaat ASI eksklusif selama 6 bulan pertama kehidupan agar mereka dapat mendorong dan mendampingi ibu menyusui di lingkungannya. Apakah tingkat pencegahan menurut Leavell dan Clark yang sesuai?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembatasan disabilitas",
+        "note": "Pilihan ini juga termasuk pencegahan sekunder yang bertujuan mencegah perburukan dan kecacatan pada individu yang sudah terdiagnosis penyakit. Tidak ada individu sakit yang menjadi sasaran dalam kegiatan ini."
+      },
+      {
+        "key": "B",
+        "text": "Diagnosis dini dan pengobatan segera",
+        "note": "Pilihan ini merupakan komponen pencegahan sekunder yang bertujuan menemukan penyakit sedini mungkin melalui skrining atau deteksi kasus, kemudian memberikan pengobatan segera. Kegiatan dalam skenario ini tidak melibatkan skrining atau penemuan kasus."
+      },
+      {
+        "key": "C",
+        "text": "Proteksi spesifik",
+        "note": "Pilihan ini juga termasuk pencegahan primer, namun berupa tindakan perlindungan tertarget terhadap penyakit tertentu seperti imunisasi, suplementasi vitamin A, atau Inisiasi Menyusu Dini (IMD) sebagai prosedur di ruang bersalin. Penyuluhan umum tentang manfaat ASI kepada masyarakat bukan proteksi spesifik melainkan promosi kesehatan."
+      },
+      {
+        "key": "D",
+        "text": "Promosi kesehatan",
+        "note": "Tepat: Kegiatan ini merupakan promosi kesehatan (health promotion), tingkat pencegahan pertama menurut Leavell dan Clark yang termasuk dalam kelompok pencegahan primer. Promosi kesehatan mencakup pendidikan "
+      },
+      {
+        "key": "E",
+        "text": "Rehabilitasi",
+        "note": "Pilihan ini merupakan pencegahan tersier yang bertujuan mengembalikan fungsi optimal pada individu yang telah mengalami kecacatan atau penyakit lanjut agar dapat berintegrasi kembali ke masyarakat. Kegiatan edukasi ASI ditujukan kepada populasi sehat, bukan populasi pasca-sakit."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Promosi kesehatan",
+    "explanation": "Kegiatan ini merupakan promosi kesehatan (health promotion), tingkat pencegahan pertama menurut Leavell dan Clark yang termasuk dalam kelompok pencegahan primer. Promosi kesehatan mencakup pendidikan kesehatan, pemberdayaan masyarakat, dan penciptaan lingkungan yang mendukung perilaku sehat, yang semuanya ditujukan kepada populasi sehat agar tetap sehat dan terhindar dari penyakit. Pada kasus ini, penyuluhan ASI eksklusif diberikan kepada kader PKK, suami, dan tokoh agama sebagai support system ibu menyusui. Tujuannya adalah membentuk lingkungan sosial yang mendukung perilaku menyusui, bukan mendeteksi atau mengobati penyakit yang sudah ada. Sasaran kegiatan adalah masyarakat sehat dalam fase pre-patogenesis, yang merupakan ciri khas pencegahan primer.",
+    "pearl": "Kegiatan ini merupakan promosi kesehatan (health promotion), tingkat pencegahan pertama menurut Leavell dan Clark yang termasuk dalam kelompok pencegahan primer."
+  },
+  {
+    "id": "ikm-086",
+    "stase": "IKM",
+    "topic": "CT urografi",
+    "vignette": "Seorang laki-laki berusia 38 tahun datang ke IGD dengan keluhan nyeri hebat pada pinggang kanan sejak 6 jam yang lalu. Nyeri dirasakan hilang timbul dan menjalar hingga ke skrotum kanan. Keluhan disertai mual dan muntah sebanyak 2 kali. Pasien juga mengeluhkan buang air kecil berwarna kemerahan. Pemeriksaan abdomen menunjukkan nyeri ketok CVA kanan positif. Pemeriksaan genitalia eksterna dalam batas normal, tidak ditemukan edema, hiperemis, maupun nyeri tekan pada testis dan epididimis. Hasil urinalisis menunjukkan eritrosit 20-30/LPB. Apakah pemeriksaan penunjang baku emas yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "BNO-IVP",
+        "note": "Pilihan ini merupakan pemeriksaan radiologi menggunakan kontras vena yang dahulu sering digunakan, namun saat ini bukan lagi merupakan baku emas karena membutuhkan waktu lama dan memiliki risiko nefrotoksik. Pemeriksaan ini juga tidak dapat dilakukan pada pasien dengan gangguan fungsi ginjal."
+      },
+      {
+        "key": "B",
+        "text": "Ultrasonografi ginjal dan saluran kemih",
+        "note": "Pilihan ini merupakan modalitas awal yang aman dan bebas radiasi, terutama untuk mendeteksi hidronefrosis atau batu pada ginjal dan buli-buli. Namun, pemeriksaan ini memiliki sensitivitas yang rendah untuk mendeteksi batu ureter karena terhalang oleh gas usus."
+      },
+      {
+        "key": "C",
+        "text": "CT urografi",
+        "note": "Tepat: Pasien ini menunjukkan gejala nyeri kolik pinggang kanan yang menjalar hingga ke skrotum disertai hematuria, yang merupakan gambaran dari ureterolithiasis dextra. Nyeri kolik terjadi akibat spasme oto"
+      },
+      {
+        "key": "D",
+        "text": "Foto polos abdomen",
+        "note": "Pilihan ini hanya mampu mendeteksi batu radioopak, sedangkan batu radiolusen tidak akan terlihat. Pemeriksaan ini juga memiliki sensitivitas yang rendah karena batu berukuran kecil dapat tertutup oleh bayangan gas usus atau tulang."
+      },
+      {
+        "key": "E",
+        "text": "MRI saluran kemih",
+        "note": "Pilihan ini tidak digunakan sebagai pemeriksaan baku emas karena biaya yang mahal, waktu pemeriksaan yang lama, dan kurang sensitif dalam mendeteksi kalsifikasi batu saluran kemih dibandingkan dengan CT scan."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "CT urografi",
+    "explanation": "Pasien ini menunjukkan gejala nyeri kolik pinggang kanan yang menjalar hingga ke skrotum disertai hematuria, yang merupakan gambaran dari ureterolithiasis dextra. Nyeri kolik terjadi akibat spasme otot polos ureter dalam usaha mengeluarkan batu yang menyumbat lumen saluran kemih. Nyeri ketok sudut kostovertebra kanan positif menunjukkan adanya obstruksi aliran urin yang menyebabkan distensi kapsul ginjal. Pemeriksaan non-contrast computed tomography abdomen dan pelvis, yang sering disebut sebagai CT urografi tanpa kontras, merupakan pemeriksaan penunjang baku emas untuk diagnosis kasus ini. Pemeriksaan ini memiliki sensitivitas dan spesifisitas yang lebih tinggi dibandingkan modalitas pencitraan lain karena dapat mendeteksi lokasi, ukuran, serta densitas batu dengan akurat. Metode ini juga dapat mendeteksi batu radiolusen yang tidak terlihat pada foto polos abdomen.",
+    "pearl": "Pasien ini menunjukkan gejala nyeri kolik pinggang kanan yang menjalar hingga ke skrotum disertai hematuria, yang merupakan gambaran dari ureterolithiasis dextra."
+  },
+  {
+    "id": "ikm-087",
+    "stase": "IKM",
+    "topic": "INA-CBGs",
+    "vignette": "Seorang dokter umum di RS tipe B membawa ibunya berobat ke rumah sakit tersebut. Ibu pasien dirawat selama 4 hari dengan diagnosis community-acquired pneumonia dan mendapatkan terapi antibiotik intravena serta pemeriksaan penunjang. Pasien dijamin oleh BPJS Kesehatan dan telah dirujuk dari puskesmas. Saat pasien akan dipulangkan, bagian keuangan rumah sakit memproses klaim pembiayaan kepada BPJS. Apakah sistem pembayaran yang digunakan pada pelayanan tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fee for service",
+        "note": "Pilihan ini merupakan sistem pembayaran di mana setiap jasa medis, tindakan, obat, dan pemeriksaan dihitung terpisah dan ditagihkan sesuai volume pelayanan. Sistem ini lazim digunakan pada pasien umum (non-BPJS), bukan pada klaim JKN di FKRTL."
+      },
+      {
+        "key": "B",
+        "text": "INA-CBGs",
+        "note": "Tepat: Pelayanan rawat inap di rumah sakit (FKRTL) dalam sistem JKN menggunakan sistem pembayaran INA-CBGs (Indonesia Case Based Groups). Sistem ini mengelompokkan diagnosis dan prosedur ke dalam paket tarif"
+      },
+      {
+        "key": "C",
+        "text": "Out of pocket",
+        "note": "Pilihan ini merupakan pembayaran langsung oleh pasien tanpa jaminan pihak ketiga. Pada kasus ini pasien dijamin oleh BPJS Kesehatan sehingga pembiayaan tidak ditanggung secara mandiri oleh pasien."
+      },
+      {
+        "key": "D",
+        "text": "Kapitasi",
+        "note": "Pilihan ini merupakan sistem pembayaran per kapita yang digunakan BPJS untuk fasilitas kesehatan tingkat pertama (FKTP) seperti puskesmas dan klinik pratama. Pembayaran diberikan tetap per bulan berdasarkan jumlah peserta terdaftar, bukan berdasarkan diagnosis atau kunjungan."
+      },
+      {
+        "key": "E",
+        "text": "Reimbursement",
+        "note": "Pilihan ini merupakan sistem di mana pasien membayar terlebih dahulu dari kantong pribadi, kemudian mengajukan penggantian biaya kepada penjamin (asuransi atau institusi). Dalam sistem JKN, rumah sakit yang mengajukan klaim langsung ke BPJS, bukan pasien."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "INA-CBGs",
+    "explanation": "Pelayanan rawat inap di rumah sakit (FKRTL) dalam sistem JKN menggunakan sistem pembayaran INA-CBGs (Indonesia Case Based Groups). Sistem ini mengelompokkan diagnosis dan prosedur ke dalam paket tarif berdasarkan kode diagnosis, sehingga rumah sakit menerima pembayaran per episode perawatan sesuai kelompok kasus, bukan berdasarkan rincian setiap tindakan dan obat yang diberikan. Pada kasus ini pasien dirawat di RS tipe B dengan jaminan BPJS dan telah melalui sistem rujukan berjenjang dari puskesmas, sehingga klaim diproses menggunakan tarif INA-CBGs sesuai regulasi JKN.",
+    "pearl": "Pelayanan rawat inap di rumah sakit (FKRTL) dalam sistem JKN menggunakan sistem pembayaran INA-CBGs (Indonesia Case Based Groups)."
+  },
+  {
+    "id": "ikm-088",
+    "stase": "IKM",
+    "topic": "Rujuk ke rumah sakit untuk repair oleh dokter spesialis obst",
+    "vignette": "Perempuan, usia 28 tahun, dibawa ke puskesmas oleh bidan setelah persalinan spontan 2 jam yang lalu. Bidan melaporkan adanya robekan perineum luas pascapersalinan. Pemeriksaan fisik ditemukan TD 110/70 mmHg dan HR 100 kali/menit. Tampak laserasi perineum dari komisura posterior vagina hingga menembus mukosa rektum dengan sfingter ani eksterna terputus dan perdarahan aktif. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kompresi luka dan pemberian antibiotik intravena sambil observasi",
+        "note": "Pilihan ini bersifat pasif dan tidak mengatasi kerusakan struktural pada sfingter ani dan mukosa rektum. Tanpa repair bedah, pasien berisiko mengalami inkontinensia ani dan infeksi luka perineum."
+      },
+      {
+        "key": "B",
+        "text": "Penjahitan perineum lapis demi lapis di puskesmas dengan anestesi lokal",
+        "note": "Pilihan ini hanya sesuai untuk ruptur derajat 1 dan 2 yang tidak melibatkan sfingter ani maupun mukosa rektum. Pada derajat 4, penjahitan oleh dokter umum di puskesmas berisiko tinggi menyebabkan kegagalan repair sfingter dan fistula rektovaginal."
+      },
+      {
+        "key": "C",
+        "text": "Penjahitan mukosa rektum di puskesmas dilanjutkan rujuk ke rumah sakit",
+        "note": "Pilihan ini melakukan repair parsial di fasilitas tanpa anestesi dan instrumen yang sesuai. Penjahitan mukosa rektum dan sfingter ani harus dilakukan secara utuh dalam satu prosedur oleh dokter spesialis di kamar operasi."
+      },
+      {
+        "key": "D",
+        "text": "Rujuk ke rumah sakit untuk repair oleh dokter spesialis obstetri dan ginekologi",
+        "note": "Tepat: Pasien menunjukkan gambaran ruptur perineum derajat 4, ditandai dengan laserasi perineum yang menembus mukosa rektum disertai terputusnya sfingter ani eksterna. Klasifikasi ruptur perineum obstetrik b"
+      },
+      {
+        "key": "E",
+        "text": "Pemasangan tampon vagina dan pemberian oksitosin intravena",
+        "note": "Pilihan ini merupakan tata laksana perdarahan pascapersalinan akibat atonia uteri. Perdarahan pada kasus ini berasal dari laserasi perineum, bukan dari uterus, sehingga tampon vagina dan oksitosin tidak mengatasi sumber perdarahan."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Rujuk ke rumah sakit untuk repair oleh dokter spesialis obstetri dan ginekologi",
+    "explanation": "Pasien menunjukkan gambaran ruptur perineum derajat 4, ditandai dengan laserasi perineum yang menembus mukosa rektum disertai terputusnya sfingter ani eksterna. Klasifikasi ruptur perineum obstetrik berdasarkan kedalaman, di mana derajat 1 melibatkan mukosa vagina atau kulit perineum, derajat 2 melibatkan otot perineum, derajat 3 melibatkan sfingter ani, dan derajat 4 melibatkan sfingter ani dan mukosa rektum. Ruptur perineum derajat 3 dan 4 memerlukan rujukan ke rumah sakit untuk repair oleh dokter SpOG di kamar operasi dengan anestesi regional atau umum. Repair melibatkan penjahitan berlapis mulai dari mukosa rektum, sfingter ani, otot perineum, hingga kulit perineum, yang memerlukan keahlian dan fasilitas yang tidak tersedia di puskesmas.",
+    "pearl": "Pasien menunjukkan gambaran ruptur perineum derajat 4, ditandai dengan laserasi perineum yang menembus mukosa rektum disertai terputusnya sfingter ani eksterna."
+  },
+  {
+    "id": "ikm-089",
+    "stase": "IKM",
+    "topic": "Pneumonia komunitas",
+    "vignette": "Laki-laki usia 72 tahun datang ke puskesmas dengan keluhan batuk berdahak kuning kehijauan sejak 1 minggu disertai demam dan sesak napas yang memberat. Pasien tidak memiliki riwayat rawat inap dalam 90 hari terakhir. Pemeriksaan fisik ditemukan suhu 38,4°C, RR 28 kali/menit, dan ronki basah kasar di lapang paru kanan bawah. Foto toraks menunjukkan infiltrat di lobus kanan bawah. Apakah klasifikasi pneumonia yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ventilator-associated pneumonia",
+        "note": "Pilihan ini merupakan subset dari HAP yang terjadi pada pasien dengan ventilasi mekanik ≥48 jam. Pasien tidak sedang dirawat dan tidak terpasang ventilator."
+      },
+      {
+        "key": "B",
+        "text": "Pneumonia komunitas",
+        "note": "Tepat: Pasien menunjukkan gambaran pneumonia komunitas (community-acquired pneumonia), ditandai dengan batuk produktif, demam, takipnea, ronki, dan infiltrat pada foto toraks yang terjadi di luar lingkungan "
+      },
+      {
+        "key": "C",
+        "text": "Hospital-acquired pneumonia",
+        "note": "Pilihan ini merupakan pneumonia yang terjadi ≥48 jam setelah rawat inap. Pasien pada kasus ini datang dari komunitas tanpa riwayat rawat inap sehingga tidak memenuhi kriteria HAP."
+      },
+      {
+        "key": "D",
+        "text": "Pneumonia aspirasi",
+        "note": "Pilihan ini terjadi akibat aspirasi isi orofaring atau lambung ke saluran napas bawah, umumnya pada pasien dengan gangguan kesadaran, disfagia, atau refluks gastroesofageal berat. Tidak ada faktor risiko aspirasi yang ditemukan pada kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Pneumonia atipik",
+        "note": "Pilihan ini merujuk pada pneumonia yang disebabkan oleh patogen seperti Mycoplasma pneumoniae, Chlamydophila pneumoniae, atau Legionella. Istilah ini merupakan klasifikasi berdasarkan etiologi, bukan berdasarkan tempat akuisisi yang ditanyakan pada soal."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Pneumonia komunitas",
+    "explanation": "Pasien menunjukkan gambaran pneumonia komunitas (community-acquired pneumonia), ditandai dengan batuk produktif, demam, takipnea, ronki, dan infiltrat pada foto toraks yang terjadi di luar lingkungan rumah sakit tanpa riwayat rawat inap sebelumnya. Klasifikasi pneumonia berdasarkan tempat akuisisi terdiri dari tiga kategori: • Pneumonia komunitas (CAP): pneumonia yang didapat di luar rumah sakit, atau yang muncul dalam 48 jam pertama sejak pasien masuk rumah sakit. • Hospital-acquired pneumonia (HAP): pneumonia yang terjadi ≥48 jam setelah rawat inap dan tidak sedang dalam masa inkubasi saat pasien masuk. • Ventilator-associated pneumonia (VAP): pneumonia yang terjadi ≥48 jam setelah intubasi endotrakeal dan inisiasi ventilasi mekanik. Kategori healthcare-associated pneumonia (HCAP), yang sebelumnya mencakup pasien dari fasilitas perawatan jangka panjang, pasien hemodialisis rutin, atau pasien yang menerima antibiotik IV dalam 90 hari terakhir, sudah tidak digunakan sejak pedoman ATS/IDSA tahun 2016. Kategori ini dihapus karena tidak terbukti secara konsisten memprediksi infeksi oleh patogen resisten obat.",
+    "pearl": "Pasien menunjukkan gambaran pneumonia komunitas (community-acquired pneumonia), ditandai dengan batuk produktif, demam, takipnea, ronki, dan infiltrat pada foto toraks yang terjadi di luar lingkungan rumah sakit tanpa riwayat rawat inap sebelumnya.",
+    "image": "images/aug26-p225-1.jpg"
+  },
+  {
+    "id": "ikm-090",
+    "stase": "IKM",
+    "topic": "Uji t tidak berpasangan",
+    "vignette": "Seorang dokter ingin mengetahui perbedaan kontrol glikemik antara pasien diabetes melitus tipe 2 yang mendapat metformin monoterapi dan pasien yang mendapat kombinasi metformin-glimepirid- . Masing-masing kelompok terdiri dari 35 subjek. Peneliti mengukur kadar HbA1c pada kedua kelompok. Data berdistribusi normal. Apakah uji hipotesis yang paling tepat digunakan pada penelitian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Uji Kruskal-Wallis",
+        "note": "Pilihan ini merupakan padanan non-parametrik dari ANOVA, digunakan untuk membandingkan data numerik pada tiga kelompok atau lebih dengan distribusi tidak normal. Pada penelitian ini hanya terdapat dua kelompok dan data berdistribusi normal."
+      },
+      {
+        "key": "B",
+        "text": "Uji Wilcoxon",
+        "note": "Pilihan ini merupakan padanan non-parametrik dari uji t berpasangan, digunakan untuk dua pengukuran dari subjek yang sama dengan distribusi data tidak normal. Pada penelitian ini kelompok bersifat independen dan data berdistribusi normal, sehingga tidak sesuai pada dua aspek sekaligus."
+      },
+      {
+        "key": "C",
+        "text": "Uji chi-square",
+        "note": "Pilihan ini digunakan untuk menganalisis hubungan antara dua variabel kategorik, misalnya membandingkan proporsi pasien yang mencapai target HbA1c (tercapai/tidak tercapai) antara kedua kelompok. Pada penelitian ini variabel yang diukur adalah kadar HbA1c sebagai data numerik kontinu, bukan kategorik."
+      },
+      {
+        "key": "D",
+        "text": "Uji t tidak berpasangan",
+        "note": "Tepat: Penelitian ini membandingkan kadar HbA1c (data numerik) antara dua kelompok independen (kelompok metformin monoterapi dan kelompok kombinasi metformin-glimepirid) dengan distribusi data normal. Kombin"
+      },
+      {
+        "key": "E",
+        "text": "Uji t berpasangan",
+        "note": "Pilihan ini digunakan untuk membandingkan data numerik berdistribusi normal pada dua pengukuran dari subjek yang sama, misalnya kadar HbA1c sebelum dan sesudah pemberian terapi pada satu kelompok pasien. Pada penelitian ini kedua kelompok terdiri dari subjek yang berbeda."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Uji t tidak berpasangan",
+    "explanation": "Penelitian ini membandingkan kadar HbA1c (data numerik) antara dua kelompok independen (kelompok metformin monoterapi dan kelompok kombinasi metformin-glimepirid) dengan distribusi data normal. Kombinasi ketiga syarat ini mengarahkan pada uji t tidak berpasangan (independent t-test). Prinsip pemilihan uji hipotesis untuk data numerik bergantung pada tiga hal: jumlah kelompok, hubungan antar kelompok, dan distribusi data. Dua kelompok independen dengan distribusi normal menggunakan uji t tidak berpasangan. Jika distribusi tidak normal, digunakan padanan non-parame- triknya (Mann-Whitney). Jika kelompok berpasangan, digunakan uji t berpasangan (parametrik) atau Wilcoxon (non-parametrik).",
+    "pearl": "Penelitian ini membandingkan kadar HbA1c (data numerik) antara dua kelompok independen (kelompok metformin monoterapi dan kelompok kombinasi metformin-glimepirid) dengan distribusi data normal."
+  },
+  {
+    "id": "ikm-091",
+    "stase": "IKM",
+    "topic": "Dimenhidrinat 50 mg per oral 30 menit sebelum perjalanan",
+    "vignette": "Perempuan, usia 30 tahun, datang ke puskesmas untuk konsultasi karena sering mengalami mual dan pusing berputar setiap kali melakukan perjalanan darat jarak jauh. Pasien berencana melakukan perjalanan bus selama 12 jam minggu depan dan ingin mendapatkan obat pencegahan. Pemeriksaan fisik dalam batas normal dan tidak ditemukan nistagmus spontan. Apakah tata laksana profilaksis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Omeprazol 20 mg per oral 1 jam sebelum perjalanan",
+        "note": "Pilihan ini merupakan proton pump inhibitor yang menghambat sekresi asam lambung melalui blokade pompa H⁺/K⁺-ATPase. Digunakan pada GERD dan ulkus peptikum, bukan pada mual akibat stimulasi vestibular."
+      },
+      {
+        "key": "B",
+        "text": "Betahistin 8 mg per oral 3 kali sehari",
+        "note": "Pilihan ini merupakan analog histamin yang meningkatkan aliran darah ke koklea dan mengurangi tekanan endolimfe. Digunakan untuk vertigo pada Ménière disease, bukan untuk profilaksis motion sickness pada individu sehat."
+      },
+      {
+        "key": "C",
+        "text": "Dimenhidrinat 50 mg per oral 30 menit sebelum perjalanan",
+        "note": "Tepat: Pasien menunjukkan gambaran motion sickness, yaitu keluhan mual dan pusing berputar yang timbul berulang saat perjalanan darat jarak jauh. Kondisi ini terjadi akibat ketidaksesuaian (sensory mismatch)"
+      },
+      {
+        "key": "D",
+        "text": "Ranitidin 150 mg per oral sebelum perjalanan",
+        "note": "Pilihan ini merupakan antagonis reseptor H2 yang menurunkan produksi asam lambung. Seperti omeprazol, obat ini ditujukan untuk kondisi terkait asam lambung dan tidak memiliki efek pada jalur vestibular yang mendasari motion sickness."
+      },
+      {
+        "key": "E",
+        "text": "Ondansetron 8 mg per oral sebelum perjalanan",
+        "note": "Pilihan ini merupakan antagonis reseptor 5-HT3 yang efektif untuk mual dan muntah akibat kemoterapi atau pascaoperasi. Obat ini bekerja pada jalur serotonergik di saluran cerna dan chemoreceptor trigger zone, namun tidak efektif untuk mual yang dimediasi oleh jalur vestibular."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Dimenhidrinat 50 mg per oral 30 menit sebelum perjalanan",
+    "explanation": "Pasien menunjukkan gambaran motion sickness, yaitu keluhan mual dan pusing berputar yang timbul berulang saat perjalanan darat jarak jauh. Kondisi ini terjadi akibat ketidaksesuaian (sensory mismatch) antara sinyal vestibular, visual, dan proprioseptif yang diterima oleh otak selama pergerakan pasif. Profilaksis motion sickness menggunakan dimenhidrinat, yaitu antihistamin H1 generasi pertama yang memiliki efek antikolinergik sentral. Obat ini bekerja dengan menekan stimulasi berlebihan pada nukleus vestibularis dan chemoreceptor trigger zone. Dosis 50 mg diberikan per oral 30 menit sebelum perjalanan dan dapat diulang setiap 4-6 jam bila diperlukan.",
+    "pearl": "Pasien menunjukkan gambaran motion sickness, yaitu keluhan mual dan pusing berputar yang timbul berulang saat perjalanan darat jarak jauh."
+  },
+  {
+    "id": "ikm-092",
+    "stase": "IKM",
+    "topic": "Role play",
+    "vignette": "Seorang dokter puskesmas memberikan penyuluhan mengenai komunikasi efektif kepada 15 orang kader kesehatan. Setelah materi selesai disampaikan, peserta diminta mempraktikkan hasil pembelajaran dengan bertukar peran. Salah satu peserta berperan sebagai dokter dan peserta lain berperan sebagai pasien, kemudian dilakukan diskusi dan umpan balik bersama seluruh peserta. Apakah metode pendidikan kesehatan yang paling tepat menggambarkan kegiatan tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Demonstrasi",
+        "note": "Pilihan ini merupakan metode di mana instruktur memperagakan suatu keterampilan atau prosedur kepada peserta untuk ditiru. Pada kasus ini peserta sendiri yang memainkan peran dan berinteraksi satu sama lain, bukan mengamati peragaan dari instruktur."
+      },
+      {
+        "key": "B",
+        "text": "Ceramah",
+        "note": "Pilihan ini merupakan metode kelompok besar (>25 peserta) yang bersifat satu arah dan bergantung pada keahlian pembicara. Pada kasus ini metode yang ditanyakan adalah aktivitas setelah ceramah selesai, yaitu saat peserta mempraktikkan materi secara interaktif."
+      },
+      {
+        "key": "C",
+        "text": "Role play",
+        "note": "Tepat: Kegiatan ini menunjukkan gambaran metode role play, yaitu metode pendidikan kesehatan kelompok kecil (<25 peserta) di mana peserta memainkan peran tertentu sehingga mempraktekkan langsung sesuatu yang"
+      },
+      {
+        "key": "D",
+        "text": "Snowballing",
+        "note": "Pilihan ini merupakan metode diskusi kelompok kecil yang berawal dari diskusi 2 peserta, kemudian bertambah menjadi 4 orang, 8 orang, dan seterusnya. Pada kasus ini tidak ada pola penggabungan kelompok secara bertahap, melainkan simulasi peran langsung."
+      },
+      {
+        "key": "E",
+        "text": "Simposium",
+        "note": "Pilihan ini merupakan metode penyampaian materi oleh beberapa pembicara yang masing-masing menyajikan topik berbeda dalam satu sesi. Tidak ada komponen praktik atau simulasi peran oleh peserta seperti pada kasus ini."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Role play",
+    "explanation": "Kegiatan ini menunjukkan gambaran metode role play, yaitu metode pendidikan kesehatan kelompok kecil (<25 peserta) di mana peserta memainkan peran tertentu sehingga mempraktekkan langsung sesuatu yang telah dipelajari. Pada kasus ini peserta bertukar peran sebagai dokter dan pasien untuk mengaplikasikan materi komunikasi efektif yang baru saja diterima. Keunggulan role play terletak pada proses pembelajaran aktif melalui simulasi situasi nyata. Peserta tidak hanya menerima informasi secara pasif tetapi juga mengalami langsung dinamika interaksi, yang kemudian dievaluasi bersama melalui diskusi dan umpan balik.",
+    "pearl": "Kegiatan ini menunjukkan gambaran metode role play, yaitu metode pendidikan kesehatan kelompok kecil (<25 peserta) di mana peserta memainkan peran tertentu sehingga mempraktekkan langsung sesuatu yang telah dipelajari.",
+    "image": "images/aug26-p244-1.jpg"
+  },
+  {
+    "id": "ikm-093",
+    "stase": "IKM",
+    "topic": "Kohort retrospektif",
+    "vignette": "Seorang dokter ingin mengetahui hubungan antara berat bayi lahir rendah dan gangguan pertumbuhan pada tahun pertama kehidupan. Peneliti mengambil data berat lahir dari rekam medis RSUD tahun 2020, kemudian menelusuri catatan kunjungan posyandu dalam rekam medis hingga bayi berusia 1 tahun untuk menilai status pertumbuhannya. Apakah jenis desain penelitian yang paling tepat menggambarkan penelitian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kohort prospektif",
+        "note": "Pilihan ini mengharuskan peneliti merekrut subjek saat ini dan mengikuti mereka ke depan secara real-time. Pada penelitian ini seluruh data sudah tersedia dalam rekam medis, tidak ada pengamatan aktif ke depan."
+      },
+      {
+        "key": "B",
+        "text": "Kohort retrospektif",
+        "note": "Tepat: Penelitian ini merupakan kohort retrospektif. Peneliti mengelompokkan subjek berdasarkan paparan (BBLR vs. berat lahir normal) dan menilai outcome (gangguan pertumbuhan pada usia 1 tahun), namun selur"
+      },
+      {
+        "key": "C",
+        "text": "Studi ekologis",
+        "note": "Pilihan ini menganalisis data pada tingkat populasi atau kelompok, bukan individu. Contohnya adalah membandingkan angka BBLR dan prevalensi stunting antar kabupaten. Pada penelitian ini data dikumpulkan dan dianalisis pada tingkat individu."
+      },
+      {
+        "key": "D",
+        "text": "Cross-sectional",
+        "note": "Pilihan ini mengukur paparan dan outcome pada satu titik waktu yang sama. Pada penelitian ini terdapat jarak waktu antara pengukuran paparan (saat lahir) dan outcome (usia 1 tahun), sehingga bukan potong lintang."
+      },
+      {
+        "key": "E",
+        "text": "Case-control",
+        "note": "Pilihan ini memulai dari outcome: peneliti terlebih dahulu mengidentifikasi bayi dengan gangguan pertumbuhan (kasus) dan tanpa gangguan pertumbuhan (kontrol), kemudian menelusuri riwayat berat lahir. Pada penelitian ini pengelompokan dimulai dari paparan (berat lahir), bukan dari outcome."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Kohort retrospektif",
+    "explanation": "Penelitian ini merupakan kohort retrospektif. Peneliti mengelompokkan subjek berdasarkan paparan (BBLR vs. berat lahir normal) dan menilai outcome (gangguan pertumbuhan pada usia 1 tahun), namun seluruh data bersumber dari rekam medis yang sudah ada. Baik paparan maupun outcome sudah terjadi di masa lalu; peneliti hanya menelusuri data yang telah terekam, bukan mengikuti subjek secara real-time ke depan. Perbedaan antara kohort prospektif dan retrospektif bukan terletak pada arah waktu dalam perjalanan penyakit (keduanya sama-sama dari paparan menuju outcome), melainkan pada kapan data dikumpulkan relatif terhadap dimulainya penelitian. Pada kohort prospektif, peneliti merekrut subjek saat ini dan mengamati outcome yang belum terjadi. Pada kohort retrospektif, peneliti menggunakan data historis untuk paparan dan outcome yang keduanya sudah terjadi.",
+    "pearl": "Penelitian ini merupakan kohort retrospektif.",
+    "image": "images/aug26-p245-1.jpg"
+  },
+  {
+    "id": "ikm-094",
+    "stase": "IKM",
+    "topic": "Antibiotik empiris oral",
+    "vignette": "Anak laki-laki usia 7 tahun dibawa ke puskesmas oleh ibunya karena benjolan di leher kanan yang nyeri dan membesar sejak 5 hari. Pasien juga mengalami demam. Ibu menyebutkan anaknya memiliki gigi berlubang yang sering mengeluhkan sakit gigi. Pemeriksaan fisik ditemukan suhu 38,2°C dan massa soliter berukuran 3x2 cm di regio submandibula kanan yang hangat, eritema, nyeri tekan, dan tidak fluktuatif. Pemeriksaan rongga mulut ditemukan karies profunda pada gigi molar pertama bawah kanan. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Antibiotik empiris oral",
+        "note": "Tepat: Pasien menunjukkan gambaran limfadenitis submandibula akut akibat infeksi odontogenik, ditandai dengan pembesaran kelenjar getah bening yang nyeri, hangat, dan eritema di regio submandibula ipsilatera"
+      },
+      {
+        "key": "B",
+        "text": "Insisi dan drainase",
+        "note": "Pilihan ini merupakan tata laksana pada limfadenitis yang sudah berkembang menjadi abses, ditandai dengan massa yang fluktuatif. Pada kasus ini massa tidak fluktuatif yang menunjukkan belum terbentuk abses, sehingga antibiotik masih menjadi tata laksana utama."
+      },
+      {
+        "key": "C",
+        "text": "Kortikosteroid dosis tinggi",
+        "note": "Pilihan ini digunakan pada limfadenopati akibat penyakit autoimun atau sebagai bagian dari kemoterapi limfoma. Pemberian kortikosteroid pada limfadenitis bakterial justru menekan respons imun dan memperburuk infeksi."
+      },
+      {
+        "key": "D",
+        "text": "Antipiretik intravena dan observasi",
+        "note": "Pilihan ini bersifat suportif dan hanya mengatasi gejala demam tanpa mengeradikasi sumber infeksi. Pemberian antipiretik tanpa antibiotik memungkinkan infeksi berlanjut dan berkembang menjadi abses atau selulitis."
+      },
+      {
+        "key": "E",
+        "text": "Biopsi eksisi kelenjar getah bening",
+        "note": "Pilihan ini diindikasikan pada kecurigaan keganasan, yaitu pembesaran KGB yang tidak nyeri, konsistensi keras, terfiksir, membesar progresif, dan tidak respons terhadap antibiotik setelah 4-6 minggu. Pada kasus ini terdapat tanda inflamasi akut dengan sumber infeksi yang jelas sehingga biopsi tidak diperlukan."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Antibiotik empiris oral",
+    "explanation": "Pasien menunjukkan gambaran limfadenitis submandibula akut akibat infeksi odontogenik, ditandai dengan pembesaran kelenjar getah bening yang nyeri, hangat, dan eritema di regio submandibula ipsilateral dengan karies profunda pada gigi molar bawah. Infeksi pada gigi molar bawah menyebar melalui drainase limfatik ke kelenjar submandibula dan submental sebagai stasiun pertama. Tata laksana yang tepat adalah antibiotik empiris oral yang mencakup flora oral, terutama streptokokus dan anaerob. Amoksisilin-klavulanat merupakan pilihan utama karena spektrumnya mencakup bakteri aerob dan anaerob yang umum ditemukan pada infeksi odontogenik. Selain antibiotik, pasien perlu dirujuk ke dokter gigi untuk tata laksana definitif karies profunda sebagai sumber infeksi.",
+    "pearl": "Pasien menunjukkan gambaran limfadenitis submandibula akut akibat infeksi odontogenik, ditandai dengan pembesaran kelenjar getah bening yang nyeri, hangat, dan eritema di regio submandibula ipsilateral dengan karies profunda pada gigi molar bawah."
+  },
+  {
+    "id": "ikm-095",
+    "stase": "IKM",
+    "topic": "Asfiksia",
+    "vignette": "Laki-laki, usia 35 tahun, ditemukan meninggal di kamar kos oleh pemilik kos. Polisi membawa jenazah ke IGD RS untuk pemeriksaan. Pada pemeriksaan luar ditemukan jejas jerat melingkari leher berupa luka lecet tekan mendatar dengan dasar kecoklatan, tidak terputus, disertai resapan darah di jaringan sekitarnya. Ditemukan bintik perdarahan pada kedua konjungtiva dan wajah tampak sianosis. Apakah penyebab kematian yang paling tepat pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mati wajar",
+        "note": "Pilihan ini merupakan cara kematian yang merujuk pada kematian akibat proses penyakit alamiah tanpa pengaruh faktor luar. Adanya jejas jerat intravital di leher jelas menunjukkan kematian tidak wajar."
+      },
+      {
+        "key": "B",
+        "text": "Asfiksia",
+        "note": "Tepat: Soal pilihan yang tidak tepat. Temuan pada jenazah ini menunjukkan kematian akibat asfiksia mekanik tipe penjeratan (strangulasi ligatur). Jejas jerat mendatar melingkari leher dengan resapan darah di"
+      },
+      {
+        "key": "C",
+        "text": "Pembunuhan",
+        "note": "Pilihan ini juga merupakan cara kematian yang ditentukan oleh proses hukum. Meskipun temuan jerat di leher dapat mengarahkan kecurigaan, visum et repertum hanya menyatakan sebab kematian secara medis, bukan kesimpulan hukum."
+      },
+      {
+        "key": "D",
+        "text": "Bunuh diri",
+        "note": "Pilihan ini merupakan cara kematian (manner of death), bukan sebab kematian. Dokter tidak berwenang menyimpulkan cara kematian karena hal tersebut memerlukan investigasi penyidik dan penetapan pengadilan."
+      },
+      {
+        "key": "E",
+        "text": "Gantung diri",
+        "note": "Pilihan ini tidak sesuai dengan temuan pada kasus. Pada kasus gantung, jejas jerat umumnya berbentuk miring ke atas (oblik) mengikuti arah tali menuju titik gantung dan sering terputus (tidak melingkar penuh). Pada kasus ini jejas jerat mendatar, tidak terputus, dan melingkari leher penuh, yang merupakan gambaran khas penjeratan, bukan gantung."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Asfiksia",
+    "explanation": "Soal pilihan yang tidak tepat. Temuan pada jenazah ini menunjukkan kematian akibat asfiksia mekanik tipe penjeratan (strangulasi ligatur). Jejas jerat mendatar melingkari leher dengan resapan darah di jaringan sekitar menunjukkan kompresi leher intravital. Petechiae konjungtiva dan sianosis wajah terjadi akibat hambatan aliran balik vena dari kepala sementara aliran arteri masih berlangsung parsial. Dalam kedokteran forensik, sebab kematian (cause of death), mekanisme kematian (mechanism of death), dan cara kematian (manner of death) merupakan tiga konsep berbeda. Asfiksia merupakan satu-satunya pilihan yang merujuk pada proses kematian secara medis. Bunuh diri, pembunuhan, dan mati wajar merupakan cara kematian yang ditentukan oleh proses hukum, bukan oleh dokter. Gantung diri merupakan metode yang tidak sesuai dengan temuan pada kasus ini. Catatan: Secara teori forensik internasional, asfiksia lebih tepat dikategorikan sebagai mekanisme kematian (mechanism of death), sedangkan sebab kematian (cause of death) pada kasus ini seharusnya adalah penjeratan (strangulasi ligatur). Namun, dalam praktik penulisan visum et repertum di Indonesia, \"mati lemas (asfiksia)\" lazim ditulis sebagai sebab kematian. Soal ini kemungkinan mengikuti konvensi tersebut.",
+    "pearl": "Soal pilihan yang tidak tepat."
+  },
+  {
+    "id": "ikm-096",
+    "stase": "IKM",
+    "topic": "Luka derajat ringan",
+    "vignette": "Laki-laki usia 35 tahun datang ke IGD setelah dipukul menggunakan tangan kosong pada bagian dahi oleh orang tidak dikenal 2 jam sebelumnya. Pasien sadar penuh dan tidak mengalami mual, muntah, atau gangguan penglihatan. Pemeriksaan fisik ditemukan bengkak pada regio frontal berukuran 3 x 3 cm, warna sama dengan kulit sekitar, konsistensi kenyal, nyeri tekan (+). Tidak ditemukan luka terbuka, deformitas tulang, maupun tanda defisit neurologis. Penyidik meminta visum et repertum. Apakah kualifikasi luka yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak termasuk penganiayaan",
+        "note": "Pilihan ini tidak tepat karena adanya bukti kekerasan fisik (dipukul) yang menyebabkan lesi pada tubuh korban. Meskipun luka bersifat ringan, perbuatan tersebut tetap memenuhi unsur penganiayaan sebagaimana dirumuskan dalam KUHP."
+      },
+      {
+        "key": "B",
+        "text": "Memerlukan observasi sebelum ditentukan derajatnya",
+        "note": "Pilihan ini dapat dipertimbangkan pada kasus cedera kepala dengan kecurigaan komplikasi intrakranial yang memerlukan pemantauan. Pada kasus ini, pasien sadar penuh tanpa tanda bahaya seperti penurunan kesadaran, mual, muntah, atau defisit neurologis, sehingga derajat luka sudah dapat ditentukan saat pemeriksaan."
+      },
+      {
+        "key": "C",
+        "text": "Luka derajat ringan",
+        "note": "Tepat: Pasien menunjukkan gambaran hematoma subkutan pada regio frontal akibat kekerasan benda tumpul (tangan kosong). Bengkak sewarna kulit berukuran 3 x 3 cm tanpa luka terbuka atau fraktur merupakan lesi "
+      },
+      {
+        "key": "D",
+        "text": "Luka derajat berat",
+        "note": "Pilihan ini sesuai dengan Pasal 155 UU No. 1 Tahun 2023, diterapkan pada luka yang menimbulkan bahaya maut, cacat permanen, kehilangan fungsi panca indera, atau kelumpuhan. Tidak ada satupun kriteria tersebut yang ditemukan pada kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Luka derajat sedang",
+        "note": "Pilihan ini sesuai dengan Pasal 466 UU No. 1 Tahun 2023, diterapkan pada luka yang menimbulkan penyakit atau menghalangi korban menjalankan pekerjaan untuk sementara waktu namun bukan luka berat. Hematoma subkutan terbatas tanpa komplikasi pada kasus ini tidak menimbulkan penyakit maupun halangan bekerja."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Luka derajat ringan",
+    "explanation": "Pasien menunjukkan gambaran hematoma subkutan pada regio frontal akibat kekerasan benda tumpul (tangan kosong). Bengkak sewarna kulit berukuran 3 x 3 cm tanpa luka terbuka atau fraktur merupakan lesi jaringan lunak superfisial. Pasien sadar penuh tanpa defisit neurologis, menyingkirkan cedera intrakranial. Penentuan derajat luka pada visum et repertum mengacu pada KUHP (UU No. 1 Tahun 2023) yang membagi luka menjadi tiga derajat berdasarkan dampak fungsionalnya. Luka derajat ringan sesuai dengan rumusan Pasal 471 UU No. 1 Tahun 2023, yaitu luka yang tidak menimbulkan penyakit atau halangan untuk menjalankan profesi, jabatan, atau mata pencaharian. Hematoma subkutan terbatas pada dahi tanpa komplikasi seperti pada kasus ini memenuhi kriteria tersebut karena tidak menyebabkan gangguan fungsi organ, tidak menimbulkan penyakit, dan tidak menghalangi korban menjalankan aktivitas sehari-hari. Luka derajat sedang sesuai rumusan Pasal 466 UU No. 1 Tahun 2023 menimbulkan penyakit atau halangan sementara dalam menjalankan pekerjaan, namun tidak memenuhi kriteria luka berat. Luka derajat berat didefinisikan dalam Pasal 155 UU No. 1 Tahun 2023, meliputi antara lain luka yang menimbulkan bahaya maut, ketidakmampuan permanen menjalankan pekerjaan, kehilangan salah satu panca indera atau anggota tubuh, cacat berat, kelumpuhan, gangguan daya pikir lebih dari 4 minggu, atau gugurnya kandungan.",
+    "pearl": "Pasien menunjukkan gambaran hematoma subkutan pada regio frontal akibat kekerasan benda tumpul (tangan kosong)."
+  },
+  {
+    "id": "ikm-097",
+    "stase": "IKM",
+    "topic": "Diet kaya sayuran, kacang-kacangan, ikan, dan rendah lemak j",
+    "vignette": "Laki-laki usia 45 tahun datang ke puskesmas untuk pemeriksaan kesehatan rutin. Pasien bekerja sebagai pegawai kantor dengan aktivitas fisik minimal dan jarang berolahraga. TB 165 cm, BB 82 kg, lingkar pinggang 96 cm. Pemeriksaan fisik dalam batas normal. Hasil laboratorium menunjukkan trigliserida 250 mg/dL dan GDS 120 mg/dL. Apakah edukasi diet yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diet tinggi protein dan tinggi lemak jenuh",
+        "note": "Pilihan ini menggabungkan dua komponen yang tidak dianjurkan bersama. PNPK merekomendasikan konsumsi MUFA dan PUFA, bukan lemak jenuh. Asupan lemak jenuh tinggi memperburuk profil lipid dan meningkatkan risiko kardiovaskular pada pasien yang sudah memiliki hipertrigliseridemia dan obesitas sentral."
+      },
+      {
+        "key": "B",
+        "text": "Diet kaya sayuran, kacang-kacangan, ikan, dan rendah lemak jenuh",
+        "note": "Tepat: Pasien menunjukkan gambaran obesitas derajat II (IMT 30,1 kg/m2) dengan hipertrigliseridemia (trigliserida ≥150 mg/dL) dan obesitas sentral (lingkar pinggang >90 cm). Berdasarkan klasifikasi IMT Asia "
+      },
+      {
+        "key": "C",
+        "text": "Diet dengan karbohidrat kurang dari 10% kalori total",
+        "note": "Pilihan ini merupakan diet ketogenik yang sangat restriktif. PNPK Obesitas Dewasa 2025 menyebutkan bahwa diet tinggi protein rendah karbohidrat perlu kehati-hatian pada pasien dengan osteoporosis, gangguan ginjal, atau LDL tinggi, dan dapat menyebabkan defisiensi berbagai mikronutrien. Restriksi ekstrem di bawah 10% sulit dipertahankan jangka panjang."
+      },
+      {
+        "key": "D",
+        "text": "Diet tinggi lemak jenuh dan rendah karbohidrat",
+        "note": "Pilihan ini bertentangan dengan rekomendasi PNPK Obesitas Dewasa 2025, yang menganjurkan pembatasan lemak jenuh dan lemak trans pada diet Mediterania. Asam lemak jenuh merangsang sintesis VLDL di hepar sehingga justru meningkatkan trigliserida dan LDL."
+      },
+      {
+        "key": "E",
+        "text": "Diet rendah lemak total dan rendah kolesterol",
+        "note": "Pilihan ini lebih ditujukan untuk hiperkolesterolemia. Pada hipertrigliseridemia, restriksi lemak total secara ketat dapat mendorong peningkatan asupan karbohidrat sederhana sebagai kompensasi kalori, yang justru merangsang lipogenesis de novo dan meningkatkan trigliserida."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Diet kaya sayuran, kacang-kacangan, ikan, dan rendah lemak jenuh",
+    "explanation": "Pasien menunjukkan gambaran obesitas derajat II (IMT 30,1 kg/m2) dengan hipertrigliseridemia (trigliserida ≥150 mg/dL) dan obesitas sentral (lingkar pinggang >90 cm). Berdasarkan klasifikasi IMT Asia Pasifik pada PNPK Obesitas Dewasa (KMK HK.01.07/MENKES/509/2025), IMT ≥30 kg/m2 termasuk obesitas derajat II dengan risiko komorbid berat. Trigliserida 250 mg/dL dan lingkar pinggang 96 cm memenuhi dua dari lima kriteria sindrom metabolik menurut PNPK yang sama. PNPK Obesitas Dewasa 2025 merekomendasikan diet Mediterania sebagai salah satu pola makan berbasis komposisi untuk tata laksana obesitas (Rekomendasi B). Pola diet ini mengutamakan makanan nabati, kacang-kacangan, dan ikan sebagai sumber asam lemak omega-3, dengan pembatasan lemak jenuh dan lemak trans. Konsumsi lemak tak jenuh tunggal (MUFA) dan lemak tak jenuh ganda (PUFA) lebih diutamakan. Diet Mediterania terbukti menurunkan risiko penyakit jantung koroner, diabetes, dan penyakit inflamasi kronik. Secara umum, PNPK ini menekankan bahwa pola diet apapun yang menerapkan restriksi kalori dan dilakukan secara patuh terbukti dapat menurunkan berat badan (Rekomendasi A), namun pilihan komposisi diet perlu disesuaikan dengan profil metabolik pasien. Pada hipertrigliseridemia, asam lemak omega-3 dari ikan menurunkan trigliserida melalui penghambatan lipogenesis hepatik, sementara serat larut dari sayuran dan kacang-kacangan memperlambat absorpsi lemak dan karbohidrat.",
+    "pearl": "Pasien menunjukkan gambaran obesitas derajat II (IMT 30,1 kg/m2) dengan hipertrigliseridemia (trigliserida ≥150 mg/dL) dan obesitas sentral (lingkar pinggang >90 cm)."
+  },
+  {
+    "id": "ikm-098",
+    "stase": "IKM",
+    "topic": "Unwitnessed death",
+    "vignette": "Seorang penghuni kos laki-laki usia 32 tahun ditemukan meninggal di dalam kamarnya yang terkunci dari dalam setelah penghuni lain mencium bau tidak sedap yang berasal dari kamar korban. Tidak ada seorangpun yang mengetahui atau menyaksikan saat korban meninggal. Korban terakhir terlihat oleh tetangga kos 3 hari sebelumnya dalam kondisi tampak sehat. Tidak diketahui adanya riwayat penyakit sebelumnya. Pada pemeriksaan luar ditemukan lebam mayat yang tidak hilang dengan penekanan dan kaku mayat yang sudah terlepas. Apakah klasifikasi kematian yang paling tepat pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Unexpected death",
+        "note": "Pilihan ini merujuk pada kematian yang tidak diantisipasi pada seseorang yang tampak sehat. Meskipun korban terakhir terlihat sehat, klasifikasi unexpected death tetap mengandaikan adanya informasi mengenai proses kematiannya. Pada kasus ini ketiadaan saksi merupakan ciri dominan yang lebih tepat diklasifikasikan sebagai unwitnessed death."
+      },
+      {
+        "key": "B",
+        "text": "Unwitnessed death",
+        "note": "Tepat: Kasus ini merupakan unwitnessed death (kematian tanpa saksi), yaitu kematian yang terjadi tanpa ada seorangpun yang menyaksikan proses kematian korban. Klasifikasi ini didasarkan pada fakta utama bahw"
+      },
+      {
+        "key": "C",
+        "text": "Suspicious death",
+        "note": "Pilihan ini merujuk pada kematian dengan tanda atau keadaan yang mengarah pada kemungkinan tindak pidana, seperti tanda kekerasan pada tubuh, tanda perlawanan, atau kondisi tempat kejadian yang tidak wajar. Pada kasus ini kamar terkunci dari dalam dan pemeriksaan luar tidak menunjukkan tanda kekerasan."
+      },
+      {
+        "key": "D",
+        "text": "Sudden death",
+        "note": "Pilihan ini didefinisikan sebagai kematian yang terjadi dalam waktu 24 jam sejak timbulnya gejala pada seseorang yang sebelumnya tampak sehat. Tanpa saksi yang dapat memastikan kronologi kejadian, tidak ada dasar untuk menentukan apakah kematian berlangsung mendadak atau didahului gejala yang berkepanjangan."
+      },
+      {
+        "key": "E",
+        "text": "Natural death",
+        "note": "Pilihan ini merujuk pada kematian yang disebabkan oleh proses penyakit atau penuaan alami. Penentuan natural death memerlukan identifikasi sebab kematian yang jelas. Pada kasus ini sebab kematian belum diketahui, sehingga klasifikasi ini belum dapat ditegakkan tanpa investigasi forensik lebih lanjut."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Unwitnessed death",
+    "explanation": "Kasus ini merupakan unwitnessed death (kematian tanpa saksi), yaitu kematian yang terjadi tanpa ada seorangpun yang menyaksikan proses kematian korban. Klasifikasi ini didasarkan pada fakta utama bahwa tidak ada saksi mata yang dapat memberikan keterangan mengenai kejadian atau keadaan korban menjelang kematiannya. Jenazah ditemukan setelah beberapa hari berdasarkan bau tidak sedap, bukan karena adanya saksi yang melaporkan peristiwa kematian. Temuan lebam mayat yang tidak hilang dengan penekanan (fixed lividity) dan kaku mayat yang sudah terlepas (resolved rigor mortis) konsisten dengan estimasi kematian yang sudah berlangsung lebih dari 24-48 jam. Dalam konteks medikolegal, unwitnessed death memerlukan investigasi forensik dan berpotensi memerlukan autopsi untuk menentukan sebab dan cara kematian, karena tanpa saksi dan tanpa riwayat medis yang jelas, cara kematian belum dapat ditentukan.",
+    "pearl": "Kasus ini merupakan unwitnessed death (kematian tanpa saksi), yaitu kematian yang terjadi tanpa ada seorangpun yang menyaksikan proses kematian korban."
+  },
+  {
+    "id": "ikm-099",
+    "stase": "IKM",
+    "topic": "Sasaran sekunder",
+    "vignette": "Seorang dokter puskesmas melaksanakan program penyuluhan ASI eksklusif untuk ibu menyusui di wilayah kerjanya. Untuk mendukung program tersebut, dokter mengumpulkan ketua RT, ketua RW, ustaz, dan tokoh masyarakat setempat agar turut menyampaikan pentingnya ASI eksklusif kepada para ibu di lingkungannya. Apakah klasifikasi sasaran promosi kesehatan untuk kelompok yang dikumpulkan oleh dokter tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelaksana promosi kesehatan",
+        "note": "Pilihan ini merujuk pada pihak yang menyelenggarakan program, dalam hal ini dokter puskesmas. Tokoh masyarakat pada kasus ini diposisikan sebagai sasaran yang diharapkan memengaruhi perilaku masyarakat, bukan sebagai penyelenggara program."
+      },
+      {
+        "key": "B",
+        "text": "Sasaran sekunder",
+        "note": "Tepat: Ketua RT, ketua RW, ustadz, dan tokoh masyarakat yang dikumpulkan oleh dokter merupakan sasaran sekunder promosi kesehatan, yaitu individu atau kelompok yang memiliki pengaruh sosial terhadap sasaran "
+      },
+      {
+        "key": "C",
+        "text": "Sasaran tersier",
+        "note": "Pilihan ini merujuk pada pembuat kebijakan dan pengambil keputusan formal seperti kepala dinas kesehatan, bupati, atau anggota DPRD. Ketua RT, RW, dan tokoh masyarakat memiliki pengaruh sosial di lingkungannya, namun bukan pembuat kebijakan atau regulasi."
+      },
+      {
+        "key": "D",
+        "text": "Mitra pemberdayaan masyarakat",
+        "note": "Pilihan ini bukan kategori dalam klasifikasi sasaran promosi kesehatan. Pemberdayaan masyarakat merupakan salah satu strategi promosi kesehatan bersama advokasi dan bina suasana, bukan tingkatan sasaran."
+      },
+      {
+        "key": "E",
+        "text": "Sasaran primer",
+        "note": "Pilihan ini merujuk pada kelompok yang perilakunya menjadi target perubahan. Pada kasus ini, sasaran primer adalah ibu menyusui yang dituju oleh program penyuluhan ASI eksklusif, bukan tokoh masyarakat yang diminta membantu menyebarkan pesan kesehatan."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Sasaran sekunder",
+    "explanation": "Ketua RT, ketua RW, ustadz, dan tokoh masyarakat yang dikumpulkan oleh dokter merupakan sasaran sekunder promosi kesehatan, yaitu individu atau kelompok yang memiliki pengaruh sosial terhadap sasaran primer dan diharapkan turut menyampaikan pesan kesehatan. Pada kasus ini, sasaran primer adalah ibu menyusui yang perilakunya menjadi target perubahan. Dalam promosi kesehatan, sasaran dibagi menjadi tiga tingkatan. Sasaran primer adalah kelompok yang perilakunya ingin diubah. Sasaran sekunder adalah kelompok berpengaruh yang dapat mendorong perubahan perilaku pada sasaran primer, seperti tokoh masyarakat, tokoh agama, dan kader kesehatan. Sasaran tersier adalah pembuat kebijakan seperti pejabat pemerintah dan legislatif yang menciptakan regulasi serta alokasi sumber daya pendukung program.",
+    "pearl": "Ketua RT, ketua RW, ustadz, dan tokoh masyarakat yang dikumpulkan oleh dokter merupakan sasaran sekunder promosi kesehatan, yaitu individu atau kelompok yang memiliki pengaruh sosial terhadap sasaran primer dan diharapkan turut menyampaikan pesan kesehatan."
+  },
+  {
+    "id": "ikm-100",
+    "stase": "IKM",
+    "topic": "Kohort prospektif",
+    "vignette": "Seorang dokter ingin mengetahui hubungan antara kebiasaan merokok dan kejadian eksaserbasi akut pada pasien PPOK. Peneliti merekrut 120 pasien PPOK dari poli paru RS dan membagi mereka menjadi kelompok yang masih merokok aktif dan kelompok yang sudah berhenti merokok. Kedua kelompok akan diikuti selama 5 tahun ke depan untuk mencatat frekuensi eksaserbasi akut. Apakah jenis desain penelitian yang paling tepat menggambarkan penelitian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kohort prospektif",
+        "note": "Tepat: Penelitian ini merupakan kohort prospektif. Peneliti mengidentifikasi subjek saat ini berdasarkan status paparan (masih merokok vs. sudah berhenti), kemudian mengikuti mereka ke depan secara real-time"
+      },
+      {
+        "key": "B",
+        "text": "Case-control",
+        "note": "Pilihan ini memulai dari outcome: peneliti mengidentifikasi kelompok yang mengalami eksaserbasi (kasus) dan yang tidak (kontrol), kemudian menelusuri riwayat paparan ke belakang. Arah penelitian berlawanan dengan kohort."
+      },
+      {
+        "key": "C",
+        "text": "Uji klinis acak",
+        "note": "Pilihan ini merupakan desain eksperimental di mana peneliti memberikan intervensi secara acak kepada subjek. Pada penelitian ini tidak ada intervensi yang diberikan; peneliti hanya mengamati paparan yang sudah ada secara alamiah (observasional)."
+      },
+      {
+        "key": "D",
+        "text": "Kohort retrospektif",
+        "note": "Pilihan ini juga mengelompokkan subjek berdasarkan status paparan, namun seluruh data (paparan dan outcome) diambil dari rekam medis atau database yang sudah ada. Pada penelitian ini subjek akan diikuti ke depan, bukan ditelusuri dari data lampau."
+      },
+      {
+        "key": "E",
+        "text": "Cross-sectional",
+        "note": "Pilihan ini mengukur paparan dan outcome secara bersamaan pada satu titik waktu. Tidak ada periode pengamatan ke depan sehingga tidak dapat menilai hubungan temporal antara paparan dan outcome."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Kohort prospektif",
+    "explanation": "Penelitian ini merupakan kohort prospektif. Peneliti mengidentifikasi subjek saat ini berdasarkan status paparan (masih merokok vs. sudah berhenti), kemudian mengikuti mereka ke depan secara real-time selama 5 tahun untuk mengamati outcome (eksaserbasi akut) yang belum terjadi. Arah pengumpulan data dari saat ini menuju masa depan merupakan ciri utama kohort prospektif.",
+    "pearl": "Penelitian ini merupakan kohort prospektif.",
+    "image": "images/aug26-p287-1.jpg"
   }
 ]

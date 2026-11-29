@@ -1,0 +1,262 @@
+[
+  {
+    "id": "psi-051",
+    "stase": "Psikiatri",
+    "topic": "Anoreksia nervosa",
+    "vignette": "Perempuan, usia 14 tahun, dibawa orang tua ke poli jiwa karena penurunan berat badan dalam 6 bulan terakhir. Orang tua melaporkan pasien menolak makan dengan porsi normal dan berolahraga berlebihan setiap hari selama 2-3 jam. Pasien menyatakan merasa tubuhnya masih terlalu gemuk meskipun tampak kurus. Pasien juga tidak mengalami menstruasi selama 4 bulan terakhir padahal sebelumnya teratur. Pemeriksaan antropometri menunjukkan IMT 16 kg/m². Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Body dysmorphic disorder",
+        "note": "Dalam PPDGJ-III, pilihan ini termasuk dalam kelompok gangguan hipokondrik (F45.2). Preokupasi terfokus pada defek penampilan bagian tubuh tertentu (hidung, kulit, rambut) yang tidak tampak atau minimal oleh orang lain, bukan pada berat badan secara keseluruhan, dan tidak disertai perilaku restriksi makan."
+      },
+      {
+        "key": "B",
+        "text": "Binge eating disorder",
+        "note": "Pilihan ini tidak tercantum sebagai kategori tersendiri dalam PPDGJ-III dan dapat dikelompokkan dalam gangguan makan lainnya (F50.8). Gambaran utamanya berupa episode makan berlebihan berulang tanpa perilaku kompensasi, sehingga umumnya disertai obesitas, bukan IMT rendah seperti pada kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Anoreksia nervosa",
+        "note": "Tepat: Pasien memenuhi kriteria diagnostik anoreksia nervosa (F50.0) menurut PPDGJ-III, yang mensyaratkan seluruh hal berikut terpenuhi secara bersamaan: • Berat badan dipertahankan minimal 15% di bawah bera"
+      },
+      {
+        "key": "D",
+        "text": "Bulimia nervosa",
+        "note": "Menurut PPDGJ-III (F50.2), pilihan ini mensyaratkan adanya episode makan berlebihan (binge eating) berulang yang diikuti perilaku kompensasi. Perbedaan utamanya adalah pada bulimia nervosa berat badan umumnya tetap normal karena pasien mengonsumsi makanan dalam jumlah banyak sebelum kompensasi, sedangkan pada kasus ini ditemukan restriksi makan dengan IMT 16 kg/m²."
+      },
+      {
+        "key": "E",
+        "text": "Avoidant/restrictive food intake disorder",
+        "note": "Pilihan ini juga bukan kategori tersendiri dalam PPDGJ-III. Penghindaran makanan pada kondisi ini didasari oleh karakteristik sensorik (tekstur, bau) atau ketakutan akan konsekuensi somatik seperti tersedak, bukan oleh distorsi body image atau ketakutan menjadi gemuk."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Anoreksia nervosa",
+    "explanation": "Pasien memenuhi kriteria diagnostik anoreksia nervosa (F50.0) menurut PPDGJ-III, yang mensyaratkan seluruh hal berikut terpenuhi secara bersamaan: • Berat badan dipertahankan minimal 15% di bawah berat badan yang diharapkan, atau IMT ≤ 17.5 kg/m². Pada pasien ini IMT 16 kg/m². • Penurunan berat badan dilakukan sendiri dengan menghindari makanan yang \"menggemukkan\" dan/atau olahraga berlebihan. Pasien menolak makan porsi normal dan berolahraga 2-3 jam per hari. • Distorsi body image berupa ketakutan berlebihan terhadap kegemukan yang menetap. Pasien merasa tubuhnya masih terlalu gemuk meskipun sudah kurus. • Gangguan endokrin pada aksis hipotalamus-hipofisis-gonad, pada perempuan bermanifestasi sebagai amenore. Pasien mengalami amenore sekunder selama 4 bulan. Karena onset terjadi pada usia 14 tahun (peripubertas), PPDGJ-III juga mencatat bahwa perkembangan pubertas dapat tertunda atau terhenti, dan dengan penyembuhan pubertas akan kembali normal meskipun menarke dapat terlambat.",
+    "pearl": "Pasien memenuhi kriteria diagnostik anoreksia nervosa (F50."
+  },
+  {
+    "id": "psi-052",
+    "stase": "Psikiatri",
+    "topic": "Skizofrenia hebefrenik",
+    "vignette": "Laki-laki, usia 19 tahun, dibawa keluarganya ke poli psikiatri karena perubahan perilaku sejak 3 bulan yang lalu. Pasien sering tertawa dan cekikikan sendiri tanpa sebab, berbicara melantur, dan menunjukkan perilaku tanpa tujuan seperti membuang air dari bak mandi berulang kali. Pasien tidak lagi merawat kebersihan diri dan menarik diri dari pergaulan. Pada wawancara psikiatri ditemukan afek dangkal dan tidak serasi, arus pikir inkoheren, tanpa waham atau halusinasi yang menonjol. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Skizofrenia simpleks",
+        "note": "Pilihan ini ditandai oleh perkembangan gejala negatif yang perlahan dan progresif (penarikan sosial, penurunan kinerja, afek tumpul) tanpa riwayat episode psikotik yang jelas. Pada kasus ini terdapat gejala psikotik aktif berupa inkoheren dan afek tidak serasi yang merupakan disorganisasi, bukan penurunan fungsi bertahap tanpa psikosis."
+      },
+      {
+        "key": "B",
+        "text": "Skizofrenia paranoid",
+        "note": "Pilihan ini didominasi oleh waham (terutama persekutorik atau kebesaran) dan halusinasi auditorik sebagai gambaran utama, dengan afek dan fungsi kognitif yang relatif lebih terjaga. Pada kasus ini justru waham dan halusinasi tidak menonjol, sementara gangguan afek dan perilaku yang mendominasi."
+      },
+      {
+        "key": "C",
+        "text": "Skizofrenia residual",
+        "note": "Pilihan ini merupakan stadium kronik yang didominasi oleh gejala negatif (penarikan sosial, afek tumpul, pasivitas) setelah riwayat minimal satu episode psikotik sebelumnya yang jelas. Pasien ini datang dengan episode pertama dan masih menunjukkan gejala positif berupa disorganisasi aktif, bukan keadaan residual pasca-episode."
+      },
+      {
+        "key": "D",
+        "text": "Skizofrenia hebefrenik",
+        "note": "Tepat: Pasien menunjukkan gambaran skizofrenia hebefrenik (F20.1) berdasarkan PPDGJ-III. Subtipe ini ditandai oleh perubahan afektif sebagai gambaran yang paling menonjol: afek dangkal, tidak serasi, dan ser"
+      },
+      {
+        "key": "E",
+        "text": "Skizofrenia katatonik",
+        "note": "Pilihan ini ditandai oleh gangguan psikomotor yang menonjol, berupa stupor, gaduh gelisah, posturing, fleksibilitas cerea, negativisme, atau mutisme. Perilaku pasien pada kasus ini memang disorganisasi, namun bukan gangguan psikomotor katatonik."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Skizofrenia hebefrenik",
+    "explanation": "Pasien menunjukkan gambaran skizofrenia hebefrenik (F20.1) berdasarkan PPDGJ-III. Subtipe ini ditandai oleh perubahan afektif sebagai gambaran yang paling menonjol: afek dangkal, tidak serasi, dan sering disertai cekikikan atau tawa tanpa sebab. Perilaku bersifat tak bertujuan dan tak dapat diramalkan, disertai arus pikir yang inkoheren. PPDGJ-III menganjurkan diagnosis hebefrenik pada usia 15 sampai 25 tahun dan mensyaratkan observasi selama 2 sampai 3 bulan untuk memastikan gambaran khas ini menetap. Waham dan halusinasi dapat muncul secara fragmentaris namun tidak mendominasi gambaran klinis. Prognosis subtipe ini cenderung buruk karena gejala negatif (afek tumpul, hilangnya dorongan) berkembang cepat.",
+    "pearl": "Pasien menunjukkan gambaran skizofrenia hebefrenik (F20."
+  },
+  {
+    "id": "psi-053",
+    "stase": "Psikiatri",
+    "topic": "Risperidon 2 mg/hari",
+    "vignette": "Laki-laki, usia 28 tahun, dibawa keluarga ke IGD karena menolak keluar dari kamarnya selama 2 minggu. Keluarga melaporkan perubahan perilaku dan penarikan diri yang progresif sejak 8 bulan lalu. Pasien menyatakan bahwa orang-orang di sekitarnya berencana membunuhnya sehingga menyimpan golok di bawah bantal untuk melindungi diri. Pasien juga mendengar suara yang berulang kali berkata \"bunuh\". Pemeriksaan fisik dan neurologis dalam batas normal tanpa riwayat penggunaan zat psikoaktif. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Risperidon 2 mg/hari",
+        "note": "Tepat: Pasien menunjukkan gambaran skizofrenia dengan gejala positif berupa waham kejar (meyakini orang ingin membunuhnya) dan halusinasi auditorik tipe perintah (command type). Durasi gejala lebih dari 6 bu"
+      },
+      {
+        "key": "B",
+        "text": "Olanzapin 0.5 mg/hari",
+        "note": "Pilihan ini merupakan antipsikotik atipikal yang efektif untuk skizofrenia, namun dosis 0.5 mg/hari bukan dosis yang tersedia secara klinis. Dosis awal olanzapin adalah 5-10 mg/hari dengan rentang terapeutik 10-20 mg/hari."
+      },
+      {
+        "key": "C",
+        "text": "Klozapin 25 mg/hari",
+        "note": "Pilihan ini merupakan antipsikotik atipikal yang dicadangkan untuk skizofrenia resisten terapi, yaitu setelah kegagalan dua antipsikotik dengan dosis dan durasi adekuat. Selain bukan lini pertama, dosis 25 mg/hari hanya merupakan dosis awal titrasi dan belum mencapai rentang terapeutik 300-600 mg/hari."
+      },
+      {
+        "key": "D",
+        "text": "Klorpromazin 25 mg/hari",
+        "note": "Pilihan ini merupakan antipsikotik tipikal potensi rendah yang dapat digunakan pada skizofrenia, namun dosis 25 mg/hari jauh di bawah rentang terapeutik. Dosis efektif klorpromazin untuk skizofrenia adalah 200-800 mg/hari."
+      },
+      {
+        "key": "E",
+        "text": "Haloperidol 0,5 mg/hari",
+        "note": "Pilihan ini merupakan antipsikotik tipikal potensi tinggi yang efektif untuk gejala positif, namun dosis 0.5 mg/hari terlalu rendah untuk skizofrenia. Dosis terapeutik haloperidol pada psikosis akut adalah 5-15 mg/hari."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Risperidon 2 mg/hari",
+    "explanation": "Pasien menunjukkan gambaran skizofrenia dengan gejala positif berupa waham kejar (meyakini orang ingin membunuhnya) dan halusinasi auditorik tipe perintah (command type). Durasi gejala lebih dari 6 bulan dengan penurunan fungsi sosial memenuhi kriteria diagnostik skizofrenia. Antipsikotik atipikal merupakan terapi lini pertama pada skizofrenia episode pertama. Risperidon 2 mg/hari merupakan dosis awal yang tepat, dengan rentang terapeutik 2-8 mg/hari. Risperidon dipilih karena efikasi terhadap gejala positif dan profil efek samping ekstrapiramidal yang lebih rendah dibandingkan antipsikotik tipikal.",
+    "pearl": "Pasien menunjukkan gambaran skizofrenia dengan gejala positif berupa waham kejar (meyakini orang ingin membunuhnya) dan halusinasi auditorik tipe perintah (command type)."
+  },
+  {
+    "id": "psi-054",
+    "stase": "Psikiatri",
+    "topic": "Asetosal 320 mg kunyah",
+    "vignette": "Laki-laki usia 55 tahun datang ke IGD RS dengan keluhan nyeri dada kiri seperti ditekan yang menjalar ke rahang dan punggung sejak 2 jam. Nyeri tidak membaik dengan istirahat dan disertai keringat dingin serta mual. TD 130/80 mmHg, HR 96 kali/menit, RR 20 kali/menit, SpO2 97%. EKG menunjukkan ST depresi di lead V3-V6. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Morfin 4 mg intravena",
+        "note": "Pilihan ini merupakan analgesik yang diberikan hanya apabila nyeri dada tidak teratasi setelah pemberian nitrat sublingual hingga 3 kali. Morfin bukan lini pertama karena dapat menyebabkan hipotensi, bradikardia, dan menghambat absorpsi antiplatelet oral."
+      },
+      {
+        "key": "B",
+        "text": "Oksigenasi 4 lpm via nasal kanul",
+        "note": "Pilihan ini hanya diindikasikan bila SpO2 kurang dari 94%, sesak napas, atau terdapat tanda gagal jantung. Pemberian oksigen pada pasien dengan SpO2 normal tidak memberikan manfaat dan berpotensi menyebabkan vasokonstriksi koroner akibat hiperoksia."
+      },
+      {
+        "key": "C",
+        "text": "Klopidogrel 75 mg oral",
+        "note": "Pilihan ini menggunakan dosis rumatan harian, bukan dosis loading. Dosis loading klopidogrel pada SKA adalah 300 mg (4 tablet) untuk mencapai efek antiplatelet yang cepat. Pemberian 75 mg sebagai langkah awal tidak memberikan inhibisi trombosit yang cukup cepat pada fase akut."
+      },
+      {
+        "key": "D",
+        "text": "Asetosal 320 mg kunyah",
+        "note": "Tepat: Pasien menunjukkan gambaran sindrom koroner akut (SKA) tipe NSTEMI, ditandai dengan nyeri dada tipikal (seperti ditekan, menjalar ke rahang dan punggung, tidak membaik dengan istirahat), disertai geja"
+      },
+      {
+        "key": "E",
+        "text": "Simvastatin 40 mg oral",
+        "note": "Pilihan ini merupakan statin yang memiliki peran dalam stabilisasi plak jangka panjang pada pasien SKA, namun bukan terapi akut yang memengaruhi luaran dalam hitungan jam. Prioritas pada fase akut adalah menghambat agregasi trombosit dan meredakan iskemia, bukan terapi hipolipidemia."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Asetosal 320 mg kunyah",
+    "explanation": "Pasien menunjukkan gambaran sindrom koroner akut (SKA) tipe NSTEMI, ditandai dengan nyeri dada tipikal (seperti ditekan, menjalar ke rahang dan punggung, tidak membaik dengan istirahat), disertai gejala otonom (keringat dingin, mual) dan ST depresi pada EKG. Patofisiologi SKA melibatkan ruptur plak aterosklerotik yang memicu agregasi trombosit dan pembentukan trombus di arteri koroner. Asetosal (aspirin) dengan dosis loading 160-320 mg secara kunyah merupakan tata laksana awal yang paling penting pada semua tipe SKA. Asetosal menghambat siklooksigenase-1 trombosit secara ireversibel sehingga menekan pembentukan tromboksan A2 dan menghambat agregasi trombosit. Pemberian secara kunyah mempercepat absorpsi sehingga efek antiplatelet tercapai dalam 15-20 menit. Studi ISIS-2 menunjukkan bahwa pemberian asetosal pada fase akut menurunkan mortalitas sebesar 23%. Selain asetosal, komponen lain dari tata laksana awal SKA meliputi ISDN sublingual 5 mg (untuk meredakan nyeri iskemik), klopidogrel 300 mg sebagai dosis loading (bukan 75 mg yang merupakan dosis rumatan), dan morfin intravena hanya jika nyeri tidak teratasi setelah pemberian nitrat. Oksigen diberikan hanya bila SpO2 kurang dari 94%. Pada kasus ini SpO2 97% sehingga oksigen tidak diperlukan.",
+    "pearl": "Pasien menunjukkan gambaran sindrom koroner akut (SKA) tipe NSTEMI, ditandai dengan nyeri dada tipikal (seperti ditekan, menjalar ke rahang dan punggung, tidak membaik dengan istirahat), disertai gejala otonom (keringat dingin, mual) dan ST depresi pada EKG.",
+    "image": "images/aug26-p202-1.jpg"
+  },
+  {
+    "id": "psi-055",
+    "stase": "Psikiatri",
+    "topic": "Gangguan psikotik lir-skizofrenia akut",
+    "vignette": "Laki-laki, usia 30 tahun, dibawa keluarganya ke IGD RS karena sejak 10 hari yang lalu meyakini bahwa istri dan anaknya bersekongkol untuk mencelakakannya. Pasien juga mendengar suara-suara yang mengomentari perilakunya sepanjang hari. Pasien menolak makan di rumah karena takut diracuni. Tidak ada riwayat gangguan psikiatri sebelumnya dan tidak ada penggunaan zat. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Skizofrenia paranoid",
+        "note": "Pilihan ini mensyaratkan gejala psikotik yang menetap selama minimal 1 bulan menurut PPDGJ-III. Pada kasus ini durasi baru 10 hari, sehingga belum memenuhi batas waktu untuk diagnosis skizofrenia. Jika gejala bertahan melewati 1 bulan, diagnosis F23.2 baru direklasifikasi menjadi F20."
+      },
+      {
+        "key": "B",
+        "text": "Gangguan psikotik lir-skizofrenia akut",
+        "note": "Tepat: Pasien menunjukkan gambaran gangguan psikotik lir-skizofrenia akut (F23.2) berdasarkan PPDGJ-III. Diagnosis ini ditegakkan apabila tiga kriteria terpenuhi secara simultan: • Onset gejala psikotik akut"
+      },
+      {
+        "key": "C",
+        "text": "Gangguan cemas menyeluruh",
+        "note": "Pilihan ini merupakan gangguan nonpsikotik yang ditandai oleh kecemasan berlebihan dan kekhawatiran kronik, bukan waham atau halusinasi. Kecurigaan pada gangguan cemas bersifat kekhawatiran yang masih dapat dikoreksi oleh realitas, berbeda dengan waham persekutorik yang bersifat fixed dan tidak dapat dikoreksi seperti pada kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Gangguan waham menetap",
+        "note": "Pilihan ini mensyaratkan waham yang berlangsung minimal 3 bulan menurut PPDGJ-III. Selain itu, F22 ditandai oleh waham sebagai gambaran klinis utama atau satu-satunya, dengan halusinasi yang minimal atau tidak ada. Kasus ini memiliki halusinasi auditorik yang menonjol dan durasi baru 10 hari."
+      },
+      {
+        "key": "E",
+        "text": "Gangguan skizoafektif",
+        "note": "Pilihan ini mensyaratkan gejala skizofrenia dan episode mood (manik atau depresif) yang terjadi secara bersamaan dalam satu episode. Pada kasus ini tidak ditemukan gejala manik atau depresif."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Gangguan psikotik lir-skizofrenia akut",
+    "explanation": "Pasien menunjukkan gambaran gangguan psikotik lir-skizofrenia akut (F23.2) berdasarkan PPDGJ-III. Diagnosis ini ditegakkan apabila tiga kriteria terpenuhi secara simultan: • Onset gejala psikotik akut dalam 2 minggu atau kurang dari keadaan nonpsikotik, • Gejala yang memenuhi kriteria skizofrenia (F20) sudah ada untuk sebagian besar waktu sejak gambaran psikotik menjadi jelas, dan • Kriteria gangguan psikotik polimorfik akut tidak terpenuhi. Pada kasus ini, onset 10 hari memenuhi kriteria (a). Waham persekutorik disertai halusinasi auditorik berupa running commentary merupakan gejala yang memenuhi kriteria skizofrenia paranoid (F20.0), sehingga kriteria (b) terpenuhi. Gejala bersifat konsisten dan tidak berubah-ubah dalam jenis maupun intensitas, sehingga kriteria polimorfik tidak terpenuhi dan kriteria (c) juga terpenuhi. Menurut PPDGJ-III, apabila gejala skizofrenia menetap lebih dari 1 bulan, diagnosis harus diubah menjadi skizofrenia (F20).",
+    "pearl": "Pasien menunjukkan gambaran gangguan psikotik lir-skizofrenia akut (F23."
+  },
+  {
+    "id": "psi-056",
+    "stase": "Psikiatri",
+    "topic": "Gangguan psikotik akut lir skizofrenia",
+    "vignette": "Anak perempuan usia 15 tahun dibawa ke poli jiwa oleh orang tuanya karena menolak pergi ke sekolah sejak 1 minggu. Pasien tampak ketakutan, sering berbicara sendiri, dan yakin bahwa teman-temannya berencana menyakitinya. Satu minggu sebelum keluhan muncul, pasien mengalami perundungan berulang oleh teman sekelasnya. Sebelumnya pasien tidak pernah mengalami keluhan serupa. Pemeriksaan psikiatri ditemukan kesadaran compos mentis, afek cemas dan curiga, terdapat waham kejar, dan halusinasi auditorik berupa suara yang membicarakan dirinya. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gangguan cemas menyeluruh",
+        "note": "Pilihan ini ditandai oleh kecemasan berlebihan yang menetap selama minimal 6 bulan, disertai gejala somatik seperti ketegangan otot, gangguan tidur, dan iritabilitas. Gangguan cemas menyeluruh tidak disertai gejala psikotik seperti waham dan halusinasi. Rasa takut pada pasien ini bukan kecemasan biasa melainkan keyakinan waham bahwa orang lain akan menyakitinya."
+      },
+      {
+        "key": "B",
+        "text": "Skizofrenia paranoid",
+        "note": "Pilihan ini merupakan subtipe skizofrenia yang didominasi oleh waham kejar dan halusinasi auditorik. Meskipun gejala psikotik pada pasien ini menyerupai skizofrenia paranoid, diagnosis skizofrenia menurut PPDGJ-III mensyaratkan durasi gejala minimal 1 bulan. Gejala pada pasien ini baru berlangsung 1 minggu sehingga belum memenuhi kriteria durasi."
+      },
+      {
+        "key": "C",
+        "text": "Gangguan skizoafektif tipe depresif",
+        "note": "Pilihan ini ditandai oleh gejala skizofrenia dan episode mood (depresif) yang muncul secara bersamaan dan menonjol dalam episode penyakit yang sama. Pada pasien ini tidak ditemukan gejala depresif yang menonjol. Selain itu, gangguan skizoafektif merupakan gangguan kronik, bukan akut dengan onset 1 minggu."
+      },
+      {
+        "key": "D",
+        "text": "Episode depresif berat dengan gejala psikotik",
+        "note": "Pilihan ini mensyaratkan gejala utama depresi berupa afek depresif, hilangnya minat, dan berkurangnya energi, disertai gejala psikotik yang kongruen atau tidak kongruen dengan mood. Pada pasien ini, afek yang dominan adalah cemas dan curiga, bukan depresif, dan tidak ditemukan gejala utama depresi."
+      },
+      {
+        "key": "E",
+        "text": "Gangguan psikotik akut lir skizofrenia",
+        "note": "Tepat: Pasien menunjukkan gambaran gangguan psikotik akut lir skizofrenia (F23.2), ditandai dengan onset akut gejala psikotik berupa waham kejar dan halusinasi auditorik yang menyerupai skizofrenia, namun ba"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Gangguan psikotik akut lir skizofrenia",
+    "explanation": "Pasien menunjukkan gambaran gangguan psikotik akut lir skizofrenia (F23.2), ditandai dengan onset akut gejala psikotik berupa waham kejar dan halusinasi auditorik yang menyerupai skizofrenia, namun baru berlangsung selama 1 minggu. Terdapat stresor psikososial yang jelas (perundungan oleh teman sekolah) yang mendahului munculnya gejala. Penegakan diagnosis ini mengacu pada kriteria PPDGJ-III yang mensyaratkan tiga hal. Pertama, onset akut (dalam 2 minggu atau kurang) dari keadaan nonpsikotik ke keadaan psikotik yang jelas. Kedua, terdapat gejala yang memenuhi kriteria skizofrenia (waham dan halusinasi) namun durasi kurang dari 1 bulan. Ketiga, tidak memenuhi kriteria episode manik atau episode depresif. Adanya stresor akut yang mendahului onset bukan merupakan syarat diagnostik, namun dapat dicantumkan sebagai penentu tambahan (with associated acute stress). Perbedaan utama dengan skizofrenia terletak pada durasi gejala. Diagnosis skizofrenia menurut PPDGJ-III mensyaratkan gejala psikotik berlangsung minimal 1 bulan. Jika gejala pada pasien ini menetap melampaui 1 bulan, diagnosis harus dievaluasi ulang dan diubah menjadi skizofrenia. Sebaliknya, jika gejala membaik dalam 1 bulan, diagnosis gangguan psikotik akut tetap dipertahankan.",
+    "pearl": "Pasien menunjukkan gambaran gangguan psikotik akut lir skizofrenia (F23."
+  },
+  {
+    "id": "psi-057",
+    "stase": "Psikiatri",
+    "topic": "Skizofrenia katatonik",
+    "vignette": "Laki-laki, usia 24 tahun, dibawa keluarganya ke IGD RS karena tidak mau bicara dan hampir tidak bergerak sejak 2 minggu. Empat bulan sebelumnya pasien mulai sering berbicara sendiri, mengatakan mendengar suara-suara yang memerintahnya, dan meyakini tetangganya berencana meracuninya. Pada pemeriksaan fisik pasien tampak sadar namun membisu, tubuh dalam postur kaku yang dipertahankan, dan ditemukan waxy flexibility pada kedua lengan. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Episode depresif berat dengan gejala psikotik",
+        "note": "Pilihan ini dapat menunjukkan gejala katatonik, namun harus disertai gejala depresif inti berupa mood depresif, anhedonia, dan penurunan energi yang mendominasi. Pada kasus ini tidak ditemukan riwayat gejala depresif, dan halusinasi imperatif serta waham kejar lebih khas untuk skizofrenia."
+      },
+      {
+        "key": "B",
+        "text": "Skizofrenia hebefrenik",
+        "note": "Pilihan ini ditandai oleh perubahan afek yang menonjol, perilaku tak bertujuan, serta proses pikir yang disorganisasi. Pada kasus ini gambaran klinis didominasi oleh gejala katatonik (mutisme, posturing, waxy flexibility), bukan disorganisasi afek atau perilaku."
+      },
+      {
+        "key": "C",
+        "text": "Gangguan psikotik akut lir skizofrenia",
+        "note": "Pilihan ini mensyaratkan onset akut (dalam 2 minggu atau kurang dari kondisi nonpsikotik ke psikotik penuh) dengan durasi keseluruhan yang tidak melebihi 1 bulan. Gejala psikotik pada pasien ini sudah berlangsung 4 bulan sehingga memenuhi kriteria durasi skizofrenia, bukan gangguan psikotik akut."
+      },
+      {
+        "key": "D",
+        "text": "Skizofrenia katatonik",
+        "note": "Tepat: Pasien menunjukkan gambaran skizofrenia katatonik (F20.2 PPDGJ-III). Kriteria umum skizofrenia terpenuhi dengan adanya halusinasi auditorik imperatif dan waham kejar selama 4 bulan, melampaui batas mi"
+      },
+      {
+        "key": "E",
+        "text": "Skizofrenia residual",
+        "note": "Pilihan ini merupakan stadium kronis skizofrenia dengan gejala negatif yang menonjol seperti kemiskinan pembicaraan, afek tumpul, dan penarikan diri sosial. Adanya posturing dan waxy flexibility menunjukkan gejala katatonik aktif, bukan sekadar gejala negatif residual."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Skizofrenia katatonik",
+    "explanation": "Pasien menunjukkan gambaran skizofrenia katatonik (F20.2 PPDGJ-III). Kriteria umum skizofrenia terpenuhi dengan adanya halusinasi auditorik imperatif dan waham kejar selama 4 bulan, melampaui batas minimum 1 bulan yang disyaratkan PPDGJ-III. Gambaran klinis saat ini didominasi oleh gejala katatonik berupa mutisme, stupor, posturing, dan waxy flexibility. Berdasarkan PPDGJ-III, diagnosis skizofrenia katatonik mensyaratkan terpenuhinya kriteria umum skizofrenia terlebih dahulu. Gambaran klinis kemudian harus didominasi oleh minimal satu gejala katatonik seperti stupor, gaduh gelisah, posturing, negativisme, rigiditas, waxy flexibility, atau command automatism.",
+    "pearl": "Pasien menunjukkan gambaran skizofrenia katatonik (F20."
+  }
+]

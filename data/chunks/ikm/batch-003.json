@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ikm-101",
+    "stase": "IKM",
+    "topic": "Ekstrasistol atrium",
+    "vignette": "Seorang laki-laki berusia 28 tahun datang ke Puskesmas dengan keluhan dada terasa berdebar-debar sejak 1 hari yang lalu. Keluhan dirasakan hilang timbul dan sering kali muncul setelah pasien mengonsumsi kopi berlebih saat lembur kerja. Pada pemeriksaan fisik didapatkan keadaan umum baik, tekanan darah 120/80 mmHg, denyut nadi 84 kali/menit ireguler, frekuensi napas 18 kali/menit, dan suhu 36,7°C. Dokter kemudian melakukan pemeriksaan EKG dengan hasil sebagai berikut: Apakah diagnosis yang paling tepat pada pasien tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Takikardia supraventrikular",
+        "note": "Pilihan ini merupakan takikardia reguler dengan kompleks QRS sempit dan laju jantung yang sangat cepat, biasanya antara 150 hingga 250 kali/menit. Gelombang P sering kali tidak terlihat karena terbenam di dalam kompleks QRS."
+      },
+      {
+        "key": "B",
+        "text": "Fibrilasi atrium",
+        "note": "Pilihan ini ditandai dengan irama irregularly irregular tanpa gelombang P yang jelas, melainkan digantikan oleh gelombang fibrilasi yang cepat dan kacau. Laju jantung biasanya meningkat dengan denyut nadi yang sangat tidak teratur."
+      },
+      {
+        "key": "C",
+        "text": "Ekstrasistol ventrikel",
+        "note": "Pilihan ini ditandai dengan kompleks QRS lebar dan abnormal tanpa gelombang P yang mendahuluinya, serta diikuti oleh fully compensatory pause. Kondisi ini terjadi akibat fokus ektopik yang berasal dari miokardium ventrikel."
+      },
+      {
+        "key": "D",
+        "text": "Ekstrasistol atrium",
+        "note": "Tepat: Pasien ini menunjukkan gejala dada terasa berdebar-debar setelah konsumsi kopi dengan nadi ireguler, yang merupakan gambaran dari ekstrasistol atrium. Kondisi ini disebabkan oleh adanya fokus ektopik "
+      },
+      {
+        "key": "E",
+        "text": "Flutter atrium",
+        "note": "Pilihan ini ditandai dengan gambaran sawtooth appearance pada sadapan EKG akibat depolarisasi atrium yang cepat dan teratur. Irama biasanya reguler dengan rasio konduksi nodus AV yang konstan."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Ekstrasistol atrium",
+    "explanation": "Pasien ini menunjukkan gejala dada terasa berdebar-debar setelah konsumsi kopi dengan nadi ireguler, yang merupakan gambaran dari ekstrasistol atrium. Kondisi ini disebabkan oleh adanya fokus ektopik di atrium di luar nodus sinoatrial yang melepaskan impuls secara prematur. Pada EKG, kondisi ini ditandai dengan gelombang P prematur dengan morfologi berbeda dari gelombang P normal, diikuti kompleks QRS sempit dan non-compensatory pause. Konsumsi kafein berlebih memicu eksitabilitas fokus ektopik tersebut melalui peningkatan aktivitas simpatis.",
+    "pearl": "Pasien ini menunjukkan gejala dada terasa berdebar-debar setelah konsumsi kopi dengan nadi ireguler, yang merupakan gambaran dari ekstrasistol atrium.",
+    "image": "images/aug26-p289-1.jpg"
+  },
+  {
+    "id": "ikm-102",
+    "stase": "IKM",
+    "topic": "Feritin serum menurun, TIBC meningkat",
+    "vignette": "Seorang perempuan berusia 28 tahun datang ke puskesmas dengan keluhan lemas dan cepat lelah sejak 2 bulan yang lalu. Pasien juga mengeluhkan sering pusing dan sulit berkonsentrasi saat bekerja. Riwayat menstruasi menunjukkan perdarahan yang banyak dan memanjang. Pada pemeriksaan fisik didapatkan konjungtiva anemis (+/+), cheilitis angularis (+), dan kuku tampak cekung seperti sendok. Hasil pemeriksaan darah lengkap menunjukkan Hb 8,2 g/dL, leukosit 6.800/µL, trombosit 280.000/µL, MCV 68 fL, dan MCH 21 pg. Apakah hasil pemeriksaan status besi yang paling mungkin ditemukan pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Feritin serum menurun, TIBC meningkat",
+        "note": "Tepat: Pasien ini menunjukkan gejala konjungtiva anemis, angular cheilitis, dan koilonychia, yang merupakan gambaran dari anemia defisiensi besi akibat menoragia. Kondisi ini ditandai dengan penurunan cadang"
+      },
+      {
+        "key": "B",
+        "text": "Feritin serum menurun, TIBC menurun",
+        "note": "Pilihan ini tidak sesuai dengan patofisiologi anemia defisiensi besi karena penurunan feritin selalu diikuti dengan peningkatan TIBC sebagai kompensasi tubuh. Kondisi ini sangat jarang terjadi dan tidak menggambarkan status besi pada anemia mikrositik hipokromik."
+      },
+      {
+        "key": "C",
+        "text": "Feritin serum meningkat, TIBC menurun",
+        "note": "Pilihan ini merupakan profil status besi yang ditemukan pada anemia akibat penyakit kronis. Pada kondisi tersebut, sitokin inflamasi meningkatkan kadar hepsidin yang menghambat pelepasan besi dari cadangan makrofag, sehingga feritin meningkat dan TIBC menurun."
+      },
+      {
+        "key": "D",
+        "text": "Feritin serum normal, TIBC normal",
+        "note": "Pilihan ini menunjukkan status besi yang normal, yang dapat ditemukan pada anemia akut akibat perdarahan sebelum terjadi deplesi cadangan besi. Pasien dengan gejala kronis dan tanda fisik defisiensi besi kronis tidak akan menunjukkan profil yang normal."
+      },
+      {
+        "key": "E",
+        "text": "Feritin serum meningkat, TIBC meningkat",
+        "note": "Pilihan ini tidak mencerminkan diagnosis anemia defisiensi besi karena peningkatan feritin menunjukkan kelebihan cadangan besi atau adanya reaksi fase akut. TIBC dan feritin umumnya memiliki hubungan yang berbanding terbalik pada sebagian besar gangguan metabolisme besi."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Feritin serum menurun, TIBC meningkat",
+    "explanation": "Pasien ini menunjukkan gejala konjungtiva anemis, angular cheilitis, dan koilonychia, yang merupakan gambaran dari anemia defisiensi besi akibat menoragia. Kondisi ini ditandai dengan penurunan cadangan besi tubuh yang menyebabkan gangguan sintesis hemoglobin, sehingga menghasilkan sel darah merah yang mikrositik dan hipokromik. Tanda koilonychia terjadi akibat penipisan dan pelunakan lempeng kuku yang disebabkan oleh berkurangnya suplai enzim yang mengandung besi ke matriks kuku secara kronis. Hal ini menyebabkan kuku kehilangan kelengkungan normalnya dan melengkung ke atas membentuk cekungan. Pada anemia defisiensi besi, kadar feritin serum menurun karena habisnya cadangan besi di dalam makrofag dan hepatosit. Sebaliknya, kadar TIBC meningkat sebagai kompensasi hati untuk memproduksi lebih banyak transferrin guna meningkatkan kapasitas pengikatan besi yang bersirkulasi.",
+    "pearl": "Pasien ini menunjukkan gejala konjungtiva anemis, angular cheilitis, dan koilonychia, yang merupakan gambaran dari anemia defisiensi besi akibat menoragia."
+  },
+  {
+    "id": "ikm-103",
+    "stase": "IKM",
+    "topic": "Rujukan untuk evaluasi tim terpadu obesitas dan terapi baria",
+    "vignette": "Perempuan usia 42 tahun datang ke poli penyakit dalam dengan keluhan berat badan yang sulit turun meskipun sudah menjalani berbagai upaya selama 2 tahun terakhir. Pasien memiliki riwayat DM tipe 2 dan telah menjalankan program diet rendah kalori, olahraga rutin 3 kali per minggu, serta mengonsumsi metformin 2x850 mg dan glimepirid 1x2 mg secara teratur. Pemeriksaan fisik didapatkan BB 108 kg, TB 162 cm, IMT 41,2 kg/m², lingkar pinggang 104 cm. Pemeriksaan laboratorium menunjukkan HbA1c 8,7% dan GDP 198 mg/dL. Apakah tindakan selanjutnya yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menambahkan orlistat dan intensifikasi terapi insulin",
+        "note": "Pilihan ini merupakan langkah farmakoterapi adjuvan yang direkomendasikan untuk pasien dengan IMT ≥25 kg/m² dengan komorbid. Namun pada pasien dengan IMT 41,2 kg/m² disertai DM tipe 2 yang gagal terapi konservatif selama 2 tahun, orlistat hanya mampu menurunkan berat badan rata-rata 2,9 kg dalam 1 tahun, jauh dari kebutuhan klinis pasien ini."
+      },
+      {
+        "key": "B",
+        "text": "Rujukan untuk evaluasi tim terpadu obesitas dan terapi bariatrik",
+        "note": "Tepat: Pasien menunjukkan gambaran obesitas derajat II (IMT ≥30 kg/m² berdasarkan kriteria Asia Pasifik) dengan diabetes melitus tipe 2 yang tidak terkontrol (HbA1c 8,7%), meskipun sudah menjalani modifikasi"
+      },
+      {
+        "key": "C",
+        "text": "Melanjutkan modifikasi gaya hidup dan monitoring berkala",
+        "note": "Pilihan ini sudah dilakukan selama 2 tahun tanpa hasil yang bermakna. Melanjutkan pendekatan yang sama tanpa eskalasi terapi tidak akan mengatasi obesitas dan DM yang tidak terkontrol pada pasien ini."
+      },
+      {
+        "key": "D",
+        "text": "Meningkatkan restriksi kalori dengan diet sangat rendah kalori",
+        "note": "Pilihan ini (very low-calorie diet, <800 kkal/hari) hanya boleh dilakukan maksimal 12 minggu di bawah pengawasan tim medis dan berisiko menimbulkan fenomena yo-yo. Diet ini juga tidak mengatasi masalah metabolik yang mendasari obesitas pada pasien ini."
+      },
+      {
+        "key": "E",
+        "text": "Mengganti seluruh antidiabetik oral dengan insulin basal-bolus",
+        "note": "Pilihan ini mengatasi kontrol glikemik namun tidak menyelesaikan masalah obesitas. Insulin justru berpotensi meningkatkan berat badan melalui efek lipogenik dan peningkatan nafsu makan, sehingga dapat memperburuk obesitas pasien."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Rujukan untuk evaluasi tim terpadu obesitas dan terapi bariatrik",
+    "explanation": "Pasien menunjukkan gambaran obesitas derajat II (IMT ≥30 kg/m² berdasarkan kriteria Asia Pasifik) dengan diabetes melitus tipe 2 yang tidak terkontrol (HbA1c 8,7%), meskipun sudah menjalani modifikasi gaya hidup dan terapi medikamentosa selama 2 tahun. Berdasarkan PNPK Obesitas Dewasa 2025, terapi bariatrik diindikasikan pada pasien dengan IMT ≥30 kg/m² yang disertai DM tipe 2, serta pada IMT ≥35 kg/m² baik dengan maupun tanpa komorbid. Pasien ini memenuhi kedua kriteria tersebut (IMT 41,2 kg/m² dan DM tipe 2) dan telah gagal mencapai penurunan berat badan dengan terapi konservatif selama periode yang jauh melampaui batas evaluasi 3 bulan. Rujukan ke tim terpadu obesitas di FKTL diperlukan untuk evaluasi menyeluruh oleh tim multidisiplin yang mencakup gizi klinik, penyakit dalam, kedokteran fisik dan rehabilitasi, kedokteran jiwa, kedokteran olahraga, dan bedah digestif sebelum menentukan jenis prosedur bariatrik.",
+    "pearl": "Pasien menunjukkan gambaran obesitas derajat II (IMT ≥30 kg/m² berdasarkan kriteria Asia Pasifik) dengan diabetes melitus tipe 2 yang tidak terkontrol (HbA1c 8,7%), meskipun sudah menjalani modifikasi gaya hidup dan terapi medikamentosa selama 2 tahun."
+  },
+  {
+    "id": "ikm-104",
+    "stase": "IKM",
+    "topic": "Fortifikasi garam dengan iodin",
+    "vignette": "Seorang dokter baru ditempatkan di puskesmas daerah pegunungan terpencil. Data surveilans puskesmas menunjukkan prevalensi pembesaran kelenjar tiroid pada anak sekolah dasar mencapai 35%. Hasil survei gizi menemukan sebagian besar rumah tangga menggunakan garam curah tanpa fortifikasi iodin. Tidak ditemukan riwayat paparan zat goitrogenik dari lingkungan atau industri. Apakah intervensi kesehatan masyarakat yang paling tepat untuk mencegah kondisi ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fortifikasi garam dengan iodin",
+        "note": "Tepat: Kasus ini menunjukkan gambaran goiter endemik, yang didefinisikan bila prevalensi pembesaran tiroid pada anak usia sekolah di suatu daerah melebihi 5%. Penyebab tersering di daerah pegunungan adalah d"
+      },
+      {
+        "key": "B",
+        "text": "Suplementasi selenium pada anak sekolah",
+        "note": "Pilihan ini berperan sebagai kofaktor enzim deiodinase yang mengonversi T4 menjadi T3. Defisiensi selenium dapat memperberat efek kekurangan iodin, namun bukan penyebab utama goiter endemik dan bukan intervensi prioritas bila masalah dasarnya adalah defisiensi iodin."
+      },
+      {
+        "key": "C",
+        "text": "Skrining TSH tahunan pada seluruh masyarakat",
+        "note": "Pilihan ini merupakan langkah deteksi dini, bukan pencegahan primer. Skrining dapat mengidentifikasi individu dengan disfungsi tiroid, namun tanpa intervensi terhadap sumber defisiensi iodin, kasus baru akan terus muncul."
+      },
+      {
+        "key": "D",
+        "text": "Edukasi menghindari konsumsi sayuran goitrogenik",
+        "note": "Pilihan ini menargetkan zat goitrogen alami dalam makanan seperti tiosianat pada kubis dan singkong. Pada kasus ini tidak ditemukan paparan goitrogenik, dan kontribusi sayuran goitrogenik terhadap goiter endemik jauh lebih kecil dibandingkan defisiensi iodin."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian levotiroksin pada anak dengan pembesaran tiroid",
+        "note": "Pilihan ini merupakan terapi individual untuk hipotiroidisme, bukan intervensi pencegahan berbasis populasi. Levotiroksin mengganti hormon tiroid yang kurang, namun tidak mengatasi defisiensi iodin yang menjadi penyebab dasar goiter endemik di komunitas ini."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Fortifikasi garam dengan iodin",
+    "explanation": "Kasus ini menunjukkan gambaran goiter endemik, yang didefinisikan bila prevalensi pembesaran tiroid pada anak usia sekolah di suatu daerah melebihi 5%. Penyebab tersering di daerah pegunungan adalah defisiensi iodin akibat rendahnya kadar iodin dalam tanah dan air, yang dikonfirmasi oleh temuan bahwa masyarakat tidak mengonsumsi garam beriodin. Fortifikasi garam dengan iodin (universal salt iodization) merupakan strategi utama WHO untuk eliminasi gangguan akibat kekurangan iodin (GAKI). Intervensi ini bersifat populasi-luas, berkelanjutan, dan terbukti efektif menurunkan prevalensi goiter endemik karena langsung mengatasi akar masalah, yaitu asupan iodin yang tidak memadai.",
+    "pearl": "Kasus ini menunjukkan gambaran goiter endemik, yang didefinisikan bila prevalensi pembesaran tiroid pada anak usia sekolah di suatu daerah melebihi 5%."
+  },
+  {
+    "id": "ikm-105",
+    "stase": "IKM",
+    "topic": "Uji dilusi alkali",
+    "vignette": "Laki-laki usia 35 tahun ditemukan meninggal di dalam rumahnya yang terbakar. Pada pemeriksaan luar jenazah didapatkan luka bakar derajat II-III pada sebagian besar permukaan tubuh. Lebam mayat berwarna merah terang (cherry red). Dokter forensik perlu memastikan apakah korban masih hidup saat kebakaran terjadi dengan mendeteksi karboksihemoglobin dalam darah korban. Apakah pemeriksaan yang paling tepat untuk mendeteksi karboksihemoglobin pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Uji dilusi tannin",
+        "note": "Pilihan ini menggunakan larutan asam tanat untuk mendeteksi keberadaan hemoglobin dalam cairan atau noda yang dicurigai sebagai darah. Uji ini bersifat tes identifikasi darah secara umum, bukan untuk membedakan jenis hemoglobin."
+      },
+      {
+        "key": "B",
+        "text": "Uji presipitasi laktat",
+        "note": "Pilihan ini bukan merupakan metode standar dalam toksikologi forensik untuk deteksi COHb. Pemeriksaan laktat digunakan dalam konteks klinis untuk menilai perfusi jaringan dan hipoksia, bukan untuk identifikasi jenis hemoglobin."
+      },
+      {
+        "key": "C",
+        "text": "Uji teichmann",
+        "note": "Pilihan ini merupakan uji konfirmasi darah dengan memanaskan sampel bersama asam asetat glasial dan NaCl untuk membentuk kristal hemin (hematin klorida) berwarna cokelat keemasan berbentuk rhomboid. Uji ini membuktikan bahwa suatu noda adalah darah, bukan untuk mendeteksi COHb."
+      },
+      {
+        "key": "D",
+        "text": "Uji dilusi alkali",
+        "note": "Tepat: Kasus ini memerlukan pembuktian apakah korban menghirup asap dan karbon monoksida (CO) saat masih hidup (ante-mortem) atau sudah meninggal sebelum kebakaran terjadi. Lebam mayat berwarna cherry red me"
+      },
+      {
+        "key": "E",
+        "text": "Uji spektroskopi absorpsi atom",
+        "note": "Pilihan ini digunakan untuk mengukur kadar logam berat seperti arsenik, merkuri, dan timbal dalam sampel biologis. Tidak dirancang untuk mendeteksi karboksih- emoglobin dalam darah."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Uji dilusi alkali",
+    "explanation": "Kasus ini memerlukan pembuktian apakah korban menghirup asap dan karbon monoksida (CO) saat masih hidup (ante-mortem) atau sudah meninggal sebelum kebakaran terjadi. Lebam mayat berwarna cherry red merupakan gambaran khas keracunan CO dan mendukung kecurigaan tersebut, namun perlu dikonfirmasi dengan pemeriksaan laboratorium. Uji dilusi alkali memanfaatkan perbedaan resistensi antara karboksihemoglobin (COHb) dan oksihemoglobin (OxyHb) terhadap denaturasi oleh NaOH. Ketika larutan NaOH ditambahkan ke sampel darah, OxyHb akan terdenaturasi dan berubah warna menjadi cokelat kehijauan dalam beberapa menit. Sebaliknya, COHb bersifat resisten terhadap denaturasi alkali sehingga darah tetap berwarna merah muda (pink). Hasil positif pada uji ini menunjukkan bahwa korban menghirup CO saat masih hidup.",
+    "pearl": "Kasus ini memerlukan pembuktian apakah korban menghirup asap dan karbon monoksida (CO) saat masih hidup (ante-mortem) atau sudah meninggal sebelum kebakaran terjadi."
+  },
+  {
+    "id": "ikm-106",
+    "stase": "IKM",
+    "topic": "Pelanggaran pidana",
+    "vignette": "Seorang dokter berusia 26 tahun yang baru menyelesaikan program internsip bersedia menggantikan praktik dokter senior di sebuah klinik pratama selama satu minggu. Ia melayani pasien dan menulis resep menggunakan nama serta nomor SIP dokter senior tersebut. Dokter ini belum memiliki SIP sendiri. Apakah jenis pelanggaran yang dilakukan oleh dokter tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelanggaran etik",
+        "note": "Pilihan ini merupakan ranah organisasi profesi (IDI) yang menangani pelanggaran Kode Etik Kedokteran Indonesia. Meskipun aspek etik dapat terlibat juga pada kasus ini, urutan pelanggaran yang paling penting adalah hukum, disiplin, kemudian etika. Karena tidak ada pilihan yang mencakup ketiganya, terpaksa pilihan ini dieksklusikan."
+      },
+      {
+        "key": "B",
+        "text": "Pelanggaran pidana dan disiplin",
+        "note": "Pilihan ini juga hanya mencakup satu aspek. Selain konsekuensi pidana, dokter yang melanggar kewajiban profesi juga menghadapi proses penegakan disiplin oleh MDP sebagaimana diatur dalam Pasal 4 dan Pasal 28 Permenkes 3/2025."
+      },
+      {
+        "key": "C",
+        "text": "Pelanggaran pidana",
+        "note": "Tepat: Dokter pada kasus ini melakukan dua jenis pelanggaran. Pertama, pelanggaran pidana karena menulis resep menggunakan nama dan nomor SIP dokter lain merupakan bentuk pemalsuan surat sebagaimana diatur d"
+      },
+      {
+        "key": "D",
+        "text": "Pelanggaran disiplin",
+        "note": "Pilihan ini hanya mencakup satu aspek. Menulis resep menggunakan identitas dokter lain bukan sekadar pelanggaran disiplin karena memenuhi unsur pemalsuan surat dalam Pasal 391 UU 1/2023."
+      },
+      {
+        "key": "E",
+        "text": "Pelanggaran etik dan disiplin",
+        "note": "Pilihan ini mengabaikan unsur pidana. Pemalsuan resep dengan identitas dokter lain secara tegas memenuhi unsur tindak pidana pemalsuan surat dalam Pasal 391 UU 1/2023 dan penggunaan identitas tanpa hak dalam Pasal 441 UU 17/2023."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Pelanggaran pidana",
+    "explanation": "Dokter pada kasus ini melakukan dua jenis pelanggaran. Pertama, pelanggaran pidana karena menulis resep menggunakan nama dan nomor SIP dokter lain merupakan bentuk pemalsuan surat sebagaimana diatur dalam Pasal 391 UU 1/2023 tentang KUHP, dengan ancaman pidana penjara paling lama 6 tahun. Penggunaan identitas yang menimbulkan kesan sebagai tenaga medis yang memiliki SIP juga dapat dijerat berdasarkan Pasal 441 UU 17/2023 tentang Kesehatan, dengan ancaman pidana penjara paling lama 5 tahun. Kedua, pelanggaran disiplin berdasarkan Permenkes 3/2025 tentang Penegakan Disiplin Profesi Tenaga Medis dan Tenaga Kesehatan. Perbuatan dokter ini memenuhi dua jenis Pelanggaran Disiplin Profesi dalam Pasal 4 ayat (1), yaitu penyalahgunaan kewenangan profesi (huruf f) karena menjalankan praktik tanpa SIP, serta penipuan (huruf h) karena menggunakan identitas dokter lain dalam menulis resep. Majelis Disiplin Profesi (MDP) berwenang memeriksa dan menjatuhkan sanksi disiplin berdasarkan Pasal 28 ayat (1), berupa peringatan tertulis, kewajiban mengikuti pendidikan atau pelatihan, penonaktifan STR sementara waktu, dan rekomendasi pencabutan SIP.",
+    "pearl": "Dokter pada kasus ini melakukan dua jenis pelanggaran."
+  },
+  {
+    "id": "ikm-107",
+    "stase": "IKM",
+    "topic": "Menolak sampai SIP diterbitkan",
+    "vignette": "Seorang dokter berusia 27 tahun telah menyelesaikan program internship dan memiliki STR yang masih berlaku. Dokter tersebut diminta oleh pimpinan sebuah klinik pratama untuk menggantikan sementara rekan sejawat yang sedang cuti selama satu minggu. SIP dokter tersebut belum terbit karena keterlambatan administrasi di Dinas Kesehatan setempat. Apakah sikap profesional yang paling tepat bagi dokter tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bersedia dengan syarat praktik dilakukan di bawah supervisi dokter lain yang memiliki SIP",
+        "note": "Pilihan ini keliru karena kewajiban kepemilikan SIP bersifat individual. UU No. 17 Tahun 2023 tidak mengenal mekanisme yang memperbolehkan dokter tanpa SIP berpraktik di bawah SIP milik dokter lain. Pengecualian hanya berlaku melalui surat tugas Menteri untuk dokter spesialis yang sudah memiliki SIP di tempat lain."
+      },
+      {
+        "key": "B",
+        "text": "Menolak sampai SIP diterbitkan",
+        "note": "Tepat: Berdasarkan Pasal 263 UU No. 17 Tahun 2023 tentang Kesehatan, setiap tenaga medis yang akan memberikan pelayanan kesehatan wajib memiliki SIP. SIP merupakan bukti tertulis yang memberikan kewenangan u"
+      },
+      {
+        "key": "C",
+        "text": "Bersedia karena sudah memiliki STR yang masih berlaku",
+        "note": "Pilihan ini salah karena STR dan SIP memiliki fungsi hukum yang berbeda. Berdasarkan Pasal 264, STR merupakan salah satu syarat untuk mengajukan SIP, bukan dokumen yang memberikan kewenangan praktik. Dokter yang hanya memiliki STR tanpa SIP tetap termasuk dalam larangan Pasal 312 huruf c."
+      },
+      {
+        "key": "D",
+        "text": "Bersedia karena SIP sudah dalam proses pengurusan",
+        "note": "Pilihan ini tidak dapat dibenarkan karena SIP yang sedang diproses belum memiliki kekuatan hukum. Kewenangan praktik baru berlaku sejak SIP diterbitkan oleh pemerintah daerah kabupaten/kota, bukan sejak permohonan diajukan."
+      },
+      {
+        "key": "E",
+        "text": "Bersedia karena penugasan hanya bersifat sementara",
+        "note": "Pilihan ini keliru karena UU No. 17 Tahun 2023 tidak membedakan antara praktik tetap dan sementara. Kewajiban memiliki SIP berlaku untuk semua bentuk praktik kedokteran tanpa pengecualian berdasarkan durasi penugasan."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Menolak sampai SIP diterbitkan",
+    "explanation": "Berdasarkan Pasal 263 UU No. 17 Tahun 2023 tentang Kesehatan, setiap tenaga medis yang akan memberikan pelayanan kesehatan wajib memiliki SIP. SIP merupakan bukti tertulis yang memberikan kewenangan untuk menjalankan praktik, diterbitkan oleh pemerintah daerah kabupaten/kota tempat tenaga medis menjalankan praktiknya. Pasal 264 UU yang sama menegaskan bahwa syarat untuk memperoleh SIP adalah memiliki STR dan tempat praktik. Artinya, STR merupakan prasyarat administratif untuk mengajukan SIP, bukan pengganti SIP itu sendiri. Kewenangan untuk melakukan praktik kedokteran baru melekat pada dokter sejak SIP diterbitkan. Pasal 312 huruf c UU No. 17 Tahun 2023 secara tegas melarang setiap orang melakukan praktik sebagai tenaga medis tanpa memiliki STR dan/atau SIP. Pelanggaran terhadap ketentuan ini dikenai sanksi administratif berupa denda (Pasal 313), dan dalam konteks UU sebelumnya (Pasal 76 UU No. 29 Tahun 2004) bahkan diancam pidana penjara paling lama 3 tahun atau denda paling banyak Rp100.000.000. Tidak ada pengecualian untuk penugasan sementara atau SIP yang sedang dalam proses.",
+    "pearl": "Berdasarkan Pasal 263 UU No."
+  }
+]

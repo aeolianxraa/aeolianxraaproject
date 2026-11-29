@@ -1064,5 +1064,266 @@
     "answer": "B",
     "diagnosis": "HBsAg dan IgM anti-HBc",
     "explanation": "Pasien menunjukkan gambaran hepatitis virus akut yang dicurigai disebabkan oleh virus hepatitis B. Adanya riwayat tindakan dengan alat tajam 2 bulan sebelumnya dan imunisasi yang tidak lengkap mengarah ke diagnosis ini, karena sesuai dengan masa inkubasi hepatitis B yaitu 1-6 bulan. Selain itu, IgM anti-HAV nonreaktif sehingga hepatitis A dapat disingkirkan. Setiap penanda serologi hepatitis B muncul pada fase yang berbeda, sehingga kombinasi pemeriksaan menentukan fase infeksi: • HBsAg muncul lebih dahulu dan menandakan adanya infeksi, namun tidak dapat membedakan infeksi akut dari kronik. • IgM anti-HBc muncul bersamaan dengan gejala dan bertahan sekitar 6 bulan, sehingga menjadi penanda infeksi akut. • IgG anti-HBc kemudian menggantikan IgM dan menetap seumur hidup, maka menandakan infeksi kronik atau infeksi lampau. • HBeAg dan anti-HBe menunjukkan tingkat replikasi virus dan daya tular, bukan fase akut atau kronik. • Anti-HBs menan"
+  },
+  {
+    "id": "ank-002",
+    "stase": "Anak",
+    "topic": "Eritromisin 40-50 mg/kgBB/hari oral selama 14 hari",
+    "vignette": "Anak perempuan usia 4 tahun dibawa oleh ibunya ke puskesmas dengan keluhan batuk berat yang semakin memberat sejak 3 minggu. Batuk terjadi dalam serangan beruntun yang diikuti tarikan napas panjang bernada tinggi dan sering disertai muntah setelah batuk. Di antara serangan batuk anak tampak aktif dan dapat bermain. Riwayat imunisasi dasar tidak lengkap. Pemeriksaan fisik ditemukan perdarahan subkonjungtiva bilateral. Darah tepi menunjukkan leukositosis 25.000/mm³ dengan limfositosis absolut. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amoksisilin 50 mg/kgBB/hari oral selama 7 hari",
+        "note": "Pilihan ini merupakan antibiotik golongan penisilin yang efektif untuk infeksi saluran napas bakteri seperti pneumonia dan otitis media. Amoksisilin tidak memiliki aktivitas yang memadai terhadap B. pertussis dan bukan terapi yang direkomendasikan untuk pertusis."
+      },
+      {
+        "key": "B",
+        "text": "Kotrimoksazol 8 mg TMP/kgBB/hari oral selama 14 hari",
+        "note": "Pilihan ini merupakan agen alternatif yang hanya digunakan pada pasien usia 2 bulan ke atas yang alergi terhadap makrolid, tidak dapat menoleransi makrolid, atau terinfeksi strain B. pertussis yang resisten makrolid. Kotrimoksazol bukan lini pertama dan dikontraindikasikan pada bayi di bawah 2 bulan karena risiko kernikterus."
+      },
+      {
+        "key": "C",
+        "text": "Doksisiklin 2x100 mg oral selama 7 hari",
+        "note": "Pilihan ini merupakan antibiotik golongan tetrasiklin yang dikontraindikasikan pada anak di bawah 8 tahun karena menyebabkan diskolorasi permanen pada gigi dan gangguan pertumbuhan tulang. Pada kasus ini pasien berusia 4 tahun sehingga doksisiklin tidak boleh diberikan."
+      },
+      {
+        "key": "D",
+        "text": "Eritromisin 40-50 mg/kgBB/hari oral selama 14 hari",
+        "note": "Tepat: Pasien menunjukkan gambaran pertusis (batuk rejan), ditandai dengan batuk paroksismal beruntun diikuti inspiratory whoop, muntah pascabatuk, perdarahan subkonjungtiva akibat batuk hebat berulang, dan "
+      },
+      {
+        "key": "E",
+        "text": "Sefadroksil 30 mg/kgBB/hari oral selama 10 hari",
+        "note": "Pilihan ini merupakan antibiotik golongan sefalosporin generasi pertama yang digunakan untuk infeksi kulit dan saluran kemih. Sefalosporin tidak memiliki aktivitas terhadap B. pertussis dan tidak termasuk dalam regimen terapi pertusis."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Eritromisin 40-50 mg/kgBB/hari oral selama 14 hari",
+    "explanation": "Pasien menunjukkan gambaran pertusis (batuk rejan), ditandai dengan batuk paroksismal beruntun diikuti inspiratory whoop, muntah pascabatuk, perdarahan subkonjungtiva akibat batuk hebat berulang, dan leukositosis dengan limfositosis absolut. Riwayat imunisasi tidak lengkap meningkatkan kerentanan terhadap infeksi Bordetella pertussis. Eritromisin merupakan antibiotik golongan makrolid yang menjadi terapi lini pertama untuk pertusis pada anak usia 1 bulan ke atas. Dosis yang direkomendasikan adalah 40-50 mg/kgBB/hari (maksimal 2 g/hari) dibagi dalam 4 dosis selama 14 hari. Eritromisin bekerja dengan menghambat sintesis protein bakteri melalui pengikatan pada subunit 50S ribosom. Pada fase paroksismal seperti kasus ini, eritromisin terutama berperan mengeliminasi B. pertussis dari nasofaring untuk memutus rantai penularan, meskipun efeknya terhadap perbaikan gejala batuk lebih terbatas karena kerusakan epitel respiratorik sudah terjadi. Makrolid lain yang juga direkomendasikan meliputi azitromisin (10 mg/kgBB/hari selama 5 hari) dan klaritromisin (15 mg/kgBB/hari selama 7 hari). Pada bayi di bawah 1 bulan, azitromisin lebih dipilih dibanding eritromisin karena eritromisin pada kelompok usia ini berisiko menyebabkan infantile hypertrophic pyloric stenosis (IHPS).",
+    "pearl": "Pasien menunjukkan gambaran pertusis (batuk rejan), ditandai dengan batuk paroksismal beruntun diikuti inspiratory whoop, muntah pascabatuk, perdarahan subkonjungtiva akibat batuk hebat berulang, dan leukositosis dengan limfositosis absolut."
+  },
+  {
+    "id": "ank-003",
+    "stase": "Anak",
+    "topic": "DPT",
+    "vignette": "Anak laki-laki usia 3 tahun dibawa ke IGD oleh ibunya dengan keluhan batuk berat yang semakin memberat sejak 3 minggu. Batuk terjadi dalam serangan beruntun diikuti tarikan napas panjang bernada tinggi dan muntah setelah batuk. Di antara episode batuk anak tampak aktif. Riwayat imunisasi dasar tidak lengkap. Pemeriksaan fisik ditemukan perdarahan subkonjungtiva bilateral. Darah tepi menunjukkan leukositosis 38.000/mm³ dengan limfositosis absolut. Apakah vaksin yang dapat mencegah kondisi pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "PCV",
+        "note": "Pilihan ini merupakan vaksin konjugat yang mencegah infeksi Streptococcus pneumoniae invasif seperti pneumonia, meningitis, dan otitis media. Pneumonia pneumokokus menunjukkan gambaran demam tinggi dengan batuk produktif dan konsolidasi paru, bukan batuk paroksismal dengan limfositosis."
+      },
+      {
+        "key": "B",
+        "text": "IPV",
+        "note": "Pilihan ini merupakan vaksin polio inaktif yang mencegah poliomielitis akibat infeksi poliovirus. Poliomielitis bermanifestasi sebagai paralisis flaksid akut, bukan gejala respiratorik."
+      },
+      {
+        "key": "C",
+        "text": "MMR",
+        "note": "Pilihan ini merupakan vaksin hidup yang dilemahkan untuk mencegah measles, mumps, dan rubela. Ketiga penyakit tersebut tidak menimbulkan batuk paroksismal. Campak dapat disertai batuk namun dominan dengan gambaran demam tinggi, ruam makulopapular, dan Koplik spot."
+      },
+      {
+        "key": "D",
+        "text": "DPT",
+        "note": "Tepat: Pasien menunjukkan gambaran pertusis (batuk rejan), ditandai dengan batuk paroksismal beruntun diikuti inspiratory whoop bernada tinggi, muntah pascabatuk, dan riwayat imunisasi tidak lengkap. Penyaki"
+      },
+      {
+        "key": "E",
+        "text": "BCG",
+        "note": "Pilihan ini merupakan vaksin hidup yang dilemahkan dari Mycobacterium bovis untuk mencegah tuberkulosis, terutama bentuk berat seperti TB milier dan meningitis TB pada anak. TB paru pada anak umumnya menunjukkan batuk kronik dengan demam subfebris dan penurunan berat badan, bukan batuk paroksismal dengan whoop dan limfositosis seperti pada kasus ini."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "DPT",
+    "explanation": "Pasien menunjukkan gambaran pertusis (batuk rejan), ditandai dengan batuk paroksismal beruntun diikuti inspiratory whoop bernada tinggi, muntah pascabatuk, dan riwayat imunisasi tidak lengkap. Penyakit ini disebabkan oleh Bordetella pertussis. Perdarahan subkonjungtiva pada kasus ini terjadi akibat peningkatan tekanan vena secara berulang selama episode batuk paroksismal yang hebat. Leukositosis dengan limfositosis absolut merupakan temuan laboratorium khas pada pertusis karena toksin pertusis menghambat migrasi limfosit dari aliran darah ke jaringan sehingga limfosit terakumulasi di sirkulasi. Pertusis dapat dicegah dengan vaksin DPT yang mengandung komponen Bordetella pertussis (baik whole-cell maupun aselular) bersama toksoid difteri dan tetanus. Dalam program imunisasi nasional Indonesia, DPT diberikan sebagai imunisasi dasar pada usia 2, 3, dan 4 bulan dengan booster pada usia 18 bulan.",
+    "pearl": "Pasien menunjukkan gambaran pertusis (batuk rejan), ditandai dengan batuk paroksismal beruntun diikuti inspiratory whoop bernada tinggi, muntah pascabatuk, dan riwayat imunisasi tidak lengkap."
+  },
+  {
+    "id": "ank-004",
+    "stase": "Anak",
+    "topic": "Case-control",
+    "vignette": "Seorang dokter ingin mengetahui hubungan antara riwayat vaksinasi BCG dan kejadian TB paru pada orang dewasa. Peneliti mengidentifikasi 50 pasien TB paru yang berobat di poli paru RS sebagai kelompok kasus dan 50 orang tanpa TB paru dari populasi sekitar sebagai kelompok kontrol. Riwayat vaksinasi BCG pada kedua kelompok ditelusuri melalui anamnesis dan pemeriksaan skar BCG. Apakah jenis desain penelitian yang paling tepat menggambarkan penelitian ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kohort prospektif",
+        "note": "Pilihan ini mengelompokkan subjek berdasarkan status paparan (sudah vaksinasi BCG vs. belum), kemudian mengikuti mereka ke depan untuk mengamati siapa yang terkena TB. Pada penelitian ini pengelompokan dimulai dari status penyakit (sakit vs. sehat), bukan dari status vaksinasi."
+      },
+      {
+        "key": "B",
+        "text": "Cross-sectional",
+        "note": "Pilihan ini mengukur paparan dan outcome secara bersamaan pada satu titik waktu tanpa menelusuri riwayat. Tidak ada pengelompokan kasus dan kontrol terlebih dahulu."
+      },
+      {
+        "key": "C",
+        "text": "Kohort retrospektif",
+        "note": "Pilihan ini juga mengelompokkan berdasarkan paparan, namun seluruh data diambil dari rekam medis yang sudah ada. Meskipun sama-sama melihat data ke belakang, perbedaannya dengan case-control terletak pada titik awal: kohort retrospektif dimulai dari paparan, case-control dimulai dari outcome."
+      },
+      {
+        "key": "D",
+        "text": "Uji klinis acak",
+        "note": "Pilihan ini merupakan desain eksperimental di mana peneliti secara acak memberikan intervensi (misalnya vaksinasi vs. plasebo) kepada subjek. Pada penelitian ini tidak ada intervensi yang diberikan; peneliti hanya mengamati paparan yang sudah terjadi secara alamiah."
+      },
+      {
+        "key": "E",
+        "text": "Case-control",
+        "note": "Tepat: Penelitian ini merupakan case-control. Peneliti memulai dari outcome: mengidentifikasi kelompok yang sudah sakit TB paru (kasus) dan kelompok yang tidak sakit (kontrol), kemudian menelusuri riwayat pa"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Case-control",
+    "explanation": "Penelitian ini merupakan case-control. Peneliti memulai dari outcome: mengidentifikasi kelompok yang sudah sakit TB paru (kasus) dan kelompok yang tidak sakit (kontrol), kemudian menelusuri riwayat paparan (vaksinasi BCG) ke belakang. Arah penelitian dari outcome menuju paparan merupakan ciri utama desain case-control. Ukuran asosiasi yang dihasilkan oleh studi case-control adalah odds ratio (OR), bukan risiko relatif (RR). Hal ini karena peneliti tidak mengikuti subjek dari awal paparan sehingga tidak dapat menghitung insidensi penyakit secara langsung.",
+    "pearl": "Penelitian ini merupakan case-control.",
+    "image": "images/aug26-p160-1.jpg"
+  },
+  {
+    "id": "ank-005",
+    "stase": "Anak",
+    "topic": "Omfalitis",
+    "vignette": "Bayi laki-laki, usia 7 hari, lahir di rumah ditolong oleh dukun beranak, dibawa ke puskesmas oleh ibunya karena tali pusat berbau busuk sejak 2 hari. Bayi tampak rewel dan malas menyusu. Suhu 38.5°C. Pemeriksaan fisik ditemukan kulit di sekitar umbilikus eritema, edema, teraba hangat, dan meluas ke dinding abdomen. Tampak keluar cairan purulen berbau busuk dari pangkal tali pusat. Tidak ditemukan penonjolan massa maupun usus yang terekspos pada regio umbilikal. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gastroschisis",
+        "note": "Pilihan ini merupakan defek dinding abdomen kongenital di lateral kanan umbilikus di mana usus terekspos langsung tanpa membran pelindung. Kondisi ini juga teridentifikasi saat lahir, bukan muncul pada hari ketujuh dengan tanda infeksi. Pada kasus ini secara tegas tidak ditemukan usus yang terekspos."
+      },
+      {
+        "key": "B",
+        "text": "Omfalitis",
+        "note": "Tepat: Pasien menunjukkan gambaran omfalitis, ditandai dengan eritema periumbilikal yang meluas ke dinding abdomen, edema, cairan purulen berbau busuk dari pangkal tali pusat, dan demam pada neonatus yang la"
+      },
+      {
+        "key": "C",
+        "text": "Hernia umbilikalis",
+        "note": "Pilihan ini merupakan penonjolan usus melalui defek fasia pada cincin umbilikal yang tertutup oleh kulit normal. Tampak sebagai benjolan lunak yang membesar saat menangis dan dapat direduksi secara manual. Tidak disertai tanda inflamasi maupun cairan purulen."
+      },
+      {
+        "key": "D",
+        "text": "Omfalokel",
+        "note": "Pilihan ini merupakan defek dinding abdomen kongenital di garis tengah di mana organ visera (usus, hepar) herniasi melalui cincin umbilikal dan dibungkus oleh membran yang terdiri dari peritoneum dan amnion. Teridentifikasi saat lahir sebagai massa yang tertutup membran, bukan sebagai infeksi dengan eritema dan cairan purulen."
+      },
+      {
+        "key": "E",
+        "text": "Granuloma umbilikal",
+        "note": "Pilihan ini merupakan jaringan granulasi berlebihan yang tumbuh pada dasar tunggul umbilikal setelah tali pusat lepas, tampak sebagai nodul merah muda lembab yang dapat mengeluarkan cairan serosa. Tidak disertai eritema periumbilikal yang meluas, cairan purulen, maupun demam karena bukan merupakan proses infeksi."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Omfalitis",
+    "explanation": "Pasien menunjukkan gambaran omfalitis, ditandai dengan eritema periumbilikal yang meluas ke dinding abdomen, edema, cairan purulen berbau busuk dari pangkal tali pusat, dan demam pada neonatus yang lahir di rumah dengan perawatan tali pusat non-steril. Omfalitis merupakan infeksi bakteri pada sisa tali pusat dan jaringan sekitarnya, paling sering disebabkan oleh Staphylococcus aureus, Streptococcus pyogenes, dan bakteri Gram negatif. Faktor risiko utama pada kasus ini adalah persalinan di rumah dengan pemotongan tali pusat yang tidak steril. Eritema yang meluas ke dinding abdomen menandakan selulitis periumbilikal dan meningkatkan risiko komplikasi berupa fasciitis nekrotikans, peritonitis, serta sepsis neonatal yang mengancam nyawa.",
+    "pearl": "Pasien menunjukkan gambaran omfalitis, ditandai dengan eritema periumbilikal yang meluas ke dinding abdomen, edema, cairan purulen berbau busuk dari pangkal tali pusat, dan demam pada neonatus yang lahir di rumah dengan perawatan tali pusat non-steril."
+  },
+  {
+    "id": "ank-006",
+    "stase": "Anak",
+    "topic": "Penurunan tekanan onkotik plasma",
+    "vignette": "Anak laki-laki usia 4 tahun dibawa ke IGD oleh ibunya dengan keluhan bengkak di seluruh tubuh sejak 1 minggu. Bengkak awalnya tampak di kelopak mata saat bangun tidur, kemudian meluas ke perut dan kedua tungkai. Pemeriksaan fisik didapatkan TD 100/60 mmHg, HR 110 kali/menit, edema palpebra bilateral, asites, dan edema pitting pada kedua tungkai. Hasil laboratorium menunjukkan albumin serum 1,8 g/dL, kolesterol total 380 mg/dL, dan urinalisis protein (+4) tanpa hematuria. Apakah mekanisme yang mendasari terjadinya edema pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Peningkatan tekanan hidrostatik kapiler",
+        "note": "Pilihan ini merupakan mekanisme edema pada gagal jantung kongestif dan kelebihan cairan intravaskular. Pada gagal jantung, peningkatan tekanan vena sentral diteruskan secara retrograd ke kapiler sehingga mendorong cairan keluar ke interstitium. Pada sindrom nefrotik, volume intravaskular justru cenderung berkurang akibat kebocoran albumin, bukan meningkat."
+      },
+      {
+        "key": "B",
+        "text": "Retensi natrium dan air primer",
+        "note": "Pilihan ini merupakan mekanisme edema pada sindrom nefritik dan glomerulonefritis akut, di mana kerusakan glomerulus menyebabkan penurunan laju filtrasi glomerulus sehingga natrium dan air tertahan secara langsung. Pada sindrom nefrotik, laju filtrasi glomerulus umumnya masih normal dan retensi natrium terjadi secara sekunder akibat aktivasi RAAS sebagai kompensasi terhadap hipovolemia."
+      },
+      {
+        "key": "C",
+        "text": "Penurunan tekanan onkotik plasma",
+        "note": "Tepat: Pasien menunjukkan gambaran sindrom nefrotik, ditandai dengan edema anasarka, proteinuria nefrotik (+4), hipoalbuminemia (1,8 g/dL), dan hiperkolesterolemia. Pada anak usia 1-8 tahun, penyebab terseri"
+      },
+      {
+        "key": "D",
+        "text": "Obstruksi aliran limfatik",
+        "note": "Pilihan ini merupakan mekanisme limfedema, yang biasanya bersifat non-pitting dan asimetris. Penyebabnya antara lain filariasis, pascalimfadenektomi, atau keganasan. Edema pada kasus ini bersifat pitting, generalisata, dan simetris, yang tidak sesuai dengan obstruksi limfatik."
+      },
+      {
+        "key": "E",
+        "text": "Peningkatan permeabilitas kapiler",
+        "note": "Pilihan ini merupakan mekanisme edema pada kondisi inflamasi sistemik seperti sepsis, anafilaksis, dan luka bakar. Mediator inflamasi seperti histamin dan sitokin menyebabkan pelebaran gap junction antar sel endotel sehingga protein dan cairan bocor ke interstitium. Pada sindrom nefrotik, kebocoran terjadi di membran glomerulus, bukan di kapiler sistemik."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Penurunan tekanan onkotik plasma",
+    "explanation": "Pasien menunjukkan gambaran sindrom nefrotik, ditandai dengan edema anasarka, proteinuria nefrotik (+4), hipoalbuminemia (1,8 g/dL), dan hiperkolesterolemia. Pada anak usia 1-8 tahun, penyebab tersering adalah minimal change disease. Mekanisme utama edema pada sindrom nefrotik adalah penurunan tekanan onkotik plasma. Kerusakan pada membran filtrasi glomerulus menyebabkan hilangnya albumin dalam jumlah besar melalui urin (proteinuria nefrotik). Albumin merupakan protein plasma utama yang mempertahankan tekanan onkotik intravaskular. Ketika kadar albumin turun di bawah 2,5 g/dL, tekanan onkotik tidak cukup untuk menahan cairan di dalam pembuluh darah. Akibatnya cairan berpindah dari kompartemen intravaskular ke interstitium, menyebabkan edema yang dimulai dari jaringan longgar (periorbital) dan kemudian menjadi generalisata. Perpindahan cairan ke interstitium juga menurunkan volume intravaskular efektif, yang mengaktivasi sistem renin-angiotensin-aldosteron (RAAS) dan hormon antidiuretik (ADH). Aktivasi ini menyebabkan retensi natrium dan air di tubulus ginjal. Namun retensi natrium dan air pada konteks ini merupakan mekanisme kompensasi sekunder terhadap hipovolemia, bukan penyebab primer edema.",
+    "pearl": "Pasien menunjukkan gambaran sindrom nefrotik, ditandai dengan edema anasarka, proteinuria nefrotik (+4), hipoalbuminemia (1,8 g/dL), dan hiperkolesterolemia."
+  },
+  {
+    "id": "ank-007",
+    "stase": "Anak",
+    "topic": "Specific protection",
+    "vignette": "Seorang ibu membawa anak perempuannya yang berusia 9 bulan ke puskesmas untuk imunisasi campak sesuai jadwal. Dokter melakukan anamnesis dan pemeriksaan fisik, didapatkan anak dalam kondisi sehat tanpa kontraindikasi. Dokter kemudian memberikan vaksin campak kepada anak tersebut. Tindakan dokter termasuk dalam tingkat pencegahan apa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rehabilitation",
+        "note": "Pilihan ini merupakan upaya memulihkan fungsi optimal dan reintegrasi sosial bagi individu yang telah mengalami kecacatan atau penurunan fungsi akibat penyakit. Tidak ada penyakit maupun disabilitas pada kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Early diagnosis and prompt treatment",
+        "note": "Pilihan ini merupakan pencegahan sekunder yang bertujuan mendeteksi penyakit pada fase awal atau asimtomatik melalui skrining. Anak pada kasus ini dalam kondisi sehat dan pemeriksaan fisik dilakukan untuk menilai kelayakan vaksinasi, bukan untuk mendeteksi penyakit."
+      },
+      {
+        "key": "C",
+        "text": "Disability limitation",
+        "note": "Pilihan ini merupakan upaya membatasi kecacatan atau komplikasi lebih lanjut pada pasien yang sudah terdiagnosis suatu penyakit dan sedang menjalani pengobatan. Tidak sesuai karena anak dalam kondisi sehat."
+      },
+      {
+        "key": "D",
+        "text": "Health promotion",
+        "note": "Pilihan ini mencakup edukasi dan penyampaian informasi kesehatan yang bertujuan meningkatkan pengetahuan dan kesadaran individu, misalnya konseling tentang manfaat imunisasi. Pada kasus ini dokter sudah melampaui tahap edukasi dan langsung memberikan vaksin, sehingga tingkat pencegahannya bukan lagi health promotion."
+      },
+      {
+        "key": "E",
+        "text": "Specific protection",
+        "note": "Tepat: Tindakan dokter pada kasus ini termasuk dalam specific protection, yaitu tingkat kedua dalam pencegahan primer menurut klasifikasi Leavell dan Clark. Dokter melakukan pemberian vaksin campak, yang mer"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Specific protection",
+    "explanation": "Tindakan dokter pada kasus ini termasuk dalam specific protection, yaitu tingkat kedua dalam pencegahan primer menurut klasifikasi Leavell dan Clark. Dokter melakukan pemberian vaksin campak, yang merupakan intervensi langsung untuk memberikan kekebalan terhadap agen penyakit tertentu pada individu yang masih sehat. Anamnesis dan pemeriksaan fisik yang dilakukan sebelumnya bertujuan memastikan anak layak divaksinasi, bukan sebagai upaya deteksi penyakit. Begitu vaksin diberikan, tubuh anak memperoleh perlindungan imunologis terhadap virus campak, sehingga tindakan ini memenuhi definisi specific protection: intervensi yang ditujukan langsung untuk mencegah penyakit tertentu pada individu yang belum sakit.",
+    "pearl": "Tindakan dokter pada kasus ini termasuk dalam specific protection, yaitu tingkat kedua dalam pencegahan primer menurut klasifikasi Leavell dan Clark."
+  },
+  {
+    "id": "ank-008",
+    "stase": "Anak",
+    "topic": "Pengukuran kadar vitamin B12 serum",
+    "vignette": "Seorang anak laki-laki berusia 10 bulan dibawa ibunya ke puskesmas dengan keluhan tampak pucat dan lemas sejak 1 bulan terakhir. Pasien juga tampak kurang aktif dan mengalami penurunan nafsu makan. Riwayat menunjukkan pasien mendapat ASI eksklusif selama 6 bulan, dan saat ini mengonsumsi MPASI berupa bubur beras dan sayuran tanpa tambahan lauk pauk. Ibu pasien diketahui merupakan seorang vegetarian. Pada pemeriksaan fisik didapatkan konjungtiva anemis, sklera ikterik ringan, dan glositis (lidah tampak kemerahan, licin, dan membesar). Hasil pemeriksaan darah menunjukkan Hb 7,5 g/dL, MCV 112 fL, dan MCH 38 pg. Pada apusan darah tepi ditemukan makro-ovalosit dan neutrofil hipersegmen. Pemeriksaan kimia darah menunjukkan peningkatan kadar LDH dan bilirubin indirek. Apakah pemeriksaan penunjang yang paling spesifik untuk menegakkan diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pengukuran kadar vitamin B12 serum",
+        "note": "Tepat: Pasien ini menunjukkan gejala anemia, sklera ikterik ringan, dan glossitis dengan gambaran makrositik serta neutrofil hipersegmen, yang merupakan gambaran dari anemia megaloblastik akibat defisiensi v"
+      },
+      {
+        "key": "B",
+        "text": "Pemeriksaan kadar besi serum (SI) dan TIBC",
+        "note": "Pilihan ini digunakan untuk mengevaluasi status besi tubuh pada kecurigaan anemia defisiensi besi atau anemia akibat penyakit kronis. Kedua kondisi tersebut memberikan gambaran mikrositik atau normositik."
+      },
+      {
+        "key": "C",
+        "text": "Pemeriksaan elektroforesis hemoglobin",
+        "note": "Pilihan ini merupakan pemeriksaan penunjang untuk mendiagnosis hemoglobinopati seperti talasemia. Talasemia ditandai dengan anemia mikrositik hipokrom, bukan makrositik dengan neutrofil hipersegmen."
+      },
+      {
+        "key": "D",
+        "text": "Pemeriksaan kadar feritin serum",
+        "note": "Pilihan ini merupakan penanda simpanan besi tubuh untuk mendiagnosis anemia defisiensi besi. Pada anemia megaloblastik tanpa komorbiditas lain, kadar feritin serum umumnya normal atau meningkat."
+      },
+      {
+        "key": "E",
+        "text": "Pengukuran kadar asam folat serum",
+        "note": "Pilihan ini digunakan untuk mendiagnosis defisiensi folat, yang juga menyebabkan anemia megaloblastik namun tidak berhubungan dengan riwayat ibu vegetarian karena folat banyak ditemukan pada sayuran hijau yang dikonsumsi pasien."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Pengukuran kadar vitamin B12 serum",
+    "explanation": "Pasien ini menunjukkan gejala anemia, sklera ikterik ringan, dan glossitis dengan gambaran makrositik serta neutrofil hipersegmen, yang merupakan gambaran dari anemia megaloblastik akibat defisiensi vitamin B12. Kondisi ini terjadi karena pasien mendapat ASI eksklusif dari ibu yang merupakan seorang vegetarian tanpa konsumsi lauk pauk sumber hewani yang mengandung kobalamin. Defisiensi vitamin B12 mengganggu sintesis DNA yang berdampak pada sel-sel dengan laju replikasi tinggi. Manifestasi klinis dan laboratorium pada pasien ini terjadi akibat gangguan sintesis DNA dan hematopoiesis tidak efektif: • Glossitis terjadi karena gangguan regenerasi sel epitel mukosa lidah yang cepat membelah, menyebabkan atrofi papila lidah sehingga tampak licin dan kemerahan. • Sklera ikterik ringan, peningkatan bilirubin indirek, dan peningkatan LDH merupakan konsekuensi dari hemolisis intramedular akibat destruksi prekursor eritrosit yang abnormal di sumsum tulang. • Makro-ovalosit dan neutrofil hipersegmen pada apusan darah tepi terbentuk akibat asinkronisasi maturasi inti dan sitoplasma sel darah selama proses hematopoiesis. Pengukuran kadar vitamin B12 serum merupakan modalitas terbaik untuk mengonfirmasi etiologi defisiensi kobalamin pada kasus ini.",
+    "pearl": "Pasien ini menunjukkan gejala anemia, sklera ikterik ringan, dan glossitis dengan gambaran makrositik serta neutrofil hipersegmen, yang merupakan gambaran dari anemia megaloblastik akibat defisiensi vitamin B12.",
+    "image": "images/aug26-p285-1.jpg"
   }
 ]

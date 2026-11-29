@@ -1,0 +1,265 @@
+[
+  {
+    "id": "bed-051",
+    "stase": "Bedah",
+    "topic": "Massa apendiks",
+    "vignette": "Laki-laki, usia 30 tahun, datang ke IGD dengan keluhan nyeri perut kanan bawah sejak 5 hari. Awalnya nyeri dirasakan di ulu hati kemudian berpindah ke kanan bawah. Pasien sudah berobat ke klinik dan diberikan antibiotik oral namun keluhan tidak membaik. PF menunjukkan suhu 37,8°C, nyeri tekan RLQ dengan teraba massa berukuran sekitar 6 cm, konsistensi kenyal, batas tegas, fluktuasi (+). Tidak ditemukan defans muskuler atau nyeri tekan lepas pada kuadran lain. Leukosit 9.500/µL. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Karsinoma sekum",
+        "note": "Pilihan ini dapat bermanifestasi sebagai massa di RLQ, namun biasanya ditemukan pada usia yang lebih tua dengan perjalanan kronik berupa perubahan pola BAB, anemia defisiensi besi, atau penurunan berat badan. Tidak didahului oleh riwayat nyeri migrasi khas apendisitis."
+      },
+      {
+        "key": "B",
+        "text": "Perforasi apendiks dengan peritonitis generalisata",
+        "note": "Pilihan ini terjadi bila apendiks yang ruptur tidak dibungkus oleh jaringan sekitar sehingga isi infeksi menyebar ke rongga peritoneum. Gambaran klinisnya berupa defans muskuler difus, nyeri seluruh abdomen, dan tanda sepsis, yang tidak ditemukan pada kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Apendisitis akut",
+        "note": "Pilihan ini ditandai dengan nyeri RLQ, McBurney sign (+), dan leukositosis, namun belum terbentuk massa yang teraba pada palpasi. Apendisitis akut umumnya terjadi dalam 24-72 jam pertama sebelum berkembang menjadi komplikasi."
+      },
+      {
+        "key": "D",
+        "text": "Abses psoas",
+        "note": "Pilihan ini merupakan kumpulan pus di dalam otot psoas yang ditandai dengan nyeri pinggang atau lipat paha, psoas sign positif (nyeri saat ekstensi panggul), dan postur fleksi panggul. Massa pada abses psoas terletak lebih ke retroperitoneal, bukan di RLQ anterior seperti pada kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Massa apendiks",
+        "note": "Tepat: Pasien menunjukkan gambaran massa apendiks, yaitu komplikasi apendisitis yang terjadi ketika proses inflamasi berlangsung beberapa hari dan kemudian dibungkus (walled off) oleh omentum serta usus di s"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Massa apendiks",
+    "explanation": "Pasien menunjukkan gambaran massa apendiks, yaitu komplikasi apendisitis yang terjadi ketika proses inflamasi berlangsung beberapa hari dan kemudian dibungkus (walled off) oleh omentum serta usus di sekitarnya, membentuk massa yang teraba di RLQ. Riwayat nyeri yang bermula di epigastrium lalu berpindah ke kanan bawah merupakan gambaran khas migrasi nyeri apendisitis, sementara durasi 5 hari memberi waktu cukup untuk pembentukan massa. Temuan massa fluktuatif menunjukkan bahwa proses telah berkembang menjadi abses periapendiks yang terlokalisir. Leukosit yang tidak tinggi dan tidak adanya tanda peritonitis pada kuadran lain mendukung bahwa proses infeksi sudah terkontainasi oleh reaksi jaringan sekitar. Tata laksana pada kondisi ini adalah drainase abses (perkutan atau bedah) disertai antibiotik, diikuti interval appendectomy setelah 6-8 minggu.",
+    "pearl": "Pasien menunjukkan gambaran massa apendiks, yaitu komplikasi apendisitis yang terjadi ketika proses inflamasi berlangsung beberapa hari dan kemudian dibungkus (walled off) oleh omentum serta usus di sekitarnya, membentuk massa yang teraba di RLQ."
+  },
+  {
+    "id": "bed-052",
+    "stase": "Bedah",
+    "topic": "Nefrolitiasis dekstra",
+    "vignette": "Laki-laki, usia 42 tahun, seorang sopir bus antarkota, datang ke IGD dengan keluhan nyeri pinggang kanan yang menjalar ke lipat paha kanan sejak 6 jam. Nyeri bersifat kolik dan hilang timbul. Pasien mengaku jarang minum air selama bekerja. Pemeriksaan fisik ditemukan nyeri ketok CVA kanan (+) dan nyeri tekan regio flank kanan. Dilakukan pemeriksaan foto polos abdomen dengan hasil sebagai berikut. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hidronefrosis dekstra",
+        "note": "Pilihan ini merupakan dilatasi sistem pelviokalises akibat obstruksi aliran urin dan bukan diagnosis primer, melainkan komplikasi dari obstruksi seperti nefrolitiasis. Evaluasi hidronefrosis dilakukan dengan USG yang menunjukkan dilatasi kalises, bukan dengan foto polos abdomen."
+      },
+      {
+        "key": "B",
+        "text": "Pielonefritis akut dekstra",
+        "note": "Pilihan ini juga menimbulkan nyeri ketok CVA (+), namun disertai demam tinggi, menggigil, dan gejala sistemik. Pemeriksaan urinalisis menunjukkan leukosituria dan bakteriuria, serta tidak ditemukan bayangan radioopak pada foto polos abdomen."
+      },
+      {
+        "key": "C",
+        "text": "Tumor ginjal dekstra",
+        "note": "Pilihan ini pada umumnya muncul dengan hematuria tanpa nyeri sebagai keluhan utama, dan dapat disertai massa pada flank yang teraba saat palpasi. Nyeri kolik yang hilang timbul dengan penjalaran ke lipat paha bukan gambaran khas tumor ginjal."
+      },
+      {
+        "key": "D",
+        "text": "Nefrolitiasis dekstra",
+        "note": "Tepat: Pasien menunjukkan gambaran nefrolitiasis dekstra, ditandai dengan nyeri kolik pada pinggang kanan yang menjalar ke lipat paha, nyeri ketok CVA (+), dan bayangan radioopak pada foto polos abdomen di p"
+      },
+      {
+        "key": "E",
+        "text": "Apendisitis akut",
+        "note": "Pilihan ini ditandai oleh nyeri yang berpindah dari periumbilikal ke RLQ, disertai tanda McBurney (+) dan Rovsing (+). Pada apendiks retrosekal, nyeri dapat dirasakan di flank kanan, namun tidak disertai nyeri kolik menjalar ke lipat paha dan tidak menunjukkan bayangan radioopak pada foto polos abdomen."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Nefrolitiasis dekstra",
+    "explanation": "Pasien menunjukkan gambaran nefrolitiasis dekstra, ditandai dengan nyeri kolik pada pinggang kanan yang menjalar ke lipat paha, nyeri ketok CVA (+), dan bayangan radioopak pada foto polos abdomen di proyeksi ginjal kanan. Nyeri kolik terjadi akibat spasme ureter saat batu bergerak atau menyumbat aliran urin, dan penjalaran ke lipat paha mengikuti dermatom persarafan ureter (T11-L2). Faktor risiko pada pasien ini adalah asupan cairan yang kurang selama bekerja sebagai sopir jarak jauh. Dehidrasi kronik meningkatkan konsentrasi kalsium, oksalat, dan asam urat dalam urin sehingga mempermudah pembentukan kristal. Batu kalsium oksalat merupakan jenis yang paling sering ditemukan dan bersifat radioopak pada foto polos abdomen.",
+    "pearl": "Pasien menunjukkan gambaran nefrolitiasis dekstra, ditandai dengan nyeri kolik pada pinggang kanan yang menjalar ke lipat paha, nyeri ketok CVA (+), dan bayangan radioopak pada foto polos abdomen di proyeksi ginjal kanan.",
+    "image": "images/aug26-p217-1.jpg"
+  },
+  {
+    "id": "bed-053",
+    "stase": "Bedah",
+    "topic": "Perikardiosentesis",
+    "vignette": "Laki-laki, usia 37 tahun, dibawa ke IGD dengan sesak napas sejak 2 jam setelah kecelakaan sepeda motor. Pasien mengalami benturan hebat pada dada saat terlempar dari kendaraan. Pemeriksaan fisik: compos mentis, tampak gelisah, TD 78/56 mmHg, HR 130 kali/menit, RR 28 kali/menit. Ditemukan peningkatan JVP dan bunyi jantung menjauh. EKG menunjukkan sinus takikardi dengan electrical alternans. Foto toraks pasien ditunjukkan pada gambar berikut. Apakah tindakan selanjutnya yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Resusitasi cairan kristaloid",
+        "note": "Pilihan ini merupakan langkah awal pada syok hipovolemik. Pada tamponade, pemberian cairan cepat dapat sementara meningkatkan preload, namun bukan tindakan definitif karena tidak mengatasi kompresi ekstrinsik pada jantung."
+      },
+      {
+        "key": "B",
+        "text": "Pemberian dobutamin drip",
+        "note": "Pilihan ini merupakan inotropik yang digunakan pada syok kardiogenik akibat kegagalan pompa jantung. Pada tamponade, kontraktilitas miokardium tidak terganggu; masalah utamanya adalah restriksi pengisian diastolik oleh cairan perikardium."
+      },
+      {
+        "key": "C",
+        "text": "Pemasangan chest tube sinistra",
+        "note": "Pilihan ini merupakan tindakan untuk tension pneumothorax atau hemothorax. Tension pneumothorax juga menyebabkan hipotensi dan peningkatan JVP, namun ditandai dengan deviasi trakea, hilangnya suara napas unilateral, dan hipersonor pada perkusi, bukan water bottle sign pada foto toraks."
+      },
+      {
+        "key": "D",
+        "text": "Perikardiosentesis",
+        "note": "Tepat: Pasien menunjukkan gambaran tamponade jantung pasca trauma tumpul dada, dengan trias Beck: hipotensi (TD 78/56 mmHg), peningkatan JVP, dan bunyi jantung menjauh. Kondisi ini terjadi akibat akumulasi d"
+      },
+      {
+        "key": "E",
+        "text": "Pemberian norepinefrin drip",
+        "note": "Pilihan ini merupakan vasopresor lini pertama pada syok distributif seperti syok septik. Peningkatan resistensi vaskular perifer tidak mengatasi obstruksi mekanik pada tamponade jantung."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Perikardiosentesis",
+    "explanation": "Pasien menunjukkan gambaran tamponade jantung pasca trauma tumpul dada, dengan trias Beck: hipotensi (TD 78/56 mmHg), peningkatan JVP, dan bunyi jantung menjauh. Kondisi ini terjadi akibat akumulasi darah di rongga perikardium yang menekan jantung dan menghambat pengisian diastolik. Foto toraks menunjukkan siluet jantung yang membesar dan berbentuk globular, dikenal sebagai water bottle sign. Gambaran ini terjadi karena akumulasi cairan di rongga perikardium yang memperluas batas jantung secara simetris ke segala arah. EKG menunjukkan electrical alternans, yaitu variasi amplitudo kompleks QRS yang berselang-seling akibat jantung berayun di dalam cairan perikardium. Perikardiosentesis merupakan tindakan emergensi untuk mengevakuasi cairan dari rongga perikardium, mengembalikan pengisian diastolik, dan memperbaiki curah jantung.",
+    "pearl": "Pasien menunjukkan gambaran tamponade jantung pasca trauma tumpul dada, dengan trias Beck: hipotensi (TD 78/56 mmHg), peningkatan JVP, dan bunyi jantung menjauh.",
+    "image": "images/aug26-p247-1.jpg"
+  },
+  {
+    "id": "bed-054",
+    "stase": "Bedah",
+    "topic": "Arm sling",
+    "vignette": "Laki-laki, usia 24 tahun, datang ke IGD setelah terjatuh dari sepeda motor dengan tumpuan pada bahu kiri 2 jam yang lalu. Pasien mengeluhkan nyeri hebat pada bahu kiri dan tidak mampu mengangkat lengan kiri. Pemeriksaan fisik ditemukan pembengkakan dan deformitas pada regio klavikula kiri, nyeri tekan (+), dan tampak fragmen medial menonjol ke superior. Tidak ditemukan gangguan neurovaskular pada ekstremitas kiri. Foto rontgen bahu AP menunjukkan diskontinuitas pada 1/3 tengah klavikula kiri dengan pergeseran fragmen medial ke superior. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reposisi terbuka dan fiksasi internal",
+        "note": "Pilihan ini merupakan tindakan operatif yang diindikasikan pada fraktur terbuka, cedera neurovaskular, floating shoulder, pemendekan fragmen lebih dari 2 cm, atau pada kasus non-union dan malunion. Pada kasus ini tidak terdapat indikasi operatif karena fraktur tertutup tanpa gangguan neurovaskular."
+      },
+      {
+        "key": "B",
+        "text": "Arm sling",
+        "note": "Tepat: Pasien menunjukkan gambaran fraktur klavikula 1/3 tengah dengan pergeseran, ditandai dengan deformitas pada regio klavikula, fragmen medial menonjol ke superior, dan diskontinuitas pada foto rontgen. "
+      },
+      {
+        "key": "C",
+        "text": "Elastic bandage kompresif pada bahu",
+        "note": "Pilihan ini tidak memberikan imobilisasi yang memadai untuk fraktur klavikula. Balutan elastis hanya memberikan kompresi eksternal tanpa menopang berat lengan atau membatasi pergerakan fragmen fraktur, sehingga tidak mengurangi nyeri dan tidak mencegah pergeseran lebih lanjut."
+      },
+      {
+        "key": "D",
+        "text": "Pemasangan spalk pada lengan atas",
+        "note": "Pilihan ini merupakan metode imobilisasi yang digunakan untuk fraktur pada tulang panjang ekstremitas seperti humerus, radius, atau ulna. Spalk tidak dapat mengimobilisasi klavikula secara efektif karena lokasi anatomisnya yang menghubungkan sternum dengan skapula."
+      },
+      {
+        "key": "E",
+        "text": "Figure-of-8 bandage",
+        "note": "Pilihan ini merupakan metode imobilisasi tradisional untuk fraktur klavikula yang bertujuan menarik kedua bahu ke posterior agar fragmen fraktur tereposisi. Namun uji klinis tidak menunjukkan keunggulan dibandingkan arm sling dalam hal luaran fungsional atau penyembuhan tulang, dan justru berkaitan dengan keluhan nyeri yang lebih berat serta komplikasi berupa luka tekan dan gangguan neurovaskular."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Arm sling",
+    "explanation": "Pasien menunjukkan gambaran fraktur klavikula 1/3 tengah dengan pergeseran, ditandai dengan deformitas pada regio klavikula, fragmen medial menonjol ke superior, dan diskontinuitas pada foto rontgen. Pergeseran fragmen medial ke superior terjadi karena tarikan otot sternokleidomastoid- , sementara fragmen lateral turun ke inferior akibat berat lengan dan tarikan otot deltoid. Dokter umum diharapkan mampu mendiagnosis, memberikan tata laksana awal, dan merujuk. Tata laksana awal pada fraktur klavikula tertutup tanpa gangguan neurovaskular adalah imobilisasi dengan arm sling untuk menopang berat lengan dan mengurangi nyeri. Arm sling lebih direkomendasikan dibandingkan figure-of-8 bandage karena uji klinis menunjukkan luaran fungsional yang setara, sementara figure-of-8 dilaporkan menimbulkan nyeri lebih berat, luka tekan di aksila, dan cedera saraf akibat kompresi.",
+    "pearl": "Pasien menunjukkan gambaran fraktur klavikula 1/3 tengah dengan pergeseran, ditandai dengan deformitas pada regio klavikula, fragmen medial menonjol ke superior, dan diskontinuitas pada foto rontgen.",
+    "image": "images/aug26-p260-1.jpg"
+  },
+  {
+    "id": "bed-055",
+    "stase": "Bedah",
+    "topic": "Segera ke instalasi gawat darurat jika mengalami nyeri perut",
+    "vignette": "Seorang laki-laki berusia 42 tahun datang ke poliklinik untuk kontrol kesehatan rutin. Pasien memiliki riwayat operasi laparotomi eksplorasi atas indikasi peritonitis akibat perforasi usus 2 tahun yang lalu. Saat ini pasien tidak memiliki keluhan yang bermakna, namun terkadang merasakan mulas ringan yang hilang timbul. Pada pemeriksaan fisik, tanda-tanda vital dalam batas normal. Pemeriksaan abdomen menunjukkan adanya skar bekas operasi midline yang tenang, bising usus normal, tidak ada distensi, dan tidak ada nyeri tekan. Dokter menjelaskan mengenai risiko terjadinya adhesi peritoneal pascaoperasi yang dapat memicu sumbatan usus. Apakah edukasi yang paling tepat disampaikan kepada pasien tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Segera ke instalasi gawat darurat jika mengalami nyeri perut, muntah, perut kembung, serta tidak bisa buang air besar atau buang angin",
+        "note": "Tepat: Pasien pada kasus ini memiliki risiko mengalami ileus obstruksi mekanik akibat adhesi peritoneal pascaoperasi laparotomi eksplorasi. Adhesi peritoneal merupakan penyebab tersering obstruksi usus halus"
+      },
+      {
+        "key": "B",
+        "text": "Membatasi asupan cairan harian untuk mencegah terjadinya distensi dan penumpukan cairan di usus",
+        "note": "Pilihan ini justru berbahaya karena asupan cairan yang kurang dapat memicu dehidrasi dan memperberat konstipasi. Pasien pascaoperasi abdomen dianjurkan menjaga hidrasi tubuh agar pasase usus tetap lancar."
+      },
+      {
+        "key": "C",
+        "text": "Melakukan tirah baring total dan membatasi mobilisasi fisik guna mencegah pergeseran usus",
+        "note": "Pilihan ini keliru karena imobilisasi lama justru menurunkan peristalsis usus dan memicu konstipasi serta pembentukan adhesi baru. Mobilisasi aktif secara bertahap sangat dianjurkan untuk merangsang aktivitas motorik usus secara fisiologis."
+      },
+      {
+        "key": "D",
+        "text": "Mengonsumsi obat pencahar stimulan secara rutin setiap hari untuk mencegah terjadinya sumbatan usus",
+        "note": "Pilihan ini tidak tepat karena konsumsi pencahar stimulan secara rutin dapat menyebabkan ketergantungan serta gangguan elektrolit. Penggunaan obat ini juga tidak mencegah terbentuknya adhesi peritoneal dan dapat memperberat nyeri kolik jika obstruksi sudah terjadi."
+      },
+      {
+        "key": "E",
+        "text": "Melakukan pemijatan atau urut pada area perut secara berkala untuk melancarkan aliran usus",
+        "note": "Pilihan ini berisiko tinggi menimbulkan trauma fisik pada organ intraabdomen atau memicu perforasi pada area usus yang terjepit. Tindakan pemijatan abdomen tidak terbukti secara klinis dapat melepaskan adhesi peritoneal."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Segera ke instalasi gawat darurat jika mengalami nyeri perut, muntah, perut kembung, serta tidak bisa buang air besar atau buang angin",
+    "explanation": "Pasien pada kasus ini memiliki risiko mengalami ileus obstruksi mekanik akibat adhesi peritoneal pascaoperasi laparotomi eksplorasi. Adhesi peritoneal merupakan penyebab tersering obstruksi usus halus pascaoperasi intraabdomen yang terbentuk akibat inflamasi dan trauma bedah sebelumnya. Edukasi mengenai gejala awal sumbatan usus sangat penting agar pasien dapat mengenali tanda kegawatan secara dini. Gejala obstruksi usus yang perlu diwaspadai meliputi nyeri perut kolik, muntah, distensi abdomen, serta ketidakmampuan buang air besar atau buang angin. Munculnya gejala tersebut menandakan adanya sumbatan fisik yang menghambat aliran lumen usus dan memerlukan penanganan segera. Penundaan penanganan dapat menyebabkan komplikasi serius seperti iskemia usus, nekrosis, hingga perforasi.",
+    "pearl": "Pasien pada kasus ini memiliki risiko mengalami ileus obstruksi mekanik akibat adhesi peritoneal pascaoperasi laparotomi eksplorasi."
+  },
+  {
+    "id": "bed-056",
+    "stase": "Bedah",
+    "topic": "Fasciotomi emergensi",
+    "vignette": "Laki-laki, usia 25 tahun, dibawa ke IGD setelah jatuh dari ketinggian 3 meter dan mengeluhkan nyeri hebat pada tungkai bawah kanan yang semakin memberat sejak 2 jam. Nyeri dirasakan tidak berkurang dengan pemberian analgesik. TD 120/80 mmHg, HR 92 kali/menit. Pemeriksaan fisik regio kruris kanan ditemukan tungkai bawah bengkak dan tegang, nyeri hebat saat jari kaki digerakkan secara pasif, parestesi pada dorsum pedis, dan pulsasi arteri dorsalis pedis tidak teraba. Foto polos kruris kanan menunjukkan fraktur diafisis tibia tertutup tanpa dislokasi sendi. Tidak ditemukan luka terbuka. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pemasangan gips sirkuler",
+        "note": "Pilihan ini dikontraindikasikan pada sindrom kompartemen karena gips sirkuler bersifat rigid dan akan semakin meningkatkan tekanan intrakompartemen. Pada kecurigaan sindrom kompartemen, semua balutan dan gips yang melingkar harus segera dilepas."
+      },
+      {
+        "key": "B",
+        "text": "Fasciotomi emergensi",
+        "note": "Tepat: Pasien menunjukkan gambaran sindrom kompartemen akut pada tungkai bawah kanan pasca fraktur tibia tertutup, ditandai dengan nyeri hebat yang tidak proporsional terhadap cedera dan tidak respons terhad"
+      },
+      {
+        "key": "C",
+        "text": "Open reduction and internal fixation",
+        "note": "Pilihan ini merupakan tindakan fiksasi fraktur yang tepat untuk fraktur tibia, namun bukan prioritas saat terdapat sindrom kompartemen. Melakukan ORIF tanpa fasciotomi terlebih dahulu akan memperpanjang waktu iskemia dan menyebabkan nekrosis otot yang berujung pada kontraktur Volkmann atau bahkan amputasi."
+      },
+      {
+        "key": "D",
+        "text": "Elevasi tungkai dan observasi",
+        "note": "Pilihan ini tidak memadai karena sindrom kompartemen merupakan kegawatdaruratan bedah yang memerlukan dekompresi segera. Elevasi berlebihan justru dapat menurunkan tekanan perfusi arteri ke kompartemen dan memperburuk iskemia."
+      },
+      {
+        "key": "E",
+        "text": "Pemasangan skeletal traction",
+        "note": "Pilihan ini digunakan sebagai metode imobilisasi sementara atau traksi definitif pada fraktur tertentu. Traksi tidak mengatasi peningkatan tekanan intrakompartemen dan akan menunda fasciotomi yang seharusnya dilakukan secara emergensi."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Fasciotomi emergensi",
+    "explanation": "Pasien menunjukkan gambaran sindrom kompartemen akut pada tungkai bawah kanan pasca fraktur tibia tertutup, ditandai dengan nyeri hebat yang tidak proporsional terhadap cedera dan tidak respons terhadap analgesik, tungkai bengkak dan tegang, nyeri pada passive stretch jari kaki, parestesi, dan hilangnya pulsasi distal. Fraktur tibia merupakan penyebab tersering sindrom kompartemen karena kompartemen anterior kruris memiliki ruang yang terbatas dan dibatasi oleh struktur yang tidak elastis. Sindrom kompartemen terjadi akibat peningkatan tekanan di dalam kompartemen fascial yang melebihi tekanan perfusi kapiler, sehingga menyebabkan iskemia otot dan saraf. Hilangnya pulsasi distal menandakan bahwa tekanan kompartemen sudah sangat tinggi dan iskemia sedang berlangsung. Fasciotomi emergensi merupakan tindakan definitif yang harus dilakukan dalam waktu kurang dari 6 jam sejak onset untuk mencegah kerusakan neuromuskular ireversibel. Seluruh kompartemen yang terlibat harus dibuka, dan fiksasi fraktur dilakukan setelah tekanan kompartemen terkendali.",
+    "pearl": "Pasien menunjukkan gambaran sindrom kompartemen akut pada tungkai bawah kanan pasca fraktur tibia tertutup, ditandai dengan nyeri hebat yang tidak proporsional terhadap cedera dan tidak respons terhadap analgesik, tungkai bengkak dan tegang, nyeri pada passive stretch jari kaki, parestesi, dan hilangnya pulsasi distal.",
+    "image": "images/aug26-p276-1.jpg"
+  },
+  {
+    "id": "bed-057",
+    "stase": "Bedah",
+    "topic": "Dokter melanggar ketentuan RS tentang verifikasi identitas g",
+    "vignette": "Seorang dokter di IGD hendak memasang kateter urin pada pasien laki-laki usia 60 tahun yang datang dengan keluhan retensi urin akut. Ruang tindakan penuh sehingga dokter melakukan pemasangan di brankar IGD. Karena dokter mengenali pasien tersebut, ia langsung melakukan tindakan tanpa melakukan verifikasi identitas ganda sesuai prosedur tetap RS. Setelah pemasangan kateter, keluhan pasien membaik. Apakah evaluasi yang paling tepat terhadap tindakan dokter tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Verifikasi identitas ganda seharusnya dilakukan oleh keluarga pasien",
+        "note": "Pilihan ini tidak tepat karena verifikasi identitas merupakan tanggung jawab tenaga kesehatan yang akan melakukan tindakan. Keluarga dapat menjadi sumber konfirmasi, namun kewajiban memastikan identitas tetap ada pada petugas kesehatan."
+      },
+      {
+        "key": "B",
+        "text": "Verifikasi identitas ganda merupakan tanggung jawab perawat, bukan dokter",
+        "note": "Pilihan ini keliru karena setiap tenaga kesehatan yang terlibat dalam tindakan memiliki kewajiban melakukan verifikasi identitas. Dokter yang akan melakukan tindakan tidak dapat mendelegasikan tanggung jawab ini sepenuhnya kepada perawat."
+      },
+      {
+        "key": "C",
+        "text": "Tindakan dokter sudah tepat karena tidak perlu verifikasi ganda jika dokter sudah mengenal pasien",
+        "note": "Pilihan ini bertentangan dengan prinsip patient safety. Verifikasi identitas ganda bersifat wajib dan sistematis untuk setiap pasien sebelum setiap tindakan, terlepas dari apakah petugas mengenali pasien atau tidak."
+      },
+      {
+        "key": "D",
+        "text": "Dokter melanggar ketentuan RS tentang verifikasi identitas ganda, namun tetap mengutamakan keselamatan pasien",
+        "note": "Tepat: Dokter pada kasus ini melakukan tindakan yang bermanfaat bagi pasien dengan memasang kateter untuk mengatasi retensi urin akut. Namun, dokter melanggar prosedur tetap RS tentang verifikasi identitas g"
+      },
+      {
+        "key": "E",
+        "text": "Verifikasi identitas ganda hanya diperlukan sebelum tindakan operasi",
+        "note": "Pilihan ini terlalu sempit. SKP pertama mewajibkan verifikasi identitas sebelum pemberian obat, pengambilan sampel, transfusi darah, dan seluruh tindakan prosedural, bukan hanya operasi."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Dokter melanggar ketentuan RS tentang verifikasi identitas ganda, namun tetap mengutamakan keselamatan pasien",
+    "explanation": "Dokter pada kasus ini melakukan tindakan yang bermanfaat bagi pasien dengan memasang kateter untuk mengatasi retensi urin akut. Namun, dokter melanggar prosedur tetap RS tentang verifikasi identitas ganda meskipun hasilnya menguntungkan pasien. Dalam kerangka patient safety, verifikasi identitas ganda merupakan bagian dari Sasaran Keselamatan Pasien (SKP) pertama yang wajib dilakukan sebelum setiap tindakan, tanpa pengecualian. Verifikasi identitas ganda dilakukan dengan mencocokkan minimal dua identitas pasien, misalnya nama lengkap dan tanggal lahir atau nomor rekam medis, yang dikonfirmasi langsung dari pasien atau gelang identitas. Mengenali pasien bukanlah pengganti prosedur ini, karena sistem verifikasi dirancang untuk mencegah kesalahan sistemik yang tetap dapat terjadi meskipun petugas merasa yakin akan identitas pasien.",
+    "pearl": "Dokter pada kasus ini melakukan tindakan yang bermanfaat bagi pasien dengan memasang kateter untuk mengatasi retensi urin akut."
+  }
+]

@@ -1479,5 +1479,342 @@
     "answer": "A",
     "diagnosis": "Tension type headache",
     "explanation": "Pasien menunjukkan gambaran tension type headache, ditandai dengan nyeri kepala bilateral seperti diikat, intensitas ringan sampai sedang, tidak memberat dengan aktivitas, dan tanpa mual maupun fotofobia. Pencetus berupa stres menjelang ujian dan kurang tidur memperkuat diagnosis ini. Stres psikis dan kurang tidur meningkatkan ketegangan otot perikranial sehingga nosiseptor miofasial menjadi lebih peka. Akibatnya rangsang yang normalnya tidak nyeri dirasakan sebagai nyeri tumpul dan menekan di kedua sisi kepala. Bila serangan terus berulang, terjadi sensitisasi sentral pada jalur nyeri trigeminal sehingga nyeri kepala dapat menjadi kronik. Pembeda utama dengan SOL intrakranial adalah perjalanan penyakit, bukan lamanya onset. Nyeri kepala yang sudah berlangsung berbulan-bulan dengan pola hilang timbul dan tidak bertambah berat mengarah ke nyeri kepala primer. SOL intrakranial dicurigai bila terdapat red flag seperti nyeri yang makin bera"
+  },
+  {
+    "id": "int-145",
+    "stase": "Interna",
+    "topic": "Defibrilasi 200 J",
+    "vignette": "Wanita usia 55 tahun ditemukan tidak sadar di bangsal perawatan. Pasien dirawat sejak 2 hari dengan pneumonia dan mendapatkan terapi levofloksasin intravena. Riwayat sebelumnya pasien mengeluhkan jantung berdebar-debar. Pada evaluasi ditemukan pasien tidak responsif, nadi karotis tidak teraba, dan tidak bernapas. Monitor EKG menunjukkan gambaran berikut. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kardioversi tersinkronisasi 100 J",
+        "note": "Pilihan ini merupakan tata laksana takiaritmia dengan nadi (hemodinamik tidak stabil namun belum henti jantung). Kardioversi tersinkronisasi mengirimkan kejut listrik bersamaan dengan gelombang R untuk menghindari fenomena R-on-T. Pada henti jantung tanpa nadi, sinkronisasi tidak diperlukan dan justru dapat menunda pemberian kejut karena defibrilator harus mendeteksi gelombang R terlebih dahulu, yang sulit pada TdP dengan morfologi QRS yang terus berubah."
+      },
+      {
+        "key": "B",
+        "text": "Amiodaron 300 mg intravena bolus",
+        "note": "Pilihan ini merupakan antiaritmia yang diberikan pada VF atau VT tanpa nadi yang refrakter terhadap defibrilasi (setelah 2-3 kali kejut gagal). Amiodaron bukan terapi lini pertama pada henti jantung dan tidak diberikan sebelum defibrilasi dicoba. Selain itu, amiodaron sendiri dapat memperpanjang interval QT sehingga berpotensi memperburuk TdP."
+      },
+      {
+        "key": "C",
+        "text": "RJP dilanjutkan dengan epinefrin 1 mg intravena segera",
+        "note": "Pilihan ini merupakan tata laksana irama non-shockable (PEA atau asistol). Pada PEA, tidak terdapat aktivitas listrik yang dapat di-defibrilasi sehingga RJP dan epinefrin menjadi terapi utama. TdP tanpa nadi bukan PEA karena terdapat aktivitas listrik yang terorganisir dan shockable, sehingga defibrilasi harus didahulukan."
+      },
+      {
+        "key": "D",
+        "text": "Defibrilasi 200 J",
+        "note": "Tepat: Pasien menunjukkan gambaran henti jantung akibat torsade de pointes (TdP), yaitu takikardia ventrikel polimorfik dengan pola khas berupa kompleks QRS yang bervariasi amplitudo dan aksisnya, tampak sep"
+      },
+      {
+        "key": "E",
+        "text": "Magnesium sulfat 2 g intravena bolus",
+        "note": "Pilihan ini merupakan terapi lini pertama untuk TdP dengan nadi (pasien masih memiliki hemodinamik). Magnesium menstabilkan membran miokardium dan menekan early afterdepolarization yang mencetuskan TdP. Namun, pada pasien tanpa nadi, defibrilasi harus dilakukan terlebih dahulu karena pemberian obat saja tidak akan mengembalikan sirkulasi pada kondisi henti jantung."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Defibrilasi 200 J",
+    "explanation": "Pasien menunjukkan gambaran henti jantung akibat torsade de pointes (TdP), yaitu takikardia ventrikel polimorfik dengan pola khas berupa kompleks QRS yang bervariasi amplitudo dan aksisnya, tampak seperti \"berputar\" di sekitar garis isoelektrik. Tidak terabanya nadi karotis mengonfirmasi kondisi henti jantung (cardiac arrest). TdP merupakan salah satu bentuk VT polimorfik yang termasuk dalam kategori shockable rhythm bersama dengan VF dan VT tanpa nadi. Berdasarkan algoritma ACLS, tata laksana shockable rhythm pada henti jantung adalah defibrilasi (kejut listrik tidak tersinkronisasi) sebagai prioritas utama. Defibrilasi bertujuan mendepolarisasi seluruh miokardium secara serentak agar nodus SA dapat mengambil alih irama jantung. Dosis awal untuk defibrilator bifasik adalah 200 J. Penyebab TdP pada kasus ini kemungkinan terkait penggunaan levofloksasin, yaitu antibiotik golongan fluorokuinolon yang diketahui dapat memperpanjang interval QT melalui penghambatan kanal kalium (hERG channel). Perpanjangan QT menciptakan dispersi repolarisasi yang memfasilitasi mekanisme re-entry dan memicu TdP. Setelah resusitasi berhasil, terapi lanjutan meliputi penghentian agen penyebab, koreksi elektrolit, dan pemberian magnesium sulfat intravena untuk stabilisasi membran miokardium.",
+    "pearl": "Pasien menunjukkan gambaran henti jantung akibat torsade de pointes (TdP), yaitu takikardia ventrikel polimorfik dengan pola khas berupa kompleks QRS yang bervariasi amplitudo dan aksisnya, tampak seperti \"berputar\" di sekitar garis isoelektrik.",
+    "image": "images/aug26-p86-1.jpg"
+  },
+  {
+    "id": "int-146",
+    "stase": "Interna",
+    "topic": "Abses hepar amoeba",
+    "vignette": "Laki-laki usia 38 tahun datang ke IGD dengan keluhan nyeri perut kanan atas sejak 5 hari disertai demam. Dua minggu sebelumnya pasien mengalami diare berlendir dan berdarah yang membaik tanpa pengobatan. Pemeriksaan fisik ditemukan suhu 38,8°C, hepatomegali dengan nyeri tekan di RUQ. USG abdomen menunjukkan lesi kistik soliter berukuran 8 cm di lobus kanan hepar dengan internal echo homogen. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hemangioma hepar",
+        "note": "Pilihan ini merupakan tumor jinak tersering di hepar yang terdiri dari pembuluh darah abnormal. Pada USG tampak sebagai lesi hiperekoik homogen yang khas, bukan kistik. Hemangioma bersifat asimtomatik dan tidak menyebabkan demam atau nyeri akut."
+      },
+      {
+        "key": "B",
+        "text": "Abses hepar amoeba",
+        "note": "Tepat: Pasien menunjukkan gambaran abses hepar amoeba, ditandai dengan nyeri RUQ dan demam yang didahului oleh episode diare berlendir dan berdarah (disentri ameba) 2 minggu sebelumnya. Abses hepar amebik te"
+      },
+      {
+        "key": "C",
+        "text": "Kista hepar sederhana",
+        "note": "Pilihan ini merupakan lesi jinak berisi cairan serosa jernih yang ditemukan secara insidental pada pencitraan. Kista sederhana berdinding tipis, anekoik pada USG, dan bersifat asimtomatik. Keadaan ini tidak disertai demam, nyeri tekan, maupun tanda infeksi."
+      },
+      {
+        "key": "D",
+        "text": "Abses hepar piogenik",
+        "note": "Pilihan ini disebabkan oleh infeksi bakteri (tersering Escherichia coli dan Klebsiella pneumoniae), sering terkait dengan penyakit bilier, apendisitis, atau divertikulitis. Abses piogenik cenderung multipel dan dapat menunjukkan air-fluid level akibat gas dari bakteri pembentuk gas. Keadaan ini juga tidak didahului oleh disentri."
+      },
+      {
+        "key": "E",
+        "text": "Karsinoma hepatoselular",
+        "note": "Pilihan ini merupakan keganasan primer hepar yang umumnya terjadi pada latar sirosis atau hepatitis B/C kronis. Ditandai oleh massa solid (bukan kistik) yang hipervaskular dengan peningkatan alfa-fetoprotein. Keadaan ini tidak disertai demam akut maupun riwayat disentri."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Abses hepar amoeba",
+    "explanation": "Pasien menunjukkan gambaran abses hepar amoeba, ditandai dengan nyeri RUQ dan demam yang didahului oleh episode diare berlendir dan berdarah (disentri ameba) 2 minggu sebelumnya. Abses hepar amebik terjadi melalui penyebaran Entamoeba histolytica bentuk trofozoit dari kolon ke hepar melalui vena porta. Trofozoit menyebabkan nekrosis likuefaktif jaringan hepar yang menghasilkan rongga berisi material nekrotik berwarna cokelat kemerahan menyerupai saus cokelat (anchovy sauce). Lesi khas berupa abses soliter di lobus kanan hepar karena lobus kanan menerima sebagian besar aliran darah dari vena mesenterika superior yang mendrainase kolon kanan, lokasi tersering kolitis ameba. Tata laksana meliputi metronidazol sebagai amebisid jaringan untuk mengeradikasi trofozoit di hepar, diikuti oleh agen luminal seperti diloksanid furoat atau paromomisin untuk mengeliminasi kista di lumen usus dan mencegah relaps. Aspirasi jarum perkutan dipertimbangkan pada abses berukuran besar (>5 cm) yang tidak merespons terapi medikamentosa atau berisiko ruptur.",
+    "pearl": "Pasien menunjukkan gambaran abses hepar amoeba, ditandai dengan nyeri RUQ dan demam yang didahului oleh episode diare berlendir dan berdarah (disentri ameba) 2 minggu sebelumnya.",
+    "image": "images/aug26-p110-1.jpg"
+  },
+  {
+    "id": "int-147",
+    "stase": "Interna",
+    "topic": "Peningkatan tekanan vena porta",
+    "vignette": "Laki-laki usia 52 tahun datang ke IGD dengan keluhan muntah darah berwarna merah kehitaman sebanyak 3 kali sejak 6 jam yang lalu. Pasien memiliki riwayat konsumsi alkohol selama lebih dari 15 tahun. Pemeriksaan fisik didapatkan TD 90/60 mmHg, HR 118 kali/menit, konjungtiva anemis, spider nevi di dada, ginekomastia bilateral, asites dengan shifting dullness (+), dan splenomegali. Pemeriksaan laboratorium menunjukkan hemoglobin 7,2 g/dL, trombosit 78.000/µL, albumin 2,1 g/dL, dan INR 1,8. Apakah mekanisme yang mendasari muntah darah pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Robekan mukosa gastroesofageal akibat muntah berulang",
+        "note": "Pilihan ini merupakan mekanisme pada Mallory-Weiss tear, yaitu robekan longitudinal pada mukosa di gastroesophageal junction akibat peningkatan tekanan intraabdominal saat muntah atau retching. Pada kasus ini muntah darah merupakan keluhan utama yang baru terjadi, bukan didahului oleh episode muntah berulang yang memicu robekan."
+      },
+      {
+        "key": "B",
+        "text": "Trombositopenia akibat hipersplenisme",
+        "note": "Pilihan ini juga ditemukan pada kasus ini (trombosit 78.000/µL). Splenomegali kongestif akibat hipertensi portal menyebabkan sekuestrasi trombosit berlebihan di lien. Seperti koagulopati, trombositopenia merupakan faktor yang memperberat perdarahan, bukan penyebab primer ruptur varises."
+      },
+      {
+        "key": "C",
+        "text": "Koagulopati akibat defisiensi faktor pembekuan",
+        "note": "Pilihan ini memang ditemukan pada kasus ini (INR 1,8) karena hepar yang sirotik gagal memproduksi faktor pembekuan secara normal. Koagulopati memperberat perdarahan setelah ruptur varises terjadi, namun bukan mekanisme yang menyebabkan ruptur varises itu sendiri. Tanpa hipertensi portal, koagulopati saja tidak menyebabkan hematemesis."
+      },
+      {
+        "key": "D",
+        "text": "Peningkatan tekanan vena porta",
+        "note": "Tepat: Pasien menunjukkan gambaran hematemesis akibat ruptur varises esofagus pada sirosis hepatis. Tanda sirosis pada kasus ini meliputi spider nevi, ginekomastia (akibat gangguan metabolisme estrogen di he"
+      },
+      {
+        "key": "E",
+        "text": "Erosi mukosa lambung oleh asam lambung",
+        "note": "Pilihan ini merupakan mekanisme pada gastritis erosif dan ulkus peptikum, yang biasanya dipicu oleh NSAID atau infeksi Helicobacter pylori. Meskipun pasien sirosis juga dapat mengalami gastropati kongestif, temuan klinis pada kasus ini berupa tanda hipertensi portal yang jelas (asites, splenomegali) lebih mengarah pada ruptur varises sebagai penyebab hematemesis."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Peningkatan tekanan vena porta",
+    "explanation": "Pasien menunjukkan gambaran hematemesis akibat ruptur varises esofagus pada sirosis hepatis. Tanda sirosis pada kasus ini meliputi spider nevi, ginekomastia (akibat gangguan metabolisme estrogen di hepar), asites dengan shifting dullness, splenomegali, hipoalbuminemia, trombositopenia, dan pemanjangan INR. Riwayat konsumsi alkohol kronik merupakan etiologi sirosis pada pasien ini. Mekanisme utama hematemesis pada sirosis adalah peningkatan tekanan vena porta (hipertensi portal). Fibrosis dan pembentukan nodul regeneratif pada sirosis meningkatkan resistensi aliran darah portal intrahepatik. Ketika tekanan portal melampaui 10 mmHg (clinically significant portal hypertension), terbentuk kolateral portosistemik untuk mengalirkan darah melewati hepar. Salah satu kolateral utama melewati vena-vena submukosa di esofagus bagian distal dan fundus lambung, membentuk varises. Ketika tekanan portal melebihi 12 mmHg, dinding varises yang tipis dan berdilatasi tidak mampu menahan tekanan intraluminal sehingga terjadi ruptur dan perdarahan.",
+    "pearl": "Pasien menunjukkan gambaran hematemesis akibat ruptur varises esofagus pada sirosis hepatis."
+  },
+  {
+    "id": "int-148",
+    "stase": "Interna",
+    "topic": "Tromboflebitis superfisial",
+    "vignette": "Perempuan usia 50 tahun datang ke poli bedah dengan keluhan nyeri dan kemerahan pada tungkai bawah kanan sejak 2 hari. Pasien baru menjalani rawat inap selama 5 hari dengan tirah baring pascaoperasi dan dipasang kanula intravena di dorsum pedis dextra selama perawatan. Pemeriksaan fisik ditemukan eritema linier dari dorsum pedis hingga kruris dextra mengikuti jalur vena superfisial disertai struktur linear keras dan nyeri tekan. Kulit sekitar teraba hangat tanpa edema pada keseluruhan tungkai. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Limfangitis",
+        "note": "Pilihan ini juga dapat menunjukkan garis kemerahan linier pada kulit, namun berasal dari fokus infeksi distal dan mengarah ke kelenjar getah bening regional. Pada kasus ini tidak ditemukan fokus infeksi primer dan kelainan bermula dari lokasi kanulasi intravena."
+      },
+      {
+        "key": "B",
+        "text": "Insufisiensi vena kronik",
+        "note": "Pilihan ini merupakan kondisi kronis akibat inkompetensi katup vena yang ditandai oleh edema tungkai, hiperpigmentasi, dan dermatitis stasis. Onset akut dengan inflamasi lokal pada jalur vena tidak sesuai dengan perjalanan penyakit yang kronik dan progresif."
+      },
+      {
+        "key": "C",
+        "text": "Tromboflebitis superfisial",
+        "note": "Tepat: Pasien menunjukkan gambaran tromboflebitis superfisial, ditandai dengan eritema linier sepanjang jalur vena superfisial, struktur linear keras dan nyeri tekan (palpable cord), serta kulit hangat di ar"
+      },
+      {
+        "key": "D",
+        "text": "Deep vein thrombosis",
+        "note": "Pilihan ini melibatkan sistem vena profunda dan ditandai oleh edema unilateral pada seluruh tungkai serta nyeri pada betis. Meskipun tirah baring merupakan faktor risiko bersama, pada kasus ini kelainan terlokalisir pada jalur vena superfisial tanpa edema tungkai."
+      },
+      {
+        "key": "E",
+        "text": "Selulitis",
+        "note": "Pilihan ini merupakan infeksi jaringan subkutan yang ditandai oleh eritema difus dengan batas tidak tegas dan sering disertai demam. Eritema pada kasus ini bersifat linier mengikuti jalur vena dan disertai palpable cord, bukan penyebaran difus seperti pada selulitis."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Tromboflebitis superfisial",
+    "explanation": "Pasien menunjukkan gambaran tromboflebitis superfisial, ditandai dengan eritema linier sepanjang jalur vena superfisial, struktur linear keras dan nyeri tekan (palpable cord), serta kulit hangat di area bekas kanulasi intravena. Kondisi ini terjadi akibat trauma endotel vena oleh kanula yang memicu kaskade koagulasi dan inflamasi lokal pada dinding vena superfisial. Perbedaan utama dengan deep vein thrombosis terletak pada keterlibatan sistem vena. Tromboflebitis superfisial mengenai vena di atas fasia yang dapat teraba dan terlihat dari permukaan kulit sebagai palpable cord. DVT melibatkan vena profunda di bawah fasia sehingga manifestasinya berupa edema difus pada keseluruhan tungkai, bukan eritema linier yang terlokalisir.",
+    "pearl": "Pasien menunjukkan gambaran tromboflebitis superfisial, ditandai dengan eritema linier sepanjang jalur vena superfisial, struktur linear keras dan nyeri tekan (palpable cord), serta kulit hangat di area bekas kanulasi intravena."
+  },
+  {
+    "id": "int-149",
+    "stase": "Interna",
+    "topic": "Ekstrasistol ventrikular",
+    "vignette": "Laki-laki, usia 55 tahun, datang ke poli RS untuk kontrol rutin. Pasien mengeluhkan jantung terasa berdebar tidak teratur yang hilang timbul sejak 2 minggu. Pemeriksaan fisik ditemukan TD 130/80 mmHg, HR 78 kali/menit ireguler. Pada EKG didapatkan irama sinus dengan kompleks QRS lebar yang muncul prematur secara berselang-seling setiap satu denyut normal, tanpa didahului gelombang P, disertai pause kompensatorik penuh setelah setiap kompleks prematur tersebut. Apakah interpretasi EKG yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Right bundle branch block",
+        "note": "Pilihan ini merupakan gangguan konduksi, bukan aritmia prematur. QRS lebar ditemukan pada setiap denyut secara konsisten, bukan secara intermiten, dengan morfologi khas berupa pola rSR' di V1-V2 dan gelombang S lebar di V5-V6. Setiap QRS tetap didahului gelombang P dengan interval PR normal."
+      },
+      {
+        "key": "B",
+        "text": "Left bundle branch block",
+        "note": "Pilihan ini juga merupakan gangguan konduksi yang melebarkan QRS pada setiap denyut secara konsisten, dengan morfologi khas berupa gelombang R lebar atau notched di V5-V6 dan kompleks QS atau rS di V1. Seperti RBBB, setiap kompleks QRS tetap didahului gelombang P normal."
+      },
+      {
+        "key": "C",
+        "text": "Ekstrasistol junctional",
+        "note": "Pilihan ini berasal dari AV junction sehingga kompleks QRS tetap sempit. Gelombang P dapat terlihat retrograd (inverted di lead II, III, aVF), tersembunyi di dalam QRS, atau muncul setelah QRS, tergantung waktu relatif konduksi retrograd dan anterograd."
+      },
+      {
+        "key": "D",
+        "text": "Ekstrasistol ventrikular",
+        "note": "Tepat: Pasien menunjukkan gambaran ekstrasistol ventrikular (PVC) dengan pola bigemini, ditandai oleh kompleks QRS prematur yang lebar dan bizar, tidak didahului gelombang P, dan muncul berselang-seling deng"
+      },
+      {
+        "key": "E",
+        "text": "Ekstrasistol atrial",
+        "note": "Pilihan ini berasal dari fokus ektopik di atrium sehingga didahului oleh gelombang P prematur dengan morfologi berbeda dari P sinus. Kompleks QRS umumnya sempit karena konduksi ke ventrikular tetap melalui jalur His-Purkinje yang normal, dan pause yang mengikuti umumnya bersifat non-kompensatorik."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Ekstrasistol ventrikular",
+    "explanation": "Pasien menunjukkan gambaran ekstrasistol ventrikular (PVC) dengan pola bigemini, ditandai oleh kompleks QRS prematur yang lebar dan bizar, tidak didahului gelombang P, dan muncul berselang-seling dengan denyut sinus normal. Pause kompensatorik penuh terjadi karena impuls dari nodus sinus berikutnya tetap datang tepat waktu namun menemui miokardium dalam periode refrakter akibat depolarisasi prematur dari fokus ektopik ventrikular. Kompleks QRS pada PVC tampak lebar karena impuls berasal dari miokardium ventrikular di luar sistem konduksi His-Purkinje. Depolarisasi menyebar secara lambat melalui miokardium (bukan melalui jalur konduksi cepat), menghasilkan durasi QRS yang memanjang dengan morfologi yang berbeda dari kompleks sinus normal.",
+    "pearl": "Pasien menunjukkan gambaran ekstrasistol ventrikular (PVC) dengan pola bigemini, ditandai oleh kompleks QRS prematur yang lebar dan bizar, tidak didahului gelombang P, dan muncul berselang-seling dengan denyut sinus normal.",
+    "image": "images/aug26-p129-1.jpg"
+  },
+  {
+    "id": "int-150",
+    "stase": "Interna",
+    "topic": "Pemberian kortikosteroid dengan metode tapering off",
+    "vignette": "Seorang wanita berusia 45 tahun datang ke poliklinik dengan keluhan lemas, cepat lelah, dan nafsu makan menurun sejak 3 hari yang lalu. Pasien memiliki riwayat mengonsumsi prednison 10 mg setiap hari selama 6 bulan terakhir untuk mengatasi nyeri sendinya. Namun, pasien telah menghentikan konsumsi obat tersebut secara mendadak sejak 1 minggu yang lalu karena merasa keluhannya sudah membaik. Pada pemeriksaan fisik didapatkan tekanan darah 110/70 mmHg, denyut nadi 80 x/menit, frekuensi napas 18 x/menit, dan suhu 36,8°C. Pemeriksaan fisik menunjukkan adanya moon face ringan. Apakah tatalaksana yang paling tepat untuk menghindari kegawatdaruratan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Injeksi hidrokortison 100 mg intravena",
+        "note": "Pilihan ini merupakan tata laksana utama untuk krisis adrenal akut yang ditandai dengan hipotensi berat, syok, atau penurunan kesadaran. Pasien pada kasus ini masih dalam kondisi hemodinamik stabil tanpa tanda syok, sehingga tidak memerlukan terapi intravena darurat."
+      },
+      {
+        "key": "B",
+        "text": "Resusitasi cairan dengan NaCl 0,9%",
+        "note": "Pilihan ini diindikasikan untuk mengatasi dehidrasi berat, hipotensi, atau syok sirkulasi pada krisis adrenal. Pasien saat ini memiliki tekanan darah normal tanpa tanda deplesi volume cairan yang nyata."
+      },
+      {
+        "key": "C",
+        "text": "Pemberian fludrokortison oral",
+        "note": "Pilihan ini merupakan mineralokortikoid sintetik yang digunakan pada insufisiensi adrenal primer seperti Addison disease untuk mengatasi defisiensi aldosteron. Pada insufisiensi adrenal sekunder, fungsi mineralokortikoid tetap intak karena regulasinya diatur oleh sistem renin-angiotensin-aldosteron, bukan oleh ACTH."
+      },
+      {
+        "key": "D",
+        "text": "Pemberian kortikosteroid dengan metode tapering off",
+        "note": "Tepat: Pasien pada kasus ini memiliki gambaran insufisiensi adrenal sekunder akibat supresi kelenjar adrenal setelah penghentian mendadak terapi kortikosteroid jangka panjang. Konsumsi prednison dosis supraf"
+      },
+      {
+        "key": "E",
+        "text": "Injeksi deksametason 4 mg intravena",
+        "note": "Pilihan ini diberikan pada kecurigaan krisis adrenal akut jika pemeriksaan kadar kortisol serum akan dilakukan, karena deksametason tidak mengganggu pengukuran kortisol. Terapi ini tidak diindikasikan pada pasien stabil yang hanya membutuhkan penyesuaian dosis oral bertahap."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Pemberian kortikosteroid dengan metode tapering off",
+    "explanation": "Pasien pada kasus ini memiliki gambaran insufisiensi adrenal sekunder akibat supresi kelenjar adrenal setelah penghentian mendadak terapi kortikosteroid jangka panjang. Konsumsi prednison dosis suprafisiologis selama 6 bulan menyebabkan atrofi kelenjar adrenal akibat umpan balik negatif berkepanjangan pada hypothalamic-pituitary-adrenal axis. Ketika obat dihentikan tiba-tiba, kelenjar adrenal tidak mampu memproduksi kortisol endogen dalam jumlah cukup, sehingga timbul gejala lemas, cepat lelah, dan gambaran moon face ringan. Tata laksana utama untuk menghindari kegawatdaruratan krisis adrenal pada pasien yang hemodinamik stabil adalah dengan pemberian kembali kortikosteroid diikuti metode tapering off. Langkah ini bertujuan mengganti hormon yang kurang sementara waktu sekaligus memberi kesempatan bagi kelenjar adrenal untuk memulihkan fungsinya secara bertahap. Penurunan dosis dilakukan secara perlahan hingga mencapai dosis fisiologis sebelum akhirnya dihentikan sepenuhnya.",
+    "pearl": "Pasien pada kasus ini memiliki gambaran insufisiensi adrenal sekunder akibat supresi kelenjar adrenal setelah penghentian mendadak terapi kortikosteroid jangka panjang."
+  },
+  {
+    "id": "int-151",
+    "stase": "Interna",
+    "topic": "Pankreatitis akut",
+    "vignette": "Laki-laki, usia 45 tahun, datang ke IGD dengan keluhan nyeri perut hebat di epigastrium yang menjalar ke punggung sejak 8 jam. Nyeri muncul setelah mengonsumsi makanan berlemak dan disertai muntah kehijauan berulang. Pemeriksaan fisik ditemukan TD 100/60 mmHg, HR 112 kali/menit, suhu 37,6°C, abdomen distensi dengan nyeri tekan epigastrium dan Cullen sign (+). Pemeriksaan laboratorium menunjukkan bilirubin total 3,2 mg/dL dan amilase serum 1500 U/L. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kolelitiasis",
+        "note": "Pilihan ini merupakan keberadaan batu di kandung empedu yang dapat asimtomatik atau menimbulkan kolik bilier berupa nyeri RUQ episodik setelah makan berlemak. Bilirubin umumnya normal pada kolelitiasis tanpa komplikasi dan amilase serum tidak meningkat."
+      },
+      {
+        "key": "B",
+        "text": "Koledokolitiasis",
+        "note": "Pilihan ini merupakan batu di common bile duct yang menyebabkan ikterus obstruktif dengan peningkatan bilirubin. Namun, Cullen sign dan peningkatan amilase serum yang tinggi bukan gambaran koledokolitiasis tanpa pankreatitis."
+      },
+      {
+        "key": "C",
+        "text": "Kolesistitis akut",
+        "note": "Pilihan ini ditandai dengan nyeri di RUQ, Murphy sign (+), dan demam. Amilase serum umumnya normal atau hanya sedikit meningkat, dan Cullen sign bukan gambaran yang dijumpai pada kolesistitis."
+      },
+      {
+        "key": "D",
+        "text": "Pankreatitis akut",
+        "note": "Tepat: Pasien menunjukkan gambaran pankreatitis akut, ditandai dengan nyeri epigastrium menjalar ke punggung, muntah kehijauan, dan peningkatan amilase serum lebih dari tiga kali batas atas normal. Peningkat"
+      },
+      {
+        "key": "E",
+        "text": "Kolangitis akut",
+        "note": "Pilihan ini ditandai oleh trias Charcot berupa demam tinggi, ikterus, dan nyeri RUQ. Pada kasus ini suhu hanya subfebris tanpa demam tinggi, dan nyeri terlokalisir di epigastrium bukan di RUQ."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Pankreatitis akut",
+    "explanation": "Pasien menunjukkan gambaran pankreatitis akut, ditandai dengan nyeri epigastrium menjalar ke punggung, muntah kehijauan, dan peningkatan amilase serum lebih dari tiga kali batas atas normal. Peningkatan bilirubin total menunjukkan etiologi bilier, yaitu batu yang migrasi ke common bile duct dan menyumbat ampula Vateri sehingga menghambat aliran sekresi pankreas. Cullen sign berupa ekimosis periumbilikal terjadi akibat perdarahan retroperitoneal yang berdifusi melalui ligamentum falciforme menuju dinding abdomen anterior di sekitar umbilikus. Tanda ini mengindikasikan pankreatitis derajat berat dengan komponen hemoragik atau nekrotik.",
+    "pearl": "Pasien menunjukkan gambaran pankreatitis akut, ditandai dengan nyeri epigastrium menjalar ke punggung, muntah kehijauan, dan peningkatan amilase serum lebih dari tiga kali batas atas normal."
+  },
+  {
+    "id": "int-152",
+    "stase": "Interna",
+    "topic": "Gangguan klirens mukosilier",
+    "vignette": "Laki-laki usia 40 tahun datang ke poli paru dengan keluhan batuk berdahak kekuningan yang berulang sejak 2 tahun. Pasien memiliki riwayat pneumonia berulang sejak usia muda. Pemeriksaan fisik didapatkan ronki basah kasar persisten di basal paru kanan. Rontgen toraks menunjukkan gambaran tram track sign di lobus kanan bawah. CT scan toraks mengonfirmasi dilatasi bronkus dengan signet ring sign dan penebalan dinding bronkus. Apakah mekanisme yang mendasari kondisi pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kolonisasi bakteri yang memicu inflamasi kronis persisten",
+        "note": "Pilihan ini merupakan bagian dari Cole's vicious cycle namun bukan mekanisme yang mengawali proses penyakit. Kolonisasi bakteri terjadi karena stasis mukus akibat gangguan klirens mukosilier yang sudah ada sebelumnya. Meskipun kolonisasi dan inflamasi menjelaskan mengapa bronkiektasis bersifat progresif dan ireversibel, keduanya merupakan peristiwa sekunder dalam urutan patogenesis."
+      },
+      {
+        "key": "B",
+        "text": "Gangguan klirens mukosilier",
+        "note": "Tepat: Pasien menunjukkan gambaran bronkiektasis, ditandai dengan batuk produktif kronik berulang, riwayat pneumonia berulang sejak usia muda, dan gambaran radiologis berupa tram track sign serta signet ring"
+      },
+      {
+        "key": "C",
+        "text": "Fibrosis interstisial progresif",
+        "note": "Pilihan ini merupakan mekanisme pada penyakit paru interstisial seperti idiopathic pulmonary fibrosis, yang ditandai oleh penumpukan jaringan fibrosis di interstitium paru. Gambaran radiologisnya berupa honeycombing subpleural di basal paru bilateral, berbeda dengan dilatasi bronkus dan signet ring sign yang ditemukan pada bronkiektasis."
+      },
+      {
+        "key": "D",
+        "text": "Hiperreaktivitas bronkus",
+        "note": "Pilihan ini merupakan mekanisme utama pada asma, di mana saluran napas mengalami bronkokonstriksi berlebihan terhadap berbagai pencetus. Asma menyebabkan obstruksi reversibel, sedangkan bronkiektasis merupakan dilatasi permanen akibat kerusakan struktural dinding bronkus."
+      },
+      {
+        "key": "E",
+        "text": "Destruksi parenkim oleh enzim protease",
+        "note": "Pilihan ini merupakan mekanisme utama pada emfisema, terutama pada defisiensi alfa-1 antitripsin, di mana ketidakseimbangan protease-antiproteas- e menyebabkan destruksi dinding alveolus. Pada bronkiektasis, protease neutrofilik memang berperan dalam kerusakan dinding bronkus, namun ini merupakan bagian hilir dari siklus yang dipicu oleh gangguan klirens."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Gangguan klirens mukosilier",
+    "explanation": "Pasien menunjukkan gambaran bronkiektasis, ditandai dengan batuk produktif kronik berulang, riwayat pneumonia berulang sejak usia muda, dan gambaran radiologis berupa tram track sign serta signet ring sign. Tram track sign menunjukkan penebalan dinding bronkus yang tampak sebagai dua garis paralel pada proyeksi longitudinal, sedangkan signet ring sign menunjukkan dilatasi bronkus dengan diameter yang lebih besar dari arteri pulmonalis di sebelahnya pada potongan aksial CT. Mekanisme dasar bronkiektasis adalah gangguan klirens mukosilier. Kerusakan pada epitel bersilia atau perubahan kualitas mukus menyebabkan stasis sekret di dalam saluran napas, yang menjadi titik awal dari seluruh proses penyakit. Tanpa kemampuan membersihkan mukus secara normal, saluran napas menjadi rentan terhadap kolonisasi bakteri dan infeksi berulang. Proses ini dijelaskan dalam model Cole's vicious cycle yang menggambarkan empat tahap yang saling memperberat secara siklis: • Gangguan klirens mukosilier menyebabkan stasis mukus di saluran napas. • Stasis mukus menciptakan lingkungan yang mendukung kolonisasi dan proliferasi bakteri (terutama Pseudomonas aeruginosa dan Haemophilus influenzae). • Kolonisasi bakteri memicu respons inflamasi kronis dengan pelepasan protease neutrofilik, reactive oxygen species, dan sitokin proinflamasi. • Inflamasi kronis menyebabkan destruksi dinding bronkus, kehilangan komponen elastis dan muskular, serta dilatasi permanen. Kerusakan struktural ini semakin memperburuk klirens mukosilier, dan siklus berulang kembali. Gangguan klirens mukosilier merupakan defek inisiator yang memulai seluruh kaskade ini. Kolonisasi bakteri dan inflamasi kronis baru terjadi sebagai konsekuensi hilir dari stasis mukus, dan berperan mempertahankan serta memperberat penyakit, bukan mengawalinya.",
+    "pearl": "Pasien menunjukkan gambaran bronkiektasis, ditandai dengan batuk produktif kronik berulang, riwayat pneumonia berulang sejak usia muda, dan gambaran radiologis berupa tram track sign serta signet ring sign.",
+    "image": "images/aug26-p141-1.jpg"
+  },
+  {
+    "id": "int-153",
+    "stase": "Interna",
+    "topic": "Resusitasi cairan kristaloid",
+    "vignette": "Laki-laki, usia 52 tahun, datang ke IGD dengan keluhan muntah berwarna kehitaman disertai BAB hitam sejak 1 hari yang lalu. Pasien memiliki riwayat konsumsi jamu secara rutin dan sering mengeluhkan nyeri ulu hati. Pemeriksaan fisik ditemukan pasien tampak pucat, akral dingin, TD 90/60 mmHg, HR 116 kali/menit, dan nyeri tekan epigastrium. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Resusitasi cairan kristaloid",
+        "note": "Tepat: Pasien menunjukkan gambaran perdarahan saluran cerna bagian atas (SCBA) dengan syok hipovolemik, ditandai dengan hematemesis kehitaman, melena, hipotensi, takikardia, dan akral dingin. Riwayat konsums"
+      },
+      {
+        "key": "B",
+        "text": "Omeprazol intravena bolus",
+        "note": "Pilihan ini merupakan PPI yang mengurangi sekresi asam lambung dan mendukung hemostasis pada ulkus. Pemberiannya penting dalam tata laksana perdarahan SCBA, namun dilakukan setelah hemodinamik pasien stabil."
+      },
+      {
+        "key": "C",
+        "text": "Endoskopi emergensi",
+        "note": "Pilihan ini merupakan tindakan diagnostik sekaligus terapeutik untuk identifikasi dan hemostasis sumber perdarahan. Endoskopi dilakukan setelah resusitasi awal dan stabilisasi hemodinamik, bukan sebagai langkah pertama pada pasien dengan syok."
+      },
+      {
+        "key": "D",
+        "text": "Octreotide intravena",
+        "note": "Pilihan ini merupakan analog somatostatin yang menurunkan aliran darah splanknik dan digunakan pada perdarahan varises esofagus. Pada kasus ini tidak ada tanda hipertensi portal atau sirosis hepatis yang mengarah pada perdarahan variseal."
+      },
+      {
+        "key": "E",
+        "text": "Transfusi PRC",
+        "note": "Pilihan ini diperlukan pada perdarahan dengan Hb rendah, namun bukan langkah pertama pada syok hipovolemik. Kristaloid diberikan lebih dahulu karena segera tersedia tanpa memerlukan proses crossmatch, sehingga dapat mengembalikan volume sirkulasi lebih cepat."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Resusitasi cairan kristaloid",
+    "explanation": "Pasien menunjukkan gambaran perdarahan saluran cerna bagian atas (SCBA) dengan syok hipovolemik, ditandai dengan hematemesis kehitaman, melena, hipotensi, takikardia, dan akral dingin. Riwayat konsumsi jamu rutin mengarahkan etiologi pada gastropati erosif, mengingat banyak sediaan jamu mengandung bahan dengan efek antiinflamasi non-steroid. Pada perdarahan SCBA dengan hemodinamik tidak stabil, prioritas utama adalah resusitasi cairan kristaloid untuk mengembalikan volume intravaskular dan perfusi jaringan. Prinsip ini mengikuti pendekatan ABC, di mana stabilisasi sirkulasi harus tercapai sebelum intervensi diagnostik atau terapeutik lainnya dilakukan.",
+    "pearl": "Pasien menunjukkan gambaran perdarahan saluran cerna bagian atas (SCBA) dengan syok hipovolemik, ditandai dengan hematemesis kehitaman, melena, hipotensi, takikardia, dan akral dingin."
   }
 ]

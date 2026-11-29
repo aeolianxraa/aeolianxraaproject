@@ -1,0 +1,372 @@
+[
+  {
+    "id": "mat-051",
+    "stase": "Mata",
+    "topic": "Metadon",
+    "vignette": "Seorang laki-laki berusia 26 tahun dibawa keluarganya ke IGD dengan keluhan sangat gelisah, nyeri otot hebat, kram perut, dan diare sejak 1 hari yang lalu. Pasien juga mengeluhkan bersin-bersin, pilek, dan mata berair. Dari riwayat sosial, pasien diketahui merupakan pengguna narkoba suntik sejak 2 tahun terakhir. TD 145/90 mmHg, HR 104 kali/menit, RR 22 kali/menit, dan suhu 37,8°C. Pada pemeriksaan mata didapatkan pupil midriasis. Pada pemeriksaan kulit ditemukan piloereksi, diaphoresis, serta bekas tusukan jarum multipel di regio fossa cubiti bilateral. Apakah tatalaksana farmakologis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nalokson",
+        "note": "Pilihan ini merupakan antagonis reseptor opioid yang digunakan untuk tata laksana intoksikasi atau overdosis opioid akut. Pemberian obat ini pada pasien yang mengalami opioid withdrawal akan memperberat gejala putus obat secara akut."
+      },
+      {
+        "key": "B",
+        "text": "Flumazenil",
+        "note": "Pilihan ini merupakan antagonis reseptor benzodiazepine yang digunakan khusus untuk mengatasi overdosis benzodiazepine. Obat ini tidak memiliki peran dalam tata laksana putus zat opioid dan dapat memicu kejang pada pengguna kronis benzodiazepine."
+      },
+      {
+        "key": "C",
+        "text": "Haloperidol",
+        "note": "Pilihan ini merupakan antipsikotik tipikal yang digunakan untuk mengatasi agitasi berat atau psikosis akut. Penggunaannya pada opioid withdrawal tidak direkomendasikan karena dapat menurunkan ambang kejang dan memperberat gejala otonom."
+      },
+      {
+        "key": "D",
+        "text": "Metadon",
+        "note": "Tepat: Pasien ini menunjukkan gejala gelisah, nyeri otot, kram perut, diare, mydriasis, piloerection, diaphoresis, dan lakrimasi setelah menghentikan penggunaan narkoba suntik, yang merupakan gambaran dari o"
+      },
+      {
+        "key": "E",
+        "text": "Diazepam",
+        "note": "Pilihan ini merupakan golongan benzodiazepine kerja panjang yang digunakan untuk tata laksana alcohol withdrawal atau sedative-hypnotic withdrawal. Diazepam bukan merupakan terapi lini pertama untuk mengatasi gejala spesifik dari opioid withdrawal."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Metadon",
+    "explanation": "Pasien ini menunjukkan gejala gelisah, nyeri otot, kram perut, diare, mydriasis, piloerection, diaphoresis, dan lakrimasi setelah menghentikan penggunaan narkoba suntik, yang merupakan gambaran dari opioid withdrawal. Kondisi ini terjadi akibat penghentian mendadak atau penurunan dosis zat opioid setelah penggunaan jangka panjang. Manifestasi klinis pada pasien ini terjadi akibat hiperaktivitas sistem saraf otonom karena hilangnya efek supresi opioid secara mendadak: • Midriasis, takikardia, hipertensi, dan diaphoresis terjadi karena pelepasan norepinefrin berlebih dari locus coeruleus. • Kram perut dan diare disebabkan oleh peningkatan mendadak motilitas gastrointestinal akibat hilangnya stimulasi pada reseptor opioid mu di usus. • Piloerection, lakrimasi, dan rinorea merupakan tanda hiperaktivitas otonom yang menjadi gambaran khas dari putus obat opioid. Tata laksana farmakologis bertujuan untuk mengatasi gejala putus obat dan mengurangi pajanan risiko infeksi akibat penggunaan jarum suntik bersama. Metadon adalah terapi pilihan utama karena merupakan agonis opioid kerja panjang yang dapat mengganti efek opioid kerja pendek tanpa menimbulkan efek euforia berlebih. Metadon memiliki waktu paruh (half-life) yang panjang, berkisar antara 24 hingga 36 jam, sehingga durasi kerjanya cukup lama untuk menekan gejala putus obat hanya dengan pemberian dosis sekali sehari. Dosis awal yang biasanya diberikan adalah sebesar 10–30 mg per hari, yang kemudian dititrasi secara bertahap untuk mencapai dosis rumatan (maintenance dose) efektif sebesar 60–120 mg per hari guna mencegah timbulnya gejala putus obat dan menekan keinginan menggunakan kembali (craving).",
+    "pearl": "Pasien ini menunjukkan gejala gelisah, nyeri otot, kram perut, diare, mydriasis, piloerection, diaphoresis, dan lakrimasi setelah menghentikan penggunaan narkoba suntik, yang merupakan gambaran dari opioid withdrawal."
+  },
+  {
+    "id": "mat-052",
+    "stase": "Mata",
+    "topic": "Mencuci tangan dengan sabun dan menjaga kebersihan peralatan",
+    "vignette": "Laki-laki usia 22 tahun datang ke puskesmas dengan keluhan mual, muntah, dan mata kuning sejak 5 hari. Pasien memiliki kebiasaan membeli makanan dari pedagang kaki lima di dekat tempat kerjanya. Seorang rekan kerja yang sering jajan di tempat yang sama juga mengalami keluhan serupa. Pemeriksaan fisik ditemukan sklera ikterik bilateral dan hepatomegali. Hasil laboratorium menunjukkan SGOT 480 U/L, SGPT 620 U/L, dan anti-HAV IgM positif. Apakah edukasi yang paling tepat diberikan kepada pasien dan keluarganya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencuci tangan dengan sabun dan menjaga kebersihan peralatan makan",
+        "note": "Tepat: Pasien menunjukkan gambaran hepatitis A, ditandai dengan mual, muntah, ikterus, peningkatan transaminase, dan konfirmasi serologis berupa anti-HAV IgM positif. Riwayat kebiasaan jajan di pedagang kaki"
+      },
+      {
+        "key": "B",
+        "text": "Menggunakan alat pelindung saat berhubungan seksual",
+        "note": "Pilihan ini merupakan edukasi pencegahan untuk infeksi menular seksual termasuk hepatitis B dan HIV. Meskipun transmisi seksual hepatitis A dapat terjadi melalui kontak oral-anal, jalur utama penularan tetap fekal-oral melalui makanan dan air."
+      },
+      {
+        "key": "C",
+        "text": "Menghindari pemakaian alat suntik secara bergantian",
+        "note": "Pilihan ini merupakan edukasi pencegahan untuk infeksi yang ditransmisikan melalui darah seperti hepatitis B, hepatitis C, dan HIV. Hepatitis A tidak ditularkan melalui jalur parenteral."
+      },
+      {
+        "key": "D",
+        "text": "Menghindari kontak langsung dengan darah pasien",
+        "note": "Pilihan ini merupakan edukasi pencegahan untuk infeksi bloodborne seperti hepatitis B dan hepatitis C yang memiliki viremia tinggi di dalam darah. Viremia pada hepatitis A bersifat sementara dan bukan jalur transmisi utama."
+      },
+      {
+        "key": "E",
+        "text": "Menggunakan masker saat berada di sekitar pasien",
+        "note": "Pilihan ini relevan untuk pencegahan penyakit dengan transmisi droplet atau airborne seperti tuberkulosis dan influenza. Hepatitis A tidak ditularkan melalui jalur pernapasan."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Mencuci tangan dengan sabun dan menjaga kebersihan peralatan makan",
+    "explanation": "Pasien menunjukkan gambaran hepatitis A, ditandai dengan mual, muntah, ikterus, peningkatan transaminase, dan konfirmasi serologis berupa anti-HAV IgM positif. Riwayat kebiasaan jajan di pedagang kaki lima dan adanya rekan kerja dengan keluhan serupa mendukung transmisi melalui jalur fekal-oral dari sumber makanan yang terkontaminasi. Virus hepatitis A ditransmisikan melalui jalur fekal-oral, baik melalui makanan dan air yang terkontaminasi maupun kontak langsung dengan penderita. Edukasi utama untuk pasien dan keluarga adalah mencuci tangan dengan sabun terutama setelah menggunakan toilet dan sebelum menyiapkan makanan, serta menjaga kebersihan peralatan makan untuk memutus rantai penularan.",
+    "pearl": "Pasien menunjukkan gambaran hepatitis A, ditandai dengan mual, muntah, ikterus, peningkatan transaminase, dan konfirmasi serologis berupa anti-HAV IgM positif."
+  },
+  {
+    "id": "mat-053",
+    "stase": "Mata",
+    "topic": "Hentikan perdarahan, jahit situasional, dan rujuk ke dokter ",
+    "vignette": "Laki-laki, usia 27 tahun, dibawa ke IGD RS tipe C setelah kecelakaan sepeda motor 1 jam yang lalu. Tampak laserasi sepanjang 2 cm pada palpebra inferior kiri di dekat kantus medial dengan perdarahan aktif. Pada eksplorasi luka ditemukan jaringan lunak yang terpotong di area punctum lakrimalis inferior dan tampak ujung kanalikulus inferior yang terputus. Visus kedua mata dalam batas normal dan bola mata intak. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hentikan perdarahan, jahit situasional, dan rujuk ke dokter spesialis mata",
+        "note": "Tepat: Pasien menunjukkan gambaran laserasi palpebra dengan cedera sistem lakrimalis, ditandai dengan luka di regio kantus medial palpebra inferior yang melibatkan putusnya kanalikulus lakrimalis inferior. L"
+      },
+      {
+        "key": "B",
+        "text": "Kompres dingin dan observasi tanpa penjahitan",
+        "note": "Pilihan ini tidak tepat karena terdapat perdarahan aktif yang harus dihentikan dan laserasi terbuka yang memerlukan minimal aproksimasi situasional untuk melindungi jaringan. Menunda tindakan juga meningkatkan risiko infeksi dan fibrosis yang mempersulit repair definitif."
+      },
+      {
+        "key": "C",
+        "text": "Debridement luas dan penutupan luka dengan skin graft",
+        "note": "Pilihan ini dikontraindikasikan pada laserasi palpebra karena jaringan palpebra memiliki vaskularisasi yang baik dengan potensi penyembuhan tinggi. Debridement luas justru akan mengorbankan jaringan yang masih viabel dan mempersulit rekonstruksi kanalikulus."
+      },
+      {
+        "key": "D",
+        "text": "Jahit luka, berikan antibiotik sistemik, dan rujuk ke dokter spesialis bedah plastik",
+        "note": "Pilihan ini keliru karena repair kanalikulus lakrimalis merupakan kompetensi dokter spesialis mata, bukan bedah plastik. Selain itu, menjahit luka secara definitif sebelum rujukan justru menghambat repair mikrosurgikal yang diperlukan."
+      },
+      {
+        "key": "E",
+        "text": "Jahit primer luka palpebra lapis demi lapis dan berikan antibiotik topikal",
+        "note": "Pilihan ini tepat untuk laserasi palpebra sederhana yang tidak melibatkan sistem lakrimalis, margo palpebra, maupun levator. Pada kasus ini kanalikulus sudah terputus sehingga penjahitan definitif tanpa repair kanalikular akan menutup akses untuk rekonstruksi dan menyebabkan gangguan drainase air mata permanen."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Hentikan perdarahan, jahit situasional, dan rujuk ke dokter spesialis mata",
+    "explanation": "Pasien menunjukkan gambaran laserasi palpebra dengan cedera sistem lakrimalis, ditandai dengan luka di regio kantus medial palpebra inferior yang melibatkan putusnya kanalikulus lakrimalis inferior. Lokasi laserasi di dekat kantus medial harus selalu dicurigai melibatkan aparatus lakrimalis karena kanalikulus berjalan di dalam jaringan lunak palpebra medial menuju sakus lakrimalis. Tata laksana di fasilitas non-spesialistik adalah menghentikan perdarahan, melakukan jahitan situasional untuk aproksimasi tepi luka, kemudian merujuk ke dokter spesialis mata. Repair kanalikulus lakrimalis memerlukan teknik microsurgery dengan pemasangan stent kanalikular, yang hanya dapat dilakukan oleh dokter spesialis mata. Penjahitan definitif di fasilitas primer berisiko menyebabkan obstruksi kanalikulus permanen dan epifora kronik.",
+    "pearl": "Pasien menunjukkan gambaran laserasi palpebra dengan cedera sistem lakrimalis, ditandai dengan luka di regio kantus medial palpebra inferior yang melibatkan putusnya kanalikulus lakrimalis inferior."
+  },
+  {
+    "id": "mat-054",
+    "stase": "Mata",
+    "topic": "Asetazolamid 500 mg oral",
+    "vignette": "Perempuan usia 55 tahun datang ke puskesmas dengan keluhan nyeri hebat pada mata kiri yang timbul mendadak sejak 3 jam disertai pandangan kabur, melihat halo di sekitar cahaya, mual, dan sakit kepala. Keluhan muncul setelah menonton film di bioskop. Pasien memiliki riwayat hipermetropia. Pemeriksaan fisik mata kiri ditemukan konjungtiva hiperemis, kornea edema dan keruh, bilik mata depan dangkal, pupil mid-dilatasi dan tidak reaktif terhadap cahaya. Tonometri mata kiri 58 mmHg. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trabekulektomi",
+        "note": "Pilihan ini merupakan prosedur bedah filtrasi yang membuat jalur drainase baru untuk akuos humor. Trabekulektomi dipertimbangkan hanya bila TIO tidak responsif terhadap terapi medikamentosa, bukan sebagai tata laksana awal."
+      },
+      {
+        "key": "B",
+        "text": "Laser iridotomi perifer",
+        "note": "Pilihan ini merupakan tindakan definitif pada APAC yang membuat saluran baru pada iris untuk mengatasi blok pupil. Namun, iridotomi baru dapat dilakukan setelah TIO berhasil diturunkan dan edema kornea berkurang, karena kornea yang keruh menghalangi transmisi laser."
+      },
+      {
+        "key": "C",
+        "text": "Atropin sulfat 1% tetes mata",
+        "note": "Pilihan ini merupakan midriatikum yang dikontraindikasikan pada sudut tertutup akut. Dilatasi pupil akan memperberat blok pupil dan semakin menutup sudut bilik mata depan sehingga TIO meningkat lebih lanjut."
+      },
+      {
+        "key": "D",
+        "text": "Asetazolamid 500 mg oral",
+        "note": "Tepat: Pasien menunjukkan gambaran sudut tertutup primer akut (APAC), ditandai dengan nyeri mata unilateral mendadak, pandangan kabur, halo, mual, kornea edema, bilik mata depan dangkal, pupil mid-dilatasi y"
+      },
+      {
+        "key": "E",
+        "text": "Rujuk segera ke dokter spesialis mata",
+        "note": "Pilihan ini memang diperlukan setelah tata laksana awal diberikan, namun bukan langkah pertama. APAC merupakan kegawatdaruratan yang memerlukan penurunan TIO segera untuk mencegah kerusakan papil saraf optik ireversibel. Menunda terapi untuk menunggu proses rujukan memperpanjang paparan TIO tinggi dan memperberat kerusakan."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Asetazolamid 500 mg oral",
+    "explanation": "Pasien menunjukkan gambaran sudut tertutup primer akut (APAC), ditandai dengan nyeri mata unilateral mendadak, pandangan kabur, halo, mual, kornea edema, bilik mata depan dangkal, pupil mid-dilatasi yang tidak reaktif, dan TIO 58 mmHg. Lingkungan gelap menyebabkan pupil berdilatasi ke posisi mid-dilatasi sehingga iris perifer memblok anyaman trabekulum secara mendadak. Berdasarkan PNPK Glaukoma 2023, tata laksana awal APAC adalah menurunkan TIO segera dengan obat-obatan. Asetazolamid oral 500 mg merupakan langkah pertama karena menghambat karbonik anhidrase di epitel siliaris sehingga menurunkan produksi akuos humor secara cepat. Regimen awal dilengkapi dengan pilokarpin 2% tetes mata (miotikum untuk menarik iris dari sudut) dan timolol 0,5% tetes mata. Tindakan definitif berupa iridektomi perifer laser atau surgikal baru dilakukan setelah TIO turun dan kornea jernih.",
+    "pearl": "Pasien menunjukkan gambaran sudut tertutup primer akut (APAC), ditandai dengan nyeri mata unilateral mendadak, pandangan kabur, halo, mual, kornea edema, bilik mata depan dangkal, pupil mid-dilatasi yang tidak reaktif, dan TIO 58 mmHg."
+  },
+  {
+    "id": "mat-055",
+    "stase": "Mata",
+    "topic": "Retinopati diabetikum proliferatif",
+    "vignette": "Seorang pria berusia 58 tahun datang ke poliklinik mata dengan keluhan penglihatan kedua mata kabur secara perlahan sejak 6 bulan yang lalu. Keluhan tidak disertai dengan mata merah atau rasa nyeri. Pasien memiliki riwayat diabetes melitus tipe 2 sejak 12 tahun yang lalu dengan kontrol pengobatan yang tidak teratur. Pada pemeriksaan oftalmologi, visus mata kanan 6/20 dan mata kiri 6/30. Pemeriksaan segmen anterior dalam batas normal. Pada pemeriksaan funduskopi kedua mata, ditemukan mikroaneurisma, dot and blot hemorrhage di 4 kuadran, cotton wool spots, serta adanya neovaskularisasi pada diskus optikus. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retinopati diabetikum non-proliferatif berat",
+        "note": "Pilihan ini ditegakkan bila memenuhi 1 dari aturan 4-2-1, yaitu perdarahan intraretina di 4 kuadran, venous beading di 2 kuadran, atau intraretinal microvascular abnormalities di 1 kuadran. Meskipun memiliki perdarahan di 4 kuadran, diagnosis ini disingkirkan karena belum ada neovaskularisasi."
+      },
+      {
+        "key": "B",
+        "text": "Retinopati hipertensi derajat IV",
+        "note": "Pilihan ini ditandai dengan adanya edema diskus optikus disertai dengan tanda retinopati hipertensi lainnya seperti macular star. Pasien pada kasus ini tidak memiliki riwayat hipertensi dan temuan funduskopi mengarah pada komplikasi diabetes melitus."
+      },
+      {
+        "key": "C",
+        "text": "Retinopati diabetikum non-proliferatif sedang",
+        "note": "Pilihan ini ditandai dengan adanya mikroaneurisma, perdarahan intraretina, atau hard exudates yang lebih banyak dari derajat ringan, tetapi belum memenuhi kriteria derajat berat. Kondisi ini juga tidak disertai dengan neovaskularisasi."
+      },
+      {
+        "key": "D",
+        "text": "Retinopati diabetikum non-proliferatif ringan",
+        "note": "Pilihan ini ditandai hanya dengan adanya minimal satu mikroaneurisma tanpa temuan patologis retina lainnya. Pada kasus ini, telah ditemukan perdarahan luas, cotton wool spots, dan neovaskularisasi."
+      },
+      {
+        "key": "E",
+        "text": "Retinopati diabetikum proliferatif",
+        "note": "Tepat: Pasien pada kasus ini memiliki gambaran retinopati diabetikum proliferatif, yang merupakan komplikasi mikrovaskular lanjut akibat hiperglikemia kronis pada diabetes melitus. Temuan klinis penentu yang"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Retinopati diabetikum proliferatif",
+    "explanation": "Pasien pada kasus ini memiliki gambaran retinopati diabetikum proliferatif, yang merupakan komplikasi mikrovaskular lanjut akibat hiperglikemia kronis pada diabetes melitus. Temuan klinis penentu yang membedakan kondisi ini dari fase non-proliferatif adalah adanya neovaskularisasi pada diskus optikus. Iskemia retina kronis akibat oklusi kapiler memicu pelepasan vascular endothelial growth factor yang merangsang angiogenesis pembuluh darah baru yang rapuh. Manifestasi klinis pada retina pasien terjadi melalui mekanisme berikut: • Mikroaneurisma terbentuk akibat hilangnya perisit dan kelemahan dinding kapiler retina. • Dot and blot hemorrhage terjadi karena pecahnya mikroaneurisma di lapisan dalam retina. • Cotton wool spots merupakan gambaran mikroinfark pada lapisan serat saraf retina akibat oklusi arteriol prekapiler.",
+    "pearl": "Pasien pada kasus ini memiliki gambaran retinopati diabetikum proliferatif, yang merupakan komplikasi mikrovaskular lanjut akibat hiperglikemia kronis pada diabetes melitus."
+  },
+  {
+    "id": "mat-056",
+    "stase": "Mata",
+    "topic": "Astigmatisma miopia kompositus",
+    "vignette": "Anak laki-laki usia 9 tahun dibawa orang tuanya ke poli mata karena sulit melihat tulisan di papan tulis dan sering menyipitkan mata sejak 6 bulan. Pasien juga mengeluhkan tulisan terlihat berbayang. Visus tanpa koreksi VOD 6/18 dan VOS 6/24. Koreksi optimal didapatkan OD S -1.00 C -0.50 x 180° dan OS S -1.75 C -0.50 x 180° dengan VODS 6/6. Apakah klasifikasi kelainan refraksi pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Miopia simpleks",
+        "note": "Pilihan ini merupakan kelainan refraksi di mana seluruh meridian memiliki kekuatan yang sama, sehingga hanya memerlukan koreksi sferis tanpa komponen silinder. Pada pasien ini terdapat komponen silinder C -0.50 yang menunjukkan perbedaan kekuatan refraksi antar meridian."
+      },
+      {
+        "key": "B",
+        "text": "Astigmatisma hipermetropia kompositus",
+        "note": "Pilihan ini ditandai oleh kedua meridian yang bersifat hipermetropia (positif), sehingga resep koreksinya berupa S positif dengan C positif (notasi plus silinder) atau S positif dengan C negatif yang nilainya lebih kecil dari sferis. Pada pasien ini kedua meridian bersifat negatif."
+      },
+      {
+        "key": "C",
+        "text": "Astigmatisma mikstus",
+        "note": "Pilihan ini ditandai oleh satu meridian miopia dan satu meridian hipermetropia, sehingga bayangan jatuh di kedua sisi retina. Resep koreksinya memiliki sferis dan silinder dengan tanda yang berlawanan di mana nilai silinder lebih besar dari sferis. Pada pasien ini kedua meridian bersifat negatif tanpa komponen hipermetropia."
+      },
+      {
+        "key": "D",
+        "text": "Astigmatisma miopia simpleks",
+        "note": "Pilihan ini ditandai oleh satu meridian emetrop (tepat di retina) dan satu meridian miopia, sehingga resep koreksinya berupa S plano dengan C negatif. Pada pasien ini kedua meridian bersifat miopia karena nilai sferis sudah negatif ditambah silinder negatif."
+      },
+      {
+        "key": "E",
+        "text": "Astigmatisma miopia kompositus",
+        "note": "Tepat: Pasien menunjukkan gambaran astigmatisma miopia kompositus, yaitu kelainan refraksi di mana kedua meridian utama bola mata bersifat miopia dengan kekuatan yang berbeda. Klasifikasi ditentukan dengan m"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Astigmatisma miopia kompositus",
+    "explanation": "Pasien menunjukkan gambaran astigmatisma miopia kompositus, yaitu kelainan refraksi di mana kedua meridian utama bola mata bersifat miopia dengan kekuatan yang berbeda. Klasifikasi ditentukan dengan menganalisis daya refraksi pada kedua meridian utama berdasarkan resep koreksi. Pada notasi minus silinder, meridian pertama diwakili oleh nilai sferis dan meridian kedua diperoleh dari penjumlahan sferis dan silinder. Pada OD, meridian pertama bernilai -1.00 D dan meridian kedua bernilai -1.00 + (-0.50) = -1.50 D. Pada OS, meridian pertama bernilai -1.75 D dan meridian kedua bernilai -1.75 + (-0.50) = -2.25 D. Kedua meridian pada masing-masing mata bersifat negatif (miopia), maka diklasifikasikan sebagai astigmatisma miopia kompositus.",
+    "pearl": "Pasien menunjukkan gambaran astigmatisma miopia kompositus, yaitu kelainan refraksi di mana kedua meridian utama bola mata bersifat miopia dengan kekuatan yang berbeda."
+  },
+  {
+    "id": "mat-057",
+    "stase": "Mata",
+    "topic": "Anemia hemolitik autoimun",
+    "vignette": "Wanita usia 35 tahun datang ke poli dengan keluhan lemas dan mata kuning yang memberat sejak 2 minggu. Pemeriksaan fisik ditemukan konjungtiva anemis, sklera ikterik, dan splenomegali Schuffner II. Pemeriksaan laboratorium menunjukkan Hb 7 g/dL, MCV 102 fL, retikulosit 12%, bilirubin indirek meningkat, dan LDH meningkat. Direct antiglobulin test positif. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anemia megaloblastik",
+        "note": "Pilihan ini merupakan anemia makrositik (MCV >100 fL) akibat defisiensi vitamin B12 atau asam folat, ditandai oleh neutrofil hipersegmentasi pada apusan darah tepi dan retikulosit yang rendah karena eritropoiesis inefektif. Meskipun bilirubin indirek dapat meningkat akibat destruksi prekursor eritrosit di sumsum tulang, DAT negatif."
+      },
+      {
+        "key": "B",
+        "text": "Anemia aplastik",
+        "note": "Pilihan ini ditandai oleh pansitopenia (anemia, leukopenia, trombositopenia) akibat kegagalan sumsum tulang dengan retikulosit yang sangat rendah. Sumsum tulang menunjukkan hiposeluler yang digantikan oleh jaringan lemak. Tidak disertai tanda hemolisis dan DAT negatif."
+      },
+      {
+        "key": "C",
+        "text": "Sferositosis herediter",
+        "note": "Pilihan ini juga menunjukkan gambaran hemolisis dengan ikterus, splenomegali, dan retikulositosis. Namun, sferositosis herediter merupakan defek membran eritrosit yang diturunkan, ditandai oleh riwayat keluarga positif, peningkatan fragilitas osmotik, dan yang terpenting DAT negatif karena hemolisis bukan dimediasi oleh autoantibodi."
+      },
+      {
+        "key": "D",
+        "text": "Anemia hemolitik autoimun",
+        "note": "Tepat: Pasien menunjukkan gambaran anemia hemolitik autoimun (AIHA), ditandai dengan anemia (Hb 7 g/dL) disertai tanda hemolisis berupa ikterus, peningkatan bilirubin indirek, peningkatan LDH, dan retikulosi"
+      },
+      {
+        "key": "E",
+        "text": "Anemia defisiensi besi",
+        "note": "Pilihan ini merupakan anemia mikrositik hipokromik (MCV rendah) dengan retikulosit rendah karena sumsum tulang kekurangan bahan baku untuk eritropoiesis. Tidak disertai tanda hemolisis seperti ikterus, peningkatan LDH, atau peningkatan bilirubin indirek, dan DAT negatif."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Anemia hemolitik autoimun",
+    "explanation": "Pasien menunjukkan gambaran anemia hemolitik autoimun (AIHA), ditandai dengan anemia (Hb 7 g/dL) disertai tanda hemolisis berupa ikterus, peningkatan bilirubin indirek, peningkatan LDH, dan retikulositosis (12%). Retikulosit yang meningkat mencerminkan respons kompensasi sumsum tulang terhadap destruksi eritrosit yang dipercepat. MCV yang sedikit meningkat (102 fL) pada kasus ini disebabkan oleh retikulositosis, karena retikulosit berukuran lebih besar daripada eritrosit matur. Temuan kunci yang membedakan AIHA dari penyebab hemolisis lainnya adalah DAT positif. DAT mendeteksi adanya autoantibodi (IgG) atau komplemen (C3d) yang sudah terikat pada permukaan eritrosit. Autoantibodi ini menyebabkan destruksi eritrosit melalui dua mekanisme utama. AIHA tipe hangat (tersering, sekitar 70-80% kasus) dimediasi oleh IgG yang mengopsonisasi eritrosit untuk kemudian difagosit oleh makrofag di limpa, sehingga menyebabkan splenomegali seperti pada kasus ini. AIHA tipe dingin dimediasi oleh IgM yang mengaktivasi komplemen dan menyebabkan hemolisis intravaskular atau fagositosis di hati.",
+    "pearl": "Pasien menunjukkan gambaran anemia hemolitik autoimun (AIHA), ditandai dengan anemia (Hb 7 g/dL) disertai tanda hemolisis berupa ikterus, peningkatan bilirubin indirek, peningkatan LDH, dan retikulositosis (12%)."
+  },
+  {
+    "id": "mat-058",
+    "stase": "Mata",
+    "topic": "Keratitis jamur",
+    "vignette": "Laki-laki, usia 35 tahun, petani, datang ke poli mata RS dengan keluhan mata kanan merah, nyeri, dan penglihatan kabur sejak 5 hari. Dua hari sebelum keluhan muncul mata kanan terkena ranting pohon saat bekerja di ladang. Pemeriksaan slit lamp mata kanan ditemukan ulkus kornea dengan infiltrat berwarna keputihan, tepi ireguler berbentuk feathery, dan lesi satelit di sekitarnya. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Keratitis bakteri",
+        "note": "Pilihan ini umumnya terkait dengan penggunaan lensa kontak atau trauma non-organik. Infiltrat stromal cenderung padat dengan batas tegas dan supuratif, berbeda dengan pola feathery pada kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Keratitis interstisial",
+        "note": "Pilihan ini merupakan inflamasi stroma kornea non-ulseratif yang sering dikaitkan dengan sifilis kongenital atau tuberkulosis. Gambaran khasnya adalah neovaskularisasi stroma kornea (ghost vessels), bukan ulkus dengan infiltrat feathery."
+      },
+      {
+        "key": "C",
+        "text": "Keratitis herpes simpleks",
+        "note": "Pilihan ini ditandai oleh ulkus dendritik dengan gambaran percabangan linear khas pada pewarnaan fluorescein, sering disertai penurunan sensasi kornea. Tidak ditemukan gambaran feathery atau lesi satelit."
+      },
+      {
+        "key": "D",
+        "text": "Keratitis jamur",
+        "note": "Tepat: Pasien menunjukkan gambaran keratitis jamur, ditandai dengan ulkus kornea bertepi ireguler berbentuk feathery disertai lesi satelit, setelah riwayat trauma oleh benda organik (ranting pohon). Trauma d"
+      },
+      {
+        "key": "E",
+        "text": "Keratitis Acanthamoeba",
+        "note": "Pilihan ini memiliki kaitan kuat dengan penggunaan lensa kontak yang terkontaminasi air, bukan trauma organik. Gambaran khasnya adalah ring infiltrate dan nyeri yang tidak proporsional terhadap temuan klinis."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Keratitis jamur",
+    "explanation": "Pasien menunjukkan gambaran keratitis jamur, ditandai dengan ulkus kornea bertepi ireguler berbentuk feathery disertai lesi satelit, setelah riwayat trauma oleh benda organik (ranting pohon). Trauma dengan material organik merupakan faktor risiko utama karena spora jamur seperti Fusarium dan Aspergillus terinokulasi langsung ke stroma kornea. Perjalanan klinis cenderung indolen dengan progresi lambat selama berhari-hari. Infiltrat feathery terbentuk karena filamen jamur tumbuh menyebar di sepanjang lamela stroma kornea, menghasilkan batas yang ireguler dan tidak tegas. Lesi satelit merupakan fokus infeksi terpisah di sekitar ulkus utama akibat penyebaran elemen jamur melalui stroma.",
+    "pearl": "Pasien menunjukkan gambaran keratitis jamur, ditandai dengan ulkus kornea bertepi ireguler berbentuk feathery disertai lesi satelit, setelah riwayat trauma oleh benda organik (ranting pohon)."
+  },
+  {
+    "id": "mat-059",
+    "stase": "Mata",
+    "topic": "Bayangan benda jatuh di depan retina",
+    "vignette": "Anak laki-laki usia 15 tahun datang ke poliklinik mata dengan keluhan penglihatan jauh kabur sejak 1 tahun terakhir. Pasien sering memicingkan mata saat melihat objek jauh agar tampak lebih jelas. Tidak terdapat riwayat trauma maupun penyakit mata sebelumnya. Pemeriksaan oftalmologis menunjukkan VOD 6/30 dan VOS 6/24. Apakah mekanisme yang mendasari kondisi pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bayangan benda jatuh di depan retina",
+        "note": "Tepat: Pasien menunjukkan gambaran miopia, ditandai dengan penglihatan jauh kabur pada usia muda tanpa gangguan penglihatan dekat. Mekanisme dasar miopia adalah bayangan benda jatuh di depan retina, yang ter"
+      },
+      {
+        "key": "B",
+        "text": "Kekeruhan lensa yang menghambat masuknya cahaya ke retina",
+        "note": "Pilihan ini merupakan mekanisme katarak. Katarak menyebabkan penurunan visus secara gradual pada semua jarak disertai pandangan berkabut, dan umumnya terjadi pada usia lanjut. Pada kasus ini keluhan terbatas pada penglihatan jauh tanpa gambaran lensa keruh."
+      },
+      {
+        "key": "C",
+        "text": "Bayangan benda jatuh di belakang retina",
+        "note": "Pilihan ini merupakan mekanisme hipermetropia, di mana sumbu bola mata terlalu pendek atau daya refraksi terlalu lemah. Pasien hipermetropia mengalami kesulitan terutama pada penglihatan dekat, bukan penglihatan jauh seperti pada kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Kelengkungan kornea yang tidak simetris pada berbagai meridian",
+        "note": "Pilihan ini merupakan mekanisme astigmatisme, di mana cahaya tidak difokuskan pada satu titik melainkan membentuk dua garis fokus. Gambaran khasnya adalah penglihatan kabur dan distorsi pada semua jarak, bukan hanya penglihatan jauh."
+      },
+      {
+        "key": "E",
+        "text": "Penurunan kemampuan akomodasi lensa akibat proses penuaan",
+        "note": "Pilihan ini merupakan mekanisme presbiopia yang terjadi pada usia di atas 40 tahun karena lensa kehilangan elastisitas. Keluhan utamanya adalah kesulitan membaca atau melihat dekat, dan tidak terjadi pada usia 15 tahun."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Bayangan benda jatuh di depan retina",
+    "explanation": "Pasien menunjukkan gambaran miopia, ditandai dengan penglihatan jauh kabur pada usia muda tanpa gangguan penglihatan dekat. Mekanisme dasar miopia adalah bayangan benda jatuh di depan retina, yang terjadi akibat sumbu bola mata yang terlalu panjang (miopia aksial) atau daya refraksi kornea dan lensa yang terlalu kuat (miopia refraktif). Kebiasaan memicingkan mata (squinting) merupakan kompensasi khas pada miopia. Dengan menyempitkan celah palpebra, pasien membentuk efek pinhole yang mengurangi berkas cahaya perifer sehingga bayangan sementara menjadi lebih fokus di retina. Koreksi miopia dilakukan dengan lensa konkaf (minus) yang mendivergensikan cahaya agar titik fokus bergeser ke tepat di retina.",
+    "pearl": "Pasien menunjukkan gambaran miopia, ditandai dengan penglihatan jauh kabur pada usia muda tanpa gangguan penglihatan dekat."
+  },
+  {
+    "id": "mat-060",
+    "stase": "Mata",
+    "topic": "Membedakan injeksi konjungtiva dari injeksi siliar",
+    "vignette": "Perempuan, usia 25 tahun, datang ke poli mata dengan keluhan mata kiri merah sejak 4 hari. Pada pemeriksaan oftalmologi ditemukan injeksi difus pada konjungtiva bulbi mata kiri dengan visus dan tekanan intraokular dalam batas normal. Dokter kemudian meneteskan larutan fenilefrin 2.5% pada mata yang terkena untuk evaluasi lebih lanjut. Apakah tujuan pemeriksaan tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengidentifikasi defek epitel kornea",
+        "note": "Pilihan ini memerlukan pewarnaan fluorescein yang dilihat di bawah slit lamp dengan filter kobalt biru. Fenilefrin tidak memiliki peran dalam mendeteksi erosi atau ulkus kornea."
+      },
+      {
+        "key": "B",
+        "text": "Menilai tekanan intraokular secara tidak langsung",
+        "note": "Pilihan ini merupakan fungsi tonometri Goldmann atau non-contact tonometry. Tekanan intraokular tidak dapat dinilai melalui respons vaskular terhadap fenilefrin."
+      },
+      {
+        "key": "C",
+        "text": "Menilai patensi sistem drainase lakrimal",
+        "note": "Pilihan ini memerlukan uji Anel atau fluorescein disappearance test. Fenilefrin tidak digunakan untuk mengevaluasi obstruksi nasolakrimalis."
+      },
+      {
+        "key": "D",
+        "text": "Mengevaluasi respons pupil terhadap simpatomimetik",
+        "note": "Pilihan ini dilakukan dalam konteks evaluasi sindrom Horner menggunakan fenilefrin 1% atau kokain topikal, bukan dalam konteks evaluasi mata merah dengan injeksi difus."
+      },
+      {
+        "key": "E",
+        "text": "Membedakan injeksi konjungtiva dari injeksi siliar",
+        "note": "Tepat: Pada kasus mata merah dengan injeksi difus, uji fenilefrin (blanching test) dilakukan untuk membedakan injeksi konjungtiva dari injeksi siliar. Fenilefrin merupakan agonis alfa-1 adrenergik yang menye"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Membedakan injeksi konjungtiva dari injeksi siliar",
+    "explanation": "Pada kasus mata merah dengan injeksi difus, uji fenilefrin (blanching test) dilakukan untuk membedakan injeksi konjungtiva dari injeksi siliar. Fenilefrin merupakan agonis alfa-1 adrenergik yang menyebabkan vasokonstriksi pembuluh darah superfisial konjungtiva. Jika injeksi menghilang setelah pemberian fenilefrin, hal ini menunjukkan injeksi konjungtiva yang berasal dari arteri konjungtivalis posterior, yaitu pembuluh superfisial yang mengarahkan pada diagnosis konjungtivitis. Jika injeksi menetap, hal ini menunjukkan injeksi siliar yang berasal dari arteri siliaris anterior, yaitu pembuluh profunda yang mengarahkan pada patologi lebih dalam seperti uveitis anterior, keratitis, atau glaukoma akut.",
+    "pearl": "Pada kasus mata merah dengan injeksi difus, uji fenilefrin (blanching test) dilakukan untuk membedakan injeksi konjungtiva dari injeksi siliar."
+  }
+]

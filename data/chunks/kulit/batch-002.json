@@ -1,0 +1,594 @@
+[
+  {
+    "id": "kul-051",
+    "stase": "Kulit",
+    "topic": "Antibiotik oral dan observasi rawat jalan",
+    "vignette": "Anak laki-laki usia 8 tahun dibawa ibunya ke puskesmas karena tungkai bawah kanan tampak merah dan bengkak sejak 2 hari. Lima hari sebelumnya anak terjatuh saat bermain dan mengalami luka lecet di tungkai bawah kanan yang tidak dibersihkan dengan baik. Pemeriksaan fisik ditemukan suhu 37,8°C, HR 105 kali/menit. Pada regio kruris dekstra tampak eritema difus berbatas tidak tegas yang meluas dari sekitar luka, edema, teraba hangat, dan nyeri tekan. Tidak ditemukan fluktuasi. Anak masih dapat berjalan dan menumpu berat badan pada tungkai kanan. Leukosit 14.500/µL. Apakah tata laksana awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Antipiretik dan observasi tanpa antibiotik",
+        "note": "Pilihan ini tidak tepat karena selulitis merupakan infeksi bakteri yang memerlukan antibiotik. Pemberian antipiretik saja tanpa antibiotik berisiko menyebabkan perluasan infeksi ke jaringan yang lebih dalam."
+      },
+      {
+        "key": "B",
+        "text": "Insisi dan drainase",
+        "note": "Pilihan ini merupakan tata laksana abses kulit yang ditandai dengan adanya fluktuasi (kumpulan pus yang teraba). Pada kasus ini tidak ditemukan fluktuasi, sehingga tidak ada koleksi pus yang perlu didrainase."
+      },
+      {
+        "key": "C",
+        "text": "Antibiotik intravena dan kultur darah",
+        "note": "Pilihan ini diindikasikan pada selulitis berat dengan tanda toksisitas sistemik seperti yang disebutkan di atas, atau bila dicurigai osteomielitis. Osteomielitis ditandai dengan nyeri tekan langsung pada tulang, penolakan menumpu berat badan, dan keterbatasan gerak sendi, yang tidak ditemukan pada kasus ini."
+      },
+      {
+        "key": "D",
+        "text": "Kompres dingin dan imobilisasi tungkai",
+        "note": "Pilihan ini merupakan tindakan suportif yang dapat membantu mengurangi bengkak, namun bukan terapi definitif. Tanpa antibiotik, infeksi akan terus berlangsung dan berpotensi menyebar secara sistemik."
+      },
+      {
+        "key": "E",
+        "text": "Antibiotik oral dan observasi rawat jalan",
+        "note": "Tepat: Pasien menunjukkan gambaran selulitis, ditandai dengan eritema difus berbatas tidak tegas yang meluas dari luka, edema, hangat, dan nyeri tekan pada tungkai bawah, dengan riwayat luka yang menjadi por"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Antibiotik oral dan observasi rawat jalan",
+    "explanation": "Pasien menunjukkan gambaran selulitis, ditandai dengan eritema difus berbatas tidak tegas yang meluas dari luka, edema, hangat, dan nyeri tekan pada tungkai bawah, dengan riwayat luka yang menjadi port d'entree bakteri. Selulitis merupakan infeksi jaringan subkutan yang paling sering disebabkan oleh Streptococcus pyogenes dan Staphylococcus aureus. Pada kasus ini, anak menunjukkan selulitis tanpa tanda toksisitas sistemik berat (demam subfebris, leukositosis ringan, masih dapat berjalan). Tata laksana selulitis tanpa komplikasi adalah antibiotik oral yang mencakup Streptokokus dan Stafilokokus (seperti amoksisilin-klavulanat atau sefaleksin) disertai observasi rawat jalan untuk menilai respons terapi dalam 48-72 jam. Selulitis memerlukan rawat inap dan antibiotik intravena apabila ditemukan tanda toksisitas atau keparahan berikut: • Demam tinggi (lebih dari 38,5°C) disertai menggigil atau tampak sakit berat (toxic appearance) • Eritema yang meluas cepat (progresif dalam hitungan jam) atau area eritema lebih dari 5% luas permukaan tubuh • Takikardia dan hipotensi yang menunjukkan tanda awal sepsis • Leukositosis berat (>20.000/µL) atau leukopenia • Selulitis pada area wajah (periorbital atau orbital) karena risiko penyebaran intrakranial • Kegagalan perbaikan setelah 48-72 jam antibiotik oral • Pasien imunokompromais (keganasan, terapi imunosupresan, diabetes tidak terkontrol) Pada kasus ini tidak ditemukan satupun kriteria di atas, sehingga rawat jalan dengan antibiotik oral merupakan pendekatan yang tepat.",
+    "pearl": "Pasien menunjukkan gambaran selulitis, ditandai dengan eritema difus berbatas tidak tegas yang meluas dari luka, edema, hangat, dan nyeri tekan pada tungkai bawah, dengan riwayat luka yang menjadi port d'entree bakteri."
+  },
+  {
+    "id": "kul-052",
+    "stase": "Kulit",
+    "topic": "Benzatin penisilin G 2,4 juta unit IM dosis tunggal",
+    "vignette": "Laki-laki usia 28 tahun datang ke poli kulit dan kelamin dengan keluhan luka pada penis sejak 2 minggu yang tidak terasa nyeri. Pasien mengaku memiliki riwayat hubungan seksual tanpa kondom dengan pasangan baru 3 minggu sebelumnya. Pemeriksaan fisik ditemukan ulkus soliter berbatas tegas dengan dasar bersih dan tepi indurasi pada glans penis serta pembesaran kelenjar getah bening inguinal bilateral yang tidak nyeri. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Seftriakson 250 mg IM dosis tunggal",
+        "note": "Pilihan ini merupakan terapi lini pertama untuk gonore tanpa komplikasi, bukan untuk sifilis. Seftriakson dapat digunakan pada sifilis namun dalam dosis yang lebih tinggi (1-2 g/hari) dan durasi yang lebih panjang."
+      },
+      {
+        "key": "B",
+        "text": "Doksisiklin 100 mg per oral 2 kali sehari selama 14 hari",
+        "note": "Pilihan ini merupakan alternatif untuk sifilis primer pada pasien dengan alergi penisilin. Meskipun efektif, bukan lini pertama karena membutuhkan kepatuhan selama 14 hari dibandingkan injeksi dosis tunggal."
+      },
+      {
+        "key": "C",
+        "text": "Azitromisin 1 g per oral dosis tunggal",
+        "note": "Pilihan ini merupakan terapi lini pertama untuk uretritis non-gonokokal akibat Chlamydia trachomatis. Azitromisin pernah digunakan sebagai alternatif pada sifilis, namun munculnya resistensi T. pallidum menyebabkan obat ini tidak lagi direkomend- asikan."
+      },
+      {
+        "key": "D",
+        "text": "Asiklovir 400 mg per oral 3 kali sehari selama 7 hari",
+        "note": "Pilihan ini merupakan terapi antiviral untuk herpes genitalis yang ditandai vesikel berkelompok yang nyeri dengan dasar eritematosa. Ulkus herpes bersifat nyeri dan multipel, berbeda dengan chancre sifilis yang soliter dan tidak nyeri."
+      },
+      {
+        "key": "E",
+        "text": "Benzatin penisilin G 2,4 juta unit IM dosis tunggal",
+        "note": "Tepat: Pasien menunjukkan gambaran sifilis primer, ditandai dengan ulkus soliter tidak nyeri (chancre) dengan dasar bersih dan tepi indurasi pada genital disertai limfadenopati inguinal bilateral yang tidak "
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Benzatin penisilin G 2,4 juta unit IM dosis tunggal",
+    "explanation": "Pasien menunjukkan gambaran sifilis primer, ditandai dengan ulkus soliter tidak nyeri (chancre) dengan dasar bersih dan tepi indurasi pada genital disertai limfadenopati inguinal bilateral yang tidak nyeri. Penyakit ini disebabkan oleh infeksi Treponema pallidum yang ditularkan melalui kontak seksual. Sifilis memiliki empat tahap klinis dengan manifestasi yang berbeda pada tiap tahap: • Sifilis primer: muncul 10-90 hari setelah inokulasi, berupa chancre yaitu ulkus soliter tidak nyeri dengan dasar bersih dan tepi indurasi, disertai limfadenopati regional yang tidak nyeri. Chancre dapat sembuh spontan dalam 3-6 minggu tanpa terapi. • Sifilis sekunder: muncul 4-10 minggu setelah chancre, ditandai dengan ruam makulopapular difus yang melibatkan telapak tangan dan kaki (palmar/plantar rash), condylomata lata di area lembap, serta gejala konstitusional seperti demam dan limfadenopati generalisata. • Sifilis laten: fase asimtomatik yang hanya terdeteksi melalui pemeriksaan serologis. Dibagi menjadi laten dini (<1 tahun sejak infeksi) dan laten lanjut (≥1 tahun atau durasi tidak diketahui). • Sifilis tersier: muncul bertahun-tahun hingga puluhan tahun setelah infeksi awal, dapat mengenai berbagai sistem organ berupa gumma (granuloma destruktif pada kulit, tulang, atau organ visceral), sifilis kardiovaskular (aortitis, aneurisma aorta asendens), dan neurosifilis (tabes dorsalis, general paresis). Benzatin penisilin G 2,4 juta unit IM dosis tunggal merupakan terapi lini pertama untuk sifilis primer, sekunder, dan laten dini. Formulasi long-acting ini mempertahankan kadar treponemisidal dalam serum selama kurang lebih 3 minggu.",
+    "pearl": "Pasien menunjukkan gambaran sifilis primer, ditandai dengan ulkus soliter tidak nyeri (chancre) dengan dasar bersih dan tepi indurasi pada genital disertai limfadenopati inguinal bilateral yang tidak nyeri."
+  },
+  {
+    "id": "kul-053",
+    "stase": "Kulit",
+    "topic": "Dermatofita menghasilkan keratinase yang mendegradasi kerati",
+    "vignette": "Wanita usia 35 tahun datang ke puskesmas dengan keluhan bercak merah berbentuk bulat di lengan bawah kanan yang meluas sejak 3 minggu. Bercak terasa gatal terutama saat berkeringat. Pasien bekerja sebagai pedagang ikan di pasar dan sering memakai sarung tangan karet dalam waktu lama. Pemeriksaan dermatologis ditemukan plak eritematosa anular dengan tepi aktif berupa papul dan skuama, serta central healing. Pemeriksaan KOH menunjukkan hifa bersepta. Apakah mekanisme yang mendasari pola lesi pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dermatofita menghasilkan eksotoksin yang menyebabkan destruksi seluruh lapisan epidermis",
+        "note": "Pilihan ini tidak tepat karena dermatofita tidak menghasilkan eksotoksin. Mekanisme patogenisitas dermatofita adalah melalui produksi keratinase (enzim proteolitik) yang mendegradasi keratin, bukan melalui toksin. Destruksi terbatas pada lapisan berkeratin (stratum korneum), bukan seluruh epidermis."
+      },
+      {
+        "key": "B",
+        "text": "Invasi hifa ke folikel rambut menyebabkan reaksi granulomatosa di dermis profunda",
+        "note": "Pilihan ini menggambarkan mekanisme kerion atau Majocchi granuloma, yaitu infeksi dermatofita pada folikel rambut yang menembus dermis dan memicu reaksi granulomatosa. Kondisi ini merupakan varian khusus dermatofitosis yang tidak menunjukkan pola anular dengan central healing, melainkan nodul atau plak inflamatorik dalam."
+      },
+      {
+        "key": "C",
+        "text": "Spora jamur mengaktivasi komplemen secara langsung dan menyebabkan vaskulitis kutaneus",
+        "note": "Pilihan ini tidak sesuai karena patogenesis dermatofitosis tidak melibatkan aktivasi komplemen langsung maupun vaskulitis. Respons imun utama terhadap dermatofita adalah imunitas seluler (sel T), bukan imunitas humoral. Vaskulitis kutaneus merupakan mekanisme pada penyakit autoimun atau reaksi hipersensitivitas tipe III."
+      },
+      {
+        "key": "D",
+        "text": "Dermatofita menghasilkan keratinase yang mendegradasi keratin di stratum korneum dan menyebar secara sentrifugal",
+        "note": "Tepat: Pasien menunjukkan gambaran tinea korporis, yaitu infeksi dermatofita pada kulit glabra yang ditandai oleh lesi anular klasik dengan tepi aktif dan central healing. Pemeriksaan KOH positif hifa bersep"
+      },
+      {
+        "key": "E",
+        "text": "Jamur menembus lapisan dermis dan menyebabkan nekrosis jaringan subkutan",
+        "note": "Pilihan ini tidak sesuai karena dermatofita merupakan jamur keratinofil yang tidak mampu menembus lapisan epidermis hidup. Infeksi terbatas pada stratum korneum karena dermatofita hanya dapat mendegradasi keratin. Invasi ke dermis dan jaringan subkutan merupakan gambaran infeksi jamur profunda seperti sporotrikosis atau mikosis subkutan lainnya."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Dermatofita menghasilkan keratinase yang mendegradasi keratin di stratum korneum dan menyebar secara sentrifugal",
+    "explanation": "Pasien menunjukkan gambaran tinea korporis, yaitu infeksi dermatofita pada kulit glabra yang ditandai oleh lesi anular klasik dengan tepi aktif dan central healing. Pemeriksaan KOH positif hifa bersepta mengonfirmasi infeksi dermatofita. Lingkungan kerja yang lembab (sarung tangan karet, kontak air) merupakan faktor predisposisi. Pola lesi anular dengan central healing terjadi melalui mekanisme berikut. Dermatofita merupakan jamur keratinofil yang hanya mampu menginfeksi jaringan berkeratin (stratum korneum, rambut, kuku). Jamur menghasilkan enzim keratinase yang mendegradasi keratin sebagai sumber nutrisi utamanya. Dari titik inokulasi, hifa tumbuh dan menyebar secara sentrifugal (radial ke segala arah) untuk mencari keratin baru yang belum terdegradasi. Saat hifa menyebar ke perifer, respons imun seluler (cell-mediated immunity) mulai aktif di area yang terinfeksi pertama kali (bagian tengah). Reaksi inflamasi membersihkan jamur di sentral sehingga terjadi penyembuhan (central healing), sementara infeksi aktif terus berlanjut di tepi yang belum dijangkau oleh respons imun. Hasilnya adalah lesi berbentuk cincin dengan tepi aktif (eritematosa, papuler, berskuama) dan bagian tengah yang tampak menyembuh.",
+    "pearl": "Pasien menunjukkan gambaran tinea korporis, yaitu infeksi dermatofita pada kulit glabra yang ditandai oleh lesi anular klasik dengan tepi aktif dan central healing."
+  },
+  {
+    "id": "kul-054",
+    "stase": "Kulit",
+    "topic": "Koplik spots",
+    "vignette": "Anak perempuan, usia 4 tahun, dibawa ke puskesmas oleh ibunya dengan keluhan ruam kemerahan di seluruh tubuh sejak 2 hari. Ruam muncul pertama kali di belakang telinga, kemudian menyebar ke wajah, badan, dan ekstremitas. Empat hari sebelum ruam muncul, pasien mengalami demam tinggi, batuk, pilek, dan mata merah. Riwayat imunisasi campak tidak pernah diberikan. Pemeriksaan fisik: suhu 38,5°C, konjungtivitis bilateral, dan ruam makulopapular konfluen yang tersebar secara sefalokaudal. Apakah tanda patognomonik dari penyakit yang dialami pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nikolsky sign",
+        "note": "Pilihan ini merupakan terlepasnya epidermis saat kulit yang tampak normal diberikan tekanan geser, ditemukan pada pemfigus vulgaris dan Stevens-Johnson syndrome/TEN. Mekanismenya adalah hilangnya adhesi interseluler (akantolisis), berbeda dengan patogenesis eksantem virus."
+      },
+      {
+        "key": "B",
+        "text": "Pastia lines",
+        "note": "Pilihan ini merupakan garis-garis petekie linear pada lipatan kulit (aksila, antekubiti, inguinal) yang khas pada scarlet fever. Scarlet fever disebabkan oleh Streptococcus pyogenes penghasil toksin eritrogenik dan disertai faringitis eksudatif serta strawberry tongue, bukan konjungtivitis dan koriza."
+      },
+      {
+        "key": "C",
+        "text": "Auspitz sign",
+        "note": "Pilihan ini merupakan munculnya titik-titik perdarahan saat skuama dilepas dari plak kulit pada psoriasis. Tanda ini terjadi akibat papilomatosis dan penipisan epidermis suprapapiler, bukan proses eksantem virus akut."
+      },
+      {
+        "key": "D",
+        "text": "Koplik spots",
+        "note": "Tepat: Pasien menunjukkan gambaran morbili (campak), ditandai dengan fase prodromal berupa demam tinggi, batuk, pilek, dan konjungtivitis (trias cough, coryza, conjunctivitis), diikuti ruam makulopapular yan"
+      },
+      {
+        "key": "E",
+        "text": "Forchheimer sign",
+        "note": "Pilihan ini merupakan enantem berupa petekie pada palatum molle yang ditemukan pada rubella. Rubella juga merupakan eksantem virus pada anak, namun gejala prodromalnya lebih ringan, ruam lebih halus dan tidak konfluen, serta disertai limfadenopati postaurikular dan suboksipital."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Koplik spots",
+    "explanation": "Pasien menunjukkan gambaran morbili (campak), ditandai dengan fase prodromal berupa demam tinggi, batuk, pilek, dan konjungtivitis (trias cough, coryza, conjunctivitis), diikuti ruam makulopapular yang muncul dari belakang telinga dan menyebar secara sefalokaudal. Riwayat tidak pernah mendapat imunisasi campak meningkatkan kerentanan terhadap infeksi. Tanda patognomonik morbili adalah Koplik spots, yaitu bercak putih keabuan berukuran kecil dengan dasar eritematosa yang ditemukan pada mukosa bukal setinggi molar. Koplik spots muncul 2-3 hari sebelum onset ruam dan menghilang dalam 1-2 hari setelah ruam muncul, sehingga hanya dapat ditemukan dalam jendela waktu yang sempit pada fase prodromal akhir.",
+    "pearl": "Pasien menunjukkan gambaran morbili (campak), ditandai dengan fase prodromal berupa demam tinggi, batuk, pilek, dan konjungtivitis (trias cough, coryza, conjunctivitis), diikuti ruam makulopapular yang muncul dari belakang telinga dan menyebar secara sefalokaudal."
+  },
+  {
+    "id": "kul-055",
+    "stase": "Kulit",
+    "topic": "Prednison 1x60 mg oral",
+    "vignette": "Laki-laki usia 38 tahun datang ke IGD dengan keluhan wajah mencong ke sisi kanan yang dirasakan sejak bangun tidur pagi ini. Pasien tidak dapat menutup mata kiri dan merasa air minum menetes dari sisi kiri mulut. Tidak ada keluhan kelemahan anggota gerak, gangguan bicara, sakit kepala, maupun penurunan kesadaran. Pemeriksaan neurologis ditemukan pasien tidak dapat mengangkat alis dan mengerutkan dahi kiri, lagoftalmus kiri, dan sudut mulut tertarik ke kanan saat tersenyum. Tidak ditemukan vesikel pada telinga atau kulit wajah. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Piridostigmin 3x60 mg oral",
+        "note": "Pilihan ini merupakan inhibitor asetilkolinesterase yang digunakan pada myasthenia gravis. Kelemahan wajah pada myasthenia gravis bersifat bilateral dan fluktuatif (memberat dengan aktivitas, membaik dengan istirahat), sering disertai ptosis dan diplopia. Pada kasus ini kelemahan bersifat unilateral, akut, dan konstan."
+      },
+      {
+        "key": "B",
+        "text": "Prednison 1x60 mg oral",
+        "note": "Tepat: Pasien menunjukkan gambaran Bell's palsy, yaitu paralisis nervus fasialis perifer (LMN) idiopatik yang bersifat akut dan unilateral. Pola kelemahan pada kasus ini melibatkan otot-otot wajah atas (tida"
+      },
+      {
+        "key": "C",
+        "text": "Aspirin 1x80 mg oral",
+        "note": "Pilihan ini merupakan antiplatelet yang digunakan pada stroke iskemik akut. Kelemahan wajah pada stroke menunjukkan pola UMN dengan dahi yang masih berfungsi normal karena persarafan kortikal bilateral. Pada kasus ini, keterlibatan otot dahi menunjukkan lesi LMN, bukan stroke."
+      },
+      {
+        "key": "D",
+        "text": "Karbamazepin 2x200 mg oral",
+        "note": "Pilihan ini merupakan lini pertama untuk neuralgia trigeminal, bukan Bell's palsy. Neuralgia trigeminal merupakan gangguan sensorik berupa nyeri paroksismal seperti tersengat listrik pada distribusi nervus trigeminus (N. V), sedangkan Bell's palsy merupakan gangguan motorik pada nervus fasialis (N. VII). Kedua kondisi ini melibatkan saraf kranial yang berbeda dengan fungsi yang berbeda."
+      },
+      {
+        "key": "E",
+        "text": "Asiklovir 5x400 mg oral",
+        "note": "Pilihan ini merupakan antiviral yang menghambat replikasi virus herpes. Panduan AAO-HNS dan AAN menyatakan antiviral tidak boleh diberikan sebagai monoterapi untuk Bell's palsy. Antiviral hanya boleh dipertimbangkan sebagai tambahan terhadap kortikosteroid, bukan sebagai pengganti. Asiklovir monoterapi menjadi pilihan utama pada sindrom Ramsay Hunt yang ditandai oleh vesikel di telinga, bukan pada Bell's palsy."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Prednison 1x60 mg oral",
+    "explanation": "Pasien menunjukkan gambaran Bell's palsy, yaitu paralisis nervus fasialis perifer (LMN) idiopatik yang bersifat akut dan unilateral. Pola kelemahan pada kasus ini melibatkan otot-otot wajah atas (tidak dapat mengangkat alis dan mengerutkan dahi) dan bawah (deviasi sudut mulut), yang menunjukkan lesi lower motor neuron (LMN). Hal ini berbeda dari lesi upper motor neuron (UMN) pada stroke, di mana otot dahi masih berfungsi karena mendapat persarafan kortikal bilateral. Tidak ditemukannya vesikel pada telinga menyingkirkan sindrom Ramsay Hunt (herpes zoster otikus), dan tidak adanya defisit neurologis lain menyingkirkan lesi sentral. Bell's palsy diduga berkaitan dengan reaktivasi virus herpes simpleks tipe 1 yang menyebabkan inflamasi dan edema nervus fasialis di dalam kanalis fallopii, sehingga terjadi kompresi saraf. Prednison oral merupakan terapi lini pertama yang harus dimulai dalam 72 jam pertama sejak onset. Regimen standar adalah 60 mg per hari selama 5 hari diikuti tappering selama 5 hari. Kortikosteroid mengurangi inflamasi dan edema perineural sehingga menurunkan kompresi saraf di dalam kanalis fallopii. Uji klinis menunjukkan peningkatan angka pemulihan lengkap dari 63,6% (plasebo) menjadi 83% (prednison) pada evaluasi 3 bulan.",
+    "pearl": "Pasien menunjukkan gambaran Bell's palsy, yaitu paralisis nervus fasialis perifer (LMN) idiopatik yang bersifat akut dan unilateral."
+  },
+  {
+    "id": "kul-056",
+    "stase": "Kulit",
+    "topic": "Krim mometason furoat 0,1%",
+    "vignette": "Anak laki-laki usia 8 tahun dibawa ke puskesmas oleh ibunya dengan keluhan ruam kemerahan disertai rasa terbakar di leher sejak 1 hari. Ibu pasien mengatakan semalam anaknya tidur dengan jendela terbuka dan pagi harinya tampak seekor kumbang kecil di atas bantal. Pemeriksaan dermatologis menunjukkan plak eritematosa linear dengan vesikel di atasnya, membentuk pola garis tidak beraturan di regio leher kanan. Lesi terasa nyeri dan panas, tanpa pruritus. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Krim mometason furoat 0,1%",
+        "note": "Tepat: Pasien menunjukkan gambaran dermatitis venenata, yaitu dermatitis kontak iritan yang terjadi akibat kontak kulit dengan substansi toksin dari serangga, pada kasus ini kumbang (Paederus sp.). Kumbang P"
+      },
+      {
+        "key": "B",
+        "text": "Salep asiklovir 5%",
+        "note": "Pilihan ini merupakan antiviral topikal untuk infeksi herpes simpleks dan herpes zoster. Lesi vesikuler pada herpes simplex biasanya berkelompok (grouped vesicles on an erythematous base) dengan distribusi dermatomal pada herpes zoster, disertai pruritus atau nyeri neuropatik. Pada kasus ini pola lesi linear mengikuti jejak kontak kumbang, bukan distribusi dermatomal atau berkelompok."
+      },
+      {
+        "key": "C",
+        "text": "Losion kalamin",
+        "note": "Pilihan ini merupakan preparat yang mengandung zinc oksida dan bersifat menenangkan kulit, digunakan terutama untuk keluhan pruritus pada urtikaria atau gigitan serangga ringan. Dermatitis venenata melibatkan nekrosis epidermal akibat toksin pederin yang memerlukan anti-inflamasi poten, bukan sekadar terapi simtomatik pruritus."
+      },
+      {
+        "key": "D",
+        "text": "Krim asam fusidat 2%",
+        "note": "Pilihan ini merupakan antibiotik topikal untuk infeksi kulit bakteri seperti impetigo. Dermatitis venenata merupakan reaksi iritasi toksik, bukan infeksi bakteri. Antibiotik topikal hanya diindikasikan jika terjadi infeksi sekunder yang ditandai dengan krusta kuning atau pus."
+      },
+      {
+        "key": "E",
+        "text": "Salep mupirocin 2%",
+        "note": "Pilihan ini juga merupakan antibiotik topikal, digunakan terutama untuk impetigo dan infeksi kulit superfisial oleh Staphylococcus aureus termasuk MRSA. Seperti asam fusidat, mupirocin tidak mengatasi proses inflamasi akibat iritan kimia yang mendasari dermatitis venenata."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Krim mometason furoat 0,1%",
+    "explanation": "Pasien menunjukkan gambaran dermatitis venenata, yaitu dermatitis kontak iritan yang terjadi akibat kontak kulit dengan substansi toksin dari serangga, pada kasus ini kumbang (Paederus sp.). Kumbang Paederus mengandung pederin di dalam hemolimfenya, yang terlepas ketika kumbang tertekan atau terpecah di permukaan kulit saat tidur. Pederin menyebabkan nekrosis epidermal dan reaksi inflamasi akut. Gambaran khas dermatitis venenata berupa lesi eritematosa linear atau berkelok-kelok (whiplash dermatitis) dengan vesikel di atasnya, disertai sensasi terbakar dan nyeri tanpa pruritus. Pola linear yang tidak beraturan membedakannya dari dermatitis kontak alergi yang terbatas pada area kontak dengan bentuk sesuai alergen. Tata laksana utama adalah kortikosteroid topikal potensi sedang seperti mometason furoat 0,1% untuk menekan respons inflamasi. Lesi juga perlu dibersihkan dengan air mengalir untuk menghilangkan sisa pederin dari permukaan kulit.",
+    "pearl": "Pasien menunjukkan gambaran dermatitis venenata, yaitu dermatitis kontak iritan yang terjadi akibat kontak kulit dengan substansi toksin dari serangga, pada kasus ini kumbang (Paederus sp."
+  },
+  {
+    "id": "kul-057",
+    "stase": "Kulit",
+    "topic": "Terbinafin 250 mg/hari selama 12 minggu",
+    "vignette": "Laki-laki usia 45 tahun datang ke poli kulit dengan keluhan perubahan warna dan penebalan kuku jari kaki kanan sejak 6 bulan. Kuku tampak semakin rapuh dan mudah hancur. Pasien bekerja sebagai koki dan sering menggunakan sepatu tertutup dalam waktu lama. Pemeriksaan fisik ditemukan kuku ibu jari kaki kanan berwarna kuning kecokelatan, menebal, hipertrofik, dan terdapat debris subungual. Pemeriksaan KOH menunjukkan hifa bersepta. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Terbinafin 250 mg/hari selama 12 minggu",
+        "note": "Tepat: Pasien menunjukkan gambaran onikomikosis (tinea unguium) pada kuku kaki, ditandai dengan kuku yang menebal, berubah warna kuning kecokelatan, rapuh, dan terdapat debris subungual. Pemeriksaan KOH posi"
+      },
+      {
+        "key": "B",
+        "text": "Itrakonazol 200 mg 2x/hari selama 1 minggu per bulan, selama 2 bulan",
+        "note": "Pilihan ini merupakan regimen dosis denyut itrakonazol untuk onikomikosis kuku tangan (rekomendasi 1A). Untuk kuku kaki, itrakonazol diberikan 200 mg/hari kontinu selama 3 bulan, atau dosis denyut 400 mg/hari selama seminggu setiap bulan selama 2-3 bulan, bukan 2 bulan saja."
+      },
+      {
+        "key": "C",
+        "text": "Siklopirok topikal 8% selama 24 minggu",
+        "note": "Pilihan ini merupakan regimen siklopirok topikal untuk onikomikosis kuku tangan (rekomendasi 1B). Untuk kuku kaki, durasi siklopirok topikal adalah 48 minggu. Terapi topikal saja umumnya tidak direkomendasikan bila keterlibatan kuku lebih dari 50% atau terdapat penebalan kuku yang bermakna, karena penetrasi obat topikal ke lempeng kuku yang menebal terbatas."
+      },
+      {
+        "key": "D",
+        "text": "Terbinafin 250 mg/hari selama 6 minggu",
+        "note": "Pilihan ini merupakan regimen terbinafin untuk onikomikosis kuku tangan, bukan kuku kaki. Kuku tangan tumbuh sekitar 3 mm per bulan sehingga memerlukan waktu lebih singkat untuk digantikan oleh kuku sehat dibandingkan kuku kaki yang tumbuh sekitar 1 mm per bulan. Durasi 6 minggu tidak memadai untuk eradikasi jamur pada kuku kaki."
+      },
+      {
+        "key": "E",
+        "text": "Griseofulvin 500 mg/hari selama 4 minggu",
+        "note": "Pilihan ini bukan terapi pilihan untuk onikomikosis. Griseofulvin merupakan antijamur yang efektif untuk dermatofitosis kulit dan rambut, namun penetrasinya ke lempeng kuku buruk sehingga angka kesembuhan rendah dan durasi terapi yang dibutuhkan jauh lebih panjang. Griseofulvin tidak termasuk dalam rekomendasi lini pertama pedoman tata laksana onikomikosis."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Terbinafin 250 mg/hari selama 12 minggu",
+    "explanation": "Pasien menunjukkan gambaran onikomikosis (tinea unguium) pada kuku kaki, ditandai dengan kuku yang menebal, berubah warna kuning kecokelatan, rapuh, dan terdapat debris subungual. Pemeriksaan KOH positif hifa bersepta mengonfirmasi infeksi dermatofita. Faktor predisposisi pada pasien ini adalah penggunaan sepatu tertutup dalam waktu lama yang menciptakan lingkungan lembab. Terapi oral direkomendasikan untuk onikomikosis, terutama bila lebih dari 50% kuku terinfeksi atau terdapat dermatofitoma. Perbedaan dalam tata laksana onikomikosis terletak pada lokasi kuku yang terkena. Terbinafin merupakan antijamur lini pertama (rekomendasi 1A, PERDOSKI 2024) dengan dosis 250 mg/hari. Untuk kuku tangan, durasi terapi adalah 6 minggu, sedangkan untuk kuku kaki diperlukan durasi lebih panjang yaitu 12 minggu karena kuku kaki tumbuh lebih lambat dibandingkan kuku tangan. Alternatif dosis denyut (500 mg/hari selama seminggu setiap bulan, selama 3 bulan) juga tersedia.",
+    "pearl": "Pasien menunjukkan gambaran onikomikosis (tinea unguium) pada kuku kaki, ditandai dengan kuku yang menebal, berubah warna kuning kecokelatan, rapuh, dan terdapat debris subungual."
+  },
+  {
+    "id": "kul-058",
+    "stase": "Kulit",
+    "topic": "Losion permetrin 1",
+    "vignette": "Anak perempuan usia 8 tahun dibawa ke puskesmas oleh ibunya karena sering menggaruk kepala sejak 2 minggu. Pasien tinggal di asrama sekolah dengan kamar tidur bersama. Pemeriksaan fisik ditemukan ekskoriasi multipel di kulit kepala regio oksipital dan retroaurikular bilateral. Pada rambut tampak telur berwarna putih keabu-abuan yang melekat erat di batang rambut dekat pangkal. Ditemukan kutu dewasa yang bergerak di antara helai rambut. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Losion benzil benzoat 25%",
+        "note": "Pilihan ini merupakan agen antipedikulosis dan antiskabies alternatif yang tersedia di Indonesia. Namun, benzil benzoat bukan lini pertama untuk pedikulosis kapitis karena efek iritasi kulit kepala yang lebih besar dan efikasi yang lebih rendah dibandingkan permetrin. Benzil benzoat lebih sering digunakan untuk skabies."
+      },
+      {
+        "key": "B",
+        "text": "Sampo ketokonazol 2%",
+        "note": "Pilihan ini merupakan antijamur golongan azol yang digunakan untuk dermatitis seboroik dan tinea kapitis, bukan untuk infestasi kutu. Ketokonazol bekerja menghambat sintesis ergosterol pada membran sel jamur dan tidak memiliki efek insektisida terhadap Pediculus humanus."
+      },
+      {
+        "key": "C",
+        "text": "Salep asam salisilat 5%",
+        "note": "Pilihan ini merupakan agen keratolitik yang digunakan untuk kondisi hiperkeratotik seperti psoriasis, kalus, dan veruka. Asam salisilat tidak memiliki efek insektisida dan tidak berperan dalam tata laksana pedikulosis kapitis."
+      },
+      {
+        "key": "D",
+        "text": "Losion permetrin 1",
+        "note": "Tepat: Pasien menunjukkan gambaran pedikulosis kapitis, yaitu infestasi kutu kepala Pediculus humanus var. capitis. Diagnosis ditegakkan berdasarkan ditemukannya kutu dewasa yang bergerak di rambut dan telur"
+      },
+      {
+        "key": "E",
+        "text": "Krim ketokonazol 2%",
+        "note": "Pilihan ini juga merupakan antijamur topikal yang diindikasikan untuk dermatofitosis dan kandidosis kulit. Seperti sediaan samponya, ketokonazol krim tidak memiliki aktivitas pediculosidal dan bukan terapi untuk pedikulosis kapitis."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Losion permetrin 1",
+    "explanation": "Pasien menunjukkan gambaran pedikulosis kapitis, yaitu infestasi kutu kepala Pediculus humanus var. capitis. Diagnosis ditegakkan berdasarkan ditemukannya kutu dewasa yang bergerak di rambut dan telur (nits) yang melekat erat di batang rambut dekat pangkal. Ekskoriasi di regio oksipital dan retroaurikular merupakan lokasi predileksi karena kutu cenderung bertelur di area yang hangat dan lembab. Tinggal di asrama dengan kamar bersama merupakan faktor risiko utama penularan melalui kontak langsung. Terapi lini pertama pedikulosis kapitis adalah losion permetrin 1%. Permetrin merupakan piretroid sintetis yang bekerja dengan memblokir kanal natrium pada sistem saraf kutu sehingga menyebabkan paralisis dan kematian. Cara aplikasi adalah mengoleskan 15-30 mL losion pada rambut dan kulit kepala yang sudah bersih dan setengah kering, diamkan selama 10 menit, lalu bilas dan sisir dengan sisir serit untuk melepaskan kutu dan telur. Aplikasi diulang setelah 7-9 hari karena permetrin tidak selalu membunuh semua telur. Pengulangan bertujuan membunuh nimfa yang baru menetas dari telur yang bertahan pada aplikasi pertama sebelum nimfa tersebut mencapai stadium dewasa dan bertelur kembali.",
+    "pearl": "Pasien menunjukkan gambaran pedikulosis kapitis, yaitu infestasi kutu kepala Pediculus humanus var."
+  },
+  {
+    "id": "kul-059",
+    "stase": "Kulit",
+    "topic": "Impetigo krustosa",
+    "vignette": "Anak laki-laki, usia 5 tahun, dibawa ke puskesmas oleh ibunya karena luka berkeropeng kekuningan di sekitar hidung dan mulut sejak 4 hari. Awalnya berupa lepuhan kecil yang cepat pecah, kemudian mengering membentuk krusta tebal berwarna kuning keemasan seperti madu. Anak sering menggaruk luka dan muncul lesi serupa di dagu. Pemeriksaan fisik ditemukan krusta honey-colored multipel di regio perioral dan perinasal di atas dasar eritematosa, tanpa demam. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ektima",
+        "note": "Pilihan ini merupakan infeksi kulit yang meluas hingga dermis, menghasilkan ulkus dengan krusta tebal kehitaman (punched-out ulcer) yang sulit dilepaskan. Lokasi predileksi pada ekstremitas bawah, dan lesi lebih dalam dibandingkan impetigo krustosa yang hanya mengenai epidermis."
+      },
+      {
+        "key": "B",
+        "text": "Impetigo bulosa",
+        "note": "Pilihan ini ditandai dengan bulla besar berdinding kendur berisi cairan jernih hingga keruh yang bertahan lebih lama sebelum pecah, meninggalkan erosi dangkal dengan kolaret skuama di tepinya. Disebabkan oleh S. aureus penghasil toksin eksfoliatif, bukan krusta honey-colored seperti pada kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Impetigo krustosa",
+        "note": "Tepat: Pasien menunjukkan gambaran impetigo krustosa (non-bulosa), ditandai dengan krusta honey-colored di atas dasar eritematosa pada regio perioral dan perinasal, dengan pola penyebaran autoinokulasi akiba"
+      },
+      {
+        "key": "D",
+        "text": "Dermatitis kontak alergi",
+        "note": "Pilihan ini ditandai dengan vesikel, eritema, dan pruritus pada area yang terpapar alergen, dengan batas lesi sesuai pola kontak. Tidak membentuk krusta honey-colored dan tidak menyebar melalui autoinokulasi ke area lain."
+      },
+      {
+        "key": "E",
+        "text": "Herpes simpleks orolabialis",
+        "note": "Pilihan ini ditandai dengan vesikel berkelompok di atas dasar eritematosa pada vermillion border bibir, disertai rasa terbakar atau kesemutan prodromal. Vesikel berisi cairan jernih dan membentuk krusta kecokelatan, bukan krusta honey-colored yang lebar."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Impetigo krustosa",
+    "explanation": "Pasien menunjukkan gambaran impetigo krustosa (non-bulosa), ditandai dengan krusta honey-colored di atas dasar eritematosa pada regio perioral dan perinasal, dengan pola penyebaran autoinokulasi akibat garukan. Kondisi ini merupakan infeksi kulit superfisial tersering pada anak yang disebabkan oleh Staphylococcus aureus atau Streptococcus pyogenes. Lesi awal berupa vesikel atau pustul berdinding tipis yang mudah pecah, kemudian mengering membentuk krusta tebal berwarna kuning keemasan yang khas. Predileksi di sekitar hidung dan mulut terjadi karena area ini sering terpapar sekret nasal yang mengandung bakteri dan mudah terinokulasi melalui tangan anak.",
+    "pearl": "Pasien menunjukkan gambaran impetigo krustosa (non-bulosa), ditandai dengan krusta honey-colored di atas dasar eritematosa pada regio perioral dan perinasal, dengan pola penyebaran autoinokulasi akibat garukan."
+  },
+  {
+    "id": "kul-060",
+    "stase": "Kulit",
+    "topic": "Clobetasol propionat 0,05% krim",
+    "vignette": "Perempuan usia 35 tahun datang ke puskesmas dengan keluhan gatal pada tengkuk sejak 6 bulan yang semakin memberat saat mengalami tekanan pekerjaan. Pasien sering menggaruk area tersebut terutama pada malam hari. Pemeriksaan fisik regio nuchae ditemukan plak hiperpigmentasi berbatas tegas dengan likenifikasi dan ekskoriasi. Apakah tata laksana topikal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Permetrin 5% krim",
+        "note": "Pilihan ini merupakan terapi lini pertama untuk skabies. Skabies ditandai dengan papul dan terowongan di sela-sela jari, pergelangan tangan, dan area lipatan, bukan plak likenifikasi soliter berbatas tegas seperti pada kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Ketokonazol 2% krim",
+        "note": "Pilihan ini merupakan antijamur golongan azol yang digunakan pada dermatomikosis atau dermatitis seboroik. Liken simpleks kronis bukan proses infeksi dan tidak memerlukan antifungal."
+      },
+      {
+        "key": "C",
+        "text": "Hidrokortison 1% krim",
+        "note": "Pilihan ini merupakan kortikosteroid topikal potensi rendah yang sesuai untuk dermatitis ringan pada area kulit tipis seperti wajah atau lipatan. Potensinya tidak cukup untuk menembus epidermis yang sudah mengalami likenifikasi."
+      },
+      {
+        "key": "D",
+        "text": "Clobetasol propionat 0,05% krim",
+        "note": "Tepat: Pasien menunjukkan gambaran liken simpleks kronis (neurodermatitis), ditandai dengan plak hiperpigmentasi berbatas tegas disertai likenifikasi dan ekskoriasi pada tengkuk, dengan riwayat gatal kronik "
+      },
+      {
+        "key": "E",
+        "text": "Asiklovir 5% krim",
+        "note": "Pilihan ini merupakan antivirus untuk infeksi herpes simpleks yang ditandai dengan vesikel berkelompok di atas dasar eritematosa. Gambaran klinis tersebut berbeda dari plak likenifikasi kronik pada liken simpleks kronis."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Clobetasol propionat 0,05% krim",
+    "explanation": "Pasien menunjukkan gambaran liken simpleks kronis (neurodermatitis), ditandai dengan plak hiperpigmentasi berbatas tegas disertai likenifikasi dan ekskoriasi pada tengkuk, dengan riwayat gatal kronik yang diperberat oleh stres. Likenifikasi terbentuk akibat siklus gatal-garuk (itch-scratch cycle) yang berlangsung berbulan-bulan, menyebabkan penebalan epidermis dan aksentuasi garis kulit. Tata laksana utama liken simpleks kronis bertujuan memutus siklus gatal-garuk. Clobetasol propionat 0,05% merupakan kortikosteroid topikal superpoten yang menjadi pilihan utama karena lesi yang sudah mengalami likenifikasi memerlukan potensi tinggi untuk menembus epidermis yang menebal.",
+    "pearl": "Pasien menunjukkan gambaran liken simpleks kronis (neurodermatitis), ditandai dengan plak hiperpigmentasi berbatas tegas disertai likenifikasi dan ekskoriasi pada tengkuk, dengan riwayat gatal kronik yang diperberat oleh stres."
+  },
+  {
+    "id": "kul-061",
+    "stase": "Kulit",
+    "topic": "Terbinafin 1% krim",
+    "vignette": "Perempuan, usia 30 tahun, datang ke puskesmas dengan keluhan bercak merah berbentuk cincin di badan yang terasa gatal sejak 2 minggu. Bercak melebar secara perlahan. Pemeriksaan dermatologis regio trunkus anterior ditemukan plak eritematosa anular dengan tepi aktif meninggi disertai skuama halus dan central healing. Pemeriksaan kerokan kulit dengan KOH 10% menunjukkan hifa panjang bersepta. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Asiklovir 5% krim",
+        "note": "Pilihan ini merupakan antivirus yang menghambat DNA polimerase virus herpes. Lesi herpes simpleks pada kulit berupa vesikel berkelompok di atas dasar eritematosa, berbeda dengan plak anular berskuama pada kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Nistatin krim",
+        "note": "Pilihan ini merupakan antijamur yang hanya efektif terhadap Candida karena berikatan dengan ergosterol pada membran sel ragi. Nistatin tidak memiliki aktivitas terhadap dermatofita sehingga tidak tepat untuk tinea korporis."
+      },
+      {
+        "key": "C",
+        "text": "Terbinafin 1% krim",
+        "note": "Tepat: Pasien menunjukkan gambaran tinea korporis, ditandai dengan plak eritematosa anular, tepi aktif meninggi berskuama, dan central healing pada trunkus. Konfirmasi diagnostik didapatkan dari pemeriksaan "
+      },
+      {
+        "key": "D",
+        "text": "Hidrokortison 1% krim",
+        "note": "Pilihan ini merupakan kortikosteroid topikal tanpa efek antijamur. Penggunaan steroid topikal pada dermatofitosis justru menyebabkan tinea incognito karena menekan respons imun lokal sehingga lesi meluas dengan gambaran atipikal yang menyulitkan diagnosis."
+      },
+      {
+        "key": "E",
+        "text": "Mupirosin 2% salep",
+        "note": "Pilihan ini merupakan antibiotik topikal yang efektif terhadap bakteri Gram positif, terutama untuk impetigo dan infeksi kulit superfisial bakterial. Tidak memiliki aktivitas antijamur."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Terbinafin 1% krim",
+    "explanation": "Pasien menunjukkan gambaran tinea korporis, ditandai dengan plak eritematosa anular, tepi aktif meninggi berskuama, dan central healing pada trunkus. Konfirmasi diagnostik didapatkan dari pemeriksaan KOH yang menunjukkan hifa panjang bersepta, khas untuk infeksi dermatofita. Lesi anular terbentuk karena dermatofita tumbuh sentrifugal dari titik inokulasi, menghasilkan tepi aktif dengan resolusi di bagian tengah. Tata laksana tinea korporis dengan lesi terbatas adalah antijamur topikal. Terbinafin 1% krim merupakan pilihan utama karena bersifat fungisidal terhadap dermatofita dengan durasi terapi yang lebih singkat (1-2 minggu) dibandingkan golongan azol topikal.",
+    "pearl": "Pasien menunjukkan gambaran tinea korporis, ditandai dengan plak eritematosa anular, tepi aktif meninggi berskuama, dan central healing pada trunkus."
+  },
+  {
+    "id": "kul-062",
+    "stase": "Kulit",
+    "topic": "Statin",
+    "vignette": "Perempuan usia 48 tahun datang ke poli kulit dengan keluhan munculnya kembali bercak kekuningan di kelopak mata kanan atas 4 bulan setelah eksisi. Pemeriksaan fisik ditemukan plak kekuningan berukuran 1 x 0,5 cm pada palpebra superior dextra dengan konsistensi lunak dan tidak nyeri. Pemeriksaan laboratorium menunjukkan kolesterol total 285 mg/dL dan LDL 190 mg/dL. Apakah tindakan yang pencegahan rekurensi paling tepat pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Krioterapi",
+        "note": "Pilihan ini menggunakan nitrogen cair untuk destruksi lokal jaringan xanthelasma. Seperti eksisi, krioterapi hanya bersifat ablatif dan tidak mencegah pembentukan deposit kolesterol baru selama dislipidemia belum terkontrol."
+      },
+      {
+        "key": "B",
+        "text": "Laser CO₂",
+        "note": "Pilihan ini menggunakan energi laser untuk vaporisasi jaringan xanthelasma dengan presisi tinggi. Meskipun hasil kosmetik umumnya lebih baik dibandingkan eksisi, tindakan ini tetap tidak mengoreksi faktor metabolik yang menyebabkan pembentukan lesi."
+      },
+      {
+        "key": "C",
+        "text": "Re-eksisi",
+        "note": "Pilihan ini menghilangkan lesi yang sudah terbentuk namun tidak mengatasi dislipidemia yang mendasari. Tanpa koreksi profil lipid, angka rekurensi setelah eksisi berulang tetap tinggi, seperti yang terjadi pada pasien ini."
+      },
+      {
+        "key": "D",
+        "text": "Diet rendah lemak",
+        "note": "Pilihan ini berperan dalam menurunkan kadar LDL sebagai bagian dari modifikasi gaya hidup, namun umumnya hanya mampu menurunkan LDL sekitar 10-15%. Pada pasien dengan LDL 190 mg/dL, diet saja tidak cukup untuk mencapai target lipid dan mencegah rekurensi, sehingga tetap memerlukan terapi farmakologis sebagai langkah utama."
+      },
+      {
+        "key": "E",
+        "text": "Statin",
+        "note": "Tepat: Pasien menunjukkan gambaran xanthelasma palpebrarum rekuren, yaitu deposit kolesterol di dermis palpebra yang tampak sebagai plak kekuningan, lunak, dan tidak nyeri. Xanthelasma terbentuk akibat fagos"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Statin",
+    "explanation": "Pasien menunjukkan gambaran xanthelasma palpebrarum rekuren, yaitu deposit kolesterol di dermis palpebra yang tampak sebagai plak kekuningan, lunak, dan tidak nyeri. Xanthelasma terbentuk akibat fagositosis LDL teroksidasi oleh makrofag di dermis yang kemudian menjadi foam cells, sehingga terkait erat dengan dislipidemia. Rekurensi setelah eksisi terjadi karena tindakan lokal hanya mengangkat lesi tanpa mengoreksi dislipidemia yang mendasarinya. Statin menurunkan kadar LDL dan mengurangi substrat pembentukan foam cells baru di dermis, sehingga merupakan langkah utama untuk mencegah rekurensi. Meskipun sekitar 50% kasus xanthelasma ditemukan pada individu dengan profil lipid normal, pada pasien ini terdapat hiperkolesterolemia nyata (LDL 190 mg/dL) yang memerlukan terapi farmakologis.",
+    "pearl": "Pasien menunjukkan gambaran xanthelasma palpebrarum rekuren, yaitu deposit kolesterol di dermis palpebra yang tampak sebagai plak kekuningan, lunak, dan tidak nyeri."
+  },
+  {
+    "id": "kul-063",
+    "stase": "Kulit",
+    "topic": "Podofilotoksin 0,5%",
+    "vignette": "Perempuan usia 24 tahun datang ke poli kulit dan kelamin dengan keluhan tumbuh benjolan di daerah vulva sejak 6 minggu. Benjolan tidak nyeri dan semakin bertambah jumlahnya. Pasien mengaku aktif secara seksual dengan satu pasangan tanpa menggunakan kontrasepsi barrier. Pemeriksaan fisik regio vulva ditemukan papul multipel bertangkai dengan permukaan verukosa menyerupai jengger ayam. Dokter merencanakan terapi topikal yang dapat diaplikasikan sendiri oleh pasien di rumah. Apakah terapi topikal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "TCA 90%",
+        "note": "Pilihan ini merupakan agen kaustik kuat yang menyebabkan destruksi jaringan melalui koagulasi kimiawi protein. Karena konsentrasinya tinggi dan berisiko menimbulkan ulserasi pada jaringan sehat di sekitarnya jika aplikasi tidak tepat, TCA hanya boleh diaplikasikan oleh dokter di klinik."
+      },
+      {
+        "key": "B",
+        "text": "Elektrokauterisasi",
+        "note": "Pilihan ini merupakan tindakan bedah minor yang menggunakan arus listrik untuk mendestruksi jaringan kondiloma. Prosedur ini memerlukan anestesi lokal dan peralatan elektrokauter, sehingga hanya dapat dilakukan oleh dokter di klinik atau rumah sakit."
+      },
+      {
+        "key": "C",
+        "text": "Tinktur podofilin 25%",
+        "note": "Pilihan ini merupakan resin mentah yang mengandung campuran berbagai lignan sitotoksik dalam konsentrasi yang tidak terstandarisasi. Berbeda dengan podofilotoksin 0,5% yang merupakan senyawa murni dengan konsentrasi terukur, tinktur podofilin memiliki risiko toksisitas lokal yang tidak terprediksi sehingga harus diaplikasikan oleh dokter dan dicuci setelah 1-4 jam."
+      },
+      {
+        "key": "D",
+        "text": "Podofilotoksin 0,5%",
+        "note": "Tepat: Pasien menunjukkan gambaran kondiloma akuminata, ditandai dengan papul multipel bertangkai dengan permukaan verukosa menyerupai jengger ayam di regio vulva. Kondisi ini disebabkan oleh infeksi Human P"
+      },
+      {
+        "key": "E",
+        "text": "Krioterapi dengan nitrogen cair",
+        "note": "Pilihan ini merupakan tindakan destruktif yang membekukan jaringan kondiloma menggunakan nitrogen cair. Prosedur ini memerlukan peralatan khusus dan teknik aplikasi yang tepat sehingga hanya dapat dilakukan oleh dokter di fasilitas kesehatan."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Podofilotoksin 0,5%",
+    "explanation": "Pasien menunjukkan gambaran kondiloma akuminata, ditandai dengan papul multipel bertangkai dengan permukaan verukosa menyerupai jengger ayam di regio vulva. Kondisi ini disebabkan oleh infeksi Human Papillomavirus (HPV), terutama tipe 6 dan 11. Terapi kondiloma akuminata terbagi menjadi dua kategori berdasarkan cara aplikasinya. Terapi yang dapat diaplikasikan sendiri oleh pasien di rumah (patient-applied) meliputi podofilotoksin 0,5% dan imiquimod 5%. Terapi yang hanya boleh dilakukan oleh dokter (physician-applied) meliputi TCA 80-90%, tinktur podofilin 10-25%, krioterapi, dan elektrokauterisasi. Podofilotoksin 0,5% merupakan sediaan topikal yang diformulasikan dalam konsentrasi rendah dan terstandarisasi sehingga aman untuk diaplikasikan sendiri oleh pasien. Obat ini bekerja sebagai antimitotik yang menghambat pembelahan sel terinfeksi HPV dan menyebabkan nekrosis jaringan kondiloma. Podofilotoksin dioleskan dua kali sehari selama 3 hari diikuti 4 hari tanpa pengobatan, dan siklus ini dapat diulang hingga 4 kali.",
+    "pearl": "Pasien menunjukkan gambaran kondiloma akuminata, ditandai dengan papul multipel bertangkai dengan permukaan verukosa menyerupai jengger ayam di regio vulva."
+  },
+  {
+    "id": "kul-064",
+    "stase": "Kulit",
+    "topic": "Angioedema",
+    "vignette": "Perempuan usia 28 tahun datang ke IGD dengan keluhan bengkak pada kedua mata dan bibir disertai rasa sesak sejak pagi hari. Dua hari yang lalu pasien mulai mengonsumsi jamu pegal linu yang dibeli dari apotek. Pemeriksaan fisik ditemukan edema non-pitting pada palpebra bilateral dan bibir atas tanpa lesi urtika di kulit. TD 120/80 mmHg, HR 84 kali/menit, RR 20 kali/menit, auskultasi paru vesikuler tanpa wheezing dan tanpa stridor. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Syok anafilaktik",
+        "note": "Pilihan ini merupakan anafilaksis yang disertai hipotensi dan tanda hipoperfusi organ seperti penurunan kesadaran atau akral dingin. TD pasien 120/80 mmHg dan HR 84 kali/menit menunjukkan hemodinamik yang stabil."
+      },
+      {
+        "key": "B",
+        "text": "Dermatitis kontak alergi",
+        "note": "Pilihan ini merupakan reaksi hipersensitivitas tipe IV yang timbul 24-72 jam setelah kontak langsung kulit dengan alergen. Manifestasinya berupa ruam eritematosa, vesikel, dan pruritus terbatas pada area kontak, bukan edema non-pitting difus pada jaringan dalam seperti pada kasus ini."
+      },
+      {
+        "key": "C",
+        "text": "Anafilaksis",
+        "note": "Pilihan ini memerlukan keterlibatan minimal dua sistem organ setelah paparan alergen, seperti kulit/mukosa disertai gangguan respirasi (bronkospasme, stridor) atau gangguan kardiovaskular (hipotensi). Pada kasus ini auskultasi paru vesikuler tanpa wheezing, tanpa stridor, dan TD normal sehingga hanya satu sistem organ yang terlibat."
+      },
+      {
+        "key": "D",
+        "text": "Urtikaria akut",
+        "note": "Pilihan ini bermanifestasi sebagai lesi urtika (wheal) multipel yang pruritus dan transien pada dermis superfisial. Pada kasus ini tidak ditemukan lesi urtika melainkan edema non-pitting pada jaringan dalam di regio periorbital dan bibir, yang merupakan keterlibatan lapisan subkutan/submukosa."
+      },
+      {
+        "key": "E",
+        "text": "Angioedema",
+        "note": "Tepat: Pasien menunjukkan gambaran angioedema, ditandai dengan edema non-pitting pada palpebra bilateral dan bibir atas setelah konsumsi jamu. Angioedema merupakan edema pada dermis dalam dan jaringan subkut"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Angioedema",
+    "explanation": "Pasien menunjukkan gambaran angioedema, ditandai dengan edema non-pitting pada palpebra bilateral dan bibir atas setelah konsumsi jamu. Angioedema merupakan edema pada dermis dalam dan jaringan subkutan/submukosa akibat peningkatan permeabilitas vaskular yang dimediasi oleh histamin atau bradikinin, dengan predileksi di area jaringan ikat longgar seperti periorbital, bibir, dan lidah. Kondisi ini dibedakan dari urtikaria berdasarkan kedalaman keterlibatan jaringan. Urtikaria melibatkan dermis superfisial dan bermanifestasi sebagai lesi urtika (wheal) pruritus yang transien, sedangkan angioedema melibatkan lapisan yang lebih dalam dan bermanifestasi sebagai pembengkakan difus tanpa pruritus. Keduanya dapat muncul bersamaan, namun pada kasus ini hanya ditemukan edema jaringan dalam tanpa lesi urtika. Angioedema juga perlu dibedakan dari anafilaksis dan syok anafilaktik. Anafilaksis merupakan reaksi sistemik yang melibatkan minimal dua sistem organ setelah paparan alergen, misalnya keterlibatan kulit/mukosa disertai bronkospasme atau hipotensi. Syok anafilaktik merupakan anafilaksis yang sudah disertai kolaps kardiovaskular berupa hipotensi dan hipoperfusi organ. Pada kasus ini hemodinamik stabil dan auskultasi paru normal, sehingga keterlibatan hanya terbatas pada satu sistem (kulit/subkutan) dan tidak memenuhi kriteria anafilaksis.",
+    "pearl": "Pasien menunjukkan gambaran angioedema, ditandai dengan edema non-pitting pada palpebra bilateral dan bibir atas setelah konsumsi jamu."
+  },
+  {
+    "id": "kul-065",
+    "stase": "Kulit",
+    "topic": "Permethrin 5% krim",
+    "vignette": "Anak laki-laki usia 12 tahun dibawa oleh pengasuh asrama ke puskesmas dengan keluhan gatal di seluruh tubuh yang memberat pada malam hari sejak 3 minggu. Keluhan serupa dialami oleh beberapa santri lain di pesantren yang sama. Pemeriksaan fisik ditemukan papul eritematosa dan ekskoriasi di sela-sela jari tangan, pergelangan tangan, dan regio periumbilikal bilateral. Pada sela jari ditemukan lesi linear berwarna putih keabu-abuan dengan panjang beberapa milimeter. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Crotamiton 10% krim",
+        "note": "Pilihan ini memiliki efek antiskabies dan antipruritus, namun efikasinya lebih rendah dibanding permethrin dengan angka kegagalan terapi yang lebih tinggi. Crotamiton memerlukan aplikasi selama 2 hari berturut-turut dan baru dibilas pada hari ketiga."
+      },
+      {
+        "key": "B",
+        "text": "Ivermektin 200 mcg/kgBB oral",
+        "note": "Pilihan ini merupakan terapi oral yang efektif dan menjadi pilihan utama pada skabies berkrusta (Norwegian scabies) atau pada situasi yang memerlukan terapi massal. Untuk skabies klasik tanpa komplikasi seperti pada kasus ini, terapi topikal permethrin tetap menjadi lini pertama. Keamanan ivermektin pada anak dengan berat badan di bawah 15 kg belum ditetapkan."
+      },
+      {
+        "key": "C",
+        "text": "Salep sulfur presipitatum 2-4",
+        "note": "Pilihan ini merupakan terapi skabies tertua yang masih digunakan. Meskipun aman untuk anak dan ibu hamil, sulfur memerlukan aplikasi selama 3 malam berturut-turut, memiliki bau tidak sedap, mengotori pakaian, dan efikasinya lebih rendah dibanding permethrin. Sulfur umumnya menjadi pilihan di fasilitas dengan keterbatasan akses terhadap permethrin."
+      },
+      {
+        "key": "D",
+        "text": "Lindane 1% losion",
+        "note": "Pilihan ini merupakan insektisida organoklor yang efektif terhadap skabies namun membawa black box warning dari FDA karena risiko neurotoksisitas. Lindane dapat menyebabkan kejang dan kematian, terutama pada anak di bawah 10 tahun, pasien dengan berat badan di bawah 50 kg, ibu hamil, dan individu dengan riwayat kejang. Lindane hanya digunakan apabila terapi lini pertama gagal atau tidak tersedia."
+      },
+      {
+        "key": "E",
+        "text": "Permethrin 5% krim",
+        "note": "Tepat: Pasien menunjukkan gambaran skabies, yaitu infestasi kulit oleh tungau Sarcoptes scabiei var. hominis- . Gambaran khas pada kasus ini meliputi pruritus nokturnal, distribusi lesi di predileksi khas (s"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Permethrin 5% krim",
+    "explanation": "Pasien menunjukkan gambaran skabies, yaitu infestasi kulit oleh tungau Sarcoptes scabiei var. hominis- . Gambaran khas pada kasus ini meliputi pruritus nokturnal, distribusi lesi di predileksi khas (sela jari, pergelangan tangan, periumbilikal), dan adanya terowongan (burrow) berupa lesi linear putih keabu-abuan yang merupakan tanda patognomonik. Penularan di lingkungan pesantren terjadi melalui kontak kulit langsung yang erat dan berkepanjangan pada tempat tinggal bersama. Permethrin 5% krim merupakan terapi lini pertama untuk skabies. Obat ini merupakan piretroid sintetik yang bekerja dengan mengganggu sistem saraf tungau melalui blokade kanal natrium sehingga menyebabkan paralisis dan kematian parasit. Permethrin dioleskan ke seluruh tubuh dari leher ke bawah, didiamkan selama 8-14 jam (biasanya semalaman), kemudian dibilas. Aplikasi diulang setelah 1-2 minggu. Permethrin memiliki profil keamanan yang baik karena absorpsi sistemiknya rendah (kurang dari 2% dosis topikal). Obat ini disetujui untuk digunakan pada anak usia 2 bulan ke atas dan merupakan pilihan yang aman untuk ibu hamil karena studi pada manusia tidak menunjukkan efek embriotoksik atau fetotoksik. Kombinasi efikasi tinggi dan profil keamanan luas ini menjadikan permethrin sebagai terapi pilihan utama di berbagai populasi.",
+    "pearl": "Pasien menunjukkan gambaran skabies, yaitu infestasi kulit oleh tungau Sarcoptes scabiei var."
+  },
+  {
+    "id": "kul-066",
+    "stase": "Kulit",
+    "topic": "Angina Ludwig",
+    "vignette": "Seorang laki-laki berusia 32 tahun datang ke IGD dengan keluhan sesak napas disertai bengkak pada leher di bawah rahang sejak 2 hari yang lalu. Pasien juga mengeluhkan nyeri menelan hebat, air liur terus menetes, dan sulit membuka mulut. Riwayat sakit gigi geraham bawah kanan yang berlubang dirasakan sejak 1 minggu yang lalu namun tidak diobati. Pada pemeriksaan lokalis regio submandibula bilateral dan submental didapatkan pembengkakan bilateral yang hiperemis, nyeri tekan, woody hardness tanpa adanya fluktuasi. Pemeriksaan intraoral menunjukkan lidah terangkat ke atas dan terdorong ke depan, serta uvula terletak di tengah tanpa deviasi. Apakah diagnosis yang paling tepat pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Abses parafaring",
+        "note": "Pilihan ini ditandai dengan pembengkakan lateral dinding pharynx yang mendorong tonsil ke medial disertai dengan trismus. Infeksi ini tidak menyebabkan lidah terangkat ke atas atau pembengkakan bilateral yang luas pada regio submandibula dan submental."
+      },
+      {
+        "key": "B",
+        "text": "Abses peritonsil",
+        "note": "Pilihan ini ditandai dengan pembengkakan unilateral pada pilar tonsil anterior yang mendorong uvula ke sisi kontralateral. Pada kasus ini, uvula terletak di tengah tanpa deviasi dan pembengkakan terjadi secara bilateral di area luar rahang bawah."
+      },
+      {
+        "key": "C",
+        "text": "Abses retrofaring",
+        "note": "Pilihan ini merupakan infeksi pada ruang potensial di belakang pharynx yang lebih sering terjadi pada anak-anak dan ditandai dengan dinding posterior pharynx yang menonjol. Pemeriksaan luar leher pada kondisi ini tidak menunjukkan pembengkakan bilateral dengan konsistensi woody hardness di area submandibula."
+      },
+      {
+        "key": "D",
+        "text": "Angina Ludwig",
+        "note": "Tepat: Pasien pada kasus ini memiliki gambaran Angina Ludwig, yaitu selulitis bilateral yang progresif cepat pada spasia submandibula, sublingua, dan submental. Kondisi ini paling sering disebabkan oleh peny"
+      },
+      {
+        "key": "E",
+        "text": "Abses submandibula",
+        "note": "Pilihan ini biasanya hanya melibatkan spasia submandibula secara unilateral dan membentuk massa yang berfluktuasi setelah terjadi supurasi. Angina Ludwig berbeda karena melibatkan tiga spasia bilateral secara serentak tanpa fluktuasi pada pemeriksaan awal."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Angina Ludwig",
+    "explanation": "Pasien pada kasus ini memiliki gambaran Angina Ludwig, yaitu selulitis bilateral yang progresif cepat pada spasia submandibula, sublingua, dan submental. Kondisi ini paling sering disebabkan oleh penyebaran infeksi odontogenik dari gigi molar rahang bawah yang berlubang. Manifestasi klinis pada pasien ini terjadi akibat akumulasi pus dan edema hebat pada ruang-ruang fasial leher dalam: • Pembengkakan bilateral dengan konsistensi woody hardness terjadi karena infiltrasi selulitis yang padat pada jaringan ikat tanpa pembentukan abses fluktuatif pada fase awal. • Lidah terangkat ke atas dan terdorong ke depan disebabkan oleh pembengkakan spasia sublingua yang mendesak dasar mulut, sehingga berisiko menimbulkan sumbatan jalan napas. • Trismus dan odynophagia terjadi akibat keterlibatan spasia mastikator dan inflamasi hebat pada otot-otot sekitar pharynx.",
+    "pearl": "Pasien pada kasus ini memiliki gambaran Angina Ludwig, yaitu selulitis bilateral yang progresif cepat pada spasia submandibula, sublingua, dan submental."
+  }
+]

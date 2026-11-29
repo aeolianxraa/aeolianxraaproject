@@ -286,5 +286,523 @@
     "answer": "C",
     "diagnosis": "Vocal rest dan metilprednisolon oral 3x8 mg",
     "explanation": "Pasien menunjukkan gambaran laringitis akut, ditandai dengan suara serak yang timbul setelah infeksi saluran napas atas serta edema dan eritema difus pada mukosa laring. Gerakan plika vokalis yang simetris tanpa massa menyingkirkan paralisis dan tumor laring. Selain itu, pasien tidak sesak dan tidak memiliki stridor, sehingga tidak ada tanda obstruksi jalan napas. Laringitis akut umumnya disebabkan oleh infeksi virus atau penggunaan suara berlebihan. Inflamasi menyebabkan edema pada plika vokalis, sehingga getaran plika vokalis menjadi tidak teratur dan suara terdengar serak. Edema mukosa laring juga menimbulkan rasa mengganjal atau tercekik di leher, namun pada dewasa rima glotis cukup lebar sehingga jalan napas jarang tersumbat. Laringitis akut bersifat swasirna, sehingga terapi utamanya adalah vocal rest, termasuk tidak berbisik, disertai hidrasi dan menghindari iritan. Pada pengguna suara profesional yang membutuhkan pemulihan cepat"
+  },
+  {
+    "id": "tht-059",
+    "stase": "THT",
+    "topic": "Serumen prop",
+    "vignette": "Perempuan, usia 25 tahun, datang ke poli THT dengan keluhan telinga kanan terasa penuh dan pendengaran menurun sejak 2 hari setelah berenang di kolam renang umum. Pasien menyangkal adanya nyeri telinga, keluar cairan, maupun demam. Pemeriksaan otoskopi telinga kanan ditemukan massa keras berwarna kecoklatan yang menyumbat seluruh liang telinga dan membran timpani tidak dapat divisualisasi. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kolesteatoma",
+        "note": "Pilihan ini merupakan massa epitel skuamosa berkeratin di telinga tengah yang tumbuh secara destruktif. Umumnya disertai otore kronik berbau dan gangguan pendengaran konduktif yang progresif, bukan onset akut setelah paparan air."
+      },
+      {
+        "key": "B",
+        "text": "Benda asing liang telinga",
+        "note": "Pilihan ini merupakan adanya objek eksternal di dalam liang telinga. Massa berwarna kecoklatan dengan konsistensi keras pada kasus ini merupakan gambaran khas serumen yang mengalami impaksi, bukan benda asing."
+      },
+      {
+        "key": "C",
+        "text": "Otitis eksterna difusa",
+        "note": "Pilihan ini juga sering ditemukan pascaberenang (swimmer's ear), namun ditandai dengan otalgia yang memberat saat tragus ditekan atau aurikula ditarik, disertai edema dan eritema pada kulit liang telinga. Pada kasus ini tidak ditemukan nyeri telinga maupun tanda inflamasi."
+      },
+      {
+        "key": "D",
+        "text": "Serumen prop",
+        "note": "Tepat: Pasien menunjukkan gambaran serumen prop, ditandai dengan rasa penuh di telinga dan penurunan pendengaran yang timbul setelah berenang, dengan temuan otoskopi berupa massa keras berwarna kecoklatan ya"
+      },
+      {
+        "key": "E",
+        "text": "Otomikosis",
+        "note": "Pilihan ini merupakan infeksi jamur pada liang telinga yang ditandai dengan gatal hebat dan ditemukannya hifa atau spora, sering berupa debris berwarna putih keabuan (Candida) atau kehitaman (Aspergillus). Massa pada otomikosis bertekstur lunak, bukan keras seperti pada kasus ini."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Serumen prop",
+    "explanation": "Pasien menunjukkan gambaran serumen prop, ditandai dengan rasa penuh di telinga dan penurunan pendengaran yang timbul setelah berenang, dengan temuan otoskopi berupa massa keras berwarna kecoklatan yang menyumbat liang telinga. Serumen diproduksi oleh kelenjar seruminosa dan sebasea di sepertiga lateral liang telinga sebagai bagian dari mekanisme pertahanan alami. Paparan air saat berenang menyebabkan serumen yang sudah terakumulasi mengembang dan menyumbat liang telinga secara akut, sehingga menimbulkan keluhan obstruksi mendadak.",
+    "pearl": "Pasien menunjukkan gambaran serumen prop, ditandai dengan rasa penuh di telinga dan penurunan pendengaran yang timbul setelah berenang, dengan temuan otoskopi berupa massa keras berwarna kecoklatan yang menyumbat liang telinga."
+  },
+  {
+    "id": "tht-060",
+    "stase": "THT",
+    "topic": "Meminimalisir manipulasi atau menekan benjolan",
+    "vignette": "Seorang laki-laki berusia 28 tahun datang ke puskesmas dengan keluhan bengkak kemerahan yang terasa nyeri di ujung hidung sejak 3 hari yang lalu. Pasien mengakui memiliki kebiasaan sering mengorek hidung. Pada pemeriksaan fisik, ditemukan nodul eritematosa yang nyeri tekan pada vestibulum nasi kanan dengan puncta berwarna putih di bagian tengahnya. Tidak didapatkan adanya demam maupun tanda-tanda obstruksi jalan napas. Apakah tata laksana awal yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Melakukan irigasi rongga hidung dengan NaCl 0,9%",
+        "note": "Pilihan ini digunakan untuk membersihkan krusta pada kasus rinitis kronis atau pascaoperasi sinus. Irigasi tidak efektif untuk mengatasi furunkel yang merupakan infeksi jaringan dalam dan berisiko menyebarkan kuman ke area mukosa lain."
+      },
+      {
+        "key": "B",
+        "text": "Melakukan kompres dingin pada ujung hidung",
+        "note": "Pilihan ini tidak tepat karena kompres hangat lebih dianjurkan untuk melancarkan sirkulasi darah lokal dan mempercepat lokalisasi pus. Kompres dingin justru menyebabkan vasokonstriksi yang menghambat aliran darah dan memperlambat resolusi infeksi."
+      },
+      {
+        "key": "C",
+        "text": "Mencukur bulu hidung secara rutin hingga bersih",
+        "note": "Pilihan ini dapat memicu mikrotrauma baru pada folikel rambut di vestibulum nasi yang menjadi port d'entree bakteri. Tindakan ini justru meningkatkan risiko rekurensi furunkel di kemudian hari."
+      },
+      {
+        "key": "D",
+        "text": "Melakukan tindakan insisi dan drainase segera",
+        "note": "Pilihan ini hanya dilakukan jika furunkel sudah mengalami fluktuasi atau membentuk abses yang matang. Melakukan insisi prematur pada fase nodul tanpa fluktuasi meningkatkan risiko penyebaran infeksi ke danger triangle of the face."
+      },
+      {
+        "key": "E",
+        "text": "Meminimalisir manipulasi atau menekan benjolan",
+        "note": "Tepat: Pasien ini menunjukkan gejala nodul eritematosa yang nyeri tekan dengan puncta putih di vestibulum nasi kanan, yang merupakan gambaran dari furunkel vestibulum nasi. Kondisi ini merupakan infeksi loka"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Meminimalisir manipulasi atau menekan benjolan",
+    "explanation": "Pasien ini menunjukkan gejala nodul eritematosa yang nyeri tekan dengan puncta putih di vestibulum nasi kanan, yang merupakan gambaran dari furunkel vestibulum nasi. Kondisi ini merupakan infeksi lokal dalam pada folikel rambut yang paling sering disebabkan oleh bakteri Staphylococcus aureus akibat mikrotrauma seperti kebiasaan mengorek hidung. Tata laksana awal yang paling penting adalah meminimalisir manipulasi atau menekan benjolan tersebut. Manipulasi fisik dapat menyebarkan infeksi secara hematogen melalui vena ophtalmica yang tidak memiliki katup menuju cavernous sinus. Akibatnya, pasien berisiko mengalami komplikasi intrakranial fatal berupa cavernous sinus thrombosis. Tata laksana definitif untuk kondisi ini meliputi pemberian antibiotik topikal (seperti salep mupirosin atau asam fusidat) dan antibiotik oral yang sensitif terhadap Staphylococcus aureus (seperti dikloksasilin atau sefalosporin), serta terapi simtomatik berupa analgetik-antipiretik untuk meredakan nyeri.",
+    "pearl": "Pasien ini menunjukkan gejala nodul eritematosa yang nyeri tekan dengan puncta putih di vestibulum nasi kanan, yang merupakan gambaran dari furunkel vestibulum nasi."
+  },
+  {
+    "id": "tht-061",
+    "stase": "THT",
+    "topic": "Miringitis bulosa",
+    "vignette": "Perempuan, usia 28 tahun, datang ke poli THT dengan keluhan nyeri telinga kanan yang hebat sejak 2 hari disertai keluarnya cairan kemerahan dari telinga sejak pagi hari. Pasien memiliki riwayat batuk pilek sejak 5 hari. Pemeriksaan otoskopi telinga kanan ditemukan membran timpani hiperemis dengan bulla multipel, sebagian sudah ruptur. Tidak ditemukan perforasi membran timpani. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Otitis eksterna difusa",
+        "note": "Pilihan ini merupakan infeksi pada kulit liang telinga luar yang ditandai dengan edema kanalis akustikus eksternus dan nyeri saat tragus ditekan. Membran timpani umumnya normal atau sulit divisualisasi karena edema liang telinga, bukan menunjukkan bulla."
+      },
+      {
+        "key": "B",
+        "text": "Otitis media akut",
+        "note": "Pilihan ini ditandai dengan membran timpani yang bombans, hiperemis, dan penurunan mobilitas pada pneumatic otoscopy. Meskipun juga didahului oleh infeksi saluran napas atas, tidak ditemukan bulla pada permukaan membran timpani, dan otore baru muncul jika terjadi perforasi."
+      },
+      {
+        "key": "C",
+        "text": "Miringitis bulosa",
+        "note": "Tepat: Pasien menunjukkan gambaran miringitis bulosa, ditandai dengan bulla multipel pada membran timpani yang sebagian sudah ruptur dan mengeluarkan cairan serosanguinus, disertai otalgia hebat setelah epis"
+      },
+      {
+        "key": "D",
+        "text": "Kolesteatoma",
+        "note": "Pilihan ini merupakan pertumbuhan epitel skuamosa di telinga tengah yang bersifat kronik dan destruktif. Gambaran otoskopi khasnya berupa massa putih atau retraction pocket di pars flaksida, sering disertai otore kronik berbau, bukan bulla akut pada membran timpani."
+      },
+      {
+        "key": "E",
+        "text": "Otitis media efusi",
+        "note": "Pilihan ini ditandai dengan akumulasi cairan di telinga tengah tanpa tanda infeksi akut, sehingga umumnya tidak nyeri. Gambaran otoskopi menunjukkan membran timpani retraksi dengan air-fluid level atau warna kekuningan, bukan bulla."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Miringitis bulosa",
+    "explanation": "Pasien menunjukkan gambaran miringitis bulosa, ditandai dengan bulla multipel pada membran timpani yang sebagian sudah ruptur dan mengeluarkan cairan serosanguinus, disertai otalgia hebat setelah episode infeksi saluran napas atas. Kondisi ini merupakan peradangan pada membran timpani yang sering dikaitkan dengan infeksi Mycoplasma pneumoniae atau virus. Gambaran khas miringitis bulosa adalah adanya bulla pada permukaan membran timpani dengan membran timpani yang tetap utuh. Nyeri pada kondisi ini umumnya lebih hebat dibandingkan otitis media akut dan mereda setelah bulla pecah secara spontan. Cairan serosanguinus yang keluar berasal dari ruptur bulla, bukan dari perforasi membran timpani.",
+    "pearl": "Pasien menunjukkan gambaran miringitis bulosa, ditandai dengan bulla multipel pada membran timpani yang sebagian sudah ruptur dan mengeluarkan cairan serosanguinus, disertai otalgia hebat setelah episode infeksi saluran napas atas."
+  },
+  {
+    "id": "tht-062",
+    "stase": "THT",
+    "topic": "Stapedektomi",
+    "vignette": "Perempuan, usia 27 tahun, datang ke poli THT dengan keluhan pendengaran menurun pada kedua telinga sejak 2 tahun terakhir dan semakin memberat. Pasien justru merasa lebih mudah menangkap pembicaraan saat berada di tempat yang ramai. Ibu pasien mengalami keluhan serupa sejak usia muda. Pemeriksaan otoskopi menunjukkan liang telinga lapang dengan bayangan kemerahan pada promontorium yang tampak melalui membran timpani yang intak. Uji garpu tala didapatkan tes Rinne negatif bilateral, Weber lateralisasi ke telinga kanan yang pendengarannya lebih buruk, dan Schwabach memanjang. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Alat bantu dengar",
+        "note": "Pilihan ini hanya memperkuat sinyal suara tanpa mengoreksi fiksasi stapes yang mendasari. Perannya sebatas alternatif bagi pasien yang menolak operasi atau tidak layak menjalani pembedahan."
+      },
+      {
+        "key": "B",
+        "text": "Stapedektomi",
+        "note": "Tepat: Pasien menunjukkan gambaran otosklerosis, ditandai dengan tuli konduktif bilateral yang progresif pada usia muda, riwayat keluarga, dan membran timpani yang intak. Penyakit ini terjadi akibat remodeli"
+      },
+      {
+        "key": "C",
+        "text": "Miringotomi dengan pemasangan grommet",
+        "note": "Pilihan ini ditujukan untuk otitis media efusi dengan cairan di kavum timpani, ditandai membran timpani suram atau retraksi dan timpanogram tipe B. Pada pasien ini tidak ada tanda efusi dan membran timpani tampak normal."
+      },
+      {
+        "key": "D",
+        "text": "Timpanoplasti",
+        "note": "Pilihan ini merupakan rekonstruksi membran timpani dan rantai osikel pada otitis media supuratif kronik dengan perforasi atau destruksi osikel. Membran timpani pasien intak dan tidak ada riwayat otore, maka tindakan ini tidak menyelesaikan hambatan pada footplate stapes."
+      },
+      {
+        "key": "E",
+        "text": "Kortikosteroid intratimpani",
+        "note": "Pilihan ini merupakan terapi pada sudden sensorineural hearing loss atau penyakit Meniere yang refrakter. Pola garpu tala pasien menunjukkan tuli konduktif, bukan gangguan koklea, sehingga tidak ada indikasi."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Stapedektomi",
+    "explanation": "Pasien menunjukkan gambaran otosklerosis, ditandai dengan tuli konduktif bilateral yang progresif pada usia muda, riwayat keluarga, dan membran timpani yang intak. Penyakit ini terjadi akibat remodeling abnormal tulang kapsul otik yang berujung pada fiksasi footplate stapes pada fenestra ovale. Akibatnya transmisi getaran dari rantai osikel ke perilimf terhambat, maka Rinne menjadi negatif, Weber lateralisasi ke telinga dengan hambatan konduksi lebih berat, dan Schwabach memanjang. Paracusis Willisii merupakan gambaran khas pada otosklerosis. Di lingkungan bising, lawan bicara secara refleks meninggikan volume suaranya, sementara telinga pasien tidak terganggu oleh suara latar karena hambatan konduksi menyaring bising berfrekuensi rendah. Akibatnya percakapan justru terdengar lebih jelas dibandingkan di ruangan sunyi. Schwartze sign muncul pada fase otospongiosis yang aktif. Pada fase ini terjadi hipervaskularisasi pada mukosa promontorium, sehingga tampak bayangan kemerahan melalui membran timpani yang masih utuh. Tata laksana definitif otosklerosis adalah stapedektomi, yaitu pengangkatan stapes yang terfiksasi dan penggantiannya dengan prosthesis yang menghubungkan inkus ke fenestra ovale. Tindakan ini mengembalikan jalur transmisi mekanik ke telinga dalam, maka air bone gap dapat ditutup.",
+    "pearl": "Pasien menunjukkan gambaran otosklerosis, ditandai dengan tuli konduktif bilateral yang progresif pada usia muda, riwayat keluarga, dan membran timpani yang intak."
+  },
+  {
+    "id": "tht-063",
+    "stase": "THT",
+    "topic": "Konkotomi inferior parsial",
+    "vignette": "Perempuan, usia 30 tahun, datang ke poli THT dengan keluhan hidung tersumbat dan bersin berulang sejak 1 tahun yang mengganggu aktivitas sehari-hari. Pasien sudah menggunakan irigasi salin dan semprot hidung mometason furoat selama 3 bulan tanpa perbaikan. Pemeriksaan rinoskopi anterior ditemukan konka inferior bilateral edema dan hiperemis yang menyebabkan penyempitan cavum nasi, tidak membaik setelah pemberian dekongestan topikal. Tidak ditemukan polip, deviasi septum, maupun sekret purulen. Apakah tata laksana selanjutnya yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Konkotomi inferior parsial",
+        "note": "Tepat: Pasien menunjukkan gambaran rinitis alergi dengan hipertrofi konka inferior yang refrakter terhadap terapi medikamentosa. Irigasi salin dan kortikosteroid intranasal (mometason furoat) merupakan terap"
+      },
+      {
+        "key": "B",
+        "text": "Bedah sinus endoskopi fungsional",
+        "note": "Pilihan ini diindikasikan untuk rinosinusitis kronik yang melibatkan sinus paranasal dan obstruksi kompleks ostiomeatal. Pada kasus ini tidak ditemukan tanda sinusitis berupa sekret purulen maupun keluhan nyeri wajah, sehingga tindakan pada sinus tidak diperlukan."
+      },
+      {
+        "key": "C",
+        "text": "Polipektomi intranasal",
+        "note": "Pilihan ini merupakan pengangkatan polip nasi yang biasanya berhubungan dengan rinosinusitis kronik atau triad Samter. Pemeriksaan rinoskopi pada kasus ini tidak menemukan polip, sehingga tindakan ini tidak sesuai."
+      },
+      {
+        "key": "D",
+        "text": "Septoplasti",
+        "note": "Pilihan ini merupakan koreksi bedah terhadap deviasi septum nasi yang menyebabkan obstruksi. Pemeriksaan pada kasus ini secara tegas menunjukkan tidak ada deviasi septum, dan penyebab obstruksi adalah hipertrofi konka inferior bilateral."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian dekongestan oral jangka panjang",
+        "note": "Pilihan ini tidak direkomendasikan karena penggunaan dekongestan lebih dari 7-10 hari berisiko menyebabkan rhinitis medicamentosa (pada sediaan topikal) atau efek samping sistemik kardiovaskular (pada sediaan oral). Pendekatan ini bersifat paliatif dan tidak mengatasi hipertrofi struktural yang mendasari."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Konkotomi inferior parsial",
+    "explanation": "Pasien menunjukkan gambaran rinitis alergi dengan hipertrofi konka inferior yang refrakter terhadap terapi medikamentosa. Irigasi salin dan kortikosteroid intranasal (mometason furoat) merupakan terapi lini pertama rinitis alergi, namun setelah 3 bulan tanpa perbaikan dan konka inferior yang tidak merespons dekongestan topikal, hal ini menunjukkan hipertrofi konka yang sudah bersifat struktural, bukan sekadar edema mukosa. Konkotomi inferior parsial merupakan tindakan bedah yang tepat untuk mengurangi volume konka inferior secara permanen sehingga memperbaiki patensi jalan napas hidung. Prinsipnya adalah reseksi parsial tulang dan mukosa konka inferior dengan tetap mempertahankan sebagian mukosa untuk menjaga fungsi humidifikasi dan filtrasi udara.",
+    "pearl": "Pasien menunjukkan gambaran rinitis alergi dengan hipertrofi konka inferior yang refrakter terhadap terapi medikamentosa."
+  },
+  {
+    "id": "tht-064",
+    "stase": "THT",
+    "topic": "Rhinitis alergi persisten sedang-berat",
+    "vignette": "Seorang remaja laki-laki berusia 17 tahun datang ke poliklinik dengan keluhan bersin-bersin, hidung gatal, dan pilek encer jernih yang dirasakan hampir setiap hari sejak 5 minggu yang lalu. Pasien juga mengeluhkan hidung tersumbat yang mengganggu tidur malamnya serta menyebabkan konsentrasi belajarnya di sekolah menurun. Riwayat asma pada ibu kandung diketahui positif. Pada pemeriksaan rinoskopi anterior, tampak mukosa konka inferior bilateral edema, basah, dan berwarna livid dengan sekret serosa yang banyak. Apakah diagnosis yang paling tepat pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rhinitis alergi persisten sedang-berat",
+        "note": "Tepat: Pasien ini menunjukkan gejala bersin, hidung gatal, dan sekret serosa yang dirasakan hampir setiap hari selama 5 minggu, yang merupakan gambaran dari rhinitis alergi persisten sedang-berat. Berdasarka"
+      },
+      {
+        "key": "B",
+        "text": "Rhinitis vasomotor",
+        "note": "Pilihan ini merupakan kondisi non-alergi yang dipicu oleh perubahan suhu, kelembapan udara, atau bau menyengat akibat ketidakseimbangan sistem saraf otonom. Kondisi ini biasanya timbul tanpa keluhan mata gatal, bersin paroksismal, atau riwayat atopi keluarga yang kuat."
+      },
+      {
+        "key": "C",
+        "text": "Rhinitis alergi intermiten sedang-berat",
+        "note": "Pilihan ini tidak sesuai karena durasi gejala pada pasien sudah melebihi batas kategori intermiten. Meskipun gangguan tidur memenuhi kriteria sedang-berat, frekuensi gejala yang hampir setiap hari selama 5 minggu menyingkirkan klasifikasi tersebut."
+      },
+      {
+        "key": "D",
+        "text": "Rhinitis alergi persisten ringan",
+        "note": "Pilihan ini tidak tepat karena meskipun kriteria durasi terpenuhi, pasien mengalami gangguan tidur malam dan penurunan konsentrasi belajar. Keberadaan salah satu atau lebih gangguan aktivitas tersebut otomatis mengklasifikasikan pasien ke dalam derajat sedang-berat."
+      },
+      {
+        "key": "E",
+        "text": "Rhinitis alergi intermiten ringan",
+        "note": "Pilihan ini tidak tepat karena kategori intermiten ditandai dengan gejala yang berlangsung kurang dari 4 hari per minggu atau kurang dari 4 minggu berturut-turut. Selain itu, derajat ringan ditegakkan apabila tidak ditemukan gangguan aktivitas harian, tidur, maupun belajar."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Rhinitis alergi persisten sedang-berat",
+    "explanation": "Pasien ini menunjukkan gejala bersin, hidung gatal, dan sekret serosa yang dirasakan hampir setiap hari selama 5 minggu, yang merupakan gambaran dari rhinitis alergi persisten sedang-berat. Berdasarkan klasifikasi ARIA (Allergic Rhinitis and its Impact on Asthma), kategori persisten ditegakkan karena gejala berlangsung lebih dari 4 hari per minggu dan lebih dari 4 minggu berturut-turut. Riwayat atopi pada keluarga mendukung etiologi reaksi hipersensitivitas tipe I yang diperantarai oleh IgE pada mukosa nasal. Kategori sedang-berat ditentukan karena terdapat gangguan tidur dan penurunan konsentrasi belajar akibat hidung tersumbat. Pemeriksaan rinoskopi anterior menunjukkan mukosa konka inferior yang edema, basah, dan berwarna livid akibat vasodilatasi serta kongesti vena lokal.",
+    "pearl": "Pasien ini menunjukkan gejala bersin, hidung gatal, dan sekret serosa yang dirasakan hampir setiap hari selama 5 minggu, yang merupakan gambaran dari rhinitis alergi persisten sedang-berat."
+  },
+  {
+    "id": "tht-065",
+    "stase": "THT",
+    "topic": "Penyakit Meniere",
+    "vignette": "Perempuan, usia 42 tahun, datang ke poli THT RS dengan keluhan pusing berputar yang hilang timbul sejak 6 bulan. Setiap episode berlangsung 1-3 jam disertai penurunan pendengaran pada telinga kiri, telinga berdenging, dan rasa penuh di telinga kiri. Di antara serangan pasien merasa normal. Pemeriksaan audiometri menunjukkan tuli sensorineural frekuensi rendah unilateral pada telinga kiri. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Benign paroxysmal positional vertigo",
+        "note": "Pilihan ini ditandai oleh episode vertigo yang sangat singkat (kurang dari 1 menit) dan dipicu oleh perubahan posisi kepala akibat otokonia yang terlepas ke dalam kanalis semisirkularis. Tidak disertai gangguan pendengaran atau tinitus."
+      },
+      {
+        "key": "B",
+        "text": "Labirintitis",
+        "note": "Pilihan ini juga sering dipicu oleh infeksi viral dan menyebabkan vertigo disertai gangguan pendengaran karena inflamasi mengenai seluruh labirin (vestibular dan koklea). Perbedaannya dengan penyakit Meniere adalah perjalanan klinis berupa episode tunggal berkepanjangan (hari hingga minggu), bukan serangan episodik rekuren selama berbulan-bulan."
+      },
+      {
+        "key": "C",
+        "text": "Neuritis vestibular",
+        "note": "Pilihan ini merupakan inflamasi nervus vestibularis, umumnya pascainfeksi viral, yang menyebabkan vertigo berat kontinu selama berhari-hari. Fungsi koklea tidak terganggu sehingga pendengaran tetap normal dan tidak ditemukan tinitus."
+      },
+      {
+        "key": "D",
+        "text": "Schwannoma vestibular",
+        "note": "Pilihan ini merupakan tumor jinak pada sel Schwann nervus vestibul- okoklearis di cerebellopontine angle. Gambaran khasnya adalah tuli sensorineural unilateral yang progresif lambat dan kontinu, bukan fluktuatif dan episodik seperti pada kasus ini."
+      },
+      {
+        "key": "E",
+        "text": "Penyakit Meniere",
+        "note": "Tepat: Pasien menunjukkan gambaran penyakit Meniere, ditandai oleh trias klasik berupa vertigo episodik (berlangsung menit hingga jam), tuli sensorineural fluktuatif, dan tinitus, ditambah rasa penuh pada te"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Penyakit Meniere",
+    "explanation": "Pasien menunjukkan gambaran penyakit Meniere, ditandai oleh trias klasik berupa vertigo episodik (berlangsung menit hingga jam), tuli sensorineural fluktuatif, dan tinitus, ditambah rasa penuh pada telinga (aural fullness). Serangan bersifat rekuren dengan interval bebas gejala di antaranya. Audiometri menunjukkan tuli sensorineural frekuensi rendah unilateral yang khas untuk penyakit ini, terutama pada stadium awal. Penyakit Meniere terjadi akibat endolymphatic hydrops, yaitu peningkatan volume endolimfe di dalam labirin membranosa. Distensi berlebihan menyebabkan ruptur periodik membran Reissner sehingga endolimfe (kadar kalium tinggi) bercampur dengan perilimfe, mengakibatkan depolarisasi toksik pada sel rambut koklea dan vestibular yang memicu serangan vertigo dan gangguan pendengaran secara simultan.",
+    "pearl": "Pasien menunjukkan gambaran penyakit Meniere, ditandai oleh trias klasik berupa vertigo episodik (berlangsung menit hingga jam), tuli sensorineural fluktuatif, dan tinitus, ditambah rasa penuh pada telinga (aural fullness)."
+  },
+  {
+    "id": "tht-066",
+    "stase": "THT",
+    "topic": "Suction jalan napas",
+    "vignette": "Laki-laki usia 68 tahun datang ke IGD dengan keluhan mimisan dari lubang hidung kanan yang tidak berhenti sejak 1 jam meskipun sudah dilakukan penekanan pada cuping hidung. Pasien juga merasakan darah mengalir ke tenggorokan dan sesak. Pasien memiliki riwayat hipertensi tidak terkontrol. Pemeriksaan fisik ditemukan TD 190/110 mmHg, HR 100 kali/menit, terdengar suara gurgling pada jalan napas. Rinoskopi anterior menunjukkan darah aktif di kavum nasi kanan namun sumber perdarahan tidak teridentifikasi. Apakah tindakan awal yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pemberian antihipertensi intravena",
+        "note": "Pilihan ini penting sebagai terapi adjuvan karena hipertensi berat memperburuk dan mempertahankan perdarahan. Namun, penurunan tekanan darah saja tidak menghentikan perdarahan arteri yang sudah aktif, dan jalan napas yang terganggu tetap menjadi prioritas pertama."
+      },
+      {
+        "key": "B",
+        "text": "Suction jalan napas",
+        "note": "Tepat: Pasien menunjukkan gambaran epistaksis posterior pada pasien hipertensi, ditandai dengan perdarahan hidung yang tidak berhenti dengan penekanan cuping hidung, darah mengalir ke tenggorokan (postnasal "
+      },
+      {
+        "key": "C",
+        "text": "Kauterisasi dengan perak nitrat",
+        "note": "Pilihan ini merupakan tata laksana epistaksis anterior dengan sumber perdarahan yang terlihat jelas pada rinoskopi, terutama dari pleksus Kiesselbach. Pada epistaksis posterior, sumber perdarahan tidak terjangkau oleh kauterisasi kimia melalui rinoskopi anterior."
+      },
+      {
+        "key": "D",
+        "text": "Pemasangan tampon anterior",
+        "note": "Pilihan ini merupakan tata laksana epistaksis anterior yang berasal dari pleksus Kiesselbach di septum bagian depan. Pada kasus ini sumber perdarahan tidak terlihat pada rinoskopi anterior, menunjukkan lokasi posterior yang tidak terjangkau oleh tampon anterior. Selain itu, jalan napas harus diamankan terlebih dahulu sebelum tindakan apapun pada hidung."
+      },
+      {
+        "key": "E",
+        "text": "Pemasangan tampon posterior",
+        "note": "Pilihan ini merupakan tata laksana definitif untuk epistaksis posterior dan secara prinsip tepat untuk kasus ini. Namun, prosedur ini baru dilakukan setelah jalan napas dipastikan aman. Memasang tampon posterior pada pasien dengan gurgling berisiko mendorong darah lebih jauh ke hipofaring dan memperberat obstruksi jalan napas."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Suction jalan napas",
+    "explanation": "Pasien menunjukkan gambaran epistaksis posterior pada pasien hipertensi, ditandai dengan perdarahan hidung yang tidak berhenti dengan penekanan cuping hidung, darah mengalir ke tenggorokan (postnasal drip), dan sumber perdarahan tidak terlihat pada rinoskopi anterior. Epistaksis posterior umumnya berasal dari cabang arteri sfenopalatina yang terletak di bagian posterosuperior kavum nasi, berbeda dengan epistaksis anterior yang berasal dari pleksus Kiesselbach di septum anterior. Adanya suara gurgling menunjukkan akumulasi darah di jalan napas yang mengancam patensi jalan napas. Sesuai prinsip ABC (Airway, Breathing, Circulation), tindakan pertama yang harus dilakukan adalah suction jalan napas untuk membersihkan darah dan mencegah aspirasi. Pasien diposisikan duduk condong ke depan untuk meminimalkan aliran darah ke faring posterior. Setelah jalan napas aman, tata laksana dilanjutkan dengan penanganan sumber perdarahan dan stabilisasi tekanan darah. Setelah jalan napas terkendali, epistaksis posterior ditangani dengan pemasangan tampon posterior (Bellocq) atau balon kateter posterior karena tampon anterior tidak menjangkau sumber perdarahan di bagian posterior kavum nasi. Pengendalian tekanan darah juga dilakukan secara bersamaan karena hipertensi memperberat perdarahan, namun bukan merupakan tindakan pertama jika jalan napas terganggu.",
+    "pearl": "Pasien menunjukkan gambaran epistaksis posterior pada pasien hipertensi, ditandai dengan perdarahan hidung yang tidak berhenti dengan penekanan cuping hidung, darah mengalir ke tenggorokan (postnasal drip), dan sumber perdarahan tidak terlihat pada rinoskopi anterior."
+  },
+  {
+    "id": "tht-067",
+    "stase": "THT",
+    "topic": "Tiroiditis de Quervain",
+    "vignette": "Wanita usia 32 tahun datang ke poli penyakit dalam dengan keluhan nyeri pada leher bagian depan sejak 1 minggu. Nyeri menjalar ke rahang dan telinga kiri. Dua minggu sebelumnya pasien mengalami demam dan batuk pilek yang membaik tanpa pengobatan. Pemeriksaan fisik ditemukan tiroid membesar difus, konsistensi kenyal, nyeri tekan (+). Pemeriksaan laboratorium menunjukkan TSH rendah, FT4 meningkat, dan LED meningkat. Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Struma nodosa non-toksik",
+        "note": "Pilihan ini merupakan pembesaran tiroid berupa nodul tanpa gangguan fungsi tiroid. Pasien dalam kondisi eutiroid dan tidak disertai nyeri maupun tanda inflamasi."
+      },
+      {
+        "key": "B",
+        "text": "Tiroiditis de Quervain",
+        "note": "Tepat: Pasien menunjukkan gambaran tiroiditis de Quervain (tiroiditis subakut granulomatosa), ditandai dengan nyeri tiroid yang menjalar ke rahang dan telinga, didahului oleh infeksi saluran napas atas 2 min"
+      },
+      {
+        "key": "C",
+        "text": "Graves disease",
+        "note": "Pilihan ini merupakan penyebab tersering tirotoksikosis, ditandai dengan struma difus, eksoftalmus, dan pretibial myxedema. Tiroid pada Graves disease umumnya tidak nyeri dan tidak didahului oleh infeksi saluran napas atas."
+      },
+      {
+        "key": "D",
+        "text": "Tiroiditis supuratif akut",
+        "note": "Pilihan ini merupakan infeksi bakteri pada kelenjar tiroid yang sangat jarang terjadi. Ditandai dengan nyeri hebat, eritema kulit di atas tiroid, demam tinggi, dan leukositosis. Tidak didahului oleh ISPA dan umumnya memerlukan drainase."
+      },
+      {
+        "key": "E",
+        "text": "Tiroiditis Hashimoto",
+        "note": "Pilihan ini merupakan tiroiditis autoimun kronis yang menjadi penyebab tersering hipotiroidisme. Tiroid dapat membesar difus namun tidak nyeri, dan pemeriksaan laboratorium menunjukkan TSH meningkat dengan FT4 rendah, berlawanan dengan temuan pada kasus ini."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Tiroiditis de Quervain",
+    "explanation": "Pasien menunjukkan gambaran tiroiditis de Quervain (tiroiditis subakut granulomatosa), ditandai dengan nyeri tiroid yang menjalar ke rahang dan telinga, didahului oleh infeksi saluran napas atas 2 minggu sebelumnya. Penyakit ini dipicu oleh infeksi virus yang menyebabkan inflamasi destruktif pada folikel tiroid. Destruksi folikel menyebabkan pelepasan hormon tiroid yang sudah tersimpan ke sirkulasi, sehingga menghasilkan gambaran tirotoksikosis sementara (TSH rendah, FT4 meningkat). LED yang meningkat mencerminkan proses inflamasi aktif. Kondisi ini bersifat self-limiting dan umumnya melewati tiga fase: tirotoksikosis, hipotiroid, dan pemulihan.",
+    "pearl": "Pasien menunjukkan gambaran tiroiditis de Quervain (tiroiditis subakut granulomatosa), ditandai dengan nyeri tiroid yang menjalar ke rahang dan telinga, didahului oleh infeksi saluran napas atas 2 minggu sebelumnya."
+  },
+  {
+    "id": "tht-068",
+    "stase": "THT",
+    "topic": "Arteri sfenopalatina",
+    "vignette": "Laki-laki usia 62 tahun datang ke IGD dengan keluhan mimisan dari lubang hidung kiri yang tidak berhenti sejak 2 jam. Pasien merasakan darah mengalir ke tenggorokan. Penekanan pada cuping hidung selama 15 menit tidak berhasil menghentikan perdarahan. Pasien memiliki riwayat hipertensi. Pemeriksaan fisik ditemukan TD 180/100 mmHg. Rinoskopi anterior menunjukkan darah aktif di kavum nasi kiri namun sumber perdarahan tidak teridentifikasi. Apakah arteri yang paling mungkin menjadi sumber perdarahan pada pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Arteri labialis superior",
+        "note": "Pilihan ini merupakan cabang arteri fasialis yang memperdarahi vestibulum nasi dan bagian paling anterior septum. Kontribusinya pada pleksus Kiesselbach menjadikannya sumber epistaksis anterior, bukan posterior. Perdarahan dari arteri ini mudah terlihat dan terkontrol dengan penekanan lokal."
+      },
+      {
+        "key": "B",
+        "text": "Arteri palatina mayor",
+        "note": "Pilihan ini merupakan cabang arteri maksilaris yang naik melalui kanalis insisivus untuk memperdarahi septum bagian inferior dan dasar kavum nasi. Meskipun berkontribusi pada vaskularisasi kavum nasi, arteri ini jarang menjadi sumber utama epistaksis posterior dibandingkan arteri sfenopalatina yang berukuran lebih besar."
+      },
+      {
+        "key": "C",
+        "text": "Arteri etmoidalis posterior",
+        "note": "Pilihan ini juga merupakan cabang arteri oftalmika yang memperdarahi bagian posterosuperior kavum nasi dan sinus etmoidalis posterior. Ukurannya lebih kecil dibandingkan arteri sfenopalatina dan jarang menjadi sumber epistaksis. Perdarahan dari arteri ini lebih sering ditemukan pada kasus trauma basis kranii atau pascaoperasi sinus."
+      },
+      {
+        "key": "D",
+        "text": "Arteri etmoidalis anterior",
+        "note": "Pilihan ini merupakan cabang arteri oftalmika (dari arteri karotis interna) yang memperdarahi bagian anterosuperior kavum nasi dan septum. Perdarahan dari arteri ini menyebabkan epistaksis anterior yang sumbernya umumnya terlihat pada rinoskopi anterior, dan merespons penekanan cuping hidung atau tampon anterior."
+      },
+      {
+        "key": "E",
+        "text": "Arteri sfenopalatina",
+        "note": "Tepat: Pasien menunjukkan gambaran epistaksis posterior, ditandai dengan perdarahan hidung yang tidak berhenti dengan penekanan cuping hidung, aliran darah ke tenggorokan, dan sumber perdarahan yang tidak te"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Arteri sfenopalatina",
+    "explanation": "Pasien menunjukkan gambaran epistaksis posterior, ditandai dengan perdarahan hidung yang tidak berhenti dengan penekanan cuping hidung, aliran darah ke tenggorokan, dan sumber perdarahan yang tidak terlihat pada rinoskopi anterior. Epistaksis posterior paling sering berasal dari arteri sfenopalatina, yaitu cabang terminal arteri maksilaris (dari arteri karotis eksterna) yang memasuki kavum nasi melalui foramen sfenopalatina di bagian posterolateral. Arteri sfenopalatina memperdarahi sebagian besar mukosa kavum nasi posterior dan septum posterior. Hipertensi kronik menyebabkan perubahan degeneratif pada dinding arteri sfenopalatina berupa hilangnya elastisitas dan pembentukan aneurisma mikro, sehingga arteri lebih rentan ruptur saat tekanan darah melonjak. Lokasi perdarahan yang jauh di posterior menjelaskan mengapa penekanan cuping hidung (yang efektif untuk pleksus Kiesselbach di anterior) tidak berhasil, dan mengapa diperlukan tampon posterior untuk mengompresi sumber perdarahan. Vaskularisasi kavum nasi berasal dari dua sistem. Arteri karotis eksterna menyuplai melalui arteri sfenopalatina (posterolateral dan septum posterior), arteri palatina mayor (dasar kavum nasi dan septum inferior), dan arteri labialis superior (vestibulum nasi dan septum anterior). Arteri karotis interna menyuplai melalui arteri etmoidalis anterior dan posterior (atap kavum nasi dan septum anterosuperior). Kelima cabang ini beranastomosis di septum anterior membentuk pleksus Kiesselbach (Little's area), yang merupakan sumber tersering epistaksis anterior.",
+    "pearl": "Pasien menunjukkan gambaran epistaksis posterior, ditandai dengan perdarahan hidung yang tidak berhenti dengan penekanan cuping hidung, aliran darah ke tenggorokan, dan sumber perdarahan yang tidak terlihat pada rinoskopi anterior."
+  },
+  {
+    "id": "tht-069",
+    "stase": "THT",
+    "topic": "Manuver Epley",
+    "vignette": "Perempuan, usia 50 tahun, datang ke puskesmas dengan keluhan pusing berputar sejak 3 hari yang memberat saat mengubah posisi kepala, terutama saat berbaring dan bangun dari tempat tidur. Setiap episode berlangsung kurang dari 1 menit dan membaik saat kepala dipertahankan pada satu posisi. Tidak disertai penurunan pendengaran, tinitus, maupun rasa penuh di telinga. Pada pemeriksaan Dix-Hallpike ke arah kanan didapatkan nistagmus vertikal ke atas dengan komponen torsional disertai vertigo yang sesuai dengan keluhan pasien. Apakah tata laksana non-farmakologis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Manuver Lempert",
+        "note": "Pilihan ini, juga dikenal sebagai barbecue roll, merupakan manuver reposisi untuk BPPV kanalis lateral (horizontal). Pada BPPV kanalis lateral, nistagmus bersifat horizontal, berbeda dengan nistagmus vertikal-torsional pada kanalis posterior seperti kasus ini."
+      },
+      {
+        "key": "B",
+        "text": "Manuver Dix-Hallpike",
+        "note": "Pilihan ini merupakan manuver diagnostik untuk mengonfirmasi BPPV kanalis posterior, bukan manuver terapeutik. Pada kasus ini manuver tersebut sudah dilakukan sebagai bagian pemeriksaan dan hasilnya positif."
+      },
+      {
+        "key": "C",
+        "text": "Latihan Brandt-Daroff",
+        "note": "Pilihan ini merupakan latihan habituasi yang dilakukan sendiri oleh pasien di rumah secara repetitif untuk mengurangi sensitivitas terhadap perubahan posisi. Latihan ini bersifat adjuvan atau diberikan bila manuver reposisi tidak berhasil, bukan tata laksana lini pertama BPPV."
+      },
+      {
+        "key": "D",
+        "text": "Manuver Epley",
+        "note": "Tepat: Pasien menunjukkan gambaran BPPV kanalis semisirkularis posterior, ditandai oleh vertigo posisional yang berlangsung kurang dari 1 menit tanpa gangguan pendengaran maupun tinitus. Pemeriksaan Dix-Hall"
+      },
+      {
+        "key": "E",
+        "text": "Manuver Valsava",
+        "note": "Pilihan ini merupakan teknik peningkatan tekanan di nasofaring yang digunakan untuk membuka tuba Eustachius pada gangguan telinga tengah seperti barotrauma atau disfungsi tuba. Tidak memiliki peran dalam tata laksana BPPV."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Manuver Epley",
+    "explanation": "Pasien menunjukkan gambaran BPPV kanalis semisirkularis posterior, ditandai oleh vertigo posisional yang berlangsung kurang dari 1 menit tanpa gangguan pendengaran maupun tinitus. Pemeriksaan Dix-Hallpike positif dengan nistagmus vertikal ke atas dan komponen torsional mengonfirmasi keterlibatan kanalis posterior, yang merupakan varian tersering (60-90% kasus BPPV). BPPV terjadi akibat otokonia (kristal kalsium karbonat) yang terlepas dari makula utrikulus dan masuk ke dalam kanalis semisirkularis. Tata laksana utama adalah manuver Epley, yaitu prosedur canalith repositioning yang mengembalikan otokonia dari kanalis posterior ke utrikulus melalui serangkaian perubahan posisi kepala secara bertahap. Manuver ini dilakukan oleh dokter di fasilitas kesehatan dan memiliki tingkat keberhasilan tinggi, sering kali dalam satu hingga dua sesi.",
+    "pearl": "Pasien menunjukkan gambaran BPPV kanalis semisirkularis posterior, ditandai oleh vertigo posisional yang berlangsung kurang dari 1 menit tanpa gangguan pendengaran maupun tinitus."
+  },
+  {
+    "id": "tht-070",
+    "stase": "THT",
+    "topic": "Demam rematik akut",
+    "vignette": "Anak laki-laki usia 10 tahun dibawa ke poli dengan keluhan nyeri sendi berpindah-pindah sejak 1 minggu. Nyeri dimulai dari lutut kanan, kemudian berpindah ke lutut kiri dan pergelangan kaki. Tiga minggu sebelumnya pasien mengalami demam dan nyeri menelan yang membaik tanpa pengobatan. Pemeriksaan fisik ditemukan suhu 38,4°C, sendi lutut kiri bengkak, hangat, dan nyeri gerak. Pada auskultasi jantung terdengar bising pansistolik bernada tinggi di apeks yang menjalar ke aksila. Pemeriksaan laboratorium menunjukkan LED 80 mm/jam, CRP meningkat, dan ASTO (+). Apakah diagnosis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Demam rematik akut",
+        "note": "Tepat: Pasien menunjukkan gambaran demam rematik akut, yaitu reaksi inflamasi sistemik pascainfeksi Streptococcus grup A. Riwayat faringitis 3 minggu sebelumnya yang dikonfirmasi oleh ASTO (+) menjadi bukti "
+      },
+      {
+        "key": "B",
+        "text": "Endokarditis infektif",
+        "note": "Pilihan ini merupakan infeksi langsung pada endokardium atau katup jantung oleh mikroorganisme. Ditandai oleh demam persisten, bising jantung baru, dan fenomena emboli (Osler nodes, Janeway lesions, splinter hemorrhage). Endokarditis infektif bukan reaksi autoimun pascainfeksi dan tidak menunjukkan pola artritis migratoria."
+      },
+      {
+        "key": "C",
+        "text": "Artritis septik",
+        "note": "Pilihan ini merupakan infeksi langsung pada rongga sendi oleh bakteri, biasanya Staphylococcus aureus, yang ditandai oleh monoartritis akut dengan sendi yang sangat bengkak, eritema, dan nyeri hebat. Artritis septik mengenai satu sendi, bukan berpindah-pindah seperti pada demam rematik, dan tidak disertai valvulitis."
+      },
+      {
+        "key": "D",
+        "text": "Penyakit Kawasaki",
+        "note": "Pilihan ini merupakan vaskulitis sistemik pada anak di bawah 5 tahun yang ditandai oleh demam tinggi lebih dari 5 hari, injeksi konjungtiva bilateral, perubahan pada bibir dan rongga mulut, limfadenopati servikal, serta ruam polimorfik. Komplikasi jantung berupa aneurisma arteri koroner, bukan valvulitis."
+      },
+      {
+        "key": "E",
+        "text": "Artritis idiopatik juvenil",
+        "note": "Pilihan ini merupakan artritis kronis pada anak di bawah 16 tahun yang berlangsung lebih dari 6 minggu. Artritis bersifat menetap pada sendi yang terkena, bukan berpin- dah-pindah. Tidak didahului oleh faringitis streptokokus dan ASTO umumnya negatif."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Demam rematik akut",
+    "explanation": "Pasien menunjukkan gambaran demam rematik akut, yaitu reaksi inflamasi sistemik pascainfeksi Streptococcus grup A. Riwayat faringitis 3 minggu sebelumnya yang dikonfirmasi oleh ASTO (+) menjadi bukti infeksi streptokokus sebelumnya. Diagnosis ditegakkan menggunakan kriteria Jones yang mensyaratkan bukti infeksi streptokokus ditambah 2 kriteria mayor, atau 1 kriteria mayor dan 2 kriteria minor. Pada pasien ini ditemukan dua kriteria mayor. Pertama, poliartritis migratoria, yaitu nyeri sendi yang berpindah dari satu sendi besar ke sendi besar lainnya (lutut kanan, lutut kiri, pergelangan kaki). Kedua, karditis, yang ditandai oleh bising pansistolik bernada tinggi di apeks menjalar ke aksila. Bising ini merupakan gambaran regurgitasi mitral akibat inflamasi katup mitral (valvulitis). Demam dan peningkatan penanda inflamasi (LED, CRP) merupakan kriteria minor yang memperkuat diagnosis. Demam rematik akut terjadi akibat mekanisme molecular mimicry. Protein M pada dinding sel Streptococcus grup A memiliki struktur yang mirip dengan protein di jaringan jantung, sendi, otak, dan kulit. Antibodi yang terbentuk terhadap bakteri bereaksi silang dengan jaringan tubuh sehingga menyebabkan kerusakan melalui proses autoimun. Karditis merupakan manifestasi yang paling ditakutkan karena dapat menyebabkan kerusakan katup permanen (penyakit jantung rematik) jika tidak ditangani.",
+    "pearl": "Pasien menunjukkan gambaran demam rematik akut, yaitu reaksi inflamasi sistemik pascainfeksi Streptococcus grup A."
+  },
+  {
+    "id": "tht-071",
+    "stase": "THT",
+    "topic": "Meneteskan larutan gliserin ke dalam liang telinga",
+    "vignette": "Anak laki-laki usia 6 tahun dibawa orang tuanya ke IGD dengan keluhan nyeri telinga kanan disertai suara berdengung sejak 2 jam. Orang tua menyatakan anaknya sedang bermain di halaman rumah saat tiba-tiba mengeluh ada sesuatu masuk ke telinga. Pemeriksaan otoskopi liang telinga kanan tampak serangga kecil yang masih bergerak aktif di dekat membran timpani. Membran timpani masih intak. Apakah tindakan pertama yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Irigasi liang telinga dengan NaCl 0,9%",
+        "note": "Pilihan ini dapat dilakukan untuk mengeluarkan corpus alienum inert yang berukuran kecil. Namun pada serangga yang masih hidup, aliran cairan justru dapat memicu serangga bergerak lebih dalam dan mencederai membran timpani. Irigasi baru tepat dilakukan setelah serangga dipastikan mati."
+      },
+      {
+        "key": "B",
+        "text": "Meneteskan larutan gliserin ke dalam liang telinga",
+        "note": "Tepat: Pasien menunjukkan gambaran corpus alienum berupa serangga hidup di liang telinga. Prinsip utama penanganan serangga hidup di telinga adalah mematikan serangga terlebih dahulu sebelum melakukan ekstra"
+      },
+      {
+        "key": "C",
+        "text": "Meneteskan larutan hidrogen peroksida 3% ke dalam liang telinga",
+        "note": "Pilihan ini digunakan untuk melunakkan serumen yang mengeras di liang telinga. Reaksi efervesen (pembentukan gelembung) dari H₂O₂ pada jaringan hidup justru memicu agitasi serangga dan menimbulkan iritasi tambahan pada kulit liang telinga."
+      },
+      {
+        "key": "D",
+        "text": "Mengeluarkan serangga menggunakan suction",
+        "note": "Pilihan ini dapat digunakan sebagai metode ekstraksi corpus alienum kecil di liang telinga. Namun suara dan tekanan negatif dari suction pada serangga yang masih hidup akan memicu pergerakan yang lebih aktif. Suction tepat digunakan setelah serangga mati, terutama untuk membersihkan fragmen yang tersisa."
+      },
+      {
+        "key": "E",
+        "text": "Ekstraksi langsung dengan forsep aligator",
+        "note": "Pilihan ini merupakan langkah yang tepat untuk mengambil corpus alienum padat, namun hanya setelah serangga dimatikan terlebih dahulu. Menjepit serangga yang masih hidup akan memicu pergerakan defensif yang dapat merobek kulit liang telinga atau merusak membran timpani."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Meneteskan larutan gliserin ke dalam liang telinga",
+    "explanation": "Pasien menunjukkan gambaran corpus alienum berupa serangga hidup di liang telinga. Prinsip utama penanganan serangga hidup di telinga adalah mematikan serangga terlebih dahulu sebelum melakukan ekstraksi. Serangga yang masih bergerak aktif dapat mencederai kulit liang telinga dan membran timpani jika dilakukan manipulasi langsung. Larutan gliserin diteteskan ke dalam liang telinga untuk membunuh serangga melalui obstruksi spirakel (lubang pernapasan serangga) dan efek viskositasnya yang melumpuhkan pergerakan. Beberapa cairan lain yang juga dapat digunakan untuk mematikan serangga di liang telinga antara lain mineral oil, minyak zaitun, baby oil, dan lidokain 2%. Lidokain memiliki keunggulan tambahan karena selain membunuh serangga juga memberikan efek anestesi lokal sehingga mengurangi nyeri. Cairan yang tidak boleh digunakan meliputi alkohol (bersifat iritatif dan ototoksik) serta hidrogen peroksida (reaksi efervesen memicu agitasi serangga). Setelah serangga mati, ekstraksi dilakukan dengan forsep, hook, atau irigasi tergantung ukuran dan posisi serangga. Langkah penting sebelum meneteskan cairan apapun adalah memastikan membran timpani masih intak. Jika membran timpani sudah perforasi, instilasi cairan ke dalam liang telinga tidak boleh dilakukan karena cairan dapat masuk ke telinga tengah dan menyebabkan otitis media, kerusakan pada tulang-tulang pendengaran, atau efek ototoksik pada koklea. Pada kondisi tersebut, serangga harus dikeluarkan secara mekanik di bawah visualisasi langsung menggunakan mikroskop oleh dokter THT.",
+    "pearl": "Pasien menunjukkan gambaran corpus alienum berupa serangga hidup di liang telinga."
+  },
+  {
+    "id": "tht-072",
+    "stase": "THT",
+    "topic": "Menghentikan dekongestan topikal dan memberikan kortikostero",
+    "vignette": "Wanita usia 25 tahun datang ke poli THT dengan keluhan hidung tersumbat yang semakin memberat sejak 1 minggu. Pasien awalnya mengalami pilek biasa dan menggunakan dekongestan semprot hidung 3-4 kali sehari selama 10 hari. Hidung sempat lega setelah pemakaian, namun sumbatan kembali lebih berat dalam waktu singkat sehingga pasien terus menambah frekuensi pemakaian. Pemeriksaan rinoskopi anterior ditemukan mukosa konka inferior hiperemis, edema, dan licin mengkilap bilateral tanpa sekret purulen. Apakah tata laksana yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pemberian antibiotik oral dan dekongestan topikal",
+        "note": "Pilihan ini merupakan pendekatan pada rinosinusitis bakterial akut yang ditandai oleh sekret purulen, nyeri wajah, dan demam. Pada kasus ini tidak ditemukan sekret purulen maupun tanda infeksi bakterial."
+      },
+      {
+        "key": "B",
+        "text": "Menambahkan antihistamin oral dan melanjutkan dekongestan topikal",
+        "note": "Pilihan ini merupakan pendekatan pada rinitis alergi. Melanjutkan dekongestan topikal justru memperburuk siklus rebound. Rinitis alergi ditandai oleh bersin, rinorea encer, dan gatal pada hidung yang dipicu oleh paparan alergen, bukan oleh pemakaian dekongestan."
+      },
+      {
+        "key": "C",
+        "text": "Melakukan kauterisasi konka inferior",
+        "note": "Pilihan ini merupakan tindakan pada hipertrofi konka kronis yang tidak responsif terhadap terapi medikamentosa. Kauterisasi bukan tata laksana lini pertama rinitis medikamentosa karena penyebabnya bersifat reversibel setelah penghentian dekongestan topikal dan pemberian kortikosteroid intranasal."
+      },
+      {
+        "key": "D",
+        "text": "Mengganti dekongestan topikal dengan dekongestan oral",
+        "note": "Pilihan ini tidak mengatasi masalah dasar, yaitu kongesti rebound pada mukosa hidung. Dekongestan oral (seperti pseudoefedrin) memiliki efek vasokonstriksi yang lebih lemah pada mukosa hidung dan tidak cukup untuk mengatasi edema rebound. Terapi utama tetap kortikosteroid intranasal."
+      },
+      {
+        "key": "E",
+        "text": "Menghentikan dekongestan topikal dan memberikan kortikosteroid intranasal",
+        "note": "Tepat: Pasien menunjukkan gambaran rinitis medikamentosa, yaitu kongesti nasal rebound yang terjadi akibat pemakaian dekongestan topikal secara berlebihan selama lebih dari 3-5 hari. Gambaran khas meliputi s"
+      }
+    ],
+    "answer": "E",
+    "diagnosis": "Menghentikan dekongestan topikal dan memberikan kortikosteroid intranasal",
+    "explanation": "Pasien menunjukkan gambaran rinitis medikamentosa, yaitu kongesti nasal rebound yang terjadi akibat pemakaian dekongestan topikal secara berlebihan selama lebih dari 3-5 hari. Gambaran khas meliputi sumbatan hidung yang bertambah berat meskipun pemakaian dekongestan topikal terus-menerus, disertai mukosa konka yang hiperemis, edema, dan licin mengkilap pada rinoskopi. Oxymetazoline merupakan agonis alfa-adrenergik yang menyebabkan vasokonstriksi pembuluh darah mukosa hidung. Pemakaian lebih dari 3-5 hari menyebabkan downregulation reseptor alfa-adrenergik dan vasodilatasi rebound. Akibatnya, pasien mengalami kongesti yang lebih berat dari keluhan awal dan terjebak dalam siklus ketergantungan terhadap dekongestan topikal. Tata laksana utama adalah menghentikan dekongestan topikal sebagai penyebab dan memberikan kortikosteroid intranasal (seperti fluticasone atau mometasone) untuk menekan inflamasi dan edema mukosa selama periode penghentian. Kortikosteroid intranasal bekerja mengurangi edema melalui mekanisme antiinflamasi tanpa menyebabkan efek rebound, sehingga membantu pasien melewati fase transisi tanpa kembali menggunakan dekongestan topikal.",
+    "pearl": "Pasien menunjukkan gambaran rinitis medikamentosa, yaitu kongesti nasal rebound yang terjadi akibat pemakaian dekongestan topikal secara berlebihan selama lebih dari 3-5 hari."
   }
 ]
