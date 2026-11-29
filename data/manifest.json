@@ -1,16 +1,15 @@
 {
-  "version": "2026.11.29-nov26",
+  "version": "2026.11.29-nov26-fix",
+  "batchSize": 50,
   "totalQuestions": 585,
-  "chunkSize": 50,
   "stases": [
     {
       "name": "Psikiatri",
       "slug": "psikiatri",
-      "count": 47,
+      "total": 47,
       "batches": [
         {
-          "id": "psikiatri-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 47,
           "path": "data/chunks/psikiatri/batch-001.json"
         }
@@ -19,23 +18,20 @@
     {
       "name": "Interna",
       "slug": "interna",
-      "count": 144,
+      "total": 144,
       "batches": [
         {
-          "id": "interna-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 50,
           "path": "data/chunks/interna/batch-001.json"
         },
         {
-          "id": "interna-batch-002",
-          "label": "Batch 2",
+          "index": 2,
           "count": 50,
           "path": "data/chunks/interna/batch-002.json"
         },
         {
-          "id": "interna-batch-003",
-          "label": "Batch 3",
+          "index": 3,
           "count": 44,
           "path": "data/chunks/interna/batch-003.json"
         }
@@ -44,11 +40,10 @@
     {
       "name": "Bedah",
       "slug": "bedah",
-      "count": 41,
+      "total": 41,
       "batches": [
         {
-          "id": "bedah-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 41,
           "path": "data/chunks/bedah/batch-001.json"
         }
@@ -57,11 +52,10 @@
     {
       "name": "Anak",
       "slug": "anak",
-      "count": 29,
+      "total": 29,
       "batches": [
         {
-          "id": "anak-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 29,
           "path": "data/chunks/anak/batch-001.json"
         }
@@ -70,17 +64,15 @@
     {
       "name": "Neurologi",
       "slug": "neurologi",
-      "count": 91,
+      "total": 91,
       "batches": [
         {
-          "id": "neurologi-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 50,
           "path": "data/chunks/neurologi/batch-001.json"
         },
         {
-          "id": "neurologi-batch-002",
-          "label": "Batch 2",
+          "index": 2,
           "count": 41,
           "path": "data/chunks/neurologi/batch-002.json"
         }
@@ -89,11 +81,10 @@
     {
       "name": "Kulit",
       "slug": "kulit",
-      "count": 50,
+      "total": 50,
       "batches": [
         {
-          "id": "kulit-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 50,
           "path": "data/chunks/kulit/batch-001.json"
         }
@@ -102,17 +93,15 @@
     {
       "name": "IKM",
       "slug": "ikm",
-      "count": 71,
+      "total": 71,
       "batches": [
         {
-          "id": "ikm-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 50,
           "path": "data/chunks/ikm/batch-001.json"
         },
         {
-          "id": "ikm-batch-002",
-          "label": "Batch 2",
+          "index": 2,
           "count": 21,
           "path": "data/chunks/ikm/batch-002.json"
         }
@@ -121,11 +110,10 @@
     {
       "name": "Mata",
       "slug": "mata",
-      "count": 37,
+      "total": 37,
       "batches": [
         {
-          "id": "mata-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 37,
           "path": "data/chunks/mata/batch-001.json"
         }
@@ -134,17 +122,15 @@
     {
       "name": "THT",
       "slug": "tht",
-      "count": 58,
+      "total": 58,
       "batches": [
         {
-          "id": "tht-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 50,
           "path": "data/chunks/tht/batch-001.json"
         },
         {
-          "id": "tht-batch-002",
-          "label": "Batch 2",
+          "index": 2,
           "count": 8,
           "path": "data/chunks/tht/batch-002.json"
         }
@@ -153,11 +139,10 @@
     {
       "name": "Obgyn",
       "slug": "obgyn",
-      "count": 17,
+      "total": 17,
       "batches": [
         {
-          "id": "obgyn-batch-001",
-          "label": "Batch 1",
+          "index": 1,
           "count": 17,
           "path": "data/chunks/obgyn/batch-001.json"
         }
