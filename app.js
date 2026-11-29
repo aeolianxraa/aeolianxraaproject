@@ -339,6 +339,10 @@ function renderSidebarNav() {
       clearTimeout(autoNextTimer);
       currentIndex = idx;
       showHighlight = isReviewing;
+      if (window.matchMedia('(max-width: 899px)').matches && $('quizSidebar')) {
+        $('quizSidebar').classList.add('collapsed');
+        if ($('btnToggleSidebarNav')) $('btnToggleSidebarNav').setAttribute('aria-expanded', 'false');
+      }
       renderQuestion();
     };
     grid.appendChild(cell);
