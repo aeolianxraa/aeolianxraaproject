@@ -148,7 +148,7 @@
     "diagnosis": "Arm sling",
     "explanation": "Pasien menunjukkan gambaran fraktur klavikula 1/3 tengah dengan pergeseran, ditandai dengan deformitas pada regio klavikula, fragmen medial menonjol ke superior, dan diskontinuitas pada foto rontgen. Pergeseran fragmen medial ke superior terjadi karena tarikan otot sternokleidomastoid- , sementara fragmen lateral turun ke inferior akibat berat lengan dan tarikan otot deltoid. Dokter umum diharapkan mampu mendiagnosis, memberikan tata laksana awal, dan merujuk. Tata laksana awal pada fraktur klavikula tertutup tanpa gangguan neurovaskular adalah imobilisasi dengan arm sling untuk menopang berat lengan dan mengurangi nyeri. Arm sling lebih direkomendasikan dibandingkan figure-of-8 bandage karena uji klinis menunjukkan luaran fungsional yang setara, sementara figure-of-8 dilaporkan menimbulkan nyeri lebih berat, luka tekan di aksila, dan cedera saraf akibat kompresi.",
     "pearl": "Pasien menunjukkan gambaran fraktur klavikula 1/3 tengah dengan pergeseran, ditandai dengan deformitas pada regio klavikula, fragmen medial menonjol ke superior, dan diskontinuitas pada foto rontgen.",
-    "image": "images/aug26-p260-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "bed-055",
@@ -223,7 +223,7 @@
     "diagnosis": "Fasciotomi emergensi",
     "explanation": "Pasien menunjukkan gambaran sindrom kompartemen akut pada tungkai bawah kanan pasca fraktur tibia tertutup, ditandai dengan nyeri hebat yang tidak proporsional terhadap cedera dan tidak respons terhadap analgesik, tungkai bengkak dan tegang, nyeri pada passive stretch jari kaki, parestesi, dan hilangnya pulsasi distal. Fraktur tibia merupakan penyebab tersering sindrom kompartemen karena kompartemen anterior kruris memiliki ruang yang terbatas dan dibatasi oleh struktur yang tidak elastis. Sindrom kompartemen terjadi akibat peningkatan tekanan di dalam kompartemen fascial yang melebihi tekanan perfusi kapiler, sehingga menyebabkan iskemia otot dan saraf. Hilangnya pulsasi distal menandakan bahwa tekanan kompartemen sudah sangat tinggi dan iskemia sedang berlangsung. Fasciotomi emergensi merupakan tindakan definitif yang harus dilakukan dalam waktu kurang dari 6 jam sejak onset untuk mencegah kerusakan neuromuskular ireversibel. Seluruh kompartemen yang terlibat harus dibuka, dan fiksasi fraktur dilakukan setelah tekanan kompartemen terkendali.",
     "pearl": "Pasien menunjukkan gambaran sindrom kompartemen akut pada tungkai bawah kanan pasca fraktur tibia tertutup, ditandai dengan nyeri hebat yang tidak proporsional terhadap cedera dan tidak respons terhadap analgesik, tungkai bengkak dan tegang, nyeri pada passive stretch jari kaki, parestesi, dan hilangnya pulsasi distal.",
-    "image": "images/aug26-p276-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "bed-057",

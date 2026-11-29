@@ -1693,7 +1693,7 @@
     "diagnosis": "Epidural hematoma",
     "explanation": "Pasien menunjukkan gambaran epidural hematoma (EDH), ditandai dengan riwayat lucid interval (sempat sadar lalu mengalami penurunan kesadaran progresif), pupil anisokor akibat herniasi transtentorial, dan gambaran CT scan berupa lesi hiperdens bikonveks. Pola bikonveks terjadi karena perdarahan berada di antara tabula interna tulang tengkorak dan duramater, di mana perlekatan dura yang erat pada tulang membatasi penyebaran darah sehingga membentuk gambaran lentikular. EDH paling sering disebabkan oleh ruptur arteri meningea media akibat fraktur tulang temporal. Karena sumber perdarahan adalah arteri, akumulasi darah berlangsung cepat dan menyebabkan peningkatan tekanan intrakranial yang progresif. Herniasi unkus lobus temporal menekan nervus okulomotorius ipsilateral sehingga terjadi dilatasi pupil di sisi lesi, dan menekan pedunkulus serebri kontralateral sehingga terjadi hemiparesis di sisi berlawanan.",
     "pearl": "Pasien menunjukkan gambaran epidural hematoma (EDH), ditandai dengan riwayat lucid interval (sempat sadar lalu mengalami penurunan kesadaran progresif), pupil anisokor akibat herniasi transtentorial, dan gambaran CT scan berupa lesi hiperdens bikonveks.",
-    "image": "images/aug26-p177-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "neu-097",
@@ -1731,7 +1731,7 @@
     "diagnosis": "Isoniazid selama 6 bulan",
     "explanation": "Pasien merupakan anak usia di bawah 5 tahun yang merupakan kontak erat dengan pasien TB dan tidak menunjukkan gejala maupun bukti penyakit TB aktif. Menurut pedoman nasional, anak di bawah 5 tahun yang merupakan kontak serumah pasien TB dewasa harus mendapatkan Terapi Pencegahan Tuberkulosis (TPT) berupa isoniazid 10 mg/kgBB/hari selama 6 bulan, terlepas dari hasil uji tuberkulin. Tujuan TPT adalah mencegah progresi infeksi laten menjadi TB aktif. Anak di bawah 5 tahun memiliki risiko lebih tinggi untuk progresi cepat, termasuk ke bentuk berat seperti TB milier dan meningitis TB, sehingga pemberian TPT tidak boleh ditunda. Pada kontak dengan pasien TB yang resisten obat (MDR-TB), regimen TPT diganti menjadi levofloxacin selama 6 bulan.",
     "pearl": "Pasien merupakan anak usia di bawah 5 tahun yang merupakan kontak erat dengan pasien TB dan tidak menunjukkan gejala maupun bukti penyakit TB aktif.",
-    "image": "images/aug26-p181-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "neu-098",
@@ -1769,7 +1769,7 @@
     "diagnosis": "Dihidroartemisinin-piperakuin oral",
     "explanation": "Pasien menunjukkan gambaran malaria berat (malaria serebral) akibat infeksi Plasmodium falciparum. Diagnosis ditegakkan berdasarkan penurunan kesadaran (GCS 9), kejang, dan ditemukannya ring form serta gametosit berbentuk pisang yang patognomonik untuk P. falciparum pada apusan darah tepi. Parasitemia 8% juga termasuk dalam kriteria malaria berat. Riwayat tinggal di daerah endemis tanpa kelambu mendukung paparan terhadap vektor Anopheles. Artemisinin dan turunannya merupakan pilihan utama untuk malaria berat sesuai pedoman WHO dan Kemenkes RI. Dalam praktik klinis, turunan artemisinin yang digunakan untuk malaria berat adalah artesunat intravena, yang bersifat larut air sehingga dapat diberikan secara parenteral untuk efek kerja cepat. Artesunat diberikan dengan dosis 2,4 mg/kgBB IV pada jam ke-0, 12, dan 24, dilanjutkan setiap 24 jam hingga pasien mampu menerima obat oral. Apabila artesunat tidak tersedia, artemeter intramuskular (turunan artemisinin lainnya) menjadi alternatif. Uji klinis SEAQUAMAT dan AQUAMAT menunjukkan artesunat IV menurunkan mortalitas malaria berat sebesar 35% dibanding kina. Golongan artemisinin bekerja melalui jembatan endoperoksida yang bereaksi dengan ion besi (Fe²⁺) di dalam vakuola digestif parasit, menghasilkan radikal bebas yang merusak membran dan protein parasit. Mekanisme ini memungkinkan artemisinin bekerja pada semua stadium eritrositik P. falciparum, termasuk stadium muda (ring form), sehingga menurunkan parasitemia dengan cepat.",
     "pearl": "Pasien menunjukkan gambaran malaria berat (malaria serebral) akibat infeksi Plasmodium falciparum.",
-    "image": "images/aug26-p188-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "neu-099",
@@ -1844,6 +1844,6 @@
     "diagnosis": "Sumatriptan",
     "explanation": "Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun. Soal secara eksplisit menanyakan tata laksana serangan akut (terapi abortif), bukan pencegahan. Terapi abortif migrain mengikuti pendekatan bertahap. Pada serangan ringan hingga sedang, lini pertama adalah analgesik nonspesifik seperti NSAID (ibuprofen, naproksen) atau parasetamol, yang dapat dikombinasikan dengan antiemetik bila disertai mual. Bila serangan sedang hingga berat, atau bila analgesik nonspesifik tidak memberikan respons, digunakan terapi spesifik migrain yaitu golongan triptan. Sumatriptan merupakan golongan triptan yang menjadi pilihan utama terapi abortif spesifik untuk serangan migrain. Obat ini bekerja sebagai agonis reseptor serotonin (5-HT1B/1D) yang menyebabkan vasokonstriksi pembuluh darah kranial dan menghambat pelepasan neuropeptida proinflamasi. Pemberian paling efektif bila diberikan di awal serangan.",
     "pearl": "Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun.",
-    "image": "images/aug26-p242-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   }
 ]

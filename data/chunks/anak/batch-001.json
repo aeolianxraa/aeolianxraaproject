@@ -1175,7 +1175,7 @@
     "diagnosis": "Case-control",
     "explanation": "Penelitian ini merupakan case-control. Peneliti memulai dari outcome: mengidentifikasi kelompok yang sudah sakit TB paru (kasus) dan kelompok yang tidak sakit (kontrol), kemudian menelusuri riwayat paparan (vaksinasi BCG) ke belakang. Arah penelitian dari outcome menuju paparan merupakan ciri utama desain case-control. Ukuran asosiasi yang dihasilkan oleh studi case-control adalah odds ratio (OR), bukan risiko relatif (RR). Hal ini karena peneliti tidak mengikuti subjek dari awal paparan sehingga tidak dapat menghitung insidensi penyakit secara langsung.",
     "pearl": "Penelitian ini merupakan case-control.",
-    "image": "images/aug26-p160-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "ank-005",

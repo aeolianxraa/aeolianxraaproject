@@ -1784,7 +1784,7 @@
     "diagnosis": "Ketorolak intravena",
     "explanation": "Pasien menunjukkan gambaran nefrolitiasis dextra dengan kolik renal, ditandai dengan nyeri pinggang kanan yang menjalar ke perut bawah, nyeri ketok CVA (+), dan opasitas radioopak pada foto BNO. Batu radioopak berukuran 6 mm di ginjal kanan umumnya merupakan batu kalsium oksalat atau kalsium fosfat. Tata laksana awal pada kolik renal adalah pengendalian nyeri. NSAID seperti ketorolak intravena atau diklofenak intramuskular merupakan analgesik lini pertama. NSAID memiliki efikasi analgesik yang lebih baik dibandingkan opioid pada kolik renal karena selain meredakan nyeri, NSAID juga menghambat sintesis prostaglandin yang bertanggung jawab atas spasme otot polos ureter dan edema peritubular. Pasien yang menerima NSAID juga lebih jarang memerlukan analgesik tambahan dibandingkan yang menerima opioid.",
     "pearl": "Pasien menunjukkan gambaran nefrolitiasis dextra dengan kolik renal, ditandai dengan nyeri pinggang kanan yang menjalar ke perut bawah, nyeri ketok CVA (+), dan opasitas radioopak pada foto BNO.",
-    "image": "images/aug26-p117-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "bed-048",
@@ -1859,7 +1859,7 @@
     "diagnosis": "Pemasangan bidai posterior",
     "explanation": "Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen. Tidak ditemukan gangguan neurovaskular distal. Fraktur kruris merupakan kompetensi SKDI 3B, sehingga dokter umum diharapkan mampu mendiagnosis, memberikan tata laksana awal berupa imobilisasi, dan merujuk. Tata laksana awal fraktur kruris tertutup adalah imobilisasi dengan bidai posterior (back slab), yaitu bidai gips yang dipasang hanya pada satu sisi tungkai (tidak melingkar penuh). Bidai dipilih pada fase akut karena memberikan ruang bagi pembengkakan pasca-trauma yang mencapai puncaknya dalam 48-72 jam, sehingga menurunkan risiko sindrom kompartemen. Setelah imobilisasi, pasien dirujuk ke dokter spesialis ortopedi untuk tata laksana definitif.",
     "pearl": "Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen.",
-    "image": "images/aug26-p167-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "bed-050",

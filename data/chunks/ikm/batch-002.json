@@ -977,7 +977,7 @@
     "diagnosis": "DHP selama 3 hari + primakuin selama 14 hari",
     "explanation": "Pasien menunjukkan gambaran malaria vivaks tanpa komplikasi, ditandai dengan demam paroksismal setiap 48 jam (demam tersiana) pada pasien dengan riwayat tinggal di daerah endemis (Papua). Apusan darah tepi menunjukkan temuan khas Plasmodium vivax berupa eritrosit yang membesar, titik-titik Schüffner, dan trofozoit berbentuk ameboid. Tata laksana lini pertama malaria vivaks tanpa komplikasi menurut pedoman nasional adalah DHP (dihidroartemisinin-piperakuin) selama 3 hari dikombinasikan dengan primakuin 0,25 mg/kgBB/hari selama 14 hari. DHP berfungsi membunuh parasit dalam bentuk aseksual di eritrosit (skizon darah). Primakuin selama 14 hari berfungsi sebagai hipnozoitosid, yaitu membunuh bentuk dorman P. vivax (hipnozoit) yang bersembunyi di hepatosit. Tanpa primakuin 14 hari, hipnozoit akan tetap hidup dan menyebabkan relaps berminggu hingga berbulan-bulan kemudian. Perbedaan terapi malaria falsiparum terletak pada durasi primakuin. P. falciparum tidak membentuk hipnozoit di hati, sehingga primakuin hanya diberikan dosis tunggal pada hari pertama sebagai gametosid untuk memutus rantai penularan. Sebaliknya, P. vivax dan P. ovale membentuk hipnozoit, sehingga memerlukan primakuin 14 hari untuk eradikasi lengkap.",
     "pearl": "Pasien menunjukkan gambaran malaria vivaks tanpa komplikasi, ditandai dengan demam paroksismal setiap 48 jam (demam tersiana) pada pasien dengan riwayat tinggal di daerah endemis (Papua).",
-    "image": "images/aug26-p107-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "ikm-078",
@@ -1422,7 +1422,7 @@
     "diagnosis": "Pneumonia komunitas",
     "explanation": "Pasien menunjukkan gambaran pneumonia komunitas (community-acquired pneumonia), ditandai dengan batuk produktif, demam, takipnea, ronki, dan infiltrat pada foto toraks yang terjadi di luar lingkungan rumah sakit tanpa riwayat rawat inap sebelumnya. Klasifikasi pneumonia berdasarkan tempat akuisisi terdiri dari tiga kategori: • Pneumonia komunitas (CAP): pneumonia yang didapat di luar rumah sakit, atau yang muncul dalam 48 jam pertama sejak pasien masuk rumah sakit. • Hospital-acquired pneumonia (HAP): pneumonia yang terjadi ≥48 jam setelah rawat inap dan tidak sedang dalam masa inkubasi saat pasien masuk. • Ventilator-associated pneumonia (VAP): pneumonia yang terjadi ≥48 jam setelah intubasi endotrakeal dan inisiasi ventilasi mekanik. Kategori healthcare-associated pneumonia (HCAP), yang sebelumnya mencakup pasien dari fasilitas perawatan jangka panjang, pasien hemodialisis rutin, atau pasien yang menerima antibiotik IV dalam 90 hari terakhir, sudah tidak digunakan sejak pedoman ATS/IDSA tahun 2016. Kategori ini dihapus karena tidak terbukti secara konsisten memprediksi infeksi oleh patogen resisten obat.",
     "pearl": "Pasien menunjukkan gambaran pneumonia komunitas (community-acquired pneumonia), ditandai dengan batuk produktif, demam, takipnea, ronki, dan infiltrat pada foto toraks yang terjadi di luar lingkungan rumah sakit tanpa riwayat rawat inap sebelumnya.",
-    "image": "images/aug26-p225-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "ikm-090",
@@ -1534,7 +1534,7 @@
     "diagnosis": "Role play",
     "explanation": "Kegiatan ini menunjukkan gambaran metode role play, yaitu metode pendidikan kesehatan kelompok kecil (<25 peserta) di mana peserta memainkan peran tertentu sehingga mempraktekkan langsung sesuatu yang telah dipelajari. Pada kasus ini peserta bertukar peran sebagai dokter dan pasien untuk mengaplikasikan materi komunikasi efektif yang baru saja diterima. Keunggulan role play terletak pada proses pembelajaran aktif melalui simulasi situasi nyata. Peserta tidak hanya menerima informasi secara pasif tetapi juga mengalami langsung dinamika interaksi, yang kemudian dievaluasi bersama melalui diskusi dan umpan balik.",
     "pearl": "Kegiatan ini menunjukkan gambaran metode role play, yaitu metode pendidikan kesehatan kelompok kecil (<25 peserta) di mana peserta memainkan peran tertentu sehingga mempraktekkan langsung sesuatu yang telah dipelajari.",
-    "image": "images/aug26-p244-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   },
   {
     "id": "ikm-093",
@@ -1832,6 +1832,6 @@
     "diagnosis": "Kohort prospektif",
     "explanation": "Penelitian ini merupakan kohort prospektif. Peneliti mengidentifikasi subjek saat ini berdasarkan status paparan (masih merokok vs. sudah berhenti), kemudian mengikuti mereka ke depan secara real-time selama 5 tahun untuk mengamati outcome (eksaserbasi akut) yang belum terjadi. Arah pengumpulan data dari saat ini menuju masa depan merupakan ciri utama kohort prospektif.",
     "pearl": "Penelitian ini merupakan kohort prospektif.",
-    "image": "images/aug26-p287-1.jpg"
+    "image_needed": "Gambar klinis tidak tersedia di PDF sumber"
   }
 ]
