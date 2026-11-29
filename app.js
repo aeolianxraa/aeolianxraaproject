@@ -15,7 +15,7 @@ import {
 if ('serviceWorker' in navigator) {
   let swReloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!swReloaded) {
+    if (!swReloaded && !isSessionActive) {
       swReloaded = true;
       window.location.reload();
     }
@@ -602,7 +602,7 @@ async function init() {
   const isOnlineNow = typeof navigator === 'undefined' || navigator.onLine !== false;
   if (isOnlineNow && manifest?.version && localStorage.getItem('uknpdpd_bank_version') !== manifest.version) {
     wrongBank = {};
-    bookmarkBank = {};
+    savedBank = {};
     localStorage.setItem('uknpdpd_bank_version', manifest.version);
     clearActiveBatchCache();
   }
@@ -882,17 +882,25 @@ async function startSession(overrideBatch = null) {
     secondsLeft = selectedMode === 'serious'
       ? tier.durationSec
       : sessionQuestions.length * 60;
+    let lastTickAt = Date.now();
     updateTimerDisplay();
     $('timerBadge').classList.remove('hidden');
     clearInterval(timerInterval);
     timerInterval = setInterval(() => {
-      if (isPaused) return;
-      secondsLeft--;
+      const now = Date.now();
+      if (isPaused) {
+        lastTickAt = now;
+        return;
+      }
+      const elapsedSec = Math.floor((now - lastTickAt) / 1000);
+      if (elapsedSec <= 0) return;
+      lastTickAt += elapsedSec * 1000;
+      secondsLeft = Math.max(0, secondsLeft - elapsedSec);
       updateTimerDisplay();
       if (secondsLeft <= 0) {
         finishSession();
       }
-    }, 1000);
+    }, 500);
   }
 
   if (selectedMode === 'serious') {
@@ -1046,7 +1054,7 @@ function renderQuestion() {
   $('btnPrev').disabled = currentIndex === 0;
   const isLast = currentIndex === sessionQuestions.length - 1;
   $('btnNext').classList.toggle('hidden', isLast);
-  $('btnFinish').classList.toggle('hidden', !isLast && selectedMode === 'practice');
+  $('btnFinish').classList.toggle('hidden', isReviewing || (!isLast && selectedMode === 'practice'));
 }
 
 function selectOption(q, key) {
@@ -1257,11 +1265,13 @@ function bindEvents() {
   // Quick Jump buttons on Landing
   if ($('btnQuickWrong')) $('btnQuickWrong').onclick = () => {
     selectedMode = 'practice';
+    document.querySelectorAll('.mode-card').forEach((c) => c.classList.toggle('active', c.dataset.mode === 'practice'));
     selectedStase = 'Pernah Salah';
     renderHome();
   };
   if ($('btnQuickSaved')) $('btnQuickSaved').onclick = () => {
     selectedMode = 'practice';
+    document.querySelectorAll('.mode-card').forEach((c) => c.classList.toggle('active', c.dataset.mode === 'practice'));
     selectedStase = 'Bookmark';
     renderHome();
   };
@@ -1856,7 +1866,7 @@ function renderMateriDetail(data) {
 // BACKSOUND FOKUS BELAJAR (TOPBAR POPOVER, OFFLINE, 0 IKLAN)
 // =========================================================
 (function initLofiBgm() {
-  const btn = musicFab;
+  const btn = $('musicFab');
   if (!btn) return;
 
   const STORAGE_MUTE = 'uknpdpd_bgm_muted';

@@ -6071,7 +6071,7 @@
       },
       {
         "key": "E",
-        "text": "(15 / 2.600) * 1000",
+        "text": "(30 / 2.600) * 1000",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -7509,7 +7509,7 @@
       },
       {
         "key": "D",
-        "text": "Dakrioadenitis",
+        "text": "Dakriosistitis",
         "note": "Kurang tepat untuk kasus ini."
       },
       {
@@ -15455,7 +15455,7 @@
       },
       {
         "key": "E",
-        "text": "Hernia inguinalis medialis ireponibel",
+        "text": "Hernia inguinalis lateralis inkarserata",
         "note": "Kurang tepat untuk kasus ini."
       }
     ],
@@ -17537,7 +17537,7 @@
       },
       {
         "key": "C",
-        "text": "Tirah baring dan injeksi kortikosteroid",
+        "text": "Operasi dekompresi segera",
         "note": "Kurang tepat untuk kasus ini."
       },
       {

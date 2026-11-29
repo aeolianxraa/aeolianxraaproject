@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'uknpdpd-shell-v42';
+const SHELL_CACHE = 'uknpdpd-shell-v43';
 const ACTIVE_BATCH_CACHE = 'uknpdpd-active-batch';
 
 const SHELL_ASSETS = [
@@ -75,7 +75,7 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(event.request)
       .then((res) => {
-        if (res && res.ok) {
+        if (res && res.status === 200) {
           const clone = res.clone();
           caches.open(SHELL_CACHE).then((cache) => cache.put(event.request, clone));
         }
