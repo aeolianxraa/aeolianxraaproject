@@ -4168,7 +4168,7 @@
     ],
     "answer": "A",
     "diagnosis": "Azitromisin 1 g oral SD",
-    "explanation": "Pasien pada kasus ini mengalami ulkus molle. Terapi lini pertama keadaan ini berupa Siprofloksasin 2x500 mg selama 3 hari, Eritromisin 4x500 mg selama 7 hari, dan Azitromisin 1 g SD. Terapi alternatif yang dapat digunakan adalah seftriakson 250 mg IM SD. Referensi: Pedoman Nasional IMS tahun 2016 Rekap UKMPPD Agustus 2024 | 3"
+    "explanation": "Pasien pada kasus ini mengalami ulkus molle. Terapi lini pertama keadaan ini berupa Siprofloksasin 2x500 mg selama 3 hari, Eritromisin 4x500 mg selama 7 hari, dan Azitromisin 1 g SD. Terapi alternatif yang dapat digunakan adalah seftriakson 250 mg IM SD. Referensi: Pedoman Nasional IMS tahun 2016"
   },
   {
     "id": "kul-006",
@@ -4245,7 +4245,7 @@
   {
     "id": "kul-008",
     "stase": "Kulit",
-    "vignette": "Ny. Raquel, usia 52 tahun datang ke klinik dengan keluhan ruam yang nyeri pada sisi kanan dadanya. Nyeri dirasakan sejak 3 hari yang lalu dengan sensasi terbakar dan kesemutan. Beberapa hari setelahnya muncul benjolan kecil-kecil kemerahan. NRS nyeri 8/10 dan diperparah bila tersentuh. Pada pemeriksaan fisik ditemukan vesikel berkelompok dengan dasar eritematosa pada sisi kanan toraks, distribusi Rekap UKMPPD Agustus 2024 | 4 dermatomal dan tersebar dari midline punggung hingga midline dada. Isi vesikel tampak jernih. Tata laksana yang paling tepat pada kasus ini adalah…",
+    "vignette": "Ny. Raquel, usia 52 tahun datang ke klinik dengan keluhan ruam yang nyeri pada sisi kanan dadanya. Nyeri dirasakan sejak 3 hari yang lalu dengan sensasi terbakar dan kesemutan. Beberapa hari setelahnya muncul benjolan kecil-kecil kemerahan. NRS nyeri 8/10 dan diperparah bila tersentuh. Pada pemeriksaan fisik ditemukan vesikel berkelompok dengan dasar eritematosa pada sisi kanan toraks, distribusi dermatomal dan tersebar dari midline punggung hingga midline dada. Isi vesikel tampak jernih. Tata laksana yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -4425,7 +4425,7 @@
   {
     "id": "kul-013",
     "stase": "Kulit",
-    "vignette": "An. Daniela, perempuan, usia 5 tahun dibawa ke dokter karena ruam yang gatal sejak beberapa bulan yang lalu. Ibu pasien mengatakan ruam bersifat hilang timbul. Karena sangat gatal, pasien terkadang menggaruknya hingga berdarah. Pasien Rekap UKMPPD Agustus 2024 | 6 memiliki riwayat asma. Untuk meringankan gejala, ibunya telah memberikan krim pelembap, namun ruam tidak membaik. Pada pemeriksaan fisik ditemukan adanya patch berskuama pada fossa antecubiti bilateral dan fossa poplitea bilateral. Kulit di area tersebut telah mengalami likenifikasi. Diagnosis yang paling mungkin pada kasus ini adalah…",
+    "vignette": "An. Daniela, perempuan, usia 5 tahun dibawa ke dokter karena ruam yang gatal sejak beberapa bulan yang lalu. Ibu pasien mengatakan ruam bersifat hilang timbul. Karena sangat gatal, pasien terkadang menggaruknya hingga berdarah. Pasien memiliki riwayat asma. Untuk meringankan gejala, ibunya telah memberikan krim pelembap, namun ruam tidak membaik. Pada pemeriksaan fisik ditemukan adanya patch berskuama pada fossa antecubiti bilateral dan fossa poplitea bilateral. Kulit di area tersebut telah mengalami likenifikasi. Diagnosis yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -4456,8 +4456,7 @@
     ],
     "answer": "C",
     "diagnosis": "Dermatitis atopik",
-    "explanation": "Dermatitis atopik adalah penyakit kronis yang sering hilang timbul. Biasanya keadaan ini berhubungan dengan riwayat atopi dan pada anak >2 tahun biasanya menyerang area lipatan.",
-    "image": "images/aug24-p8-2.jpg"
+    "explanation": "Dermatitis atopik adalah penyakit kronis yang sering hilang timbul. Biasanya keadaan ini berhubungan dengan riwayat atopi dan pada anak >2 tahun biasanya menyerang area lipatan."
   },
   {
     "id": "kul-014",
@@ -4638,7 +4637,7 @@
     ],
     "answer": "B",
     "diagnosis": "Urtikaria kronis",
-    "explanation": "Pasien pada kasus ini mengalami urtikaria kronis, yang merupakan bruntusan (wheal) hilang timbul selama lebih dari 6 minggu (kasus ini hilang timbul selama 2 bulan = 8 minggu). Seperti wheal pada umumnya, lesi biasanya akan menghilang dalam waktu <24 jam namun dapat muncul kembali. Urtikaria Rekap UKMPPD Agustus 2024 | 9 kronis biasanya dapat muncul spontan (chronic spontaneous urticaria) maupun dengan pencetus (inducible urticaria: physical urticaria, contact urticaria, dll). Keadaan ini tidak seperti urtikaria akut yang sering dicetuskan oleh makanan / alergi obat). Referensi: Fitzpatrick’s Dermatology in General Medicine, 9th Ed."
+    "explanation": "Pasien pada kasus ini mengalami urtikaria kronis, yang merupakan bruntusan (wheal) hilang timbul selama lebih dari 6 minggu (kasus ini hilang timbul selama 2 bulan = 8 minggu). Seperti wheal pada umumnya, lesi biasanya akan menghilang dalam waktu <24 jam namun dapat muncul kembali. Urtikaria kronis biasanya dapat muncul spontan (chronic spontaneous urticaria) maupun dengan pencetus (inducible urticaria: physical urticaria, contact urticaria, dll). Keadaan ini tidak seperti urtikaria akut yang sering dicetuskan oleh makanan / alergi obat). Referensi: Fitzpatrick’s Dermatology in General Medicine, 9th Ed."
   },
   {
     "id": "kul-019",
@@ -4715,7 +4714,7 @@
   {
     "id": "ana-005",
     "stase": "Anak",
-    "vignette": "An. Shelby, perempuan, usia 7 tahun dibawa ke dokter dengan keluhan keluar darah dari kemaluan. Keluhan juga disertai dengan rasa nyeri pada perut bawah. Ibunya mengatakan anak mengalami pertumbuhan tinggi badan yang sangat pesat di usia 6 Rekap UKMPPD Agustus 2024 | 10 tahun. Pada pemeriksaan fisik ditemukan adanya bekuan darah dari liang vagina disertai dengan adanya rambut-rambut pubis. Patofisiologi yang paling tepat pada kasus ini adalah…",
+    "vignette": "An. Shelby, perempuan, usia 7 tahun dibawa ke dokter dengan keluhan keluar darah dari kemaluan. Keluhan juga disertai dengan rasa nyeri pada perut bawah. Ibunya mengatakan anak mengalami pertumbuhan tinggi badan yang sangat pesat di usia 6 tahun. Pada pemeriksaan fisik ditemukan adanya bekuan darah dari liang vagina disertai dengan adanya rambut-rambut pubis. Patofisiologi yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -4967,7 +4966,7 @@
   {
     "id": "int-017",
     "stase": "Interna",
-    "vignette": "Ny. Reina, usia 50 tahun datang ke IGD dengan keluhan keram otot, rasa kesemutan pada kedua tangan dan kakinya dan beberapa kali kedutan di wajah. Keluhan pertama kali dirasakan beberapa hari yang lalu, namun memburuk dalam 24 jam terakhir. Pasien sempat menjalani operasi tiroid 6 bulan yang lalu. TTV pasien dalam Rekap UKMPPD Agustus 2024 | 13 batas normal. Pemeriksaan neurologis menunjukkan otot wajah yang berkontraksi saat dilakukan pengetukan area pipi. Hasil lab pasien menunjukkan Na 140 mEq/L, K 4,8 mEq/L, Ca 6,5 mg/dL, Cl 98 mEq/L. Tata laksana yang paling tepat pada kasus ini adalah…",
+    "vignette": "Ny. Reina, usia 50 tahun datang ke IGD dengan keluhan keram otot, rasa kesemutan pada kedua tangan dan kakinya dan beberapa kali kedutan di wajah. Keluhan pertama kali dirasakan beberapa hari yang lalu, namun memburuk dalam 24 jam terakhir. Pasien sempat menjalani operasi tiroid 6 bulan yang lalu. TTV pasien dalam batas normal. Pemeriksaan neurologis menunjukkan otot wajah yang berkontraksi saat dilakukan pengetukan area pipi. Hasil lab pasien menunjukkan Na 140 mEq/L, K 4,8 mEq/L, Ca 6,5 mg/dL, Cl 98 mEq/L. Tata laksana yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -5034,7 +5033,7 @@
     ],
     "answer": "D",
     "diagnosis": "Non-aktivasi STR",
-    "explanation": "Pembuatan surat keterangan palsu melanggar etika kedokteran, disiplin kedokteran, serta hukum. Pelanggaran etika dapat dilihat pada KODEKI pasal 7 “Seorang dokter wajib hanya memberi surat keterangan dan pendapat yang telah diperiksa sendiri kebenarannya”. Pelanggaran disiplin dapat dilihat dari Peraturan KKI No 4 tahun 2011 Pasal 3 butir (r) “membuat keterangan medis yang tidak didasarkan kepada hasil pemeriksaan yang diketahuinya secara benar dan patut”. Pelanggaran hukum dapat dilihan dari KUHP Pasal 267 “Seorang dokter yang dengan sengaja memberikan surat keterangan palsu tentang ada atau tidaknya penyakit, kelemahan, atau cacat, diancam dengan pidana penjara paling lama empat tahun” Masing-masing pelanggaran tersebut memiliki sanksi yang berbeda pula. MKEK mengurusi pelanggaran terhadap KODEKI dan putusan sanksi dapat berupa pembinaan, penginsafan, pemberhentian keanggotaan sementara, pemberhentian keanggotaan tetap. Bila MKEK menjatuhkan sanksi pemberhentian keanggotaan, maka STR akan dinonaktivasi oleh KKI. Referensi: Pedoman Organisasi dan Tata Laksana MKEK tahun 2018 Rekap UKMPPD Agustus 2024 | 14"
+    "explanation": "Pembuatan surat keterangan palsu melanggar etika kedokteran, disiplin kedokteran, serta hukum. Pelanggaran etika dapat dilihat pada KODEKI pasal 7 “Seorang dokter wajib hanya memberi surat keterangan dan pendapat yang telah diperiksa sendiri kebenarannya”. Pelanggaran disiplin dapat dilihat dari Peraturan KKI No 4 tahun 2011 Pasal 3 butir (r) “membuat keterangan medis yang tidak didasarkan kepada hasil pemeriksaan yang diketahuinya secara benar dan patut”. Pelanggaran hukum dapat dilihan dari KUHP Pasal 267 “Seorang dokter yang dengan sengaja memberikan surat keterangan palsu tentang ada atau tidaknya penyakit, kelemahan, atau cacat, diancam dengan pidana penjara paling lama empat tahun” Masing-masing pelanggaran tersebut memiliki sanksi yang berbeda pula. MKEK mengurusi pelanggaran terhadap KODEKI dan putusan sanksi dapat berupa pembinaan, penginsafan, pemberhentian keanggotaan sementara, pemberhentian keanggotaan tetap. Bila MKEK menjatuhkan sanksi pemberhentian keanggotaan, maka STR akan dinonaktivasi oleh KKI. Referensi: Pedoman Organisasi dan Tata Laksana MKEK tahun 2018"
   },
   {
     "id": "ikm-002",
@@ -5111,7 +5110,7 @@
   {
     "id": "ikm-004",
     "stase": "IKM",
-    "vignette": "Jejas jerat tidak mendatar, namun membentuk huruf V 2. Lebam mayat akan menunjukkan pengumpulan darah di ujung tangan dan kaki 3. Pada pembedahan dapat ditemukan resapan darah bawah kulit, otot, dan leher di tempat yang sesuai dengan jejas jerat pada kulit. Dari ketiga jejas jerat ini, yang paling tepat adalah resapan darah pada leher. Lebam mayat masih dapat diatur bila pasien dibunuh dan kemudian baru digantung. Lidah terjulur juga merupakan salah Rekap UKMPPD Agustus 2024 | 15 satu temuan pada kematian akibat gantung/jerat, namun juga dapat ditemukan pada kematian akibat terbakar atau tenggelam. Referensi: Teknik Autopsi Forensik 4. Tn. Alfred, usia 30 tahun dibawa oleh warga ke IGD setelah mengalami KLL. Pasien tampak sulit bernapas dan pada rontgen toraks ditemukan garis lusen avaskular yang mendorong mediastinum. Kondisi pasien dinilai kritis dan tindakan medis segera diperlukan untuk menyelamatkan nyawa pasien. Pasien dalam keadaan tidak sadar dan tidak ada anggota keluarga yang dapat dihubungi atau hadir di RS tersebut. Tindakan yang harus dilakukan dokter di situasi ini adalah…",
+    "vignette": "Jejas jerat tidak mendatar, namun membentuk huruf V 2. Lebam mayat akan menunjukkan pengumpulan darah di ujung tangan dan kaki 3. Pada pembedahan dapat ditemukan resapan darah bawah kulit, otot, dan leher di tempat yang sesuai dengan jejas jerat pada kulit. Dari ketiga jejas jerat ini, yang paling tepat adalah resapan darah pada leher. Lebam mayat masih dapat diatur bila pasien dibunuh dan kemudian baru digantung. Lidah terjulur juga merupakan salah satu temuan pada kematian akibat gantung/jerat, namun juga dapat ditemukan pada kematian akibat terbakar atau tenggelam. Referensi: Teknik Autopsi Forensik 4. Tn. Alfred, usia 30 tahun dibawa oleh warga ke IGD setelah mengalami KLL. Pasien tampak sulit bernapas dan pada rontgen toraks ditemukan garis lusen avaskular yang mendorong mediastinum. Kondisi pasien dinilai kritis dan tindakan medis segera diperlukan untuk menyelamatkan nyawa pasien. Pasien dalam keadaan tidak sadar dan tidak ada anggota keluarga yang dapat dihubungi atau hadir di RS tersebut. Tindakan yang harus dilakukan dokter di situasi ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -5178,7 +5177,7 @@
     ],
     "answer": "E",
     "diagnosis": "Tindakan dokter tidak tepat karena memuji diri sendiri",
-    "explanation": "KODEKI menyatakan pada Pasal 4 bahwa setiap dokter wajib menghindarkan diri dari perbuatan yang bersifat memuji diri. Dalam ayat 2c dokter dilarang untuk “mengiklankan diri, sejawat, almamater atau fasilitas pelayanan kesehatannya yang bertentangan dengan ketentuan hukum/disiplin yang berlaku seperti: fakta tidak akurat, tidak adil, tidak berimbang, berpihak, beritikad buruk, palsu, menipu, menghasut dan menyesatkan, mencampuradukkan fakta dan opini pribadi, menonjolkan unsur kekerasan, mempertentangkan suku, agama, ras, dan antar golongan, serta membuat berita bohong, fitnah, sadis, dan cabul.” Rekap UKMPPD Agustus 2024 | 16 Dokter pada kasus ini lebih berpihak pada praktik pribadinya dibandingkan Puskesmas, dan ia menyesatkan pasien dengan menyatakan bahwa pasien pasti sembuh bila berobat di praktik pribadinya (dokter tidak boleh menjanjikan kepastian kesembuhan)."
+    "explanation": "KODEKI menyatakan pada Pasal 4 bahwa setiap dokter wajib menghindarkan diri dari perbuatan yang bersifat memuji diri. Dalam ayat 2c dokter dilarang untuk “mengiklankan diri, sejawat, almamater atau fasilitas pelayanan kesehatannya yang bertentangan dengan ketentuan hukum/disiplin yang berlaku seperti: fakta tidak akurat, tidak adil, tidak berimbang, berpihak, beritikad buruk, palsu, menipu, menghasut dan menyesatkan, mencampuradukkan fakta dan opini pribadi, menonjolkan unsur kekerasan, mempertentangkan suku, agama, ras, dan antar golongan, serta membuat berita bohong, fitnah, sadis, dan cabul.” Dokter pada kasus ini lebih berpihak pada praktik pribadinya dibandingkan Puskesmas, dan ia menyesatkan pasien dengan menyatakan bahwa pasien pasti sembuh bila berobat di praktik pribadinya (dokter tidak boleh menjanjikan kepastian kesembuhan)."
   },
   {
     "id": "ikm-006",
@@ -5322,7 +5321,7 @@
     ],
     "answer": "B",
     "diagnosis": "Flukonazol 150-300 mg selama 2 minggu",
-    "explanation": "Pasien pada kasus ini kemungkinan besar mengalami kandidiasis oral yang rekuren. Terapi yang disarankan untuk kandidiasis oral berdasarkan buku PAPDI edisi 6 adalah klotrimazol 5x10 mg/hari selama 7-14 hari. Terapi lainnya yang dapat digunakan sebagai alternatif adalah nistatin suspensi 4x400.000-600.000 unit/hari selama 7-14 hari dan fluconazole 200 mg/hari selama 7-14 hari. Gentian violet dulu dapat dijadikan terapi namun saat ini sudah ditinggalkan karena kesulitan aplikasi dan risiko iritasi (Gentian violet sudah tidak ada dalam formularium nasional 2023). Itrakonazol tidak banyak disarankan untuk kandidiasis oral. Referensi: PAPDI Edisi 6, Harrison’s Edisi 22 Rekap UKMPPD Agustus 2024 | 18"
+    "explanation": "Pasien pada kasus ini kemungkinan besar mengalami kandidiasis oral yang rekuren. Terapi yang disarankan untuk kandidiasis oral berdasarkan buku PAPDI edisi 6 adalah klotrimazol 5x10 mg/hari selama 7-14 hari. Terapi lainnya yang dapat digunakan sebagai alternatif adalah nistatin suspensi 4x400.000-600.000 unit/hari selama 7-14 hari dan fluconazole 200 mg/hari selama 7-14 hari. Gentian violet dulu dapat dijadikan terapi namun saat ini sudah ditinggalkan karena kesulitan aplikasi dan risiko iritasi (Gentian violet sudah tidak ada dalam formularium nasional 2023). Itrakonazol tidak banyak disarankan untuk kandidiasis oral. Referensi: PAPDI Edisi 6, Harrison’s Edisi 22"
   },
   {
     "id": "int-019",
@@ -5507,7 +5506,7 @@
   {
     "id": "int-023",
     "stase": "Interna",
-    "vignette": "Bila HBV DNA >20.000 IU/mL dan ALT >2 kali batas atas nilai normal: observasi selama tiga bulan, bila tidak serokonversi dapat dimulai terapi 2. Keadaan lainnya: observasi setiap 3 bulan, terapi dimulai bila ditemukan inflamasi sedang-berat atau fibrosis signifikan Rekap UKMPPD Agustus 2024 | 20 Referensi: PNPK Hepatitis B 2019, Kemenkes 9. Ny. Emelia, usia 45 tahun datang ke klinik pratama untuk follow up rutin. Pasien memiliki riwayat peningkatan enzim hati pada hasil lab sebelumnya. Pasien tidak memiliki gejala saat ini dan tidak memiliki riwayat muntah darah maupun BAB berdarah. Pemeriksaan fisik tidak menunjukkan jaundice maupun asites. Saat ini pemeriksaan lab menunjukkan SGOT 90 IU/mL, SGPT 150 IU/mL, HBsAg (-), dan anti-HCV (+). Langkah selanjutnya yang paling tepat pada kasus ini adalah…",
+    "vignette": "Bila HBV DNA >20.000 IU/mL dan ALT >2 kali batas atas nilai normal: observasi selama tiga bulan, bila tidak serokonversi dapat dimulai terapi 2. Keadaan lainnya: observasi setiap 3 bulan, terapi dimulai bila ditemukan inflamasi sedang-berat atau fibrosis signifikan Referensi: PNPK Hepatitis B 2019, Kemenkes 9. Ny. Emelia, usia 45 tahun datang ke klinik pratama untuk follow up rutin. Pasien memiliki riwayat peningkatan enzim hati pada hasil lab sebelumnya. Pasien tidak memiliki gejala saat ini dan tidak memiliki riwayat muntah darah maupun BAB berdarah. Pemeriksaan fisik tidak menunjukkan jaundice maupun asites. Saat ini pemeriksaan lab menunjukkan SGOT 90 IU/mL, SGPT 150 IU/mL, HBsAg (-), dan anti-HCV (+). Langkah selanjutnya yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -5579,7 +5578,7 @@
   {
     "id": "int-025",
     "stase": "Interna",
-    "vignette": "Tn. Ernest, usia 35 tahun datang ke IGD karena ada ruam yang gatal pada telapak kakinya sejak 1 minggu yang lalu. Pasien baru saja pulang dari pantai dan sering berjalan tanpa alas kaki. Ruam awalnya kecil namun sekarang memanjang dan Rekap UKMPPD Agustus 2024 | 21 berkelok-kelok. Pada pemeriksaan fisik ditemukan adanya lesi serpiginosa dengan panjang 4 cm. Tidak ditemukan lesi lainnya. Diagnosis yang paling mungkin pada kasus ini adalah…",
+    "vignette": "Tn. Ernest, usia 35 tahun datang ke IGD karena ada ruam yang gatal pada telapak kakinya sejak 1 minggu yang lalu. Pasien baru saja pulang dari pantai dan sering berjalan tanpa alas kaki. Ruam awalnya kecil namun sekarang memanjang dan berkelok-kelok. Pada pemeriksaan fisik ditemukan adanya lesi serpiginosa dengan panjang 4 cm. Tidak ditemukan lesi lainnya. Diagnosis yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -5610,8 +5609,7 @@
     ],
     "answer": "B",
     "diagnosis": "Albendazole 400 mg single dose",
-    "explanation": "Pasien pada kasus ini mengalami cutaneous larva migrans yang biasanya disebabkan karena infeksi larva filariform Ancylostoma braziliense atau Ancylostoma caninum. Karena bukan cacing anthropofilik, kedua larva ini tidak dapat masuk ke dalam peredaran darah manusia (tidak dapat menyebabkan ankilostomiasis). Terapi dari cutaneous larva migrans adalah albendazole 400 mg single dose.",
-    "image": "images/aug24-p23-2.jpg"
+    "explanation": "Pasien pada kasus ini mengalami cutaneous larva migrans yang biasanya disebabkan karena infeksi larva filariform Ancylostoma braziliense atau Ancylostoma caninum. Karena bukan cacing anthropofilik, kedua larva ini tidak dapat masuk ke dalam peredaran darah manusia (tidak dapat menyebabkan ankilostomiasis). Terapi dari cutaneous larva migrans adalah albendazole 400 mg single dose."
   },
   {
     "id": "ana-009",
@@ -5652,7 +5650,7 @@
   {
     "id": "int-026",
     "stase": "Interna",
-    "vignette": "Tn. Leandro, usia 50 tahun datang ke IGD dengan nyeri perut berat yang dimulai 12 jam yang lalu. Nyeri terasa difus dan terus-menerus. Pada pemeriksaan fisik ditemukan TD 95/65 mmHg, HR 110 kali/menit, suhu 39 C. Terdapat nyeri tekan pada seluruh area perut. Rekap UKMPPD Agustus 2024 | 22 Tata laksana awal yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Leandro, usia 50 tahun datang ke IGD dengan nyeri perut berat yang dimulai 12 jam yang lalu. Nyeri terasa difus dan terus-menerus. Pada pemeriksaan fisik ditemukan TD 95/65 mmHg, HR 110 kali/menit, suhu 39 C. Terdapat nyeri tekan pada seluruh area perut. Tata laksana awal yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -5755,7 +5753,7 @@
     ],
     "answer": "E",
     "diagnosis": "Penyakit Hirschsprung",
-    "explanation": "Penyakit Hirschsprung disebabkan karena tidak adanya sel ganglion pada kolon distal yang sering menyebabkan obstruksi fungsional (terhentinya peristalsis pada area yang aganglionik). Mayoritas kasus terjadi sebelum usia 1 tahun. Pemeriksaan barium biasanya akan menunjukkan zona transisi Rekap UKMPPD Agustus 2024 | 23 dimana usus proksimal dari area aganglionik akan mengalami distensi, sedangkan bagian distal akan kempes tanpa kontras / udara."
+    "explanation": "Penyakit Hirschsprung disebabkan karena tidak adanya sel ganglion pada kolon distal yang sering menyebabkan obstruksi fungsional (terhentinya peristalsis pada area yang aganglionik). Mayoritas kasus terjadi sebelum usia 1 tahun. Pemeriksaan barium biasanya akan menunjukkan zona transisi dimana usus proksimal dari area aganglionik akan mengalami distensi, sedangkan bagian distal akan kempes tanpa kontras / udara."
   },
   {
     "id": "int-027",
@@ -5832,7 +5830,7 @@
   {
     "id": "int-029",
     "stase": "Interna",
-    "vignette": "Tn. Misael, usia 32 tahun datang ke IGD dengan keluhan kencing yang gelap. Pasien baru pulang dari NTT. Pada pemeriksaan, pasien tampak kuning, dan saat diminta berkemih tampak adanya urin yang berwarna merah kehitaman. Pemeriksaan lab menunjukkan Hb pasien 5 g/dL, MCV 83 fL, dan MCH 30 pg. Rekap UKMPPD Agustus 2024 | 24 Tata laksana yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Misael, usia 32 tahun datang ke IGD dengan keluhan kencing yang gelap. Pasien baru pulang dari NTT. Pada pemeriksaan, pasien tampak kuning, dan saat diminta berkemih tampak adanya urin yang berwarna merah kehitaman. Pemeriksaan lab menunjukkan Hb pasien 5 g/dL, MCV 83 fL, dan MCH 30 pg. Tata laksana yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -5935,7 +5933,7 @@
     ],
     "answer": "E",
     "diagnosis": "RL 10 cc/kgBB selama 60 menit",
-    "explanation": "Pasien pada kasus ini mengalami Dengue dengan syok terkompensasi yang dibuktikan dengan hipotensi disertai tekanan nadi yang lemah, serta nadi radialis yang teraba lemah. Pada kasus ini terapi cairan dimulai dengan RL 5-10 cc/kg selama 60 menit kemudian perlu dilakukan evaluasi ulang. Referensi: PNPK Dengue Dewasa 2020, Kemenkes Rekap UKMPPD Agustus 2024 | 25"
+    "explanation": "Pasien pada kasus ini mengalami Dengue dengan syok terkompensasi yang dibuktikan dengan hipotensi disertai tekanan nadi yang lemah, serta nadi radialis yang teraba lemah. Pada kasus ini terapi cairan dimulai dengan RL 5-10 cc/kg selama 60 menit kemudian perlu dilakukan evaluasi ulang. Referensi: PNPK Dengue Dewasa 2020, Kemenkes"
   },
   {
     "id": "int-032",
@@ -6012,7 +6010,7 @@
   {
     "id": "int-034",
     "stase": "Interna",
-    "vignette": "Seftriakson 1-2 g IV selama 7 hari 2. Penisilin prokain 1,5 juta unit IM/6 jam selama 7 hari 3. Ampisilin 4x1 gram IV/hari selama 7 hari Pada pedoman antibiotik tahun 2021, pilihan terapi lini pertama untuk Weil’s disease dewasa adalah: 1. Pilihan 1: Penisilin G 1,2 juta IU / 6 jam atau Penisilin Prokain 1,5 juta IU IM setiap 6-8 jam 2. Pilihan 2: Seftriakson IV 1-2 g setiap 24 jam Rekap UKMPPD Agustus 2024 | 26 Berdasarkan pilihan ini, terapi yang paling sesuai dengan kasus ini adalah seftriakson 2x500 mg/hari. Referensi: 1. Juknis Pengendalian Leptospirosis 2017, Kemenkes 2. Pedoman Penggunaan Antibiotik 2021, Permenkes 7. Ny. Ingrid, usia 25 tahun dibawa ke IGD oleh temannya karena sesak napas dan bibir yang membengkak saat piknik. Pasien mengonsumsi banyak jenis makanan, termasuk makanan yang mengandung kacang-kacangan. Tiba-tiba suara pasien terdengar serak dan sesak. TD 85/50 mmHg, HR 120 kali/menit, RR 30 kali/menit, saturasi oksigen 89%. Tampak urtikaria yang tersebar pada seluruh tubuh, bibir yang membengkak, dan stridor inspirasi. Auskultasi menunjukkan adanya wheezing bilateral. Diagnosis yang paling tepat pada kasus ini adalah…",
+    "vignette": "Seftriakson 1-2 g IV selama 7 hari 2. Penisilin prokain 1,5 juta unit IM/6 jam selama 7 hari 3. Ampisilin 4x1 gram IV/hari selama 7 hari Pada pedoman antibiotik tahun 2021, pilihan terapi lini pertama untuk Weil’s disease dewasa adalah: 1. Pilihan 1: Penisilin G 1,2 juta IU / 6 jam atau Penisilin Prokain 1,5 juta IU IM setiap 6-8 jam 2. Pilihan 2: Seftriakson IV 1-2 g setiap 24 jam Berdasarkan pilihan ini, terapi yang paling sesuai dengan kasus ini adalah seftriakson 2x500 mg/hari. Referensi: 1. Juknis Pengendalian Leptospirosis 2017, Kemenkes 2. Pedoman Penggunaan Antibiotik 2021, Permenkes 7. Ny. Ingrid, usia 25 tahun dibawa ke IGD oleh temannya karena sesak napas dan bibir yang membengkak saat piknik. Pasien mengonsumsi banyak jenis makanan, termasuk makanan yang mengandung kacang-kacangan. Tiba-tiba suara pasien terdengar serak dan sesak. TD 85/50 mmHg, HR 120 kali/menit, RR 30 kali/menit, saturasi oksigen 89%. Tampak urtikaria yang tersebar pada seluruh tubuh, bibir yang membengkak, dan stridor inspirasi. Auskultasi menunjukkan adanya wheezing bilateral. Diagnosis yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -6084,7 +6082,7 @@
   {
     "id": "ikm-008",
     "stase": "IKM",
-    "vignette": "Sekelompok peneliti sedang melakukan studi yang membandingkan efek konsumsi besi dalam diet dengan risiko terjadinya anemia pada populasi wanita. Penelitian ini Rekap UKMPPD Agustus 2024 | 27 mengikutkan 1.000 wanita dan akan diikuti selama 1 tahun. Di awal penelitian, konsumsi besi pasien dinilai dengan menggunakan kuesioner frekuensi makanan. Hb baseline juga diukur untuk memastikan peserta memiliki kadar Hb yang normal. Peneliti membagi peserta menjadi 2 kelompok, yakni kelompok dengan konsumsi besi tinggi dan kelompok dengan konsumsi besi rendah. Di akhir penelitian, Hb akan diukur kembali. Parameter yang tepat digunakan untuk menilai penelitian ini adalah…",
+    "vignette": "Sekelompok peneliti sedang melakukan studi yang membandingkan efek konsumsi besi dalam diet dengan risiko terjadinya anemia pada populasi wanita. Penelitian ini mengikutkan 1.000 wanita dan akan diikuti selama 1 tahun. Di awal penelitian, konsumsi besi pasien dinilai dengan menggunakan kuesioner frekuensi makanan. Hb baseline juga diukur untuk memastikan peserta memiliki kadar Hb yang normal. Peneliti membagi peserta menjadi 2 kelompok, yakni kelompok dengan konsumsi besi tinggi dan kelompok dengan konsumsi besi rendah. Di akhir penelitian, Hb akan diukur kembali. Parameter yang tepat digunakan untuk menilai penelitian ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -6264,7 +6262,7 @@
   {
     "id": "ikm-013",
     "stase": "IKM",
-    "vignette": "Dr. Lillianna ingin meneliti angka kematian bayi / neonatus di suatu daerah pedesaan. Peneliti berhipotesis bahwa angka kematian di daerah tersebut tidak jauh berbeda dengan angka kematian di kota karena kemajuan fasilitas kesehatan di desa yang telah meningkat. Untuk mendukung penelitiannya, peneliti mengumpulkan Rekap UKMPPD Agustus 2024 | 29 data angka kematian bayi dari lima provinsi yang berbeda. Peneliti ingin menggunakan data yang ada untuk melihat pola dan kesamaan angka kematian antara daerah pedesaan dengan kota. Desain penelitian yang paling tepat pada kasus ini adalah…",
+    "vignette": "Dr. Lillianna ingin meneliti angka kematian bayi / neonatus di suatu daerah pedesaan. Peneliti berhipotesis bahwa angka kematian di daerah tersebut tidak jauh berbeda dengan angka kematian di kota karena kemajuan fasilitas kesehatan di desa yang telah meningkat. Untuk mendukung penelitiannya, peneliti mengumpulkan data angka kematian bayi dari lima provinsi yang berbeda. Peneliti ingin menggunakan data yang ada untuk melihat pola dan kesamaan angka kematian antara daerah pedesaan dengan kota. Desain penelitian yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -6336,7 +6334,7 @@
   {
     "id": "ikm-015",
     "stase": "IKM",
-    "vignette": "Suatu daerah baru saja dilanda bencana besar yang memakan ribuan korban dari berbagai kalangan (termasuk bayi, balita, anak, remaja, dewasa, ibu hamil, dan Rekap UKMPPD Agustus 2024 | 30 lansia). Rumah sakit di daerah tersebut juga terdampak sehingga baru dapat beroperasi secara penuh dalam 2 hari ke depan. Sementara menunggu rumah sakit kembali berfungsi normal, pemerintah harus segera mempersiapkan layanan darurat yang paling mendesak untuk menangani kebutuhan kesehatan para korban yang beragam. Layanan yang harus disiapkan pemerintah sebagai prioritas adalah…",
+    "vignette": "Suatu daerah baru saja dilanda bencana besar yang memakan ribuan korban dari berbagai kalangan (termasuk bayi, balita, anak, remaja, dewasa, ibu hamil, dan lansia). Rumah sakit di daerah tersebut juga terdampak sehingga baru dapat beroperasi secara penuh dalam 2 hari ke depan. Sementara menunggu rumah sakit kembali berfungsi normal, pemerintah harus segera mempersiapkan layanan darurat yang paling mendesak untuk menangani kebutuhan kesehatan para korban yang beragam. Layanan yang harus disiapkan pemerintah sebagai prioritas adalah…",
     "keywords": [],
     "options": [
       {
@@ -6408,7 +6406,7 @@
   {
     "id": "int-036",
     "stase": "Interna",
-    "vignette": "Tn. Dereon, usia 58 tahun datang ke IGD dengan keluhan nyeri dada berat sejak 45 menit yang lalu saat sedang menonton televisi. Nyeri terasa di tengah dada dan menjalar ke rahang dan lengan kirinya. Pada pemeriksaan fisik pasien tampak gelisah. TD 90/60 mmHg, HR 60 kali/menit, RR 22 kali/menit, SaO2 96%. Pemeriksaan EKG menunjukkan gambaran berikut: Rekap UKMPPD Agustus 2024 | 31 Diagnosis yang paling tepat adalah…",
+    "vignette": "Tn. Dereon, usia 58 tahun datang ke IGD dengan keluhan nyeri dada berat sejak 45 menit yang lalu saat sedang menonton televisi. Nyeri terasa di tengah dada dan menjalar ke rahang dan lengan kirinya. Pada pemeriksaan fisik pasien tampak gelisah. TD 90/60 mmHg, HR 60 kali/menit, RR 22 kali/menit, SaO2 96%. Pemeriksaan EKG menunjukkan gambaran berikut: Diagnosis yang paling tepat adalah…",
     "keywords": [],
     "options": [
       {
@@ -6476,7 +6474,7 @@
     ],
     "answer": "B",
     "diagnosis": "Atrial fibrillation",
-    "explanation": "EKG pada kasus ini menunjukkan gambaran takiaritmia dengan QRS sempit dan tidak tampak adanya gelombang P. Gambaran ini khas ditemukan pada fibrilasi atrium. Pulsus defisit (perbedaan antara HR dengan nadi perifer) >10 dapat menandakan adanya fibrilasi atrium juga. Rekap UKMPPD Agustus 2024 | 32",
+    "explanation": "EKG pada kasus ini menunjukkan gambaran takiaritmia dengan QRS sempit dan tidak tampak adanya gelombang P. Gambaran ini khas ditemukan pada fibrilasi atrium. Pulsus defisit (perbedaan antara HR dengan nadi perifer) >10 dapat menandakan adanya fibrilasi atrium juga.",
     "image": "images/aug24-p33-3.jpg"
   },
   {
@@ -6554,7 +6552,7 @@
   {
     "id": "int-040",
     "stase": "Interna",
-    "vignette": "Tn. Josue, usia 72 tahun datang ke IGD dengan keluhan sesak napas sejak 2 hari yang lalu. Pasien memiliki riwayat hipertensi sejak lama. Pasien mengeluhkan sesak saat berbaring. Tampak pembengkakan pada kedua tungkainya yang semakin memburuk. Pada pemeriksaan ditemukan TD 160/90 mmHg, HR 110 kali/menit, RR 24 kali/menit. JVP pasien 5+4 cmH2O, dan terdengar ronki bahasa pada kedua parunya. Rekap UKMPPD Agustus 2024 | 33 Tata laksana awal yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Josue, usia 72 tahun datang ke IGD dengan keluhan sesak napas sejak 2 hari yang lalu. Pasien memiliki riwayat hipertensi sejak lama. Pasien mengeluhkan sesak saat berbaring. Tampak pembengkakan pada kedua tungkainya yang semakin memburuk. Pada pemeriksaan ditemukan TD 160/90 mmHg, HR 110 kali/menit, RR 24 kali/menit. JVP pasien 5+4 cmH2O, dan terdengar ronki bahasa pada kedua parunya. Tata laksana awal yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -6657,7 +6655,7 @@
     ],
     "answer": "C",
     "diagnosis": "Hidroklorotiazid",
-    "explanation": "Hidroklorotiazid (HCT) merupakan salah satu antihipertensi lini pertama yang sangat murah dan efektif. Obat ini berupa diuretik yang dapat menurunkan preload jantung sehingga menurunkan tekanan darah. Selain HCT terapi lini pertama hipertensi lainnya adalah ACE inhibitor, Angiotensin-receptor blocker, dan Calcium channel blocker. Rekap UKMPPD Agustus 2024 | 34"
+    "explanation": "Hidroklorotiazid (HCT) merupakan salah satu antihipertensi lini pertama yang sangat murah dan efektif. Obat ini berupa diuretik yang dapat menurunkan preload jantung sehingga menurunkan tekanan darah. Selain HCT terapi lini pertama hipertensi lainnya adalah ACE inhibitor, Angiotensin-receptor blocker, dan Calcium channel blocker."
   },
   {
     "id": "bed-017",
@@ -6735,7 +6733,7 @@
   {
     "id": "bed-019",
     "stase": "Bedah",
-    "vignette": "Tn. Chance, usia 28 tahun datang ke IGD setelah mengalami kecelakaan saat bersepeda. Saat terjatuh pasien menghantam bahu kanannya. Pasien mengeluhkan nyeri berat di dasar leher dan dada sisi atas. Pada pemeriksaan ditemukan adanya benjolan dan nyeri tekan pada area dekat sendi sternoclavicularis. Kulit intak tanpa adanya luka terbuka. Pemeriksaan neurovaskular dalam batas normal. Rontgen dada menunjukkan adanya fraktur ⅓ medial klavikula kanan tanpa displacement. Tata laksana yang paling tepat pada kasus ini adalah… Rekap UKMPPD Agustus 2024 | 36",
+    "vignette": "Tn. Chance, usia 28 tahun datang ke IGD setelah mengalami kecelakaan saat bersepeda. Saat terjatuh pasien menghantam bahu kanannya. Pasien mengeluhkan nyeri berat di dasar leher dan dada sisi atas. Pada pemeriksaan ditemukan adanya benjolan dan nyeri tekan pada area dekat sendi sternoclavicularis. Kulit intak tanpa adanya luka terbuka. Pemeriksaan neurovaskular dalam batas normal. Rontgen dada menunjukkan adanya fraktur ⅓ medial klavikula kanan tanpa displacement. Tata laksana yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -6838,7 +6836,7 @@
     ],
     "answer": "E",
     "diagnosis": "Eksisi massa",
-    "explanation": "Kista ganglion adalah pembengkakan paling umum dari pergelangan tangan (paling sering pada area dorsum dekat ligamentum scapholunatum). Benjolan ini berisi cairan sinovium dan biasanya tidak nyeri. Batas massa tegas, kistik, tidak ada nyeri tekan, dengan transluminasi (+). Keadaan ini biasanya tidak perlu diterapi karena dapat menghilang dengan sendirinya. Namun bila pasien telah mengalami gejala kompresi saraf atau ditemukan gangguan fungsional (seperti pada kasus ini), maka dapat dilakukan operasi eksisi. Rekap UKMPPD Agustus 2024 | 37"
+    "explanation": "Kista ganglion adalah pembengkakan paling umum dari pergelangan tangan (paling sering pada area dorsum dekat ligamentum scapholunatum). Benjolan ini berisi cairan sinovium dan biasanya tidak nyeri. Batas massa tegas, kistik, tidak ada nyeri tekan, dengan transluminasi (+). Keadaan ini biasanya tidak perlu diterapi karena dapat menghilang dengan sendirinya. Namun bila pasien telah mengalami gejala kompresi saraf atau ditemukan gangguan fungsional (seperti pada kasus ini), maka dapat dilakukan operasi eksisi."
   },
   {
     "id": "bed-022",
@@ -7023,7 +7021,7 @@
   {
     "id": "neu-060",
     "stase": "Neurologi",
-    "vignette": "Tn. Markus, usia 68 tahun dibawa ke Puskesmas dengan keluhan tremor sejak 1 tahun yang lalu. Keluarga pasien juga mengeluhkan pasien berjalan lebih lambat dari biasanya dan sering mengalami kekakuan tubuh. Pada pemeriksaan fisik ditemukan adanya pill-rolling tremor yang menghilang bila dokter memerintahkan pasien untuk mengambil suatu benda. Rekap UKMPPD Agustus 2024 | 39 Tata laksana non-farmakologis yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Markus, usia 68 tahun dibawa ke Puskesmas dengan keluhan tremor sejak 1 tahun yang lalu. Keluarga pasien juga mengeluhkan pasien berjalan lebih lambat dari biasanya dan sering mengalami kekakuan tubuh. Pada pemeriksaan fisik ditemukan adanya pill-rolling tremor yang menghilang bila dokter memerintahkan pasien untuk mengambil suatu benda. Tata laksana non-farmakologis yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -7126,7 +7124,7 @@
     ],
     "answer": "E",
     "diagnosis": "Abses otak",
-    "explanation": "Rekap UKMPPD Agustus 2024 | 40 Riwayat infeksi gigi pada kasus ini mengarahkan pada sebuah infeksi yang telah menyebar ke sistem saraf pusat. Massa hipodens terlokalisir disertai dengan dinding hiperdens merupakan ciri dari abses serebri."
+    "explanation": "Riwayat infeksi gigi pada kasus ini mengarahkan pada sebuah infeksi yang telah menyebar ke sistem saraf pusat. Massa hipodens terlokalisir disertai dengan dinding hiperdens merupakan ciri dari abses serebri."
   },
   {
     "id": "neu-063",
@@ -7203,7 +7201,7 @@
   {
     "id": "neu-065",
     "stase": "Neurologi",
-    "vignette": "Tn. Barrett, usia 40 tahun datang ke klinik dengan keluhan nyeri kepala berat di sekitar mata kirinya. Keluhan disertai dengan keluarnya air mata dan kemerahan. Episode ini dapat terjadi beberapa kali dalam sehari dan kadang pasien terbangun dari tidur akibat nyeri tersebut. Pasien sempat mengalami keluhan serupa 1 tahun yang lalu namun nyeri kepala sempat hilang sama sekali. Rekap UKMPPD Agustus 2024 | 41 Tata laksana akut yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Barrett, usia 40 tahun datang ke klinik dengan keluhan nyeri kepala berat di sekitar mata kirinya. Keluhan disertai dengan keluarnya air mata dan kemerahan. Episode ini dapat terjadi beberapa kali dalam sehari dan kadang pasien terbangun dari tidur akibat nyeri tersebut. Pasien sempat mengalami keluhan serupa 1 tahun yang lalu namun nyeri kepala sempat hilang sama sekali. Tata laksana akut yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -7306,8 +7304,7 @@
     ],
     "answer": "A",
     "diagnosis": "Imobilisasi servikal, metilprednisolon, dan fisioterapi",
-    "explanation": "Pasien pada kasus ini kemungkinan mengalami radikulopati akibat HNP multi-level pada vertebra servikalis. Jepitan saraf ini akan menyebabkan inflamasi pada saraf tersebut. Tata laksana pada HNP Rekap UKMPPD Agustus 2024 | 42 servikalis akan diusahakan secara konservatif terlebih dahulu. Pembedahan baru disarankan bila terapi konservatif tidak adekuat. Tata laksana konservatif antara lain berupa: imobilisasi leher (biasanya selama 1 minggu), penggunaan anti-nyeri steroid (NSAIDs tidak terlalu efektif untuk kasus jepitan saraf, dan opioid memiliki efek samping yang tinggi), dan fisioterapi. Referensi: https://www.ncbi.nlm.nih.gov/books/NBK546618/",
-    "image": "images/aug24-p44-2.jpg"
+    "explanation": "Pasien pada kasus ini kemungkinan mengalami radikulopati akibat HNP multi-level pada vertebra servikalis. Jepitan saraf ini akan menyebabkan inflamasi pada saraf tersebut. Tata laksana pada HNP servikalis akan diusahakan secara konservatif terlebih dahulu. Pembedahan baru disarankan bila terapi konservatif tidak adekuat. Tata laksana konservatif antara lain berupa: imobilisasi leher (biasanya selama 1 minggu), penggunaan anti-nyeri steroid (NSAIDs tidak terlalu efektif untuk kasus jepitan saraf, dan opioid memiliki efek samping yang tinggi), dan fisioterapi. Referensi: https://www.ncbi.nlm.nih.gov/books/NBK546618/"
   },
   {
     "id": "neu-068",
@@ -7379,8 +7376,7 @@
     ],
     "answer": "C",
     "diagnosis": "Perdarahan epidural",
-    "explanation": "Jawaban paling tepat adalah C (Perdarahan epidural).",
-    "image": "images/aug24-p45-2.jpg"
+    "explanation": "Jawaban paling tepat adalah C (Perdarahan epidural)."
   },
   {
     "id": "mat-001",
@@ -7601,7 +7597,7 @@
   {
     "id": "mat-007",
     "stase": "Mata",
-    "vignette": "An. Viviana, perempuan, usia 6 bulan dibawa ke dokter mata karena ada lesi pada matanya yang sangat cepat membesar. Lesi tersebut awalnya muncul pada usia 2 bulan. Lesi tampaknya tidak nyeri. Pada pemeriksaan status lokalis ditemukan lesi seperti gambar ini, tidak ada nyeri tekan. Rekap UKMPPD Agustus 2024 | 46 Diagnosis yang paling mungkin pada kasus ini adalah…",
+    "vignette": "An. Viviana, perempuan, usia 6 bulan dibawa ke dokter mata karena ada lesi pada matanya yang sangat cepat membesar. Lesi tersebut awalnya muncul pada usia 2 bulan. Lesi tampaknya tidak nyeri. Pada pemeriksaan status lokalis ditemukan lesi seperti gambar ini, tidak ada nyeri tekan. Diagnosis yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -7674,7 +7670,7 @@
   {
     "id": "mat-009",
     "stase": "Mata",
-    "vignette": "Ny. Kamora, usia 60 tahun datang ke dokter mata dengan keluhan nyeri mata kanan sejak beberapa bulan yang lalu. Keluhan terasa seperti tergores, terutama saat pasien berkedip. Pada pemeriksaan fisik ditemukan konjungtiva merah dengan epifora. Tidak ditemukan discharge maupun opasitas kornea. Pemeriksaan lebih detil menunjukkan adanya bulu mata dengan asal tumbuh yang benar, namun membelok dan menusuk kornea pasien. Rekap UKMPPD Agustus 2024 | 47 Diagnosis yang paling mungkin pada kasus ini adalah…",
+    "vignette": "Ny. Kamora, usia 60 tahun datang ke dokter mata dengan keluhan nyeri mata kanan sejak beberapa bulan yang lalu. Keluhan terasa seperti tergores, terutama saat pasien berkedip. Pada pemeriksaan fisik ditemukan konjungtiva merah dengan epifora. Tidak ditemukan discharge maupun opasitas kornea. Pemeriksaan lebih detil menunjukkan adanya bulu mata dengan asal tumbuh yang benar, namun membelok dan menusuk kornea pasien. Diagnosis yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -7777,7 +7773,7 @@
     ],
     "answer": "C",
     "diagnosis": "Tapering off diazepam",
-    "explanation": "Pasien pada kasus ini mengalami withdrawal benzodiazepin. Benzodiazepin yang dikonsumsi >3 minggu akan menyebabkan gejala withdrawal bila obat tersebut dihentikan secara mendadak. Pasien dengan gejala withdrawal dapat diberikan benzodiazepin kembali, sambil dilakukan tapering off perlahan. Pemberian fluoxetine dengan diazepam dapat berbahaya karena fluoxetine dapat meningkatkan potensi diazepam. Rekap UKMPPD Agustus 2024 | 48 Referensi:"
+    "explanation": "Pasien pada kasus ini mengalami withdrawal benzodiazepin. Benzodiazepin yang dikonsumsi >3 minggu akan menyebabkan gejala withdrawal bila obat tersebut dihentikan secara mendadak. Pasien dengan gejala withdrawal dapat diberikan benzodiazepin kembali, sambil dilakukan tapering off perlahan. Pemberian fluoxetine dengan diazepam dapat berbahaya karena fluoxetine dapat meningkatkan potensi diazepam. Referensi:"
   },
   {
     "id": "psi-004",
@@ -7957,7 +7953,7 @@
     ],
     "answer": "D",
     "diagnosis": "Gangguan skizoafektif tipe manik",
-    "explanation": "Pasien pada kasus ini kemungkinan mengalami gangguan skizoafektif tipe manik. Pasien dengan skizoafektif memiliki gejala skizofrenia (mis. waham / halusinasi) dan gangguan afektif (manik, hipomanik, depresi) yang bersamaan atau dalam beberapa hari yang satu sesudah yang lain. Gangguan skizofrenia dan afektif harus berada dalam satu episode yang sama. Diagnosis ini dapat Rekap UKMPPD Agustus 2024 | 50 dibedakan dengan gangguan afektif bipolar dengan melihat timeline gejala. Bila gejala afektif mendahului gejala skizofrenia, maka diagnosis yang lebih tepat adalah gangguan afektif (depresi / episode manik / bipolar) dengan gangguan psikotik. Referensi: PPDGJ-III & DSM-V-TR"
+    "explanation": "Pasien pada kasus ini kemungkinan mengalami gangguan skizoafektif tipe manik. Pasien dengan skizoafektif memiliki gejala skizofrenia (mis. waham / halusinasi) dan gangguan afektif (manik, hipomanik, depresi) yang bersamaan atau dalam beberapa hari yang satu sesudah yang lain. Gangguan skizofrenia dan afektif harus berada dalam satu episode yang sama. Diagnosis ini dapat dibedakan dengan gangguan afektif bipolar dengan melihat timeline gejala. Bila gejala afektif mendahului gejala skizofrenia, maka diagnosis yang lebih tepat adalah gangguan afektif (depresi / episode manik / bipolar) dengan gangguan psikotik. Referensi: PPDGJ-III & DSM-V-TR"
   },
   {
     "id": "psi-009",
@@ -8034,7 +8030,7 @@
   {
     "id": "psi-011",
     "stase": "Psikiatri",
-    "vignette": "Tn. Tristan, usia 29 tahun datang ke IGD dengan keluhan nyeri otot, kram perut, dan rasa cemas yang berat. Pasien melaporkan gejala dimulai 1 hari yang lalu karena ia stop menggunakan heroin. Pasien memiliki riwayat menggunakan heroin sejak 5 tahun yang lalu dan dalam sehari dapat beberapa kali menyuntik dirinya. Pasien memutuskan untuk berhenti karena temannya baru saja tewas akibat overdosis. Rekap UKMPPD Agustus 2024 | 51 Diagnosis yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Tristan, usia 29 tahun datang ke IGD dengan keluhan nyeri otot, kram perut, dan rasa cemas yang berat. Pasien melaporkan gejala dimulai 1 hari yang lalu karena ia stop menggunakan heroin. Pasien memiliki riwayat menggunakan heroin sejak 5 tahun yang lalu dan dalam sehari dapat beberapa kali menyuntik dirinya. Pasien memutuskan untuk berhenti karena temannya baru saja tewas akibat overdosis. Diagnosis yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -8209,7 +8205,7 @@
     ],
     "answer": "D",
     "diagnosis": "Abses tubo-ovarium",
-    "explanation": "Abses tubo-ovarium merupakan massa adneksa yang biasanya terjadi akibat PID yang tidak diobati. Keadaan ini akan ditandai dengan massa adneksa, nyeri abdomen, dan terkadang discharge vagina. Karena informasi fluktuasi tidak ada di kasus ini, kita harus mengevaluasi soal tanpa mengasumsikan Rekap UKMPPD Agustus 2024 | 53 fluktuasi ada atau tidak. Pendekatan soal ini dapat dilakukan dengan eksklusi jawaban. PID tereksklusi karena tidak dapat menjelaskan massa adneksa yang dimiliki pasien (kista ovarium apapun yang cukup besar akan memiliki fluktuasi), Kehamilan ektopik terganggu dieksklusi karena tes plano pasien (-), mioma uteri dieksklusikan karena pasien mengalami demam, kista ovarium terpuntir bisa dieksklusikan karena gejala tidak mendadak (demam sudah 2 minggu)."
+    "explanation": "Abses tubo-ovarium merupakan massa adneksa yang biasanya terjadi akibat PID yang tidak diobati. Keadaan ini akan ditandai dengan massa adneksa, nyeri abdomen, dan terkadang discharge vagina. Karena informasi fluktuasi tidak ada di kasus ini, kita harus mengevaluasi soal tanpa mengasumsikan fluktuasi ada atau tidak. Pendekatan soal ini dapat dilakukan dengan eksklusi jawaban. PID tereksklusi karena tidak dapat menjelaskan massa adneksa yang dimiliki pasien (kista ovarium apapun yang cukup besar akan memiliki fluktuasi), Kehamilan ektopik terganggu dieksklusi karena tes plano pasien (-), mioma uteri dieksklusikan karena pasien mengalami demam, kista ovarium terpuntir bisa dieksklusikan karena gejala tidak mendadak (demam sudah 2 minggu)."
   },
   {
     "id": "psi-016",
@@ -8281,7 +8277,7 @@
     ],
     "answer": "C",
     "diagnosis": "Peregangan tali pusat terkendali",
-    "explanation": "Pasien pada kasus ini mengalami retensio plasenta karena plasenta masih belum keluar setelah >30 menit pasca melahirkan. Perasat Kustner (+) pada kasus ini menunjukkan bahwa plasenta belum terpisah dari uterus dan meningkatkan kecurigaan adanya spektrum plasenta akreta. Tata laksana retensio plasenta dilakukan secara berurutan, yakni dengan pemberian oksitosin (bukan ergometrin), tarikan tali pusat terkendali, manual plasenta, serta pemberian antibiotik profilaksis. Rekap UKMPPD Agustus 2024 | 54 Referensi: Buku Saku Pelayanan Kesehatan Ibu di Fasilitas Kesehatan Dasar dan Rujukan"
+    "explanation": "Pasien pada kasus ini mengalami retensio plasenta karena plasenta masih belum keluar setelah >30 menit pasca melahirkan. Perasat Kustner (+) pada kasus ini menunjukkan bahwa plasenta belum terpisah dari uterus dan meningkatkan kecurigaan adanya spektrum plasenta akreta. Tata laksana retensio plasenta dilakukan secara berurutan, yakni dengan pemberian oksitosin (bukan ergometrin), tarikan tali pusat terkendali, manual plasenta, serta pemberian antibiotik profilaksis. Referensi: Buku Saku Pelayanan Kesehatan Ibu di Fasilitas Kesehatan Dasar dan Rujukan"
   },
   {
     "id": "psi-018",
@@ -8461,7 +8457,7 @@
     ],
     "answer": "A",
     "diagnosis": "Infeksi HPV",
-    "explanation": "Pasien pada kasus ini kemungkinan mengalami kanker serviks yang dibuktikan dengan adanya sel anaplastik pada histopatologi. Mayoritas kanker serviks terjadi di zona transformasi dan disebabkan karena infeksi HPV 16 & 18. HPV tipe 1 dan 2 menyebabkan veruka vulgaris, sedangkan HPV tipe 6 & 11 menyebabkan kondiloma akuminata. Rekap UKMPPD Agustus 2024 | 56"
+    "explanation": "Pasien pada kasus ini kemungkinan mengalami kanker serviks yang dibuktikan dengan adanya sel anaplastik pada histopatologi. Mayoritas kanker serviks terjadi di zona transformasi dan disebabkan karena infeksi HPV 16 & 18. HPV tipe 1 dan 2 menyebabkan veruka vulgaris, sedangkan HPV tipe 6 & 11 menyebabkan kondiloma akuminata."
   },
   {
     "id": "ana-012",
@@ -8683,7 +8679,7 @@
   {
     "id": "int-048",
     "stase": "Interna",
-    "vignette": "Tn. Hassan, usia 40 tahun dengan riwayat TB paru datang ke RS dengan keluhan batuk persisten dan penurunan berat badan. 6 bulan yang lalu pasien sempat memulai terapi OAT namun berhenti setelah 2 bulan pemakaian karena telah merasa sembuh. Rontgen paru pasien menunjukkan adanya infiltrat paru disertai pembesaran KGB perihilar. Pemeriksaan TCM menghasilkan M.Tb Positive, rifampicin senstive. Rekap UKMPPD Agustus 2024 | 59 Tata laksana yang paling tepat pada kasus ini adalah…",
+    "vignette": "Tn. Hassan, usia 40 tahun dengan riwayat TB paru datang ke RS dengan keluhan batuk persisten dan penurunan berat badan. 6 bulan yang lalu pasien sempat memulai terapi OAT namun berhenti setelah 2 bulan pemakaian karena telah merasa sembuh. Rontgen paru pasien menunjukkan adanya infiltrat paru disertai pembesaran KGB perihilar. Pemeriksaan TCM menghasilkan M.Tb Positive, rifampicin senstive. Tata laksana yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -8858,7 +8854,7 @@
     ],
     "answer": "C",
     "diagnosis": "Pneumoconiosis",
-    "explanation": "Sesak napas pasien pada kasus ini kemungkinan besar berhubungan dengan pekerjaan pasien di tambang batu bara. Penyakit paru akibat kerja disebut dengan pneumokoniosis. Pneumokoniosis yang Rekap UKMPPD Agustus 2024 | 61 berhubungan dengan batu bara adalah coal worker’s pneumonia (anthracosis). Keadaan ini biasanya menyebabkan batuk kehitaman dan pada rontgen akan ditemukan nodul multipel yang dominan pada paru atas.",
+    "explanation": "Sesak napas pasien pada kasus ini kemungkinan besar berhubungan dengan pekerjaan pasien di tambang batu bara. Penyakit paru akibat kerja disebut dengan pneumokoniosis. Pneumokoniosis yang berhubungan dengan batu bara adalah coal worker’s pneumonia (anthracosis). Keadaan ini biasanya menyebabkan batuk kehitaman dan pada rontgen akan ditemukan nodul multipel yang dominan pada paru atas.",
     "image": "images/aug24-p63-2.jpg"
   },
   {
@@ -8900,7 +8896,7 @@
   {
     "id": "tht-002",
     "stase": "THT",
-    "vignette": "An. Ayden, laki-laki, usia 6 tahun dibawa ke klinik dengan keluhan penurunan pendengaran sejak beberapa hari terakhir. Pasien juga mengalami batuk pilek sejak 1 minggu yang lalu. Pada pemeriksaan fisik tidak ditemukan nyeri pinna saat telinga ditarik. Otoskopi menunjukkan adanya gelembung udara dengan dasar hiperemis di membran timpani. Diagnosis yang paling mungkin pada kasus ini adalah… Rekap UKMPPD Agustus 2024 | 62",
+    "vignette": "An. Ayden, laki-laki, usia 6 tahun dibawa ke klinik dengan keluhan penurunan pendengaran sejak beberapa hari terakhir. Pasien juga mengalami batuk pilek sejak 1 minggu yang lalu. Pada pemeriksaan fisik tidak ditemukan nyeri pinna saat telinga ditarik. Otoskopi menunjukkan adanya gelembung udara dengan dasar hiperemis di membran timpani. Diagnosis yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -9003,7 +8999,7 @@
     ],
     "answer": "A",
     "diagnosis": "Ofloksasin tetes telinga",
-    "explanation": "Pasien pada kasus ini mengalami OMA stadium perforasi. Pada keadaan ini antibiotik yang diberikan biasanya merupakan antibiotik oral. Namun, bila harus menggunakan antibiotik topikal, pasien dengan Rekap UKMPPD Agustus 2024 | 63 perforasi membran timpani harus menggunakan obat tetes telinga yang tidak ototoksik (hindari penggunaan aminoglikosida maupun polimiksin). Oleh karena itu, tetes telinga yang aman adalah siprofloksasin dan ofloksasin (golongan fluorokuinolon)."
+    "explanation": "Pasien pada kasus ini mengalami OMA stadium perforasi. Pada keadaan ini antibiotik yang diberikan biasanya merupakan antibiotik oral. Namun, bila harus menggunakan antibiotik topikal, pasien dengan perforasi membran timpani harus menggunakan obat tetes telinga yang tidak ototoksik (hindari penggunaan aminoglikosida maupun polimiksin). Oleh karena itu, tetes telinga yang aman adalah siprofloksasin dan ofloksasin (golongan fluorokuinolon)."
   },
   {
     "id": "tht-005",
@@ -9080,7 +9076,7 @@
   {
     "id": "tht-007",
     "stase": "THT",
-    "vignette": "Ny. Gretchen, usia 35 tahun datang ke klinik dengan keluhan ada rasa mengganjal pada lehernya, terutama saat menelan makanan. Pasien juga mengeluhkan adanya napas berbau yang tidak dapat hilang dengan berbagai macam pengobatan. Pada pemeriksaan fisik dokter menemukan tonsil dengan ukuran T3/T3, detritus (+), pelebaran kripta (+). Tidak ada demam maupun gejala infeksi akut lainnya. Rekap UKMPPD Agustus 2024 | 64 Tata laksana yang paling tepat untuk kondisi ini adalah…",
+    "vignette": "Ny. Gretchen, usia 35 tahun datang ke klinik dengan keluhan ada rasa mengganjal pada lehernya, terutama saat menelan makanan. Pasien juga mengeluhkan adanya napas berbau yang tidak dapat hilang dengan berbagai macam pengobatan. Pada pemeriksaan fisik dokter menemukan tonsil dengan ukuran T3/T3, detritus (+), pelebaran kripta (+). Tidak ada demam maupun gejala infeksi akut lainnya. Tata laksana yang paling tepat untuk kondisi ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -9152,7 +9148,7 @@
   {
     "id": "tht-009",
     "stase": "THT",
-    "vignette": "Tn. Soros, usia 30 tahun datang ke dokter dengan pembengkakan pada kaki yang hilang timbul sejak masa kecilnya. Pasien belum pernah berobat sebelumnya. Beberapa bulan terakhir pasien mengalami penurunan berat badan walaupun tidak ada perubahan pola makan. Pemeriksaan fisik menunjukkan edema pitting bilateral pada kedua ekstremitas. Pemeriksaan lab menunjukkan proteinuria dengan eGFR 20 mL/menit/1,73 m2. USG ginjal menunjukkan adanya massa hiperekoik pada ginjal. Rekap UKMPPD Agustus 2024 | 65 Diagnosis yang paling mungkin pada kasus ini adalah…",
+    "vignette": "Tn. Soros, usia 30 tahun datang ke dokter dengan pembengkakan pada kaki yang hilang timbul sejak masa kecilnya. Pasien belum pernah berobat sebelumnya. Beberapa bulan terakhir pasien mengalami penurunan berat badan walaupun tidak ada perubahan pola makan. Pemeriksaan fisik menunjukkan edema pitting bilateral pada kedua ekstremitas. Pemeriksaan lab menunjukkan proteinuria dengan eGFR 20 mL/menit/1,73 m2. USG ginjal menunjukkan adanya massa hiperekoik pada ginjal. Diagnosis yang paling mungkin pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -9260,7 +9256,7 @@
   {
     "id": "tht-012",
     "stase": "THT",
-    "vignette": "An. Dennis, laki-laki, usia 7 tahun dibawa ke IGD karena nyeri dan pembengkakan pada penisnya. Gejala dimulai setelah pasien menarik preputium saat mandi dan saat ini tidak dapat kembali ke posisi semula. Pada pemeriksaan ditemukan preputium yang tertahan di belakang glans penis yang kebiruan. Tindakan manual untuk mengembalikan preputium tidak berhasil. Rekap UKMPPD Agustus 2024 | 66 Tata laksana yang paling tepat pada kasus ini adalah…",
+    "vignette": "An. Dennis, laki-laki, usia 7 tahun dibawa ke IGD karena nyeri dan pembengkakan pada penisnya. Gejala dimulai setelah pasien menarik preputium saat mandi dan saat ini tidak dapat kembali ke posisi semula. Pada pemeriksaan ditemukan preputium yang tertahan di belakang glans penis yang kebiruan. Tindakan manual untuk mengembalikan preputium tidak berhasil. Tata laksana yang paling tepat pada kasus ini adalah…",
     "keywords": [],
     "options": [
       {
@@ -9363,7 +9359,7 @@
     ],
     "answer": "E",
     "diagnosis": "Sistostomi",
-    "explanation": "Adanya hematoma skrotum (butterfly hematoma) merupakan salah satu tanda ruptur urethra anterior dengan tanda ekstravasasi. Memar pada area suprapubis menandakan adanya suatu trauma tumpul yang mencetuskan keadaan tersebut. Seluruh kasus suspek ruptur urethra memerlukan pemeriksaan urethrogram retrograd untuk menentukan derajat ruptur (kontusio, ruptur parsial, ruptur komplit). Pada kasus dengan ekstravasasi, diperlukan diversi urin secara kateterisasi suprapubik (sistostomi) selama 2 minggu untuk ruptur parsial & 3 minggu untuk ruptur komplit. Rekap UKMPPD Agustus 2024 | 67 Referensi: Trauma Urogenital 2022, IAUI"
+    "explanation": "Adanya hematoma skrotum (butterfly hematoma) merupakan salah satu tanda ruptur urethra anterior dengan tanda ekstravasasi. Memar pada area suprapubis menandakan adanya suatu trauma tumpul yang mencetuskan keadaan tersebut. Seluruh kasus suspek ruptur urethra memerlukan pemeriksaan urethrogram retrograd untuk menentukan derajat ruptur (kontusio, ruptur parsial, ruptur komplit). Pada kasus dengan ekstravasasi, diperlukan diversi urin secara kateterisasi suprapubik (sistostomi) selama 2 minggu untuk ruptur parsial & 3 minggu untuk ruptur komplit. Referensi: Trauma Urogenital 2022, IAUI"
   },
   {
     "id": "tht-015",
@@ -9509,8 +9505,7 @@
     ],
     "answer": "B",
     "diagnosis": "Uji tempel",
-    "explanation": "1. Pilihan A: Uji tusuk o Alasan salah: Uji tusuk (prick test) lebih sering digunakan untuk mendeteksi alergi yang memicu reaksi hipersensitivitas tipe I (immediate hypersensitivity), seperti alergi terhadap serbuk sari atau debu, bukan reaksi hipersensitivitas tipe IV seperti pada dermatitis kontak. 2. Pilihan B: Uji tempel o Alasan benar: Uji tempel (patch test) adalah pemeriksaan yang paling tepat untuk mendiagnosis dermatitis kontak alergi. Prosedur ini mengidentifikasi alergen yang menyebabkan reaksi hipersensitivitas tipe IV dengan menempatkan alergen di kulit dan memantau reaksi setelah beberapa waktu. 3. Pilihan C: IgE RAST o Alasan salah: IgE RAST adalah tes untuk mengukur antibodi IgE spesifik terhadap alergen tertentu dalam darah, yang lebih relevan untuk alergi tipe I, seperti alergi makanan atau inhalan. Ini tidak sesuai untuk reaksi tipe IV seperti dermatitis kontak alergi.",
-    "image": "images/feb24-p3-1.jpg"
+    "explanation": "1. Pilihan A: Uji tusuk o Alasan salah: Uji tusuk (prick test) lebih sering digunakan untuk mendeteksi alergi yang memicu reaksi hipersensitivitas tipe I (immediate hypersensitivity), seperti alergi terhadap serbuk sari atau debu, bukan reaksi hipersensitivitas tipe IV seperti pada dermatitis kontak. 2. Pilihan B: Uji tempel o Alasan benar: Uji tempel (patch test) adalah pemeriksaan yang paling tepat untuk mendiagnosis dermatitis kontak alergi. Prosedur ini mengidentifikasi alergen yang menyebabkan reaksi hipersensitivitas tipe IV dengan menempatkan alergen di kulit dan memantau reaksi setelah beberapa waktu. 3. Pilihan C: IgE RAST o Alasan salah: IgE RAST adalah tes untuk mengukur antibodi IgE spesifik terhadap alergen tertentu dalam darah, yang lebih relevan untuk alergi tipe I, seperti alergi makanan atau inhalan. Ini tidak sesuai untuk reaksi tipe IV seperti dermatitis kontak alergi."
   },
   {
     "id": "kul-023",
@@ -12721,8 +12716,7 @@
     ],
     "answer": "C",
     "diagnosis": "S+2 C-1,5x90",
-    "explanation": "1. Pilihan A: S +3 o Alasan salah: Hanya koreksi sferis untuk baca, tanpa mempertimbangkan komponen silinder yang sudah ada untuk astigmatisme. 2. Pilihan B: S+1 o Alasan salah: Ini tidak memperhitungkan penambahan +1 D pada koreksi dasar S+2 untuk kebutuhan membaca, sehingga ini terlalu rendah. 3. Pilihan C: S+2 C-1,5x90 o Alasan salah: Ini adalah resep untuk jarak jauh tanpa penambahan adisi untuk membaca. 4. Pilihan D: S+3 C-1,5x90 o Alasan benar: Koreksi sferis untuk baca menjadi S+3, dengan komponen silinder dan aksis tetap sama. 5. Pilihan E: S+2 C-1,5x180 o Alasan salah: Ini mengubah aksis silinder yang seharusnya tetap pada 90 derajat. Kesimpulan Jawaban yang benar adalah D: S+3 C-1,5x90, karena ini memperhitungkan koreksi dasar untuk visus jarak jauh dengan penambahan adisi +1 D untuk membaca.",
-    "image": "images/feb24-p115-1.jpg"
+    "explanation": "1. Pilihan A: S +3 o Alasan salah: Hanya koreksi sferis untuk baca, tanpa mempertimbangkan komponen silinder yang sudah ada untuk astigmatisme. 2. Pilihan B: S+1 o Alasan salah: Ini tidak memperhitungkan penambahan +1 D pada koreksi dasar S+2 untuk kebutuhan membaca, sehingga ini terlalu rendah. 3. Pilihan C: S+2 C-1,5x90 o Alasan salah: Ini adalah resep untuk jarak jauh tanpa penambahan adisi untuk membaca. 4. Pilihan D: S+3 C-1,5x90 o Alasan benar: Koreksi sferis untuk baca menjadi S+3, dengan komponen silinder dan aksis tetap sama. 5. Pilihan E: S+2 C-1,5x180 o Alasan salah: Ini mengubah aksis silinder yang seharusnya tetap pada 90 derajat. Kesimpulan Jawaban yang benar adalah D: S+3 C-1,5x90, karena ini memperhitungkan koreksi dasar untuk visus jarak jauh dengan penambahan adisi +1 D untuk membaca."
   },
   {
     "id": "mat-018",
@@ -13587,8 +13581,7 @@
     ],
     "answer": "B",
     "diagnosis": "Tampon anterior",
-    "explanation": "1. Pilihan A: Kauterisasi o Alasan kurang tepat sebagai terapi awal: Kauterisasi (misalnya dengan silver nitrate) dapat digunakan pada kasus epistaksis anterior yang persisten setelah metode tekanan atau tampon gagal. Namun, ini bukan pilihan awal, terutama pada pasien dengan risiko perdarahan tinggi seperti riwayat leukemia. 2. Pilihan B: Tampon anterior o Alasan benar: Tampon anterior adalah langkah pertama yang efektif dalam menghentikan perdarahan pada epistaksis anterior dan bisa diterapkan langsung di Puskesmas. Ini memberi tekanan langsung pada area yang berdarah dan merupakan pendekatan non-invasif yang aman. 3. Pilihan C: Tampon Bellocq o Alasan salah: Tampon Bellocq digunakan untuk epistaksis posterior, bukan epistaksis anterior. Pada kasus ini, perdarahan terjadi di area septum anterior. 4. Pilihan D: Embolisasi arteri o Alasan salah: Embolisasi arteri adalah tindakan invasif ",
-    "image": "images/feb24-p126-1.jpg"
+    "explanation": "1. Pilihan A: Kauterisasi o Alasan kurang tepat sebagai terapi awal: Kauterisasi (misalnya dengan silver nitrate) dapat digunakan pada kasus epistaksis anterior yang persisten setelah metode tekanan atau tampon gagal. Namun, ini bukan pilihan awal, terutama pada pasien dengan risiko perdarahan tinggi seperti riwayat leukemia. 2. Pilihan B: Tampon anterior o Alasan benar: Tampon anterior adalah langkah pertama yang efektif dalam menghentikan perdarahan pada epistaksis anterior dan bisa diterapkan langsung di Puskesmas. Ini memberi tekanan langsung pada area yang berdarah dan merupakan pendekatan non-invasif yang aman. 3. Pilihan C: Tampon Bellocq o Alasan salah: Tampon Bellocq digunakan untuk epistaksis posterior, bukan epistaksis anterior. Pada kasus ini, perdarahan terjadi di area septum anterior. 4. Pilihan D: Embolisasi arteri o Alasan salah: Embolisasi arteri adalah tindakan invasif "
   },
   {
     "id": "tht-024",
@@ -13661,8 +13654,7 @@
     ],
     "answer": "C",
     "diagnosis": "Semont",
-    "explanation": "1. Pilihan A: Brandt-Daroff o Alasan salah: Brandt-Daroff maneuver adalah latihan posisi yang digunakan untuk mengurangi gejala BPPV, bukan untuk diagnosis. Manuver ini tidak spesifik untuk menegakkan diagnosis. 2. Pilihan B: Epley o Alasan salah: Epley maneuver adalah manuver terapi yang digunakan untuk mengobati BPPV dengan mengembalikan kristal di kanal telinga bagian dalam ke posisi yang benar, bukan sebagai manuver diagnostik. 3. Pilihan C: Semont o Alasan salah: Semont maneuver juga merupakan manuver terapi untuk mengatasi BPPV dan tidak digunakan sebagai alat diagnostik. 4. Pilihan D: Dix-Hallpike o Alasan benar: Dix-Hallpike adalah manuver diagnostik yang digunakan untuk mengidentifikasi BPPV dengan memicu gejala vertigo dan mengamati nystagmus. Ini adalah manuver yang paling sesuai untuk memastikan diagnosis dalam kasus ini. 5. Pilihan E: Simmonds o Alasan salah: Simmonds maneuv",
-    "image": "images/feb24-p127-1.jpg"
+    "explanation": "1. Pilihan A: Brandt-Daroff o Alasan salah: Brandt-Daroff maneuver adalah latihan posisi yang digunakan untuk mengurangi gejala BPPV, bukan untuk diagnosis. Manuver ini tidak spesifik untuk menegakkan diagnosis. 2. Pilihan B: Epley o Alasan salah: Epley maneuver adalah manuver terapi yang digunakan untuk mengobati BPPV dengan mengembalikan kristal di kanal telinga bagian dalam ke posisi yang benar, bukan sebagai manuver diagnostik. 3. Pilihan C: Semont o Alasan salah: Semont maneuver juga merupakan manuver terapi untuk mengatasi BPPV dan tidak digunakan sebagai alat diagnostik. 4. Pilihan D: Dix-Hallpike o Alasan benar: Dix-Hallpike adalah manuver diagnostik yang digunakan untuk mengidentifikasi BPPV dengan memicu gejala vertigo dan mengamati nystagmus. Ini adalah manuver yang paling sesuai untuk memastikan diagnosis dalam kasus ini. 5. Pilihan E: Simmonds o Alasan salah: Simmonds maneuv"
   },
   {
     "id": "tht-026",
@@ -14097,8 +14089,7 @@
     ],
     "answer": "B",
     "diagnosis": "Metronidazole 2x500 mg selama 7 hari",
-    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Azaria, 26 tahun. • Keluhan: Keputihan berbau busuk, kehijauan, berbusa, berlangsung 1 minggu. • Riwayat Seksual: Beberapa pasangan seksual dalam beberapa bulan terakhir dan tidak selalu menggunakan kondom. • Pemeriksaan Fisik: Keputihan berbusa dan kehijauan, serviks kemerahan dengan petekie. • Kemungkinan Diagnosis: Berdasarkan keputihan yang berbusa, kehijauan, dan serviks kemerahan dengan petekie, ini kemungkinan adalah trikomoniasis, infeksi yang disebabkan oleh Trichomonas vaginalis. Jawaban yang Benar: B. Metronidazole 2x500 mg selama 7 hari Penjelasan Alasan Jawaban: • Trikomoniasis: Infeksi ini disebabkan oleh Trichomonas vaginalis dan ditandai dengan keputihan yang berbusa dan kehijauan serta berbau tidak sedap. • Metronidazole: Obat pilihan pertama untuk pengobatan trikomoniasis adalah metronidazole, yang efektif melawan parasit penyebab in",
-    "image": "images/mei24-p13-0.jpg"
+    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Azaria, 26 tahun. • Keluhan: Keputihan berbau busuk, kehijauan, berbusa, berlangsung 1 minggu. • Riwayat Seksual: Beberapa pasangan seksual dalam beberapa bulan terakhir dan tidak selalu menggunakan kondom. • Pemeriksaan Fisik: Keputihan berbusa dan kehijauan, serviks kemerahan dengan petekie. • Kemungkinan Diagnosis: Berdasarkan keputihan yang berbusa, kehijauan, dan serviks kemerahan dengan petekie, ini kemungkinan adalah trikomoniasis, infeksi yang disebabkan oleh Trichomonas vaginalis. Jawaban yang Benar: B. Metronidazole 2x500 mg selama 7 hari Penjelasan Alasan Jawaban: • Trikomoniasis: Infeksi ini disebabkan oleh Trichomonas vaginalis dan ditandai dengan keputihan yang berbusa dan kehijauan serta berbau tidak sedap. • Metronidazole: Obat pilihan pertama untuk pengobatan trikomoniasis adalah metronidazole, yang efektif melawan parasit penyebab in"
   },
   {
     "id": "int-095",
@@ -14785,8 +14776,7 @@
     ],
     "answer": "C",
     "diagnosis": "Krim klobetasol",
-    "explanation": "Diagnosis yang paling mungkin pada kasus ini adalah neurodermatitis atau lichen simplex chronicus, yaitu kondisi yang ditandai dengan rasa gatal yang intens yang dapat diperburuk oleh stres, dan menghasilkan likenifikasi (penebalan kulit akibat garukan atau gesekan berulang). Tata Laksana yang Tepat: C. Krim klobetasol Penjelasan: • Krim klobetasol adalah kortikosteroid topikal poten yang dapat membantu mengurangi peradangan dan mengurangi rasa gatal pada area yang mengalami likenifikasi. Kortikosteroid topikal sering digunakan untuk mengontrol flare-up dan mengurangi inflamasi pada area yang sering digaruk akibat gatal kronis. • Kortikosteroid topikal efektif dalam mengurangi likenifikasi yang terkait dengan garukan berulang, yang merupakan karakteristik utama neurodermatitis. Alasan Pilihan Lain Tidak Tepat: • A. Krim antihistamin: Tidak efektif untuk mengobati likenifikasi atau neurod",
-    "image": "images/mei24-p78-0.jpg"
+    "explanation": "Diagnosis yang paling mungkin pada kasus ini adalah neurodermatitis atau lichen simplex chronicus, yaitu kondisi yang ditandai dengan rasa gatal yang intens yang dapat diperburuk oleh stres, dan menghasilkan likenifikasi (penebalan kulit akibat garukan atau gesekan berulang). Tata Laksana yang Tepat: C. Krim klobetasol Penjelasan: • Krim klobetasol adalah kortikosteroid topikal poten yang dapat membantu mengurangi peradangan dan mengurangi rasa gatal pada area yang mengalami likenifikasi. Kortikosteroid topikal sering digunakan untuk mengontrol flare-up dan mengurangi inflamasi pada area yang sering digaruk akibat gatal kronis. • Kortikosteroid topikal efektif dalam mengurangi likenifikasi yang terkait dengan garukan berulang, yang merupakan karakteristik utama neurodermatitis. Alasan Pilihan Lain Tidak Tepat: • A. Krim antihistamin: Tidak efektif untuk mengobati likenifikasi atau neurod"
   },
   {
     "id": "kul-038",
@@ -15182,8 +15172,7 @@
     ],
     "answer": "A",
     "diagnosis": "Suplementasi besi",
-    "explanation": "Mari kita analisis soal ini dengan format yang terstruktur. Analisis Soal Pasien adalah seorang anak perempuan berusia 10 tahun yang datang dengan keluhan mudah lelah. Tidak ada keluhan demam, nyeri, atau perubahan pola makan. Pada pemeriksaan fisik, ditemukan pucat tanpa ikterus. Hasil laboratorium menunjukkan Hb 9 g/dL, feritin rendah, dan Total Iron Binding Capacity (TIBC) meningkat. Diagnosis & Clinical Reasoning Gejala pucat, Hb rendah, feritin rendah, dan TIBC yang meningkat sangat khas untuk anemia defisiensi besi. Anemia defisiensi besi adalah jenis anemia mikrositik yang paling umum pada anak-anak dan biasanya disebabkan oleh asupan besi yang tidak mencukupi atau kehilangan besi kronis. • Feritin rendah menunjukkan cadangan besi yang berkurang dalam tubuh. • TIBC yang meningkat adalah mekanisme kompensasi tubuh yang menunjukkan upaya untuk menangkap lebih banyak besi dari darah ",
-    "image": "images/mei24-p93-0.jpg"
+    "explanation": "Mari kita analisis soal ini dengan format yang terstruktur. Analisis Soal Pasien adalah seorang anak perempuan berusia 10 tahun yang datang dengan keluhan mudah lelah. Tidak ada keluhan demam, nyeri, atau perubahan pola makan. Pada pemeriksaan fisik, ditemukan pucat tanpa ikterus. Hasil laboratorium menunjukkan Hb 9 g/dL, feritin rendah, dan Total Iron Binding Capacity (TIBC) meningkat. Diagnosis & Clinical Reasoning Gejala pucat, Hb rendah, feritin rendah, dan TIBC yang meningkat sangat khas untuk anemia defisiensi besi. Anemia defisiensi besi adalah jenis anemia mikrositik yang paling umum pada anak-anak dan biasanya disebabkan oleh asupan besi yang tidak mencukupi atau kehilangan besi kronis. • Feritin rendah menunjukkan cadangan besi yang berkurang dalam tubuh. • TIBC yang meningkat adalah mekanisme kompensasi tubuh yang menunjukkan upaya untuk menangkap lebih banyak besi dari darah "
   },
   {
     "id": "int-099",
@@ -15435,8 +15424,7 @@
     ],
     "answer": "D",
     "diagnosis": "Abses apendiks",
-    "explanation": "Mari kita analisis soal ini dengan format yang terstruktur. Analisis Soal Pasien adalah seorang wanita berusia 28 tahun dengan keluhan nyeri perut bawah kanan yang berlangsung selama 3 hari dan disertai demam selama 2 hari. Nyeri semakin berat dan konstan. Pada pemeriksaan fisik ditemukan nyeri tekan di perut kanan bawah dengan adanya massa yang berfluktuasi. Pemeriksaan laboratorium menunjukkan leukositosis (15.000 sel/mikroL), yang mengindikasikan adanya proses infeksi atau inflamasi. Diagnosis & Clinical Reasoning Gejala nyeri perut kanan bawah dengan demam, leukositosis, dan adanya massa yang berfluktuasi pada pemeriksaan fisik menunjukkan kemungkinan besar adanya proses infeksi atau inflamasi di area perut kanan bawah. Adanya massa yang berfluktuasi juga menunjukkan kemungkinan abses atau kumpulan cairan yang terlokalisasi. Jawaban yang Benar D. Abses apendiks Penjelasan Mengapa Jaw",
-    "image": "images/mei24-p103-0.jpg"
+    "explanation": "Mari kita analisis soal ini dengan format yang terstruktur. Analisis Soal Pasien adalah seorang wanita berusia 28 tahun dengan keluhan nyeri perut bawah kanan yang berlangsung selama 3 hari dan disertai demam selama 2 hari. Nyeri semakin berat dan konstan. Pada pemeriksaan fisik ditemukan nyeri tekan di perut kanan bawah dengan adanya massa yang berfluktuasi. Pemeriksaan laboratorium menunjukkan leukositosis (15.000 sel/mikroL), yang mengindikasikan adanya proses infeksi atau inflamasi. Diagnosis & Clinical Reasoning Gejala nyeri perut kanan bawah dengan demam, leukositosis, dan adanya massa yang berfluktuasi pada pemeriksaan fisik menunjukkan kemungkinan besar adanya proses infeksi atau inflamasi di area perut kanan bawah. Adanya massa yang berfluktuasi juga menunjukkan kemungkinan abses atau kumpulan cairan yang terlokalisasi. Jawaban yang Benar D. Abses apendiks Penjelasan Mengapa Jaw"
   },
   {
     "id": "int-106",
@@ -15581,8 +15569,7 @@
     ],
     "answer": "C",
     "diagnosis": "Metronidazol",
-    "explanation": "E. Azithromisin Berdasarkan gejala klinis dan hasil mikroskopi feses, mari kita analisis kasus ini. Analisis Klinis Pasien adalah seorang pria berusia 28 tahun dengan diare sebanyak 10 kali/hari selama 4 hari. Keluhan lain termasuk perut terasa bergas dan bau flatus seperti telur busuk. Pemeriksaan mikroskopi feses menunjukkan trofozoit berflagel berbentuk seperti buah pir, yang merupakan gambaran khas dari Giardia lamblia. Giardiasis adalah infeksi usus yang disebabkan oleh protozoa Giardia lamblia, yang sering ditemukan pada pasien dengan diare berbau busuk dan gejala gastrointestinal lainnya. Bentuk trofozoit dari Giardia terlihat berbentuk seperti buah pir dengan flagel di bawah mikroskop, menjadikannya khas untuk diagnosis ini. Tata Laksana yang Tepat C. Metronidazol adalah pilihan terapi yang paling tepat untuk giardiasis. Metronidazol bekerja efektif melawan protozoa seperti Giard",
-    "image": "images/mei24-p110-0.jpg"
+    "explanation": "E. Azithromisin Berdasarkan gejala klinis dan hasil mikroskopi feses, mari kita analisis kasus ini. Analisis Klinis Pasien adalah seorang pria berusia 28 tahun dengan diare sebanyak 10 kali/hari selama 4 hari. Keluhan lain termasuk perut terasa bergas dan bau flatus seperti telur busuk. Pemeriksaan mikroskopi feses menunjukkan trofozoit berflagel berbentuk seperti buah pir, yang merupakan gambaran khas dari Giardia lamblia. Giardiasis adalah infeksi usus yang disebabkan oleh protozoa Giardia lamblia, yang sering ditemukan pada pasien dengan diare berbau busuk dan gejala gastrointestinal lainnya. Bentuk trofozoit dari Giardia terlihat berbentuk seperti buah pir dengan flagel di bawah mikroskop, menjadikannya khas untuk diagnosis ini. Tata Laksana yang Tepat C. Metronidazol adalah pilihan terapi yang paling tepat untuk giardiasis. Metronidazol bekerja efektif melawan protozoa seperti Giard"
   },
   {
     "id": "int-110",
@@ -15654,8 +15641,7 @@
     ],
     "answer": "A",
     "diagnosis": "Pemberian cairan kristaloid",
-    "explanation": "Dalam kasus ini, anak menunjukkan tanda-tanda dehidrasi berat akibat diare akut, seperti lemas, mata cekung, turgor kulit yang kembali sangat lambat, dan ekstremitas dingin. Ini semua adalah indikasi bahwa pasien mengalami dehidrasi berat dan kemungkinan syok hipovolemik. Analisis Pilihan Jawaban 1. A. Pemberian cairan kristaloid: Pada pasien dengan dehidrasi berat, terutama pada anak-anak dengan tanda syok (lemas, ekstremitas dingin, mata cekung), pemberian cairan intravena (IV) adalah tata laksana utama yang paling tepat. Cairan kristaloid, seperti Ringer Laktat atau Normal Saline, dapat diberikan secara bolus untuk mengatasi syok hipovolemik dan segera meningkatkan volume intravaskular. 2. B. Pemberian oksigenasi: Oksigenasi dapat membantu pasien dengan tanda-tanda syok untuk mempertahankan oksigenasi jaringan, tetapi ini bukan prioritas pertama pada kasus dehidrasi berat yang memerlu",
-    "image": "images/mei24-p115-0.jpg"
+    "explanation": "Dalam kasus ini, anak menunjukkan tanda-tanda dehidrasi berat akibat diare akut, seperti lemas, mata cekung, turgor kulit yang kembali sangat lambat, dan ekstremitas dingin. Ini semua adalah indikasi bahwa pasien mengalami dehidrasi berat dan kemungkinan syok hipovolemik. Analisis Pilihan Jawaban 1. A. Pemberian cairan kristaloid: Pada pasien dengan dehidrasi berat, terutama pada anak-anak dengan tanda syok (lemas, ekstremitas dingin, mata cekung), pemberian cairan intravena (IV) adalah tata laksana utama yang paling tepat. Cairan kristaloid, seperti Ringer Laktat atau Normal Saline, dapat diberikan secara bolus untuk mengatasi syok hipovolemik dan segera meningkatkan volume intravaskular. 2. B. Pemberian oksigenasi: Oksigenasi dapat membantu pasien dengan tanda-tanda syok untuk mempertahankan oksigenasi jaringan, tetapi ini bukan prioritas pertama pada kasus dehidrasi berat yang memerlu"
   },
   {
     "id": "tht-030",
@@ -16378,8 +16364,7 @@
     ],
     "answer": "A",
     "diagnosis": "Escitalopram",
-    "explanation": "Terapi yang paling tepat untuk Tn. Commodor dalam kasus ini adalah A. Escitalopram. Penjelasan Klinis • Escitalopram adalah antidepresan dari kelas Selective Serotonin Reuptake Inhibitors (SSRI) yang sering digunakan untuk menangani gejala kecemasan dan depresi, terutama pada pasien dengan insomnia terkait kecemasan atau depresi ringan hingga sedang. Mengingat pasien mengalami kecemasan saat hendak tidur dan memiliki sejarah kehilangan yang signifikan (istrinya meninggal beberapa bulan lalu), kondisi ini kemungkinan besar terkait dengan reaksi berduka yang berkembang menjadi kecemasan atau depresi ringan. • SSRI seperti escitalopram efektif dalam mengurangi kecemasan dan memiliki efek samping yang lebih sedikit dibandingkan benzodiazepin seperti lorazepam, sehingga lebih cocok untuk pengobatan jangka panjang. Mengapa Pilihan Lain Tidak Tepat • B. Gabapentin: Umumnya digunakan untuk nyeri",
-    "image": "images/mei24-p143-0.jpg"
+    "explanation": "Terapi yang paling tepat untuk Tn. Commodor dalam kasus ini adalah A. Escitalopram. Penjelasan Klinis • Escitalopram adalah antidepresan dari kelas Selective Serotonin Reuptake Inhibitors (SSRI) yang sering digunakan untuk menangani gejala kecemasan dan depresi, terutama pada pasien dengan insomnia terkait kecemasan atau depresi ringan hingga sedang. Mengingat pasien mengalami kecemasan saat hendak tidur dan memiliki sejarah kehilangan yang signifikan (istrinya meninggal beberapa bulan lalu), kondisi ini kemungkinan besar terkait dengan reaksi berduka yang berkembang menjadi kecemasan atau depresi ringan. • SSRI seperti escitalopram efektif dalam mengurangi kecemasan dan memiliki efek samping yang lebih sedikit dibandingkan benzodiazepin seperti lorazepam, sehingga lebih cocok untuk pengobatan jangka panjang. Mengapa Pilihan Lain Tidak Tepat • B. Gabapentin: Umumnya digunakan untuk nyeri"
   },
   {
     "id": "psi-034",
