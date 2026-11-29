@@ -249,7 +249,7 @@
     ],
     "answer": "B",
     "diagnosis": "Tonsilektomi",
-    "explanation": "Tonsilektomi dilakukan atas indikasi absolut dan relatif. Indikasi absolut berupa: OSA, disfagia berat, gangguan tidur, gangguan pertumbuhan gigi, komplikasi jantung paru, dan gangguan bicara, riwayat abses peritonsil, dan tonsilitis yang menyebabkan kejang demam. Indikasi relatif tonsilektomi adalah tonsilitis minimal 3 kali setiap tahun walaupun dengan terapi antibiotik adekuat, halitosis akibat tonsilitis kronik yang tidak membaik dengan terapi medis, tonsilitis kronik pada karier GABHS yang tidak membaik dengan antibiotik resisten beta-laktamase. Referensi: PNPK Tata Laksana Tonsilitis 2018 Uronefrologi"
+    "explanation": "Tonsilektomi dilakukan atas indikasi absolut dan relatif. Indikasi absolut berupa: OSA, disfagia berat, gangguan tidur, gangguan pertumbuhan gigi, komplikasi jantung paru, dan gangguan bicara, riwayat abses peritonsil, dan tonsilitis yang menyebabkan kejang demam. Indikasi relatif tonsilektomi adalah tonsilitis minimal 3 kali setiap tahun walaupun dengan terapi antibiotik adekuat, halitosis akibat tonsilitis kronik yang tidak membaik dengan terapi medis, tonsilitis kronik pada karier GABHS yang tidak membaik dengan antibiotik resisten beta-laktamase."
   },
   {
     "id": "tht-008",
@@ -285,7 +285,7 @@
     ],
     "answer": "A",
     "diagnosis": "TMP-SMX 2x960 mg 2 kali/hari selama 7 hari",
-    "explanation": "Pasien pada kasus ini mengalami pielonefritis komplikata. Namun semua pilihan terapi yang ada di pilihan ini kurang tepat. Terapi pielonefritis komplikata biasanya diberikan secara IV, bukan per oral dan terapi empiris biasanya menggunakan beta-laktam (mis. Ampisilin-sulbaktam atau seftriakson). Oleh karena itu kita perlu memilih terapi yang paling tepat di antara seluruh pilihan yang kurang tepat ini. Siprofloksasin dan levofloksasin tertulis di pedoman kita tidak dapat digunakan untuk terapi empiris pielonefritis komplikata karena risiko resistensi. Oleh karena itu, terapi yang bisa kita gunakan adalah TMP-SMX. Dosis TMP-SMX yang digunakan untuk terapi pielonefritis non-komplikata adalah 2x960 mg/hari selama 7-14 hari. Regimen ini merupakan pilihan yang paling tepat pada kasus ini. Referensi: Panduan tata laksana infeksi saluran kemih dan genitalia pria 2021, IAUI"
+    "explanation": "Pasien pada kasus ini mengalami pielonefritis komplikata. Namun semua pilihan terapi yang ada di pilihan ini kurang tepat. Terapi pielonefritis komplikata biasanya diberikan secara IV, bukan per oral dan terapi empiris biasanya menggunakan beta-laktam (mis. Ampisilin-sulbaktam atau seftriakson). Oleh karena itu kita perlu memilih terapi yang paling tepat di antara seluruh pilihan yang kurang tepat ini. Siprofloksasin dan levofloksasin tertulis di pedoman kita tidak dapat digunakan untuk terapi empiris pielonefritis komplikata karena risiko resistensi. Oleh karena itu, terapi yang bisa kita gunakan adalah TMP-SMX. Dosis TMP-SMX yang digunakan untuk terapi pielonefritis non-komplikata adalah 2x960 mg/hari selama 7-14 hari. Regimen ini merupakan pilihan yang paling tepat pada kasus ini."
   },
   {
     "id": "tht-009",
@@ -429,7 +429,7 @@
     ],
     "answer": "A",
     "diagnosis": "Prosedur dorsal slit",
-    "explanation": "Pasien pada kasus ini mengalami parafimosis yang telah mengalami iskemia (penis kebiruan). Pada keadaan ini harus dilakukan tindakan yang cepat. Tindakan yang paling tepat pada keadaan ini adalah dorsal slit. Setelahnya, pasien akan dirujuk ke spesialis urologi untuk dilakukan sirkumsisi. Referensi: Urologi Pediatrik IAUI, 2022"
+    "explanation": "Pasien pada kasus ini mengalami parafimosis yang telah mengalami iskemia (penis kebiruan). Pada keadaan ini harus dilakukan tindakan yang cepat. Tindakan yang paling tepat pada keadaan ini adalah dorsal slit. Setelahnya, pasien akan dirujuk ke spesialis urologi untuk dilakukan sirkumsisi."
   },
   {
     "id": "tht-013",
@@ -501,7 +501,7 @@
     ],
     "answer": "E",
     "diagnosis": "Sistostomi",
-    "explanation": "Adanya hematoma skrotum (butterfly hematoma) merupakan salah satu tanda ruptur urethra anterior dengan tanda ekstravasasi. Memar pada area suprapubis menandakan adanya suatu trauma tumpul yang mencetuskan keadaan tersebut. Seluruh kasus suspek ruptur urethra memerlukan pemeriksaan urethrogram retrograd untuk menentukan derajat ruptur (kontusio, ruptur parsial, ruptur komplit). Pada kasus dengan ekstravasasi, diperlukan diversi urin secara kateterisasi suprapubik (sistostomi) selama 2 minggu untuk ruptur parsial & 3 minggu untuk ruptur komplit. Referensi: Trauma Urogenital 2022, IAUI"
+    "explanation": "Adanya hematoma skrotum (butterfly hematoma) merupakan salah satu tanda ruptur urethra anterior dengan tanda ekstravasasi. Memar pada area suprapubis menandakan adanya suatu trauma tumpul yang mencetuskan keadaan tersebut. Seluruh kasus suspek ruptur urethra memerlukan pemeriksaan urethrogram retrograd untuk menentukan derajat ruptur (kontusio, ruptur parsial, ruptur komplit). Pada kasus dengan ekstravasasi, diperlukan diversi urin secara kateterisasi suprapubik (sistostomi) selama 2 minggu untuk ruptur parsial & 3 minggu untuk ruptur komplit."
   },
   {
     "id": "tht-015",
@@ -537,7 +537,7 @@
     ],
     "answer": "D",
     "diagnosis": "Aspirasi korpora kavernosa",
-    "explanation": "Pasien pada kasus ini mengalami priapismus iskemik yang ditandai dengan rasa nyeri serta ereksi total. Penggunaan obat kuat (mis. sildenafil) juga merupakan faktor risiko untuk priapismus iskemik. Tata laksana priapismus iskemik dilakukan secara bertahap, yakni dengan:"
+    "explanation": "Pasien pada kasus ini mengalami priapismus iskemik yang ditandai dengan rasa nyeri serta ereksi total. Penggunaan obat kuat (mis. sildenafil) juga merupakan faktor risiko untuk priapismus iskemik."
   },
   {
     "id": "tht-016",
@@ -568,12 +568,12 @@
       {
         "key": "E",
         "text": "Bullneck",
-        "note": "Alasan salah: Bullneck biasanya merupakan gambaran yang ditemukan pada infeksi difteri berat dengan pembengkakan leher yang signifikan, bukan penyebab mendengkur atau hidung tersumbat kronis pada anak. Kesimpulan Jawaban yang benar adalah D: Hipertrofi adenoid"
+        "note": "Alasan salah: Bullneck biasanya merupakan gambaran yang ditemukan pada infeksi difteri berat dengan pembengkakan leher yang signifikan, bukan penyebab mendengkur atau hidung tersumbat kronis pada anak."
       }
     ],
     "answer": "D",
     "diagnosis": "Hipertrofi adenoid",
-    "explanation": "1. Pilihan A: Tonsilitis kronis o Alasan salah: Tonsilitis kronis umumnya menyebabkan nyeri tenggorokan berulang dan pembesaran tonsil yang lebih signifikan. Tonsil Hugo berukuran T1/T1, menunjukkan ukuran normal dan tidak mendukung tonsilitis kronis. 2. Pilihan B: Nasofaringitis kronis o Alasan salah: Nasofaringitis kronis dapat menyebabkan hidung tersumbat, tetapi tidak biasanya menyebabkan mendengkur atau obstruksi jalan napas saat tidur pada anak-anak. 3. Pilihan C: Fibroma nasofaring o Alasan salah: Fibroma nasofaring adalah tumor jinak yang jarang terjadi pada anak-anak dan biasanya menyebabkan obstruksi yang lebih serius atau perdarahan. Ini juga bukan penyebab umum mendengkur pada anak-anak. 4. Pilihan D: Hipertrofi adenoid o Alasan benar: Hipertrofi adenoid adalah penyebab umum mendengkur dan obstruksi hidung pada anak-anak, yang sesuai dengan gejala Hugo. Kondisi ini juga dapat"
+    "explanation": "1. Pilihan A: Tonsilitis kronis o Alasan salah: Tonsilitis kronis umumnya menyebabkan nyeri tenggorokan berulang dan pembesaran tonsil yang lebih signifikan. Tonsil Hugo berukuran T1/T1, menunjukkan ukuran normal dan tidak mendukung tonsilitis kronis. 2. Pilihan B: Nasofaringitis kronis o Alasan salah: Nasofaringitis kronis dapat menyebabkan hidung tersumbat, tetapi tidak biasanya menyebabkan mendengkur atau obstruksi jalan napas saat tidur pada anak-anak. 3. Pilihan C: Fibroma nasofaring o Alasan salah: Fibroma nasofaring adalah tumor jinak yang jarang terjadi pada anak-anak dan biasanya menyebabkan obstruksi yang lebih serius atau perdarahan. Ini juga bukan penyebab umum mendengkur pada anak-anak. 4. Pilihan D: Hipertrofi adenoid o Alasan benar: Hipertrofi adenoid adalah penyebab umum mendengkur dan obstruksi hidung pada anak-anak, yang sesuai dengan gejala Hugo."
   },
   {
     "id": "tht-017",
@@ -604,12 +604,12 @@
       {
         "key": "E",
         "text": "Proses autoimun",
-        "note": "Alasan salah: Proses autoimun dapat menyebabkan inflamasi kronis tetapi tidak secara langsung menyebabkan perubahan struktur wajah yang disebabkan oleh pembesaran tonsil atau adenoid. Kesimpulan Jawaban yang benar adalah A: Stimulasi kronis berulang oleh patog"
+        "note": "Alasan salah: Proses autoimun dapat menyebabkan inflamasi kronis tetapi tidak secara langsung menyebabkan perubahan struktur wajah yang disebabkan oleh pembesaran tonsil atau adenoid."
       }
     ],
     "answer": "A",
     "diagnosis": "Stimulasi kronis berulang oleh patogen",
-    "explanation": "1. Pilihan A: Stimulasi kronis berulang oleh patogen o Alasan benar: Stimulasi kronis berulang oleh patogen (misalnya infeksi pada tonsil) dapat menyebabkan pembesaran tonsil atau adenoid, yang akhirnya dapat menyebabkan perubahan struktur wajah karena pernapasan melalui mulut yang berkepanjangan. 2. Pilihan B: Penumpukan neutrofil o Alasan salah: Penumpukan neutrofil biasanya terkait dengan peradangan akut atau kondisi infeksi yang membutuhkan respons inflamasi, tetapi tidak menjelaskan perubahan struktur wajah kronis pada kasus ini. 3. Pilihan C: Proliferasi endotel o Alasan salah: Proliferasi endotel lebih relevan pada kondisi vaskular atau pertumbuhan jaringan endotel, seperti pada hemangioma, bukan pada hipertrofi tonsil atau facies adenoida. 4. Pilihan D: Tumorigenesis o Alasan salah: Tumorigenesis merujuk pada proses pembentukan tumor dan tidak relevan dalam kasus pembesaran tonsi"
+    "explanation": "1. Pilihan A: Stimulasi kronis berulang oleh patogen o Alasan benar: Stimulasi kronis berulang oleh patogen (misalnya infeksi pada tonsil) dapat menyebabkan pembesaran tonsil atau adenoid, yang akhirnya dapat menyebabkan perubahan struktur wajah karena pernapasan melalui mulut yang berkepanjangan. 2. Pilihan B: Penumpukan neutrofil o Alasan salah: Penumpukan neutrofil biasanya terkait dengan peradangan akut atau kondisi infeksi yang membutuhkan respons inflamasi, tetapi tidak menjelaskan perubahan struktur wajah kronis pada kasus ini. 3. Pilihan C: Proliferasi endotel o Alasan salah: Proliferasi endotel lebih relevan pada kondisi vaskular atau pertumbuhan jaringan endotel, seperti pada hemangioma, bukan pada hipertrofi tonsil atau facies adenoida. 4."
   },
   {
     "id": "tht-018",
@@ -620,7 +620,7 @@
       {
         "key": "A",
         "text": "Miringotomi",
-        "note": "Alasan salah: Miringotomi adalah prosedur membuat sayatan kecil di membran timpani untuk mengeluarkan cairan atau nanah. Meskipun bisa menjadi pilihan, miringotomi biasanya dilakukan jika tidak ada respons terhadap antibiotik atau pada kasus yang sudah sangat "
+        "note": "Alasan salah: Miringotomi adalah prosedur membuat sayatan kecil di membran timpani untuk mengeluarkan cairan atau nanah."
       },
       {
         "key": "B",
@@ -640,12 +640,12 @@
       {
         "key": "E",
         "text": "Mastoidektomi",
-        "note": "Alasan salah: Mastoidektomi adalah prosedur bedah untuk menghilangkan infeksi di dalam mastoid jika terjadi mastoiditis yang parah atau jika tidak ada perbaikan dengan antibiotik. Ini bukan tata laksana awal. Kesimpulan Jawaban yang benar adalah C: Antibiotik,"
+        "note": "Alasan salah: Mastoidektomi adalah prosedur bedah untuk menghilangkan infeksi di dalam mastoid jika terjadi mastoiditis yang parah atau jika tidak ada perbaikan dengan antibiotik. Ini bukan tata laksana awal."
       }
     ],
     "answer": "C",
     "diagnosis": "Antibiotik",
-    "explanation": "1. Pilihan A: Miringotomi o Alasan salah: Miringotomi adalah prosedur membuat sayatan kecil di membran timpani untuk mengeluarkan cairan atau nanah. Meskipun bisa menjadi pilihan, miringotomi biasanya dilakukan jika tidak ada respons terhadap antibiotik atau pada kasus yang sudah sangat parah. 2. Pilihan B: Antipiretik o Alasan salah: Antipiretik hanya membantu mengurangi demam tetapi tidak mengatasi infeksi penyebab. Pemberian antipiretik mungkin membantu mengurangi gejala demam, tetapi tidak menggantikan perlunya antibiotik dalam tata laksana infeksi bakteri. 3. Pilihan C: Antibiotik o Alasan benar: Antibiotik adalah tata laksana utama untuk otitis media akut dengan gejala berat, karena infeksi bakteri adalah penyebab utama gejala seperti bulging MT dan mastoiditis. 4. Pilihan D: Antiviral o Alasan salah: Antiviral tidak relevan untuk infeksi bakteri yang menyebabkan otitis media akut,"
+    "explanation": "1. Pilihan A: Miringotomi o Alasan salah: Miringotomi adalah prosedur membuat sayatan kecil di membran timpani untuk mengeluarkan cairan atau nanah. Meskipun bisa menjadi pilihan, miringotomi biasanya dilakukan jika tidak ada respons terhadap antibiotik atau pada kasus yang sudah sangat parah. 2. Pilihan B: Antipiretik o Alasan salah: Antipiretik hanya membantu mengurangi demam tetapi tidak mengatasi infeksi penyebab. Pemberian antipiretik mungkin membantu mengurangi gejala demam, tetapi tidak menggantikan perlunya antibiotik dalam tata laksana infeksi bakteri. 3. Pilihan C: Antibiotik o Alasan benar: Antibiotik adalah tata laksana utama untuk otitis media akut dengan gejala berat, karena infeksi bakteri adalah penyebab utama gejala seperti bulging MT dan mastoiditis. 4."
   },
   {
     "id": "tht-019",
@@ -676,12 +676,12 @@
       {
         "key": "E",
         "text": "Melihat benda yang dekat",
-        "note": "Alasan salah: Melihat benda yang dekat (seperti membaca) saat perjalanan justru dapat memperburuk gejala mabuk perjalanan. Sebaiknya fokus pada titik yang jauh di cakrawala untuk mengurangi gejala. Kesimpulan Jawaban yang benar adalah B: Dimenhidrinat, karena "
+        "note": "Alasan salah: Melihat benda yang dekat (seperti membaca) saat perjalanan justru dapat memperburuk gejala mabuk perjalanan. Sebaiknya fokus pada titik yang jauh di cakrawala untuk mengurangi gejala."
       }
     ],
     "answer": "A",
     "diagnosis": "Cetirizin",
-    "explanation": "1. Pilihan A: Cetirizin o Alasan salah: Cetirizin adalah antihistamin yang terutama digunakan untuk mengobati alergi, bukan mabuk perjalanan. Tidak seefektif dimenhidrinat untuk mencegah gejala mabuk perjalanan. 2. Pilihan B: Dimenhidrinat o Alasan benar: Dimenhidrinat adalah pilihan utama dalam pencegahan mabuk perjalanan karena efektif untuk mengurangi gejala seperti mual dan pusing selama perjalanan. 3. Pilihan C: Metilprednisolon o Alasan salah: Metilprednisolon adalah kortikosteroid yang digunakan untuk mengatasi inflamasi dan reaksi alergi. Ini tidak memiliki efek pada mabuk perjalanan. 4. Pilihan D: FG Troiches o Alasan salah: FG Troiches (biasanya digunakan sebagai antiseptik oral) tidak relevan untuk mencegah mabuk perjalanan. 5. Pilihan E: Melihat benda yang dekat o Alasan salah: Melihat benda yang dekat (seperti membaca) saat perjalanan justru dapat memperburuk gejala mabuk pe"
+    "explanation": "1. Pilihan A: Cetirizin o Alasan salah: Cetirizin adalah antihistamin yang terutama digunakan untuk mengobati alergi, bukan mabuk perjalanan. Tidak seefektif dimenhidrinat untuk mencegah gejala mabuk perjalanan. 2. Pilihan B: Dimenhidrinat o Alasan benar: Dimenhidrinat adalah pilihan utama dalam pencegahan mabuk perjalanan karena efektif untuk mengurangi gejala seperti mual dan pusing selama perjalanan. 3. Pilihan C: Metilprednisolon o Alasan salah: Metilprednisolon adalah kortikosteroid yang digunakan untuk mengatasi inflamasi dan reaksi alergi. Ini tidak memiliki efek pada mabuk perjalanan. 4. Pilihan D: FG Troiches o Alasan salah: FG Troiches (biasanya digunakan sebagai antiseptik oral) tidak relevan untuk mencegah mabuk perjalanan. 5."
   },
   {
     "id": "tht-020",
@@ -692,7 +692,7 @@
       {
         "key": "A",
         "text": "Limfadenopati metastatik",
-        "note": "Alasan salah: Limfadenopati metastatik biasanya ditemukan pada usia yang lebih tua dan sering kali terkait dengan riwayat kanker primer. Benjolan ini juga cenderung disertai gejala sistemik seperti penurunan berat badan atau pembesaran kelenjar getah bening la"
+        "note": "Alasan salah: Limfadenopati metastatik biasanya ditemukan pada usia yang lebih tua dan sering kali terkait dengan riwayat kanker primer."
       },
       {
         "key": "B",
@@ -712,12 +712,12 @@
       {
         "key": "E",
         "text": "Abses servikalis",
-        "note": "Alasan salah: Abses servikalis biasanya disertai dengan nyeri, pembengkakan, dan kemerahan lokal, yang tidak ditemukan pada kasus ini. Kesimpulan Jawaban yang benar adalah C: Branchial cleft cyst, karena benjolan leher yang tidak nyeri, berukuran besar, pada l"
+        "note": "Alasan salah: Abses servikalis biasanya disertai dengan nyeri, pembengkakan, dan kemerahan lokal, yang tidak ditemukan pada kasus ini."
       }
     ],
     "answer": "B",
     "diagnosis": "Limfadenitis purulen",
-    "explanation": "1. Pilihan A: Limfadenopati metastatik o Alasan salah: Limfadenopati metastatik biasanya ditemukan pada usia yang lebih tua dan sering kali terkait dengan riwayat kanker primer. Benjolan ini juga cenderung disertai gejala sistemik seperti penurunan berat badan atau pembesaran kelenjar getah bening lainnya. 2. Pilihan B: Limfadenitis purulen o Alasan salah: Limfadenitis purulen biasanya disertai nyeri dan tanda inflamasi, seperti kemerahan dan peningkatan suhu lokal, yang tidak ditemukan pada kasus ini. 3. Pilihan C: Branchial cleft cyst o Alasan benar: Branchial cleft cyst sering muncul sebagai benjolan tanpa nyeri di area leher lateral (level II) pada anak-anak. Massa biasanya tidak mengalami transiluminasi positif, yang sesuai dengan deskripsi kasus ini. 4. Pilihan D: Higroma kistik o Alasan salah: Higroma kistik adalah kelainan limfatik yang sering kali transiluminasi positif karena b"
+    "explanation": "1. Pilihan A: Limfadenopati metastatik o Alasan salah: Limfadenopati metastatik biasanya ditemukan pada usia yang lebih tua dan sering kali terkait dengan riwayat kanker primer. Benjolan ini juga cenderung disertai gejala sistemik seperti penurunan berat badan atau pembesaran kelenjar getah bening lainnya. 2. Pilihan B: Limfadenitis purulen o Alasan salah: Limfadenitis purulen biasanya disertai nyeri dan tanda inflamasi, seperti kemerahan dan peningkatan suhu lokal, yang tidak ditemukan pada kasus ini. 3. Pilihan C: Branchial cleft cyst o Alasan benar: Branchial cleft cyst sering muncul sebagai benjolan tanpa nyeri di area leher lateral (level II) pada anak-anak. Massa biasanya tidak mengalami transiluminasi positif, yang sesuai dengan deskripsi kasus ini. 4."
   },
   {
     "id": "tht-021",
@@ -748,12 +748,12 @@
       {
         "key": "E",
         "text": "Tuli campuran",
-        "note": "Alasan salah: Tuli campuran menunjukkan komponen tuli konduksi dan sensorineural dalam satu telinga. Hasil Rinne (+)/(+) menunjukkan bahwa ini adalah tuli sensorineural murni, bukan tuli campuran. Kesimpulan Jawaban yang benar adalah A: Trauma akustik akut, ka"
+        "note": "Alasan salah: Tuli campuran menunjukkan komponen tuli konduksi dan sensorineural dalam satu telinga. Hasil Rinne (+)/(+) menunjukkan bahwa ini adalah tuli sensorineural murni, bukan tuli campuran."
       }
     ],
     "answer": "A",
     "diagnosis": "Trauma akustik akut",
-    "explanation": "1. Pilihan A: Trauma akustik akut o Alasan benar: Trauma akustik akut adalah kemungkinan diagnosis utama karena paparan suara keras di konser dan gejala yang muncul segera setelahnya. Pemeriksaan garpu tala mendukung adanya tuli sensorineural unilateral di telinga kanan. 2. Pilihan B: Noise-Induced Hearing Loss (NIHL) o Alasan salah: NIHL biasanya terjadi setelah paparan suara keras yang berkepanjangan dan bukan secara tiba-tiba. Paparan suara keras dalam satu kali kejadian cenderung menyebabkan trauma akustik akut. 3. Pilihan C: Tuli konduksi o Alasan salah: Tuli konduksi akan menunjukkan hasil Rinne negatif (hantaran tulang lebih baik daripada udara) pada telinga yang terpengaruh, yang tidak ditemukan pada kasus ini. 4. Pilihan D: Tuli sensorineural o Alasan benar, namun kurang spesifik: Walaupun benar ini adalah tuli sensorineural, penyebab spesifiknya adalah trauma akustik akut. Jadi"
+    "explanation": "1. Pilihan A: Trauma akustik akut o Alasan benar: Trauma akustik akut adalah kemungkinan diagnosis utama karena paparan suara keras di konser dan gejala yang muncul segera setelahnya. Pemeriksaan garpu tala mendukung adanya tuli sensorineural unilateral di telinga kanan. 2. Pilihan B: Noise-Induced Hearing Loss (NIHL) o Alasan salah: NIHL biasanya terjadi setelah paparan suara keras yang berkepanjangan dan bukan secara tiba-tiba. Paparan suara keras dalam satu kali kejadian cenderung menyebabkan trauma akustik akut. 3. Pilihan C: Tuli konduksi o Alasan salah: Tuli konduksi akan menunjukkan hasil Rinne negatif (hantaran tulang lebih baik daripada udara) pada telinga yang terpengaruh, yang tidak ditemukan pada kasus ini. 4. Pilihan D: Tuli sensorineural o Alasan benar, namun kurang spesifik: Walaupun benar ini adalah tuli sensorineural, penyebab spesifiknya adalah trauma akustik akut."
   },
   {
     "id": "tht-022",
@@ -784,12 +784,12 @@
       {
         "key": "E",
         "text": "Rekonstruksi telinga",
-        "note": "Alasan salah: Rekonstruksi telinga tidak diperlukan dalam kasus preauricular sinus, karena masalah utamanya adalah sinus yang terinfeksi, bukan deformitas telinga. Kesimpulan Jawaban yang benar adalah D: Fistulektomi, karena prosedur ini adalah tata laksana de"
+        "note": "Alasan salah: Rekonstruksi telinga tidak diperlukan dalam kasus preauricular sinus, karena masalah utamanya adalah sinus yang terinfeksi, bukan deformitas telinga."
       }
     ],
     "answer": "C",
     "diagnosis": "Aspirasi",
-    "explanation": "1. Pilihan A: Fistulotomi o Alasan salah: Fistulotomi adalah tindakan membuka fistula tanpa mengangkat seluruh salurannya. Ini tidak cukup untuk mengatasi masalah secara permanen, karena sinus dapat terinfeksi kembali jika tidak diangkat sepenuhnya. 2. Pilihan B: Insisi drainase o Alasan salah: Insisi dan drainase dapat dilakukan untuk mengeluarkan nanah saat infeksi akut terjadi. Namun, ini hanya tindakan sementara dan tidak menyelesaikan masalah sinus secara permanen. 3. Pilihan C: Aspirasi o Alasan salah: Aspirasi dapat mengurangi pembengkakan sementara, tetapi tidak efektif untuk mencegah infeksi berulang atau menghilangkan sinus sepenuhnya. 4. Pilihan D: Fistulektomi o Alasan benar: Fistulektomi melibatkan pengangkatan total preauricular sinus, sehingga merupakan pilihan terbaik untuk mencegah infeksi berulang dan mengatasi masalah secara permanen. 5. Pilihan E: Rekonstruksi telinga"
+    "explanation": "1. Pilihan A: Fistulotomi o Alasan salah: Fistulotomi adalah tindakan membuka fistula tanpa mengangkat seluruh salurannya. Ini tidak cukup untuk mengatasi masalah secara permanen, karena sinus dapat terinfeksi kembali jika tidak diangkat sepenuhnya. 2. Pilihan B: Insisi drainase o Alasan salah: Insisi dan drainase dapat dilakukan untuk mengeluarkan nanah saat infeksi akut terjadi. Namun, ini hanya tindakan sementara dan tidak menyelesaikan masalah sinus secara permanen. 3. Pilihan C: Aspirasi o Alasan salah: Aspirasi dapat mengurangi pembengkakan sementara, tetapi tidak efektif untuk mencegah infeksi berulang atau menghilangkan sinus sepenuhnya. 4. Pilihan D: Fistulektomi o Alasan benar: Fistulektomi melibatkan pengangkatan total preauricular sinus, sehingga merupakan pilihan terbaik untuk mencegah infeksi berulang dan mengatasi masalah secara permanen. 5."
   },
   {
     "id": "tht-023",
@@ -800,12 +800,12 @@
       {
         "key": "A",
         "text": "Kauterisasi",
-        "note": "Alasan kurang tepat sebagai terapi awal: Kauterisasi (misalnya dengan silver nitrate) dapat digunakan pada kasus epistaksis anterior yang persisten setelah metode tekanan atau tampon gagal. Namun, ini bukan pilihan awal, terutama pada pasien dengan risiko perd"
+        "note": "Alasan kurang tepat sebagai terapi awal: Kauterisasi (misalnya dengan silver nitrate) dapat digunakan pada kasus epistaksis anterior yang persisten setelah metode tekanan atau tampon gagal."
       },
       {
         "key": "B",
         "text": "Tampon anterior",
-        "note": "Alasan benar: Tampon anterior adalah langkah pertama yang efektif dalam menghentikan perdarahan pada epistaksis anterior dan bisa diterapkan langsung di Puskesmas. Ini memberi tekanan langsung pada area yang berdarah dan merupakan pendekatan non-invasif yang a"
+        "note": "Alasan benar: Tampon anterior adalah langkah pertama yang efektif dalam menghentikan perdarahan pada epistaksis anterior dan bisa diterapkan langsung di Puskesmas."
       },
       {
         "key": "C",
@@ -820,12 +820,12 @@
       {
         "key": "E",
         "text": "Posisi kepala mendongak",
-        "note": "Alasan salah: Mendongakkan kepala bukanlah cara yang tepat untuk menangani mimisan, karena bisa menyebabkan darah masuk ke tenggorokan dan saluran pencernaan, yang berpotensi menyebabkan mual atau muntah. Kesimpulan Jawaban yang benar adalah B: Tampon anterior"
+        "note": "Alasan salah: Mendongakkan kepala bukanlah cara yang tepat untuk menangani mimisan, karena bisa menyebabkan darah masuk ke tenggorokan dan saluran pencernaan, yang berpotensi menyebabkan mual atau muntah."
       }
     ],
     "answer": "B",
     "diagnosis": "Tampon anterior",
-    "explanation": "1. Pilihan A: Kauterisasi o Alasan kurang tepat sebagai terapi awal: Kauterisasi (misalnya dengan silver nitrate) dapat digunakan pada kasus epistaksis anterior yang persisten setelah metode tekanan atau tampon gagal. Namun, ini bukan pilihan awal, terutama pada pasien dengan risiko perdarahan tinggi seperti riwayat leukemia. 2. Pilihan B: Tampon anterior o Alasan benar: Tampon anterior adalah langkah pertama yang efektif dalam menghentikan perdarahan pada epistaksis anterior dan bisa diterapkan langsung di Puskesmas. Ini memberi tekanan langsung pada area yang berdarah dan merupakan pendekatan non-invasif yang aman. 3. Pilihan C: Tampon Bellocq o Alasan salah: Tampon Bellocq digunakan untuk epistaksis posterior, bukan epistaksis anterior. Pada kasus ini, perdarahan terjadi di area septum anterior. 4. Pilihan D: Embolisasi arteri o Alasan salah: Embolisasi arteri adalah tindakan invasif "
+    "explanation": "1. Pilihan A: Kauterisasi o Alasan kurang tepat sebagai terapi awal: Kauterisasi (misalnya dengan silver nitrate) dapat digunakan pada kasus epistaksis anterior yang persisten setelah metode tekanan atau tampon gagal. Namun, ini bukan pilihan awal, terutama pada pasien dengan risiko perdarahan tinggi seperti riwayat leukemia. 2. Pilihan B: Tampon anterior o Alasan benar: Tampon anterior adalah langkah pertama yang efektif dalam menghentikan perdarahan pada epistaksis anterior dan bisa diterapkan langsung di Puskesmas. Ini memberi tekanan langsung pada area yang berdarah dan merupakan pendekatan non-invasif yang aman. 3. Pilihan C: Tampon Bellocq o Alasan salah: Tampon Bellocq digunakan untuk epistaksis posterior, bukan epistaksis anterior. Pada kasus ini, perdarahan terjadi di area septum anterior. 4."
   },
   {
     "id": "tht-024",
@@ -856,12 +856,12 @@
       {
         "key": "E",
         "text": "Abses hipofaring",
-        "note": "Alasan salah: Abses hipofaring biasanya terjadi di bagian belakang tenggorokan dan bukan di leher lateral, sehingga tidak sesuai dengan presentasi kasus ini. Kesimpulan Jawaban yang benar adalah C: Abses Bezold, karena gejala dan riwayat infeksi telinga kronis"
+        "note": "Alasan salah: Abses hipofaring biasanya terjadi di bagian belakang tenggorokan dan bukan di leher lateral, sehingga tidak sesuai dengan presentasi kasus ini."
       }
     ],
     "answer": "B",
     "diagnosis": "Abses Luc",
-    "explanation": "1. Pilihan A: Abses Citelli o Alasan salah: Abses Citelli adalah jenis abses yang terjadi di daerah mastoid dan jarang meluas ke leher lateral. Tidak ada bukti spesifik yang mendukung abses Citelli dalam kasus ini. 2. Pilihan B: Abses Luc o Alasan salah: Abses Luc adalah abses yang biasanya terbentuk di rongga mastoid pada anak-anak tanpa adanya destruksi tulang, lebih berhubungan dengan otitis media akut tanpa komplikasi ke leher. 3. Pilihan C: Abses Bezold o Alasan benar: Abses Bezold sesuai dengan riwayat infeksi telinga yang kronis dan tidak sembuh serta adanya pembengkakan di leher samping. Ini merupakan komplikasi mastoiditis yang menyebar ke otot leher bagian bawah. 4. Pilihan D: Quinsy o Alasan salah: Quinsy, atau abses peritonsilar, biasanya berhubungan dengan tonsilitis dan menyebabkan pembengkakan di sekitar amandel, bukan di leher lateral. 5. Pilihan E: Abses hipofaring o Ala",
+    "explanation": "1. Pilihan A: Abses Citelli o Alasan salah: Abses Citelli adalah jenis abses yang terjadi di daerah mastoid dan jarang meluas ke leher lateral. Tidak ada bukti spesifik yang mendukung abses Citelli dalam kasus ini. 2. Pilihan B: Abses Luc o Alasan salah: Abses Luc adalah abses yang biasanya terbentuk di rongga mastoid pada anak-anak tanpa adanya destruksi tulang, lebih berhubungan dengan otitis media akut tanpa komplikasi ke leher. 3. Pilihan C: Abses Bezold o Alasan benar: Abses Bezold sesuai dengan riwayat infeksi telinga yang kronis dan tidak sembuh serta adanya pembengkakan di leher samping. Ini merupakan komplikasi mastoiditis yang menyebar ke otot leher bagian bawah. 4. Pilihan D: Quinsy o Alasan salah: Quinsy, atau abses peritonsilar, biasanya berhubungan dengan tonsilitis dan menyebabkan pembengkakan di sekitar amandel, bukan di leher lateral. 5.",
     "image": "images/feb24-p126-1.jpg"
   },
   {
@@ -893,12 +893,12 @@
       {
         "key": "E",
         "text": "Simmonds",
-        "note": "Alasan salah: Simmonds maneuver tidak relevan dalam konteks diagnosis BPPV atau keluhan vertigo yang dipicu oleh perubahan posisi kepala. Kesimpulan Jawaban yang benar adalah D: Dix-Hallpike, karena manuver ini digunakan untuk menegakkan diagnosis BPPV, yang s"
+        "note": "Alasan salah: Simmonds maneuver tidak relevan dalam konteks diagnosis BPPV atau keluhan vertigo yang dipicu oleh perubahan posisi kepala."
       }
     ],
     "answer": "C",
     "diagnosis": "Semont",
-    "explanation": "1. Pilihan A: Brandt-Daroff o Alasan salah: Brandt-Daroff maneuver adalah latihan posisi yang digunakan untuk mengurangi gejala BPPV, bukan untuk diagnosis. Manuver ini tidak spesifik untuk menegakkan diagnosis. 2. Pilihan B: Epley o Alasan salah: Epley maneuver adalah manuver terapi yang digunakan untuk mengobati BPPV dengan mengembalikan kristal di kanal telinga bagian dalam ke posisi yang benar, bukan sebagai manuver diagnostik. 3. Pilihan C: Semont o Alasan salah: Semont maneuver juga merupakan manuver terapi untuk mengatasi BPPV dan tidak digunakan sebagai alat diagnostik. 4. Pilihan D: Dix-Hallpike o Alasan benar: Dix-Hallpike adalah manuver diagnostik yang digunakan untuk mengidentifikasi BPPV dengan memicu gejala vertigo dan mengamati nystagmus. Ini adalah manuver yang paling sesuai untuk memastikan diagnosis dalam kasus ini. 5. Pilihan E: Simmonds o Alasan salah: Simmonds maneuv"
+    "explanation": "1. Pilihan A: Brandt-Daroff o Alasan salah: Brandt-Daroff maneuver adalah latihan posisi yang digunakan untuk mengurangi gejala BPPV, bukan untuk diagnosis. Manuver ini tidak spesifik untuk menegakkan diagnosis. 2. Pilihan B: Epley o Alasan salah: Epley maneuver adalah manuver terapi yang digunakan untuk mengobati BPPV dengan mengembalikan kristal di kanal telinga bagian dalam ke posisi yang benar, bukan sebagai manuver diagnostik. 3. Pilihan C: Semont o Alasan salah: Semont maneuver juga merupakan manuver terapi untuk mengatasi BPPV dan tidak digunakan sebagai alat diagnostik. 4. Pilihan D: Dix-Hallpike o Alasan benar: Dix-Hallpike adalah manuver diagnostik yang digunakan untuk mengidentifikasi BPPV dengan memicu gejala vertigo dan mengamati nystagmus. Ini adalah manuver yang paling sesuai untuk memastikan diagnosis dalam kasus ini. 5."
   },
   {
     "id": "tht-026",
@@ -909,7 +909,7 @@
       {
         "key": "A",
         "text": "Barotrauma",
-        "note": "Alasan salah: Barotrauma umumnya disebabkan oleh perubahan tekanan yang mendadak, seperti saat naik pesawat atau menyelam. Pada pemeriksaan telinga, barotrauma dapat menyebabkan ruptur pada gendang telinga atau penumpukan cairan di telinga tengah, tetapi tidak"
+        "note": "Alasan salah: Barotrauma umumnya disebabkan oleh perubahan tekanan yang mendadak, seperti saat naik pesawat atau menyelam."
       },
       {
         "key": "B",
@@ -929,12 +929,12 @@
       {
         "key": "E",
         "text": "Kolesteatoma",
-        "note": "Alasan salah: Kolesteatoma adalah massa yang berisi sel-sel epitel yang dapat tumbuh di telinga tengah atau mastoid. Walaupun bisa menyebabkan gangguan pendengaran, gambaran klinisnya biasanya berupa massa seperti polip atau granulasi, bukan bercak putih yang "
+        "note": "Alasan salah: Kolesteatoma adalah massa yang berisi sel-sel epitel yang dapat tumbuh di telinga tengah atau mastoid."
       }
     ],
     "answer": "B",
     "diagnosis": "Timpanoskelrosis",
-    "explanation": "1. Pilihan A: Barotrauma o Alasan salah: Barotrauma umumnya disebabkan oleh perubahan tekanan yang mendadak, seperti saat naik pesawat atau menyelam. Pada pemeriksaan telinga, barotrauma dapat menyebabkan ruptur pada gendang telinga atau penumpukan cairan di telinga tengah, tetapi tidak menunjukkan bercak putih seperti pada gambar. 2. Pilihan B: Timpanosklerosis o Alasan benar: Timpanosklerosis memiliki karakteristik bercak putih yang tebal di gendang telinga akibat sklerosis. Ini sesuai dengan gambaran pada foto yang ditampilkan. 3. Pilihan C: Miringitis o Alasan salah: Miringitis adalah peradangan pada membran timpani yang biasanya disertai dengan kemerahan dan edema. Tidak ada bercak putih tebal seperti yang terlihat pada gambar ini. 4. Pilihan D: Otosklerosis o Alasan salah: Otosklerosis adalah gangguan pada tulang stapes di telinga tengah, yang menyebabkan gangguan pendengaran kondu",
+    "explanation": "1. Pilihan A: Barotrauma o Alasan salah: Barotrauma umumnya disebabkan oleh perubahan tekanan yang mendadak, seperti saat naik pesawat atau menyelam. Pada pemeriksaan telinga, barotrauma dapat menyebabkan ruptur pada gendang telinga atau penumpukan cairan di telinga tengah, tetapi tidak menunjukkan bercak putih seperti pada gambar. 2. Pilihan B: Timpanosklerosis o Alasan benar: Timpanosklerosis memiliki karakteristik bercak putih yang tebal di gendang telinga akibat sklerosis. Ini sesuai dengan gambaran pada foto yang ditampilkan. 3. Pilihan C: Miringitis o Alasan salah: Miringitis adalah peradangan pada membran timpani yang biasanya disertai dengan kemerahan dan edema. Tidak ada bercak putih tebal seperti yang terlihat pada gambar ini. 4.",
     "image": "images/feb24-p127-1.jpg"
   },
   {
@@ -966,12 +966,12 @@
       {
         "key": "E",
         "text": "Amikasin PO",
-        "note": "Alasan salah: Amikasin adalah antibiotik aminoglikosida yang tidak diberikan secara oral dan bukan pilihan yang tepat untuk otitis media akut. Kesimpulan Jawaban yang benar adalah A: Amoksisilin PO, karena ini adalah antibiotik lini pertama yang direkomendasik"
+        "note": "Alasan salah: Amikasin adalah antibiotik aminoglikosida yang tidak diberikan secara oral dan bukan pilihan yang tepat untuk otitis media akut."
       }
     ],
     "answer": "A",
     "diagnosis": "Amoksisilin PO",
-    "explanation": "1. Pilihan A: Amoksisilin PO o Alasan benar: Amoksisilin adalah antibiotik pilihan pertama untuk otitis media akut, terutama pada anak-anak. Ini efektif untuk infeksi bakteri telinga tengah dan diberikan secara oral. 2. Pilihan B: Levofloksasin PO o Alasan salah: Levofloksasin adalah antibiotik fluoroquinolone, yang tidak direkomendasikan sebagai pengobatan awal untuk otitis media akut pada anak-anak karena risiko efek samping pada tulang dan sendi anak. 3. Pilihan C: Ofloksasin tetes telinga o Alasan salah: Tetes telinga ofloksasin digunakan untuk otitis eksterna atau pada pasien dengan perforasi membran timpani, bukan untuk otitis media akut dengan membran timpani yang masih utuh. 4. Pilihan D: Neomisin tetes telinga o Alasan salah: Neomisin tetes telinga juga digunakan untuk otitis eksterna dan tidak direkomendasikan untuk otitis media akut, terutama pada anak-anak. 5. Pilihan E: Amik"
+    "explanation": "1. Pilihan A: Amoksisilin PO o Alasan benar: Amoksisilin adalah antibiotik pilihan pertama untuk otitis media akut, terutama pada anak-anak. Ini efektif untuk infeksi bakteri telinga tengah dan diberikan secara oral. 2. Pilihan B: Levofloksasin PO o Alasan salah: Levofloksasin adalah antibiotik fluoroquinolone, yang tidak direkomendasikan sebagai pengobatan awal untuk otitis media akut pada anak-anak karena risiko efek samping pada tulang dan sendi anak. 3. Pilihan C: Ofloksasin tetes telinga o Alasan salah: Tetes telinga ofloksasin digunakan untuk otitis eksterna atau pada pasien dengan perforasi membran timpani, bukan untuk otitis media akut dengan membran timpani yang masih utuh. 4. Pilihan D: Neomisin tetes telinga o Alasan salah: Neomisin tetes telinga juga digunakan untuk otitis eksterna dan tidak direkomendasikan untuk otitis media akut, terutama pada anak-anak. 5."
   },
   {
     "id": "tht-028",
@@ -987,7 +987,7 @@
       {
         "key": "B",
         "text": "Labirinitis",
-        "note": "Alasan benar: Labirinitis adalah infeksi pada telinga dalam yang menyebabkan vertigo hebat, mual, dan muntah, yang sesuai dengan gejala pasien. Perforasi membran timpani dan riwayat keluarnya cairan berbau menunjukkan infeksi yang bisa menyebar ke telinga dala"
+        "note": "Alasan benar: Labirinitis adalah infeksi pada telinga dalam yang menyebabkan vertigo hebat, mual, dan muntah, yang sesuai dengan gejala pasien."
       },
       {
         "key": "C",
@@ -1002,12 +1002,12 @@
       {
         "key": "E",
         "text": "Abses Luc",
-        "note": "Alasan salah: Abses Luc adalah komplikasi yang jarang dari otitis media akut yang melibatkan pembentukan abses di jaringan lunak di sekitar mastoid. Namun, abses ini tidak menyebabkan vertigo. Kesimpulan Jawaban yang benar adalah B: Labirinitis, karena gejala "
+        "note": "Alasan salah: Abses Luc adalah komplikasi yang jarang dari otitis media akut yang melibatkan pembentukan abses di jaringan lunak di sekitar mastoid. Namun, abses ini tidak menyebabkan vertigo."
       }
     ],
     "answer": "B",
     "diagnosis": "Labirinitis",
-    "explanation": "1. Pilihan A: OMSK (Otitis Media Supuratif Kronis) o Alasan kurang tepat: OMSK memang bisa menyebabkan perforasi membran timpani dan keluarnya cairan dari telinga, tetapi OMSK biasanya tidak menyebabkan vertigo hebat seperti yang dialami pasien. 2. Pilihan B: Labirinitis o Alasan benar: Labirinitis adalah infeksi pada telinga dalam yang menyebabkan vertigo hebat, mual, dan muntah, yang sesuai dengan gejala pasien. Perforasi membran timpani dan riwayat keluarnya cairan berbau menunjukkan infeksi yang bisa menyebar ke telinga dalam. 3. Pilihan C: Mastoiditis o Alasan salah: Mastoiditis adalah infeksi tulang mastoid di belakang telinga. Meskipun dapat terjadi akibat infeksi telinga tengah, mastoiditis biasanya menyebabkan nyeri dan bengkak di area belakang telinga dan jarang menyebabkan vertigo. 4. Pilihan D: OMA stadium perforasi o Alasan salah: Otitis Media Akut (OMA) dengan perforasi bia"
+    "explanation": "1. Pilihan A: OMSK (Otitis Media Supuratif Kronis) o Alasan kurang tepat: OMSK memang bisa menyebabkan perforasi membran timpani dan keluarnya cairan dari telinga, tetapi OMSK biasanya tidak menyebabkan vertigo hebat seperti yang dialami pasien. 2. Pilihan B: Labirinitis o Alasan benar: Labirinitis adalah infeksi pada telinga dalam yang menyebabkan vertigo hebat, mual, dan muntah, yang sesuai dengan gejala pasien. Perforasi membran timpani dan riwayat keluarnya cairan berbau menunjukkan infeksi yang bisa menyebar ke telinga dalam. 3. Pilihan C: Mastoiditis o Alasan salah: Mastoiditis adalah infeksi tulang mastoid di belakang telinga. Meskipun dapat terjadi akibat infeksi telinga tengah, mastoiditis biasanya menyebabkan nyeri dan bengkak di area belakang telinga dan jarang menyebabkan vertigo. 4."
   },
   {
     "id": "tht-029",
@@ -1038,12 +1038,12 @@
       {
         "key": "E",
         "text": "ECMO",
-        "note": "Alasan salah: ECMO adalah metode yang kompleks dan umumnya digunakan untuk kondisi gagal napas atau gagal jantung yang tidak responsif terhadap perawatan standar. Ini bukan pilihan utama untuk obstruksi saluran napas akut. Kesimpulan Jawaban yang benar adalah "
+        "note": "Alasan salah: ECMO adalah metode yang kompleks dan umumnya digunakan untuk kondisi gagal napas atau gagal jantung yang tidak responsif terhadap perawatan standar. Ini bukan pilihan utama untuk obstruksi saluran napas akut."
       }
     ],
     "answer": "A",
     "diagnosis": "Trakeostomi",
-    "explanation": "1. Pilihan A: Trakeostomi o Alasan benar: Trakeostomi adalah tindakan yang paling efektif dalam kasus obstruksi saluran napas berat di area laring atau faring yang disebabkan oleh pembesaran tonsil dan pseudomembran. Tindakan ini memastikan jalan napas yang stabil. 2. Pilihan B: Intubasi o Alasan kurang tepat: Intubasi bisa sulit dilakukan pada pasien dengan obstruksi saluran napas atas yang parah, dan bisa memperburuk trauma pada jalan napas. Dalam kasus ini, trakeostomi lebih dianjurkan. 3. Pilihan C: Oksigenasi maksimal o Alasan salah: Meskipun oksigenasi penting, meningkatkan oksigen tanpa mengatasi obstruksi tidak akan memperbaiki saturasi oksigen yang rendah atau obstruksi saluran napas. 4. Pilihan D: Jackson Reese o Alasan salah: Jackson Reese adalah alat bantu napas untuk ventilasi pada bayi dan anak-anak, namun tidak cukup efektif untuk mengatasi obstruksi saluran napas berat di"
+    "explanation": "1. Pilihan A: Trakeostomi o Alasan benar: Trakeostomi adalah tindakan yang paling efektif dalam kasus obstruksi saluran napas berat di area laring atau faring yang disebabkan oleh pembesaran tonsil dan pseudomembran. Tindakan ini memastikan jalan napas yang stabil. 2. Pilihan B: Intubasi o Alasan kurang tepat: Intubasi bisa sulit dilakukan pada pasien dengan obstruksi saluran napas atas yang parah, dan bisa memperburuk trauma pada jalan napas. Dalam kasus ini, trakeostomi lebih dianjurkan. 3. Pilihan C: Oksigenasi maksimal o Alasan salah: Meskipun oksigenasi penting, meningkatkan oksigen tanpa mengatasi obstruksi tidak akan memperbaiki saturasi oksigen yang rendah atau obstruksi saluran napas. 4."
   },
   {
     "id": "tht-030",
@@ -1079,7 +1079,7 @@
     ],
     "answer": "E",
     "diagnosis": "Sinus preaurikularis terinfeksi Berdasarkan gambar dan deskripsi",
-    "explanation": "Berdasarkan gambar dan deskripsi klinis yang diberikan, pasien ini kemungkinan memiliki sinus preaurikularis terinfeksi. Analisis Klinis • Usia dan Lokasi: Pasien adalah anak berusia 8 tahun dengan bengkak, nyeri, dan keluarnya cairan kuning di depan telinga kanan. Lokasi dan riwayat keluarnya cairan mengarah ke sinus preaurikularis yang mengalami infeksi. • Riwayat Lubang di Depan Telinga: Sinus preaurikularis merupakan kelainan kongenital yang berupa lubang kecil atau saluran di depan telinga. Kelainan ini sering tidak menimbulkan gejala kecuali terjadi infeksi. • Keluhan saat Ini: Nyeri, bengkak, dan keluarnya cairan mengindikasikan adanya infeksi pada sinus preaurikularis tersebut, sehingga menimbulkan tanda peradangan lokal. Diagnosis E. Sinus preaurikularis terinfeksi adalah diagnosis yang paling tepat untuk kasus ini. Penjelasan Mengapa Jawaban E Tepat • Sinus preaurikularis merup"
+    "explanation": "Berdasarkan gambar dan deskripsi klinis yang diberikan, pasien ini kemungkinan memiliki sinus preaurikularis terinfeksi. Analisis Klinis • Usia dan Lokasi: Pasien adalah anak berusia 8 tahun dengan bengkak, nyeri, dan keluarnya cairan kuning di depan telinga kanan. Lokasi dan riwayat keluarnya cairan mengarah ke sinus preaurikularis yang mengalami infeksi. • Riwayat Lubang di Depan Telinga: Sinus preaurikularis merupakan kelainan kongenital yang berupa lubang kecil atau saluran di depan telinga. Kelainan ini sering tidak menimbulkan gejala kecuali terjadi infeksi. • Keluhan saat Ini: Nyeri, bengkak, dan keluarnya cairan mengindikasikan adanya infeksi pada sinus preaurikularis tersebut, sehingga menimbulkan tanda peradangan lokal. Diagnosis E. Sinus preaurikularis terinfeksi adalah diagnosis yang paling tepat untuk kasus ini."
   },
   {
     "id": "tht-031",
@@ -1115,7 +1115,7 @@
     ],
     "answer": "B",
     "diagnosis": "DPT",
-    "explanation": "Berdasarkan gejala dan tanda-tanda klinis yang muncul pada An. Antoine, diagnosis yang paling mungkin adalah difteri. Difteri adalah infeksi bakteri yang disebabkan oleh Corynebacterium diphtheriae, yang ditandai dengan demam tinggi, sulit menelan, pseudomembran pada tonsil dan faring, serta pembengkakan leher yang dapat menyebabkan \"bull neck\" akibat pembesaran jaringan limfatik dan inflamasi di leher. Imunisasi yang Dapat Mencegah Difteri Imunisasi yang dapat mencegah difteri adalah vaksin DPT (Difteri, Pertusis, Tetanus). Vaksin ini melindungi terhadap difteri serta dua penyakit lain, yaitu pertusis (batuk rejan) dan tetanus. Vaksin DPT diberikan sebagai bagian dari imunisasi dasar pada anak-anak untuk mencegah infeksi difteri, yang bisa sangat berbahaya dan berpotensi fatal. Jawaban yang Tepat B. DPT Penjelasan Mengapa Jawaban B Tepat • DPT mengandung komponen toksoid difteri yang me"
+    "explanation": "Berdasarkan gejala dan tanda-tanda klinis yang muncul pada An. Antoine, diagnosis yang paling mungkin adalah difteri. Difteri adalah infeksi bakteri yang disebabkan oleh Corynebacterium diphtheriae, yang ditandai dengan demam tinggi, sulit menelan, pseudomembran pada tonsil dan faring, serta pembengkakan leher yang dapat menyebabkan \"bull neck\" akibat pembesaran jaringan limfatik dan inflamasi di leher. Imunisasi yang Dapat Mencegah Difteri Imunisasi yang dapat mencegah difteri adalah vaksin DPT (Difteri, Pertusis, Tetanus). Vaksin ini melindungi terhadap difteri serta dua penyakit lain, yaitu pertusis (batuk rejan) dan tetanus. Vaksin DPT diberikan sebagai bagian dari imunisasi dasar pada anak-anak untuk mencegah infeksi difteri, yang bisa sangat berbahaya dan berpotensi fatal. Jawaban yang Tepat B."
   },
   {
     "id": "tht-032",
@@ -1151,7 +1151,7 @@
     ],
     "answer": "E",
     "diagnosis": "Antibiotik oral Berdasarkan gejala klinis dan gambar yang ditampi",
-    "explanation": "Berdasarkan gejala klinis dan gambar yang ditampilkan, pasien tampaknya mengalami otitis media akut dengan komplikasi mastoiditis. Ini ditunjukkan oleh adanya demam tinggi, nyeri telinga yang menjalar ke kepala, membran timpani yang menonjol (tanda adanya tekanan di dalam telinga tengah), dan pembengkakan di sekitar daerah telinga. Tata Laksana yang Tepat E. Antibiotik oral adalah tata laksana yang paling tepat untuk kasus ini, mengingat adanya infeksi bakteri yang mendasari otitis media akut, yang telah berkembang menjadi mastoiditis. Antibiotik oral atau intravena sering dibutuhkan untuk mengatasi infeksi pada telinga tengah dan mastoid. Penjelasan Mengapa Jawaban E Tepat • Otitis media akut, terutama yang mengalami komplikasi mastoiditis, umumnya disebabkan oleh bakteri (seperti Streptococcus pneumoniae atau Haemophilus influenzae), sehingga antibiotik sistemik (oral atau intravena) d",
+    "explanation": "Berdasarkan gejala klinis dan gambar yang ditampilkan, pasien tampaknya mengalami otitis media akut dengan komplikasi mastoiditis. Ini ditunjukkan oleh adanya demam tinggi, nyeri telinga yang menjalar ke kepala, membran timpani yang menonjol (tanda adanya tekanan di dalam telinga tengah), dan pembengkakan di sekitar daerah telinga. Tata Laksana yang Tepat E. Antibiotik oral adalah tata laksana yang paling tepat untuk kasus ini, mengingat adanya infeksi bakteri yang mendasari otitis media akut, yang telah berkembang menjadi mastoiditis. Antibiotik oral atau intravena sering dibutuhkan untuk mengatasi infeksi pada telinga tengah dan mastoid.",
     "image": "images/mei24-p118-0.jpg"
   },
   {
@@ -1188,7 +1188,7 @@
     ],
     "answer": "C",
     "diagnosis": "Antibiotik oral",
-    "explanation": "Kasus ini menunjukkan seorang anak dengan otitis media akut (OMA), ditandai dengan nyeri telinga, demam, penurunan nafsu makan, dan membran timpani yang terdorong ke depan disertai eritema. OMA adalah infeksi telinga tengah yang sering terjadi pada anak- anak dan umumnya disebabkan oleh bakteri seperti Streptococcus pneumoniae atau Haemophilus influenzae. Tata Laksana yang Tepat C. Antibiotik oral adalah pilihan tata laksana yang paling tepat untuk kasus ini. Antibiotik oral, seperti amoksisilin atau amoksisilin-klavulanat, adalah terapi lini pertama pada otitis media akut untuk mengatasi infeksi bakteri. Penjelasan Mengapa Jawaban C Tepat • Otitis media akut pada anak-anak dengan gejala nyeri telinga, demam, dan eritema pada membran timpani mengindikasikan adanya infeksi bakteri, yang memerlukan terapi antibiotik sistemik untuk mencegah komplikasi lebih lanjut. • Antibiotik oral direkom"
+    "explanation": "Kasus ini menunjukkan seorang anak dengan otitis media akut (OMA), ditandai dengan nyeri telinga, demam, penurunan nafsu makan, dan membran timpani yang terdorong ke depan disertai eritema. OMA adalah infeksi telinga tengah yang sering terjadi pada anak- anak dan umumnya disebabkan oleh bakteri seperti Streptococcus pneumoniae atau Haemophilus influenzae. Tata Laksana yang Tepat C. Antibiotik oral adalah pilihan tata laksana yang paling tepat untuk kasus ini. Antibiotik oral, seperti amoksisilin atau amoksisilin-klavulanat, adalah terapi lini pertama pada otitis media akut untuk mengatasi infeksi bakteri. Penjelasan Mengapa Jawaban C Tepat • Otitis media akut pada anak-anak dengan gejala nyeri telinga, demam, dan eritema pada membran timpani mengindikasikan adanya infeksi bakteri, yang memerlukan terapi antibiotik sistemik untuk mencegah komplikasi lebih lanjut."
   },
   {
     "id": "tht-034",
@@ -1224,7 +1224,7 @@
     ],
     "answer": "C",
     "diagnosis": "Hipertrofi adenoid",
-    "explanation": "Berdasarkan gejala klinis yang ditunjukkan oleh pasien, diagnosis yang paling tepat adalah C. Hipertrofi adenoid. Analisis Klinis Pasien menunjukkan beberapa tanda yang khas pada hipertrofi adenoid, termasuk: • Sering mengorok saat tidur: Ini adalah tanda umum pada anak-anak dengan hipertrofi adenoid karena obstruksi jalan napas. • Mulut terbuka dan kesulitan bernapas dari hidung: Anak-anak dengan hipertrofi adenoid sering bernapas melalui mulut karena obstruksi hidung. • Palatum dengan arkus tinggi dan gigi depan yang prominen: Hipertrofi adenoid yang kronis dapat menyebabkan perubahan struktur wajah, seperti palatum arkus tinggi dan protrusi gigi depan, sering disebut sebagai \"facies adenoid\". Penjelasan Mengapa Jawaban C Tepat • Hipertrofi adenoid menyebabkan obstruksi di area nasofaring, yang menghalangi pernapasan melalui hidung dan menyebabkan anak bernapas melalui mulut, mengorok,"
+    "explanation": "Berdasarkan gejala klinis yang ditunjukkan oleh pasien, diagnosis yang paling tepat adalah C. Hipertrofi adenoid. Analisis Klinis Pasien menunjukkan beberapa tanda yang khas pada hipertrofi adenoid, termasuk: • Sering mengorok saat tidur: Ini adalah tanda umum pada anak-anak dengan hipertrofi adenoid karena obstruksi jalan napas. • Mulut terbuka dan kesulitan bernapas dari hidung: Anak-anak dengan hipertrofi adenoid sering bernapas melalui mulut karena obstruksi hidung. • Palatum dengan arkus tinggi dan gigi depan yang prominen: Hipertrofi adenoid yang kronis dapat menyebabkan perubahan struktur wajah, seperti palatum arkus tinggi dan protrusi gigi depan, sering disebut sebagai \"facies adenoid\"."
   },
   {
     "id": "tht-035",
@@ -1260,7 +1260,7 @@
     ],
     "answer": "A",
     "diagnosis": "Memfokuskan mata pada objek jauh di depan",
-    "explanation": "Kasus ini menunjukkan bahwa pasien mengalami mabuk perjalanan (motion sickness), yang diperburuk oleh aktivitas seperti membaca buku atau bermain game di handphone selama perjalanan. Aktivitas ini menyebabkan perbedaan antara apa yang dilihat oleh mata dan apa yang dirasakan oleh tubuh, yang merupakan pemicu utama motion sickness. Terapi Non-farmakologi yang Paling Tepat A. Memfokuskan mata pada objek jauh di depan adalah pilihan yang paling tepat. Dengan memusatkan perhatian pada objek jauh di depan atau di luar kendaraan, tubuh dapat menyesuaikan antara informasi visual dan keseimbangan tubuh, mengurangi ketidakcocokan sensorik yang menyebabkan motion sickness. Penjelasan Mengapa Jawaban A Tepat • Menatap objek di kejauhan membantu mengurangi perbedaan antara sinyal visual yang diterima oleh mata dan perasaan gerakan yang dirasakan oleh tubuh, sehingga mengurangi gejala mabuk perjalana"
+    "explanation": "Kasus ini menunjukkan bahwa pasien mengalami mabuk perjalanan (motion sickness), yang diperburuk oleh aktivitas seperti membaca buku atau bermain game di handphone selama perjalanan. Aktivitas ini menyebabkan perbedaan antara apa yang dilihat oleh mata dan apa yang dirasakan oleh tubuh, yang merupakan pemicu utama motion sickness. Terapi Non-farmakologi yang Paling Tepat A. Memfokuskan mata pada objek jauh di depan adalah pilihan yang paling tepat. Dengan memusatkan perhatian pada objek jauh di depan atau di luar kendaraan, tubuh dapat menyesuaikan antara informasi visual dan keseimbangan tubuh, mengurangi ketidakcocokan sensorik yang menyebabkan motion sickness."
   },
   {
     "id": "tht-036",
@@ -1296,7 +1296,7 @@
     ],
     "answer": "A",
     "diagnosis": "Higroma kistik (jawaban ChatGPT)",
-    "explanation": "Berdasarkan deskripsi klinis yang diberikan, diagnosis yang paling mungkin adalah A. Higroma kistik. Analisis Klinis • Bengkak di leher sejak kecil dan membesar seiring waktu: Ini merupakan ciri khas higroma kistik (juga dikenal sebagai kista higroma atau kista limfangioma). Kondisi ini adalah malformasi kongenital dari sistem limfatik yang biasanya muncul di daerah leher atau kepala dan dapat membesar seiring pertumbuhan pasien. • Konsistensi lunak dan terdapat undulasi: Higroma kistik umumnya berisi cairan limfatik, sehingga terasa lunak dan menunjukkan undulasi (fluktuasi) pada pemeriksaan. • Warna kulit yang sama dengan jaringan sekitarnya: Higroma kistik sering tidak menyebabkan perubahan warna pada kulit, terutama jika tidak mengalami infeksi atau perdarahan. • Benjolan tidak naik saat pasien menjulurkan lidah: Ini menunjukkan bahwa benjolan tidak terikat pada struktur seperti kele"
+    "explanation": "Berdasarkan deskripsi klinis yang diberikan, diagnosis yang paling mungkin adalah A. Higroma kistik. Analisis Klinis • Bengkak di leher sejak kecil dan membesar seiring waktu: Ini merupakan ciri khas higroma kistik (juga dikenal sebagai kista higroma atau kista limfangioma). Kondisi ini adalah malformasi kongenital dari sistem limfatik yang biasanya muncul di daerah leher atau kepala dan dapat membesar seiring pertumbuhan pasien. • Konsistensi lunak dan terdapat undulasi: Higroma kistik umumnya berisi cairan limfatik, sehingga terasa lunak dan menunjukkan undulasi (fluktuasi) pada pemeriksaan. • Warna kulit yang sama dengan jaringan sekitarnya: Higroma kistik sering tidak menyebabkan perubahan warna pada kulit, terutama jika tidak mengalami infeksi atau perdarahan."
   },
   {
     "id": "tht-037",
@@ -1332,7 +1332,7 @@
     ],
     "answer": "C",
     "diagnosis": "Labirinitis",
-    "explanation": "Berdasarkan gejala yang dialami pasien, diagnosis yang paling mungkin adalah C. Labirinitis. Analisis Klinis Pasien mengalami: • Vertigo berputar selama beberapa hari yang tidak dipengaruhi gerakan kepala: Ini menunjukkan vertigo yang bersifat sentral atau berasal dari telinga dalam, bukan vertigo yang dipicu oleh perubahan posisi kepala seperti pada Benign Paroxysmal Positional Vertigo (BPPV). • Mual dan muntah: Ini adalah gejala yang sering muncul pada vertigo perifer yang intens, termasuk labirinitis. • Penurunan pendengaran pada telinga kanan: Penurunan pendengaran unilateral menunjukkan adanya keterlibatan koklea atau saraf pendengaran, yang khas pada labirinitis. • Riwayat infeksi saluran pernapasan atas satu minggu sebelumnya: Labirinitis sering terjadi setelah infeksi virus atau bakteri, dan riwayat batuk pilek bisa menjadi pemicu. Pada pemeriksaan fisik ditemukan membran timpani"
+    "explanation": "Berdasarkan gejala yang dialami pasien, diagnosis yang paling mungkin adalah C. Labirinitis. Analisis Klinis Pasien mengalami: • Vertigo berputar selama beberapa hari yang tidak dipengaruhi gerakan kepala: Ini menunjukkan vertigo yang bersifat sentral atau berasal dari telinga dalam, bukan vertigo yang dipicu oleh perubahan posisi kepala seperti pada Benign Paroxysmal Positional Vertigo (BPPV). • Mual dan muntah: Ini adalah gejala yang sering muncul pada vertigo perifer yang intens, termasuk labirinitis. • Penurunan pendengaran pada telinga kanan: Penurunan pendengaran unilateral menunjukkan adanya keterlibatan koklea atau saraf pendengaran, yang khas pada labirinitis. • Riwayat infeksi saluran pernapasan atas satu minggu sebelumnya: Labirinitis sering terjadi setelah infeksi virus atau bakteri, dan riwayat batuk pilek bisa menjadi pemicu."
   },
   {
     "id": "tht-038",
@@ -1368,7 +1368,7 @@
     ],
     "answer": "C",
     "diagnosis": "Lakukan manuver Epley",
-    "explanation": "Berdasarkan gejala yang dialami Ny. Annalise, yaitu vertigo berputar yang berlangsung singkat (sekitar 1 menit) dan dipicu oleh posisi kepala mendongak, diagnosis yang paling mungkin adalah Benign Paroxysmal Positional Vertigo (BPPV). Adanya nystagmus rotatoar dan hasil Dix-Hallpike positif semakin mendukung diagnosis ini. Tata Laksana Non-farmakologis yang Paling Tepat Pilihan yang paling tepat untuk tata laksana non-farmakologis pada kasus BPPV adalah C. Lakukan manuver Epley. Manuver ini bertujuan untuk memindahkan partikel kalsium karbonat (kanalolit) dari kanal semisirkular posterior ke utrikulus, sehingga mengurangi gejala vertigo. Penjelasan Mengapa Jawaban C Tepat • Manuver Epley adalah prosedur yang paling sering digunakan untuk menangani BPPV, khususnya BPPV pada kanal posterior. • Manuver ini efektif untuk mengurangi atau menghilangkan gejala pada pasien dengan BPPV dan memili"
+    "explanation": "Berdasarkan gejala yang dialami Ny. Annalise, yaitu vertigo berputar yang berlangsung singkat (sekitar 1 menit) dan dipicu oleh posisi kepala mendongak, diagnosis yang paling mungkin adalah Benign Paroxysmal Positional Vertigo (BPPV). Adanya nystagmus rotatoar dan hasil Dix-Hallpike positif semakin mendukung diagnosis ini. Tata Laksana Non-farmakologis yang Paling Tepat Pilihan yang paling tepat untuk tata laksana non-farmakologis pada kasus BPPV adalah C. Lakukan manuver Epley. Manuver ini bertujuan untuk memindahkan partikel kalsium karbonat (kanalolit) dari kanal semisirkular posterior ke utrikulus, sehingga mengurangi gejala vertigo. Penjelasan Mengapa Jawaban C Tepat • Manuver Epley adalah prosedur yang paling sering digunakan untuk menangani BPPV, khususnya BPPV pada kanal posterior."
   },
   {
     "id": "tht-039",
@@ -1404,7 +1404,7 @@
     ],
     "answer": "A",
     "diagnosis": "Tampon anterior (jawaban ChatGPT)",
-    "explanation": "Berdasarkan gejala yang dialami oleh An. Dominic dan hasil pemeriksaan fisik, pasien ini mengalami epistaksis anterior yang sulit berhenti meskipun sudah dilakukan tampon epinefrin. Dalam situasi ini, pendekatan tata laksana yang lebih lanjut diperlukan. Tata Laksana Awal yang Paling Tepat A. Tampon anterior adalah pilihan tata laksana awal yang paling tepat untuk kasus epistaksis anterior yang tidak berhenti dengan tekanan hidung atau tampon epinefrin. Tampon anterior dapat memberikan tekanan langsung pada area yang mengalami perdarahan di rongga hidung, khususnya pada pleksus Kiesselbach yang merupakan sumber umum epistaksis anterior pada anak-anak. Penjelasan Mengapa Jawaban A Tepat • Tampon anterior dilakukan dengan memasukkan tampon (umumnya berisi bahan hemostatik atau dioleskan epinefrin) ke dalam rongga hidung untuk menekan sumber perdarahan. • Tampon anterior biasanya efektif pa"
+    "explanation": "Berdasarkan gejala yang dialami oleh An. Dominic dan hasil pemeriksaan fisik, pasien ini mengalami epistaksis anterior yang sulit berhenti meskipun sudah dilakukan tampon epinefrin. Dalam situasi ini, pendekatan tata laksana yang lebih lanjut diperlukan. Tata Laksana Awal yang Paling Tepat A. Tampon anterior adalah pilihan tata laksana awal yang paling tepat untuk kasus epistaksis anterior yang tidak berhenti dengan tekanan hidung atau tampon epinefrin. Tampon anterior dapat memberikan tekanan langsung pada area yang mengalami perdarahan di rongga hidung, khususnya pada pleksus Kiesselbach yang merupakan sumber umum epistaksis anterior pada anak-anak. Penjelasan Mengapa Jawaban A Tepat • Tampon anterior dilakukan dengan memasukkan tampon (umumnya berisi bahan hemostatik atau dioleskan epinefrin) ke dalam rongga hidung untuk menekan sumber perdarahan."
   },
   {
     "id": "tht-040",
@@ -1440,7 +1440,7 @@
     ],
     "answer": "C",
     "diagnosis": "Menghentikan penggunaan obat semprot hidung dekongestan",
-    "explanation": "Kasus yang dialami oleh Tn. Kamden kemungkinan adalah rhinitis medicamentosa, yaitu kondisi hidung tersumbat yang disebabkan oleh penggunaan jangka panjang dekongestan nasal. Dekongestan nasal bekerja dengan menyempitkan pembuluh darah di hidung, tetapi jika digunakan dalam waktu lama (lebih dari 3-5 hari berturut-turut), dapat menyebabkan efek rebound yang memperparah hidung tersumbat ketika obat dihentikan atau bahkan saat masih digunakan. Edukasi Awal yang Paling Tepat C. Menghentikan penggunaan obat semprot hidung dekongestan adalah pilihan edukasi awal yang paling tepat. Pasien perlu dihentikan dari penggunaan dekongestan nasal agar hidung bisa pulih dari efek rebound dan kondisi tidak semakin parah. Penjelasan Mengapa Jawaban C Tepat • Menghentikan dekongestan nasal adalah langkah pertama untuk mengatasi rhinitis medicamentosa. Menghentikan obat mungkin akan memperparah hidung ters"
+    "explanation": "Kasus yang dialami oleh Tn. Kamden kemungkinan adalah rhinitis medicamentosa, yaitu kondisi hidung tersumbat yang disebabkan oleh penggunaan jangka panjang dekongestan nasal. Dekongestan nasal bekerja dengan menyempitkan pembuluh darah di hidung, tetapi jika digunakan dalam waktu lama (lebih dari 3-5 hari berturut-turut), dapat menyebabkan efek rebound yang memperparah hidung tersumbat ketika obat dihentikan atau bahkan saat masih digunakan. Edukasi Awal yang Paling Tepat C. Menghentikan penggunaan obat semprot hidung dekongestan adalah pilihan edukasi awal yang paling tepat. Pasien perlu dihentikan dari penggunaan dekongestan nasal agar hidung bisa pulih dari efek rebound dan kondisi tidak semakin parah. Penjelasan Mengapa Jawaban C Tepat • Menghentikan dekongestan nasal adalah langkah pertama untuk mengatasi rhinitis medicamentosa."
   },
   {
     "id": "tht-041",
@@ -1476,7 +1476,7 @@
     ],
     "answer": "D",
     "diagnosis": "Insisi drainase dan antibiotik",
-    "explanation": "Pada kasus Tn. Reuben, diagnosis yang paling mungkin adalah abses septum di hidung, yang ditandai dengan gejala hidung tersumbat, nyeri, demam, dan temuan fluktuasi di septum kiri pada pemeriksaan fisik. Tata Laksana yang Paling Tepat D. Insisi drainase dan antibiotik adalah pilihan tata laksana yang paling tepat untuk abses septum hidung. Abses septum merupakan kondisi yang memerlukan drainase untuk mengeluarkan pus dan mengurangi tekanan, diikuti dengan antibiotik untuk mengatasi infeksi bakteri. Penjelasan Mengapa Jawaban D Tepat • Insisi dan drainase diperlukan karena abses septum adalah infeksi yang tertutup dan terakumulasi di septum hidung. Tanpa drainase, infeksi bisa menyebar dan menyebabkan komplikasi yang lebih serius. • Antibiotik diberikan setelah drainase untuk mengontrol infeksi yang mungkin disebabkan oleh bakteri seperti Staphylococcus aureus atau Streptococcus. Analisis"
+    "explanation": "Pada kasus Tn. Reuben, diagnosis yang paling mungkin adalah abses septum di hidung, yang ditandai dengan gejala hidung tersumbat, nyeri, demam, dan temuan fluktuasi di septum kiri pada pemeriksaan fisik. Tata Laksana yang Paling Tepat D. Insisi drainase dan antibiotik adalah pilihan tata laksana yang paling tepat untuk abses septum hidung. Abses septum merupakan kondisi yang memerlukan drainase untuk mengeluarkan pus dan mengurangi tekanan, diikuti dengan antibiotik untuk mengatasi infeksi bakteri. Penjelasan Mengapa Jawaban D Tepat • Insisi dan drainase diperlukan karena abses septum adalah infeksi yang tertutup dan terakumulasi di septum hidung. Tanpa drainase, infeksi bisa menyebar dan menyebabkan komplikasi yang lebih serius. • Antibiotik diberikan setelah drainase untuk mengontrol infeksi yang mungkin disebabkan oleh bakteri seperti Staphylococcus aureus atau Streptococcus."
   },
   {
     "id": "tht-042",
@@ -1507,12 +1507,12 @@
       {
         "key": "E",
         "text": "Kortikosteroid intranasal",
-        "note": "Tepat: Pasien menunjukkan gambaran rinitis vasomotor, ditandai dengan hidung tersumbat bergantian yang dipicu oleh udara dingin, asap rokok, dan perubahan posisi. Bersin dan gatal tidak ditemukan, kemudian riwayat atopi tidak a"
+        "note": "Tepat: Pasien menunjukkan gambaran rinitis vasomotor, ditandai dengan hidung tersumbat bergantian yang dipicu oleh udara dingin, asap rokok, dan perubahan posisi."
       }
     ],
     "answer": "E",
     "diagnosis": "Kortikosteroid intranasal",
-    "explanation": "Pasien menunjukkan gambaran rinitis vasomotor, ditandai dengan hidung tersumbat bergantian yang dipicu oleh udara dingin, asap rokok, dan perubahan posisi. Bersin dan gatal tidak ditemukan, kemudian riwayat atopi tidak ada dan skin prick test negatif, sehingga rinitis alergi dapat disingkirkan. Selain itu, konka inferior tampak merah gelap, berbeda dengan konka livid pada rinitis alergi. Rinitis vasomotor terjadi akibat ketidakseimbangan saraf otonom pada mukosa hidung, tanpa keterlibatan IgE. Aktivitas parasimpatis menjadi lebih dominan sehingga pembuluh darah konka mengalami vasodilatasi dan kelenjar mukosa menghasilkan sekret lebih banyak. Akibatnya, hidung tersumbat mudah timbul oleh rangsangan nonspesifik dan dapat berpindah sisi mengikuti posisi tubuh. Tata laksana awal rinitis vasomotor adalah menghindari faktor pencetus, kemudian diikuti terapi medikamentosa. Kortikosteroid intranasal merupakan lini pertama karena dapat menguran"
+    "explanation": "Pasien menunjukkan gambaran rinitis vasomotor, ditandai dengan hidung tersumbat bergantian yang dipicu oleh udara dingin, asap rokok, dan perubahan posisi. Bersin dan gatal tidak ditemukan, kemudian riwayat atopi tidak ada dan skin prick test negatif, sehingga rinitis alergi dapat disingkirkan. Selain itu, konka inferior tampak merah gelap, berbeda dengan konka livid pada rinitis alergi. Rinitis vasomotor terjadi akibat ketidakseimbangan saraf otonom pada mukosa hidung, tanpa keterlibatan IgE. Aktivitas parasimpatis menjadi lebih dominan sehingga pembuluh darah konka mengalami vasodilatasi dan kelenjar mukosa menghasilkan sekret lebih banyak. Akibatnya, hidung tersumbat mudah timbul oleh rangsangan nonspesifik dan dapat berpindah sisi mengikuti posisi tubuh. Tata laksana awal rinitis vasomotor adalah menghindari faktor pencetus, kemudian diikuti terapi medikamentosa."
   },
   {
     "id": "tht-043",
@@ -1523,7 +1523,7 @@
       {
         "key": "A",
         "text": "Menekan cuping hidung selama 10 sampai 15 menit dengan posisi kepala menunduk",
-        "note": "Tepat: Pasien menunjukkan gambaran epistaksis anterior, ditandai dengan darah yang keluar dari lubang hidung depan tanpa aliran ke tenggorok dan sumber perdarahan di septum nasi anterior. Riwayat mengorek hidung pada anak merup"
+        "note": "Tepat: Pasien menunjukkan gambaran epistaksis anterior, ditandai dengan darah yang keluar dari lubang hidung depan tanpa aliran ke tenggorok dan sumber perdarahan di septum nasi anterior."
       },
       {
         "key": "B",
@@ -1548,7 +1548,7 @@
     ],
     "answer": "A",
     "diagnosis": "Menekan cuping hidung selama 10 sampai 15 menit dengan posisi kep",
-    "explanation": "Pasien menunjukkan gambaran epistaksis anterior, ditandai dengan darah yang keluar dari lubang hidung depan tanpa aliran ke tenggorok dan sumber perdarahan di septum nasi anterior. Riwayat mengorek hidung pada anak merupakan pencetus yang paling sering. Sumber perdarahan epistaksis anterior adalah pleksus Kiesselbach di area Little pada septum anterior. Pleksus ini merupakan anastomosis beberapa cabang arteri yang terletak dangkal di bawah mukosa tipis sehingga mudah robek akibat trauma ringan. Sebaliknya, epistaksis posterior berasal dari arteri sfenopalatina, darahnya mengalir ke nasofaring, dan lebih sering terjadi pada usia lanjut dengan hipertensi. Sesuai panduan praktik klinis dokter di layanan primer, tindakan awal adalah menekan cuping hidung ke arah septum selama 10 sampai 15 menit dengan pasien duduk dan kepala menunduk. Penekanan ini langsung mengenai lokasi pleksus, sedangkan posisi menunduk mencegah darah tertelan atau tera"
+    "explanation": "Pasien menunjukkan gambaran epistaksis anterior, ditandai dengan darah yang keluar dari lubang hidung depan tanpa aliran ke tenggorok dan sumber perdarahan di septum nasi anterior. Riwayat mengorek hidung pada anak merupakan pencetus yang paling sering. Sumber perdarahan epistaksis anterior adalah pleksus Kiesselbach di area Little pada septum anterior. Pleksus ini merupakan anastomosis beberapa cabang arteri yang terletak dangkal di bawah mukosa tipis sehingga mudah robek akibat trauma ringan. Sebaliknya, epistaksis posterior berasal dari arteri sfenopalatina, darahnya mengalir ke nasofaring, dan lebih sering terjadi pada usia lanjut dengan hipertensi. Sesuai panduan praktik klinis dokter di layanan primer, tindakan awal adalah menekan cuping hidung ke arah septum selama 10 sampai 15 menit dengan pasien duduk dan kepala menunduk."
   },
   {
     "id": "tht-044",
@@ -1564,12 +1564,12 @@
       {
         "key": "B",
         "text": "Otitis eksterna maligna",
-        "note": "Pilihan ini terjadi pada pasien usia lanjut dengan diabetes melitus atau imunokompromais. Gambaran khasnya adalah otalgia hebat terutama malam hari, jaringan granulasi di dasar liang telinga, dan dapat disertai paresis nervus fasialis akibat perluasan ke tulan"
+        "note": "Pilihan ini terjadi pada pasien usia lanjut dengan diabetes melitus atau imunokompromais."
       },
       {
         "key": "C",
         "text": "Otitis eksterna difus",
-        "note": "Tepat: Pasien menunjukkan gambaran otitis eksterna difus atau swimmer's ear. Adanya hiperemis dan edema yang merata di seluruh kulit liang telinga pada pasien yang sering berenang mengarah ke diagnosis ini. Nyeri tekan tragus d"
+        "note": "Tepat: Pasien menunjukkan gambaran otitis eksterna difus atau swimmer's ear. Adanya hiperemis dan edema yang merata di seluruh kulit liang telinga pada pasien yang sering berenang mengarah ke diagnosis ini."
       },
       {
         "key": "D",
@@ -1584,7 +1584,7 @@
     ],
     "answer": "C",
     "diagnosis": "Otitis eksterna difus",
-    "explanation": "Pasien menunjukkan gambaran otitis eksterna difus atau swimmer's ear. Adanya hiperemis dan edema yang merata di seluruh kulit liang telinga pada pasien yang sering berenang mengarah ke diagnosis ini. Nyeri tekan tragus dan nyeri tarik aurikula menandakan proses inflamasi berada di telinga luar. Paparan air berulang mengikis lapisan serumen dan menaikkan pH liang telinga yang normalnya asam. Akibatnya kulit mengalami maserasi dan mudah diinvasi bakteri, terutama Pseudomonas aeruginosa. Infeksi mengenai kulit 2/3 dalam liang telinga secara merata, maka edema bersifat difus dan lumen menyempit. Pembeda utama dengan otitis eksterna sirkumskripta adalah luas lesi, yaitu merata di seluruh liang telinga dan bukan satu benjolan terlokalisasi. Membran timpani yang sulit dievaluasi pada kasus ini merupakan akibat dari penyempitan lumen, bukan tanda kelainan telinga tengah. Tata laksana berupa pembersihan liang telinga, pemasangan tampon bila lume"
+    "explanation": "Pasien menunjukkan gambaran otitis eksterna difus atau swimmer's ear. Adanya hiperemis dan edema yang merata di seluruh kulit liang telinga pada pasien yang sering berenang mengarah ke diagnosis ini. Nyeri tekan tragus dan nyeri tarik aurikula menandakan proses inflamasi berada di telinga luar. Paparan air berulang mengikis lapisan serumen dan menaikkan pH liang telinga yang normalnya asam. Akibatnya kulit mengalami maserasi dan mudah diinvasi bakteri, terutama Pseudomonas aeruginosa. Infeksi mengenai kulit 2/3 dalam liang telinga secara merata, maka edema bersifat difus dan lumen menyempit. Pembeda utama dengan otitis eksterna sirkumskripta adalah luas lesi, yaitu merata di seluruh liang telinga dan bukan satu benjolan terlokalisasi. Membran timpani yang sulit dievaluasi pada kasus ini merupakan akibat dari penyempitan lumen, bukan tanda kelainan telinga tengah."
   },
   {
     "id": "tht-045",
@@ -1615,7 +1615,7 @@
       {
         "key": "E",
         "text": "Bronkiolitis",
-        "note": "Tepat: Pasien menunjukkan gambaran bronkiolitis, ditandai dengan episode wheezing pertama pada bayi usia di bawah 2 tahun yang didahului gejala infeksi saluran napas atas. Tanda distres napas dengan ekspirasi memanjang, wheezin"
+        "note": "Tepat: Pasien menunjukkan gambaran bronkiolitis, ditandai dengan episode wheezing pertama pada bayi usia di bawah 2 tahun yang didahului gejala infeksi saluran napas atas."
       }
     ],
     "answer": "E",
@@ -1641,7 +1641,7 @@
       {
         "key": "C",
         "text": "Tindakan tidak dibenarkan karena berada di luar kewenangan klinis yang diberikan RS",
-        "note": "Tepat: Kasus ini menunjukkan gambaran tindakan medis di luar kewenangan klinis, karena injeksi botulinum toxin tidak tercantum dalam rincian kewenangan klinis dokter tersebut. Oleh karena itu, tindakan ini tidak dibenarkan mesk"
+        "note": "Tepat: Kasus ini menunjukkan gambaran tindakan medis di luar kewenangan klinis, karena injeksi botulinum toxin tidak tercantum dalam rincian kewenangan klinis dokter tersebut."
       },
       {
         "key": "D",
@@ -1656,7 +1656,7 @@
     ],
     "answer": "C",
     "diagnosis": "Tindakan tidak dibenarkan karena berada di luar kewenangan klinis",
-    "explanation": "Kasus ini menunjukkan gambaran tindakan medis di luar kewenangan klinis, karena injeksi botulinum toxin tidak tercantum dalam rincian kewenangan klinis dokter tersebut. Oleh karena itu, tindakan ini tidak dibenarkan meskipun dokter sudah memiliki sertifikat pelatihan, sehingga komite medik berhak memanggil dokter tersebut. Kompetensi dan kewenangan merupakan dua hal yang berbeda dalam sistem tata kelola klinis RS. Sertifikat pelatihan hanya membuktikan kompetensi, kemudian kompetensi tersebut harus dinilai melalui proses kredensial oleh komite medik. Berdasarkan rekomendasi komite medik, direktur RS kemudian menerbitkan surat penugasan klinis yang memuat rincian kewenangan klinis, sehingga setiap staf medis hanya dapat melakukan tindakan yang tercantum di dalamnya. Dokter yang memperoleh keterampilan baru seharusnya mengajukan penambahan kewenangan klinis terlebih dahulu sebelum melakukan tindakan tersebut di RS. Selain itu, pelanggaran"
+    "explanation": "Kasus ini menunjukkan gambaran tindakan medis di luar kewenangan klinis, karena injeksi botulinum toxin tidak tercantum dalam rincian kewenangan klinis dokter tersebut. Oleh karena itu, tindakan ini tidak dibenarkan meskipun dokter sudah memiliki sertifikat pelatihan, sehingga komite medik berhak memanggil dokter tersebut. Kompetensi dan kewenangan merupakan dua hal yang berbeda dalam sistem tata kelola klinis RS. Sertifikat pelatihan hanya membuktikan kompetensi, kemudian kompetensi tersebut harus dinilai melalui proses kredensial oleh komite medik. Berdasarkan rekomendasi komite medik, direktur RS kemudian menerbitkan surat penugasan klinis yang memuat rincian kewenangan klinis, sehingga setiap staf medis hanya dapat melakukan tindakan yang tercantum di dalamnya. Dokter yang memperoleh keterampilan baru seharusnya mengajukan penambahan kewenangan klinis terlebih dahulu sebelum melakukan tindakan tersebut di RS."
   },
   {
     "id": "tht-047",
@@ -1687,12 +1687,12 @@
       {
         "key": "E",
         "text": "90%",
-        "note": "Tepat: Penelitian ini menunjukkan sensitivitas OAE sebesar 90%, yaitu 45 bayi dengan OAE refer dari total 50 bayi yang terbukti mengalami gangguan pendengaran menurut BERA. Sensitivitas adalah kemampuan suatu uji untuk memberik"
+        "note": "Tepat: Penelitian ini menunjukkan sensitivitas OAE sebesar 90%, yaitu 45 bayi dengan OAE refer dari total 50 bayi yang terbukti mengalami gangguan pendengaran menurut BERA."
       }
     ],
     "answer": "E",
     "diagnosis": "90%",
-    "explanation": "Penelitian ini menunjukkan sensitivitas OAE sebesar 90%, yaitu 45 bayi dengan OAE refer dari total 50 bayi yang terbukti mengalami gangguan pendengaran menurut BERA. Sensitivitas adalah kemampuan suatu uji untuk memberikan hasil positif pada kelompok yang sakit. Rumusnya adalah a/(a+c), sehingga penyebutnya selalu jumlah subjek sakit menurut gold standard. Data penelitian dapat disusun ke dalam tabel 2x2 dengan gold standard sebagai kolom: • Sel a atau positif benar berisi 45 bayi, yaitu OAE refer dengan BERA abnormal. • Sel b atau positif palsu berisi 40 bayi, yaitu OAE refer dengan BERA normal. • Sel c atau negatif palsu berisi 5 bayi, yaitu OAE pass dengan BERA abnormal. • Sel d atau negatif benar berisi 10 bayi, yaitu OAE pass dengan BERA normal. Sensitivitas dan spesifisitas dibaca secara vertikal mengikuti kolom gold standard, sedangkan nilai duga dibaca secara horizontal mengikuti baris hasil uji. Sensitivitas yang tinggi membuat"
+    "explanation": "Penelitian ini menunjukkan sensitivitas OAE sebesar 90%, yaitu 45 bayi dengan OAE refer dari total 50 bayi yang terbukti mengalami gangguan pendengaran menurut BERA. Sensitivitas adalah kemampuan suatu uji untuk memberikan hasil positif pada kelompok yang sakit. Rumusnya adalah a/(a+c), sehingga penyebutnya selalu jumlah subjek sakit menurut gold standard. Data penelitian dapat disusun ke dalam tabel 2x2 dengan gold standard sebagai kolom: • Sel a atau positif benar berisi 45 bayi, yaitu OAE refer dengan BERA abnormal. • Sel b atau positif palsu berisi 40 bayi, yaitu OAE refer dengan BERA normal. • Sel c atau negatif palsu berisi 5 bayi, yaitu OAE pass dengan BERA abnormal. • Sel d atau negatif benar berisi 10 bayi, yaitu OAE pass dengan BERA normal. Sensitivitas dan spesifisitas dibaca secara vertikal mengikuti kolom gold standard, sedangkan nilai duga dibaca secara horizontal mengikuti baris hasil uji."
   },
   {
     "id": "tht-048",
@@ -1713,7 +1713,7 @@
       {
         "key": "C",
         "text": "Menggunakan masker saat berada di dekat pasien",
-        "note": "Tepat: Pasien menunjukkan gambaran campak, ditandai dengan demam, batuk, pilek, dan konjungtivitis yang diikuti ruam makulopapular dengan penyebaran dari belakang telinga ke seluruh tubuh. Adanya Koplik spot dan teman sekelas d"
+        "note": "Tepat: Pasien menunjukkan gambaran campak, ditandai dengan demam, batuk, pilek, dan konjungtivitis yang diikuti ruam makulopapular dengan penyebaran dari belakang telinga ke seluruh tubuh."
       },
       {
         "key": "D",
@@ -1744,7 +1744,7 @@
       {
         "key": "B",
         "text": "Rinitis alergi persisten sedang-berat",
-        "note": "Tepat: Pasien menunjukkan gambaran rinitis alergi persisten sedang-berat, ditandai dengan rinore encer, hidung tersumbat, bersin berulang, dan hidung gatal yang dipicu oleh debu rumah. Diagnosis ini kemudian diperkuat oleh riwa"
+        "note": "Tepat: Pasien menunjukkan gambaran rinitis alergi persisten sedang-berat, ditandai dengan rinore encer, hidung tersumbat, bersin berulang, dan hidung gatal yang dipicu oleh debu rumah."
       },
       {
         "key": "C",
@@ -1764,7 +1764,7 @@
     ],
     "answer": "B",
     "diagnosis": "Rinitis alergi persisten sedang-berat",
-    "explanation": "Pasien menunjukkan gambaran rinitis alergi persisten sedang-berat, ditandai dengan rinore encer, hidung tersumbat, bersin berulang, dan hidung gatal yang dipicu oleh debu rumah. Diagnosis ini kemudian diperkuat oleh riwayat atopi pada keluarga serta temuan konka inferior yang edema dan livid dengan sekret serosa. Rinitis alergi merupakan reaksi hipersensitivitas tipe I yang diperantarai oleh IgE. Pajanan ulang alergen menyebabkan degranulasi sel mast dan pelepasan histamin, sehingga pada fase cepat timbul bersin, gatal, dan rinore. Kemudian pada fase lambat terjadi infiltrasi eosinofil dan edema mukosa, sehingga hidung tersumbat menetap dan konka tampak livid. Klasifikasi ARIA membagi rinitis alergi berdasarkan lama dan beratnya gejala. Gejala disebut persisten bila muncul lebih dari 4 hari per minggu dan berlangsung lebih dari 4 minggu, sedangkan intermiten bila salah satu batas tersebut tidak terpenuhi. Selain itu, derajat sedang-bera"
+    "explanation": "Pasien menunjukkan gambaran rinitis alergi persisten sedang-berat, ditandai dengan rinore encer, hidung tersumbat, bersin berulang, dan hidung gatal yang dipicu oleh debu rumah. Diagnosis ini kemudian diperkuat oleh riwayat atopi pada keluarga serta temuan konka inferior yang edema dan livid dengan sekret serosa. Rinitis alergi merupakan reaksi hipersensitivitas tipe I yang diperantarai oleh IgE. Pajanan ulang alergen menyebabkan degranulasi sel mast dan pelepasan histamin, sehingga pada fase cepat timbul bersin, gatal, dan rinore. Kemudian pada fase lambat terjadi infiltrasi eosinofil dan edema mukosa, sehingga hidung tersumbat menetap dan konka tampak livid. Klasifikasi ARIA membagi rinitis alergi berdasarkan lama dan beratnya gejala. Gejala disebut persisten bila muncul lebih dari 4 hari per minggu dan berlangsung lebih dari 4 minggu, sedangkan intermiten bila salah satu batas tersebut tidak terpenuhi."
   },
   {
     "id": "tht-050",
@@ -1795,7 +1795,7 @@
       {
         "key": "E",
         "text": "Parasetamol dan terapi simtomatik",
-        "note": "Tepat: Pasien menunjukkan gambaran tonsilofaringitis akut viral. Adanya batuk dan pilek dengan sekret serous, tonsil tanpa detritus, dan tanpa limfadenopati leher mengarah ke diagnosis ini. Virus seperti rhinovirus dan adenovir"
+        "note": "Tepat: Pasien menunjukkan gambaran tonsilofaringitis akut viral. Adanya batuk dan pilek dengan sekret serous, tonsil tanpa detritus, dan tanpa limfadenopati leher mengarah ke diagnosis ini."
       }
     ],
     "answer": "E",

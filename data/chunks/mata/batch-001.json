@@ -69,7 +69,7 @@
     ],
     "answer": "C",
     "diagnosis": "Uveitis anterior",
-    "explanation": "Pasien pada kasus ini kemungkinan mengalami uveitis anterior. Uveitis dapat dibagi menjadi 4 jenis, yaitu uveitis anterior yang mengenai bagian bilik mata depan, uveitis intermedia yang mengenai vitreus, uveitis posterior yang mengenai retina / koroid, serta panuveitis yang mengenai seluruh ruang dan lapisan tersebut. Uveitis anterior menyebabkan gejala yang sangat beragam, dimulai dari asimptomatik hingga nyeri mata hebat. Keluhan juga dapat disertai fotofobia, mata merah, dan visus yang kabur. Tanda dari uveitis anterior antara lain ditemukan cell and flare, hipopion, keratic precipitate, nodul iris, miosis, serta sinekia posterior dan/atau anterior. Referensi: Basic and Clinical Science Course, AAO"
+    "explanation": "Pasien pada kasus ini kemungkinan mengalami uveitis anterior. Uveitis dapat dibagi menjadi 4 jenis, yaitu uveitis anterior yang mengenai bagian bilik mata depan, uveitis intermedia yang mengenai vitreus, uveitis posterior yang mengenai retina / koroid, serta panuveitis yang mengenai seluruh ruang dan lapisan tersebut. Uveitis anterior menyebabkan gejala yang sangat beragam, dimulai dari asimptomatik hingga nyeri mata hebat. Keluhan juga dapat disertai fotofobia, mata merah, dan visus yang kabur. Tanda dari uveitis anterior antara lain ditemukan cell and flare, hipopion, keratic precipitate, nodul iris, miosis, serta sinekia posterior dan/atau anterior."
   },
   {
     "id": "mat-003",
@@ -105,7 +105,7 @@
     ],
     "answer": "D",
     "diagnosis": "Anisometropia",
-    "explanation": "Anisometropia merupakan keadaan dimana terjadi perbedaan koreksi antara mata kiri dengan mata kanan. Keadaan ini dapat menyebabkan ambliopia. Ambang batas perbedaan yang dapat menyebabkan ambliopia antara lain:"
+    "explanation": "Anisometropia merupakan keadaan dimana terjadi perbedaan koreksi antara mata kiri dengan mata kanan. Keadaan ini dapat menyebabkan ambliopia."
   },
   {
     "id": "mat-004",
@@ -389,12 +389,12 @@
       {
         "key": "E",
         "text": "Glaukoma kongenital",
-        "note": "Alasan salah: Glaukoma kongenital biasanya menunjukkan tanda-tanda seperti pembesaran kornea, peningkatan tekanan intraokular, dan tidak disertai fibrosis retina. Kesimpulan Jawaban yang benar adalah D: Retinopati prematur, karena bayi lahir prematur dengan be"
+        "note": "Alasan salah: Glaukoma kongenital biasanya menunjukkan tanda-tanda seperti pembesaran kornea, peningkatan tekanan intraokular, dan tidak disertai fibrosis retina."
       }
     ],
     "answer": "D",
     "diagnosis": "Retinopati prematur",
-    "explanation": "1. Pilihan A: Retinopati toksoplasma o Alasan salah: Retinopati toksoplasma biasanya disebabkan oleh infeksi parasit dan menunjukkan tanda-tanda seperti lesi pada retina dengan peradangan yang berbeda dari fibrosis yang dilihat pada ROP. 2. Pilihan B: Katarak kongenital o Alasan salah: Katarak kongenital menyebabkan kekeruhan pada lensa mata, tetapi tidak akan menunjukkan retina keabuan atau permukaan yang tidak rata pada funduskopi. 3. Pilihan C: Retinopati rubella o Alasan salah: Retinopati rubella juga dapat menyebabkan kelainan pada retina, tetapi biasanya disertai dengan tanda-tanda rubella kongenital lainnya, seperti mikrosefali atau gangguan pendengaran. 4. Pilihan D: Retinopati prematur o Alasan benar: Retinopati prematur sesuai dengan kondisi bayi prematur yang lahir dengan berat badan rendah dan gambaran funduskopi yang menunjukkan retina keabuan, permukaan tidak rata, serta fi"
+    "explanation": "1. Pilihan A: Retinopati toksoplasma o Alasan salah: Retinopati toksoplasma biasanya disebabkan oleh infeksi parasit dan menunjukkan tanda-tanda seperti lesi pada retina dengan peradangan yang berbeda dari fibrosis yang dilihat pada ROP. 2. Pilihan B: Katarak kongenital o Alasan salah: Katarak kongenital menyebabkan kekeruhan pada lensa mata, tetapi tidak akan menunjukkan retina keabuan atau permukaan yang tidak rata pada funduskopi. 3. Pilihan C: Retinopati rubella o Alasan salah: Retinopati rubella juga dapat menyebabkan kelainan pada retina, tetapi biasanya disertai dengan tanda-tanda rubella kongenital lainnya, seperti mikrosefali atau gangguan pendengaran. 4."
   },
   {
     "id": "mat-012",
@@ -410,7 +410,7 @@
       {
         "key": "B",
         "text": "Glaukoma fakomorfik",
-        "note": "Alasan kurang tepat: Glaukoma fakomorfik juga bisa menyebabkan peningkatan tekanan intraokular tetapi biasanya disebabkan oleh lensa yang mengalami perubahan bentuk (seperti katarak lanjut). Namun, gejala glaukoma akut lebih cocok untuk kondisi yang mendadak s"
+        "note": "Alasan kurang tepat: Glaukoma fakomorfik juga bisa menyebabkan peningkatan tekanan intraokular tetapi biasanya disebabkan oleh lensa yang mengalami perubahan bentuk (seperti katarak lanjut)."
       },
       {
         "key": "C",
@@ -425,12 +425,12 @@
       {
         "key": "E",
         "text": "Open-angle glaucoma",
-        "note": "Alasan salah: Open-angle glaucoma biasanya tidak menyebabkan gejala akut seperti nyeri dan mata merah, melainkan berkembang secara perlahan dengan kehilangan penglihatan perifer. Kesimpulan Jawaban yang benar adalah C: Glaukoma akut, karena gejala yang dialami"
+        "note": "Alasan salah: Open-angle glaucoma biasanya tidak menyebabkan gejala akut seperti nyeri dan mata merah, melainkan berkembang secara perlahan dengan kehilangan penglihatan perifer."
       }
     ],
     "answer": "C",
     "diagnosis": "Glaukoma akut",
-    "explanation": "1. Pilihan A: Katarak senilis o Alasan salah: Katarak senilis menyebabkan penglihatan kabur dan sensitivitas terhadap cahaya tetapi tidak menyebabkan nyeri kepala atau mata merah akut. 2. Pilihan B: Glaukoma fakomorfik o Alasan kurang tepat: Glaukoma fakomorfik juga bisa menyebabkan peningkatan tekanan intraokular tetapi biasanya disebabkan oleh lensa yang mengalami perubahan bentuk (seperti katarak lanjut). Namun, gejala glaukoma akut lebih cocok untuk kondisi yang mendadak seperti glaukoma sudut tertutup akut. 3. Pilihan C: Glaukoma akut o Alasan benar: Glaukoma akut sesuai dengan gejala yang dialami Ny. Toaster, yaitu nyeri kepala, mata merah, dan penglihatan dengan halos atau pelangi di sekitar cahaya. 4. Pilihan D: Glaukoma kronis o Alasan salah: Glaukoma kronis (seperti open-angle glaucoma) biasanya bersifat asimptomatik pada tahap awal dan berkembang secara perlahan tanpa nyeri at"
+    "explanation": "1. Pilihan A: Katarak senilis o Alasan salah: Katarak senilis menyebabkan penglihatan kabur dan sensitivitas terhadap cahaya tetapi tidak menyebabkan nyeri kepala atau mata merah akut. 2. Pilihan B: Glaukoma fakomorfik o Alasan kurang tepat: Glaukoma fakomorfik juga bisa menyebabkan peningkatan tekanan intraokular tetapi biasanya disebabkan oleh lensa yang mengalami perubahan bentuk (seperti katarak lanjut). Namun, gejala glaukoma akut lebih cocok untuk kondisi yang mendadak seperti glaukoma sudut tertutup akut. 3. Pilihan C: Glaukoma akut o Alasan benar: Glaukoma akut sesuai dengan gejala yang dialami Ny. Toaster, yaitu nyeri kepala, mata merah, dan penglihatan dengan halos atau pelangi di sekitar cahaya. 4."
   },
   {
     "id": "mat-013",
@@ -461,12 +461,12 @@
       {
         "key": "E",
         "text": "Antibiotik tetes mata",
-        "note": "Alasan kurang tepat: Tetes mata antibiotik lebih efektif untuk infeksi pada konjungtiva atau kornea. Pada kasus blefaritis atau infeksi kelopak mata, salep lebih disarankan karena akan bertahan lebih lama di area yang terinfeksi. Kesimpulan Jawaban yang benar "
+        "note": "Alasan kurang tepat: Tetes mata antibiotik lebih efektif untuk infeksi pada konjungtiva atau kornea. Pada kasus blefaritis atau infeksi kelopak mata, salep lebih disarankan karena akan bertahan lebih lama di area yang terinfeksi."
       }
     ],
     "answer": "C",
     "diagnosis": "Krim steroid",
-    "explanation": "1. Pilihan A: Salep asiklovir o Alasan kurang tepat: Asiklovir salep digunakan untuk infeksi virus herpes simpleks, yang menyebabkan ulkus dendritik pada kornea, bukan keropeng dan ulserasi di kelopak mata yang khas pada blefaritis bakteri. 2. Pilihan B: Air mata buatan o Alasan salah: Air mata buatan hanya digunakan untuk membantu pelumasan pada mata kering atau iritasi ringan. Ini tidak akan efektif untuk infeksi bakteri pada kelopak mata. 3. Pilihan C: Krim steroid o Alasan salah: Steroid topikal tidak direkomendasikan untuk infeksi bakteri aktif karena dapat memperburuk infeksi atau menghambat penyembuhan ulserasi. 4. Pilihan D: Gentamisin salep o Alasan benar: Gentamisin salep adalah antibiotik topikal yang efektif untuk infeksi bakteri pada kelopak mata, seperti blefaritis ulseratif. Ini dapat mengatasi infeksi dan mempercepat penyembuhan ulkus. 5. Pilihan E: Antibiotik tetes mata "
+    "explanation": "1. Pilihan A: Salep asiklovir o Alasan kurang tepat: Asiklovir salep digunakan untuk infeksi virus herpes simpleks, yang menyebabkan ulkus dendritik pada kornea, bukan keropeng dan ulserasi di kelopak mata yang khas pada blefaritis bakteri. 2. Pilihan B: Air mata buatan o Alasan salah: Air mata buatan hanya digunakan untuk membantu pelumasan pada mata kering atau iritasi ringan. Ini tidak akan efektif untuk infeksi bakteri pada kelopak mata. 3. Pilihan C: Krim steroid o Alasan salah: Steroid topikal tidak direkomendasikan untuk infeksi bakteri aktif karena dapat memperburuk infeksi atau menghambat penyembuhan ulserasi. 4. Pilihan D: Gentamisin salep o Alasan benar: Gentamisin salep adalah antibiotik topikal yang efektif untuk infeksi bakteri pada kelopak mata, seperti blefaritis ulseratif. Ini dapat mengatasi infeksi dan mempercepat penyembuhan ulkus. 5."
   },
   {
     "id": "mat-014",
@@ -497,12 +497,12 @@
       {
         "key": "E",
         "text": "Kelenjar Wolfring",
-        "note": "Alasan salah: Kelenjar Wolfring adalah kelenjar air mata tambahan yang terletak di konjungtiva dan tidak terkait dengan benjolan pada kelopak mata. Kesimpulan Jawaban yang benar adalah C: Kelenjar Meibom, karena chalazion yang tidak nyeri pada kelopak mata dis"
+        "note": "Alasan salah: Kelenjar Wolfring adalah kelenjar air mata tambahan yang terletak di konjungtiva dan tidak terkait dengan benjolan pada kelopak mata."
       }
     ],
     "answer": "B",
     "diagnosis": "Kelenjar Moll",
-    "explanation": "1. Pilihan A: Kelenjar Zeiss o Alasan kurang tepat: Kelenjar Zeiss adalah kelenjar minyak kecil yang berlokasi di dekat folikel bulu mata dan lebih sering terkait dengan hordeolum eksternal, yang biasanya nyeri. 2. Pilihan B: Kelenjar Moll o Alasan salah: Kelenjar Moll adalah kelenjar keringat pada kelopak mata yang juga lebih terkait dengan hordeolum eksternal jika mengalami infeksi. 3. Pilihan C: Kelenjar Meibom o Alasan benar: Chalazion terjadi akibat sumbatan pada kelenjar Meibom, yang menyebabkan benjolan tidak nyeri pada kelopak mata. 4. Pilihan D: Kelenjar lakrimal o Alasan salah: Kelenjar lakrimal bertanggung jawab atas produksi air mata dan tidak terkait dengan benjolan pada kelopak mata. 5. Pilihan E: Kelenjar Wolfring o Alasan salah: Kelenjar Wolfring adalah kelenjar air mata tambahan yang terletak di konjungtiva dan tidak terkait dengan benjolan pada kelopak mata. Kesimpulan "
+    "explanation": "1. Pilihan A: Kelenjar Zeiss o Alasan kurang tepat: Kelenjar Zeiss adalah kelenjar minyak kecil yang berlokasi di dekat folikel bulu mata dan lebih sering terkait dengan hordeolum eksternal, yang biasanya nyeri. 2. Pilihan B: Kelenjar Moll o Alasan salah: Kelenjar Moll adalah kelenjar keringat pada kelopak mata yang juga lebih terkait dengan hordeolum eksternal jika mengalami infeksi. 3. Pilihan C: Kelenjar Meibom o Alasan benar: Chalazion terjadi akibat sumbatan pada kelenjar Meibom, yang menyebabkan benjolan tidak nyeri pada kelopak mata. 4. Pilihan D: Kelenjar lakrimal o Alasan salah: Kelenjar lakrimal bertanggung jawab atas produksi air mata dan tidak terkait dengan benjolan pada kelopak mata. 5. Pilihan E: Kelenjar Wolfring o Alasan salah: Kelenjar Wolfring adalah kelenjar air mata tambahan yang terletak di konjungtiva dan tidak terkait dengan benjolan pada kelopak mata."
   },
   {
     "id": "mat-015",
@@ -533,12 +533,12 @@
       {
         "key": "E",
         "text": "Dye disappearance test",
-        "note": "Alasan kurang tepat: Dye disappearance test digunakan untuk menilai patensi saluran drainase air mata, bukan untuk mengevaluasi jumlah produksi air mata. Kesimpulan Jawaban yang benar adalah A: Tes Schirmer, karena ini adalah pemeriksaan yang sesuai untuk meng"
+        "note": "Alasan kurang tepat: Dye disappearance test digunakan untuk menilai patensi saluran drainase air mata, bukan untuk mengevaluasi jumlah produksi air mata."
       }
     ],
     "answer": "A",
     "diagnosis": "Tes schirmer",
-    "explanation": "1. Pilihan A: Tes Schirmer o Alasan benar: Tes Schirmer adalah tes yang tepat untuk mengukur produksi air mata pada pasien dengan gejala mata kering, seperti yang dialami oleh Ny. Vio. 2. Pilihan B: Tes Anel o Alasan salah: Tes Anel digunakan untuk irigasi atau pengujian patensi dari sistem lakrimal (saluran air mata) dan bukan untuk mengukur produksi air mata. 3. Pilihan C: Tes Regurgitasi o Alasan salah: Tes regurgitasi dilakukan dengan menekan area kantung lakrimal untuk memeriksa adanya obstruksi atau infeksi pada sistem drainase air mata. Ini tidak relevan untuk keluhan mata kering. 4. Pilihan D: Tes Refleks Kornea o Alasan salah: Tes refleks kornea digunakan untuk menguji sensitivitas kornea, bukan untuk mengukur produksi air mata. 5. Pilihan E: Dye Disappearance Test o Alasan kurang tepat: Dye disappearance test digunakan untuk menilai patensi saluran drainase air mata, bukan untu"
+    "explanation": "1. Pilihan A: Tes Schirmer o Alasan benar: Tes Schirmer adalah tes yang tepat untuk mengukur produksi air mata pada pasien dengan gejala mata kering, seperti yang dialami oleh Ny. Vio. 2. Pilihan B: Tes Anel o Alasan salah: Tes Anel digunakan untuk irigasi atau pengujian patensi dari sistem lakrimal (saluran air mata) dan bukan untuk mengukur produksi air mata. 3. Pilihan C: Tes Regurgitasi o Alasan salah: Tes regurgitasi dilakukan dengan menekan area kantung lakrimal untuk memeriksa adanya obstruksi atau infeksi pada sistem drainase air mata. Ini tidak relevan untuk keluhan mata kering. 4. Pilihan D: Tes Refleks Kornea o Alasan salah: Tes refleks kornea digunakan untuk menguji sensitivitas kornea, bukan untuk mengukur produksi air mata. 5."
   },
   {
     "id": "mat-016",
@@ -569,12 +569,12 @@
       {
         "key": "E",
         "text": "Nodul Berlin",
-        "note": "Alasan salah: Nodul Berlin (Berlin's edema) adalah bentuk edema retina yang terjadi setelah trauma tumpul pada mata dan bukan perdarahan di kamera okuli anterior. Kesimpulan Jawaban yang benar adalah B: Hifema, karena kondisi ini sesuai dengan adanya perdaraha"
+        "note": "Alasan salah: Nodul Berlin (Berlin's edema) adalah bentuk edema retina yang terjadi setelah trauma tumpul pada mata dan bukan perdarahan di kamera okuli anterior."
       }
     ],
     "answer": "B",
     "diagnosis": "Hifema",
-    "explanation": "1. Pilihan A: Hipopion o Alasan salah: Hipopion adalah kumpulan leukosit (nanah) di kamera okuli anterior yang biasanya disebabkan oleh infeksi atau peradangan intraokular. Ini tidak berhubungan dengan perdarahan yang disebabkan oleh trauma. 2. Pilihan B: Hifema o Alasan benar: Hifema adalah akumulasi darah di kamera okuli anterior, yang sesuai dengan kondisi mata berdarah akibat trauma pada mata. 3. Pilihan C: Katarak traumatika o Alasan salah: Katarak traumatik adalah kekeruhan pada lensa akibat trauma. Meskipun trauma mata bisa menyebabkan katarak, kasus ini lebih sesuai dengan hifema karena adanya perdarahan di kamera okuli anterior. 4. Pilihan D: Flame-shaped hemorrhage o Alasan salah: Flame-shaped hemorrhage biasanya terjadi di retina dan bukan di kamera okuli anterior. Ini sering terlihat pada kasus-kasus retinopati hipertensif atau diabetik, bukan trauma langsung pada mata. 5. Pi"
+    "explanation": "1. Pilihan A: Hipopion o Alasan salah: Hipopion adalah kumpulan leukosit (nanah) di kamera okuli anterior yang biasanya disebabkan oleh infeksi atau peradangan intraokular. Ini tidak berhubungan dengan perdarahan yang disebabkan oleh trauma. 2. Pilihan B: Hifema o Alasan benar: Hifema adalah akumulasi darah di kamera okuli anterior, yang sesuai dengan kondisi mata berdarah akibat trauma pada mata. 3. Pilihan C: Katarak traumatika o Alasan salah: Katarak traumatik adalah kekeruhan pada lensa akibat trauma. Meskipun trauma mata bisa menyebabkan katarak, kasus ini lebih sesuai dengan hifema karena adanya perdarahan di kamera okuli anterior. 4. Pilihan D: Flame-shaped hemorrhage o Alasan salah: Flame-shaped hemorrhage biasanya terjadi di retina dan bukan di kamera okuli anterior. Ini sering terlihat pada kasus-kasus retinopati hipertensif atau diabetik, bukan trauma langsung pada mata. 5."
   },
   {
     "id": "mat-017",
@@ -641,12 +641,12 @@
       {
         "key": "E",
         "text": "Pseudopterigium",
-        "note": "Alasan salah: Pseudopterigium mirip dengan pterigium tetapi biasanya disebabkan oleh trauma atau infeksi. Ini tidak menyebabkan nodul keunguan atau inflamasi yang parah pada sklera. Kesimpulan Jawaban yang benar adalah B: Skleritis nodular, karena kondisi ini "
+        "note": "Alasan salah: Pseudopterigium mirip dengan pterigium tetapi biasanya disebabkan oleh trauma atau infeksi. Ini tidak menyebabkan nodul keunguan atau inflamasi yang parah pada sklera."
       }
     ],
     "answer": "B",
     "diagnosis": "Skleritis nodular",
-    "explanation": "1. Pilihan A: Episkleritis nodular o Alasan kurang tepat: Episkleritis umumnya menyebabkan mata merah tetapi dengan nyeri yang lebih ringan dan jarang disertai nodul keunguan seperti pada skleritis. Episkleritis juga biasanya sembuh dengan sendirinya atau memerlukan terapi ringan. 2. Pilihan B: Skleritis nodular o Alasan benar: Skleritis nodular sesuai dengan gambaran nodul keunguan pada sklera, yang disertai hiperemia dan nyeri pada pasien dengan riwayat SLE. Ini adalah kondisi inflamasi yang serius dan membutuhkan penanganan khusus. 3. Pilihan C: Pinguekula o Alasan salah: Pinguekula adalah pertumbuhan jaringan kuning atau putih kecil pada konjungtiva dekat kornea. Ini biasanya tidak berwarna keunguan dan tidak menyebabkan mata merah yang parah. 4. Pilihan D: Pterigium o Alasan salah: Pterigium adalah pertumbuhan jaringan pada konjungtiva yang meluas ke kornea, biasanya dari sisi nasal",
+    "explanation": "1. Pilihan A: Episkleritis nodular o Alasan kurang tepat: Episkleritis umumnya menyebabkan mata merah tetapi dengan nyeri yang lebih ringan dan jarang disertai nodul keunguan seperti pada skleritis. Episkleritis juga biasanya sembuh dengan sendirinya atau memerlukan terapi ringan. 2. Pilihan B: Skleritis nodular o Alasan benar: Skleritis nodular sesuai dengan gambaran nodul keunguan pada sklera, yang disertai hiperemia dan nyeri pada pasien dengan riwayat SLE. Ini adalah kondisi inflamasi yang serius dan membutuhkan penanganan khusus. 3. Pilihan C: Pinguekula o Alasan salah: Pinguekula adalah pertumbuhan jaringan kuning atau putih kecil pada konjungtiva dekat kornea. Ini biasanya tidak berwarna keunguan dan tidak menyebabkan mata merah yang parah. 4.",
     "image": "images/feb24-p115-1.jpg"
   },
   {
@@ -875,7 +875,7 @@
       {
         "key": "A",
         "text": "Isolasi di rumah hingga 5 hari setelah ruam muncul",
-        "note": "Tepat: Pasien menunjukkan gambaran campak, ditandai dengan demam, batuk, dan konjungtivitis yang diikuti ruam makulopapular dengan penyebaran dari wajah ke badan dan ekstremitas. Koplik spot pada mukosa bukal merupakan tanda pa"
+        "note": "Tepat: Pasien menunjukkan gambaran campak, ditandai dengan demam, batuk, dan konjungtivitis yang diikuti ruam makulopapular dengan penyebaran dari wajah ke badan dan ekstremitas."
       },
       {
         "key": "B",
@@ -911,7 +911,7 @@
       {
         "key": "A",
         "text": "Katarak senilis matur",
-        "note": "Tepat: Pasien menunjukkan gambaran katarak senilis matur pada mata kanan, ditandai dengan lensa keruh merata berwarna putih dan visus 1/300. COA yang dalam dan TIO normal menunjukkan belum ada komplikasi akibat lensa. Stadium k"
+        "note": "Tepat: Pasien menunjukkan gambaran katarak senilis matur pada mata kanan, ditandai dengan lensa keruh merata berwarna putih dan visus 1/300. COA yang dalam dan TIO normal menunjukkan belum ada komplikasi akibat lensa."
       },
       {
         "key": "B",
@@ -936,7 +936,7 @@
     ],
     "answer": "A",
     "diagnosis": "Katarak senilis matur",
-    "explanation": "Pasien menunjukkan gambaran katarak senilis matur pada mata kanan, ditandai dengan lensa keruh merata berwarna putih dan visus 1/300. COA yang dalam dan TIO normal menunjukkan belum ada komplikasi akibat lensa. Stadium katarak senilis mengikuti perubahan kekeruhan dan kandungan air lensa. Pada stadium imatur kekeruhan baru mengenai sebagian korteks dan lensa menyerap air sehingga membengkak, maka COA menjadi dangkal. Pada stadium matur seluruh korteks sudah keruh hingga kapsul anterior dan cairan lensa keluar, sehingga ukuran lensa kembali normal dan COA kembali dalam. Pembeda utama antarstadium adalah luas kekeruhan lensa, visus, kedalaman COA, dan shadow test. Visus pada stadium imatur umumnya masih lebih baik dari 1/60 dengan shadow test (+), sedangkan pada stadium matur visus turun hingga 1/300 atau lebih buruk dengan shadow test (-). Mata kiri pasien dengan VOS 6/30 dan kekeruhan yang belum menyeluruh berada pada stadium lebih awal",
+    "explanation": "Pasien menunjukkan gambaran katarak senilis matur pada mata kanan, ditandai dengan lensa keruh merata berwarna putih dan visus 1/300. COA yang dalam dan TIO normal menunjukkan belum ada komplikasi akibat lensa. Stadium katarak senilis mengikuti perubahan kekeruhan dan kandungan air lensa. Pada stadium imatur kekeruhan baru mengenai sebagian korteks dan lensa menyerap air sehingga membengkak, maka COA menjadi dangkal. Pada stadium matur seluruh korteks sudah keruh hingga kapsul anterior dan cairan lensa keluar, sehingga ukuran lensa kembali normal dan COA kembali dalam. Pembeda utama antarstadium adalah luas kekeruhan lensa, visus, kedalaman COA, dan shadow test. Visus pada stadium imatur umumnya masih lebih baik dari 1/60 dengan shadow test (+), sedangkan pada stadium matur visus turun hingga 1/300 atau lebih buruk dengan shadow test (-).",
     "image": "images/nov26-p81-1.jpg"
   },
   {
@@ -953,7 +953,7 @@
       {
         "key": "B",
         "text": "Artificial tears dan segera rujuk ke dokter spesialis mata",
-        "note": "Tepat: Pasien menunjukkan gambaran pterigium derajat IV, ditandai dengan jaringan fibrovaskular berbentuk segitiga dari konjungtiva nasal yang meluas melewati pupil dan menurunkan visus. Paparan sinar ultraviolet kronik merupak"
+        "note": "Tepat: Pasien menunjukkan gambaran pterigium derajat IV, ditandai dengan jaringan fibrovaskular berbentuk segitiga dari konjungtiva nasal yang meluas melewati pupil dan menurunkan visus."
       },
       {
         "key": "C",
@@ -973,7 +973,7 @@
     ],
     "answer": "B",
     "diagnosis": "Artificial tears dan segera rujuk ke dokter spesialis mata",
-    "explanation": "Pasien menunjukkan gambaran pterigium derajat IV, ditandai dengan jaringan fibrovaskular berbentuk segitiga dari konjungtiva nasal yang meluas melewati pupil dan menurunkan visus. Paparan sinar ultraviolet kronik merupakan faktor risiko utama kondisi ini. Derajat pterigium ditentukan oleh sejauh mana puncak jaringan fibrovaskular meluas ke kornea: • Derajat I: puncak pterigium terbatas pada limbus. • Derajat II: puncak pterigium melewati limbus tetapi tidak lebih dari 2 mm ke kornea. • Derajat III: puncak pterigium melewati 2 mm dari limbus tetapi belum melewati tepi pupil. • Derajat IV: puncak pterigium melewati pupil sehingga menutup aksis visual dan mengganggu penglihatan. Pterigium yang menutup aksis visual atau menurunkan visus merupakan indikasi eksisi oleh dokter spesialis mata. Peran dokter di layanan primer adalah memberikan artificial tears untuk mengurangi rasa mengganjal dan segera merujuk pasien. Terapi konservatif saja tid",
+    "explanation": "Pasien menunjukkan gambaran pterigium derajat IV, ditandai dengan jaringan fibrovaskular berbentuk segitiga dari konjungtiva nasal yang meluas melewati pupil dan menurunkan visus. Paparan sinar ultraviolet kronik merupakan faktor risiko utama kondisi ini. Derajat pterigium ditentukan oleh sejauh mana puncak jaringan fibrovaskular meluas ke kornea: • Derajat I: puncak pterigium terbatas pada limbus. • Derajat II: puncak pterigium melewati limbus tetapi tidak lebih dari 2 mm ke kornea. • Derajat III: puncak pterigium melewati 2 mm dari limbus tetapi belum melewati tepi pupil. • Derajat IV: puncak pterigium melewati pupil sehingga menutup aksis visual dan mengganggu penglihatan. Pterigium yang menutup aksis visual atau menurunkan visus merupakan indikasi eksisi oleh dokter spesialis mata. Peran dokter di layanan primer adalah memberikan artificial tears untuk mengurangi rasa mengganjal dan segera merujuk pasien.",
     "image": "images/nov26-p93-1.jpg"
   },
   {
@@ -995,7 +995,7 @@
       {
         "key": "C",
         "text": "Grade III",
-        "note": "Tepat: Pasien menunjukkan gambaran hifema traumatik grade III, ditandai dengan darah yang mengisi lebih dari 1/2 bilik mata depan namun belum penuh setelah trauma tumpul okuli. Derajat hifema ditentukan dari tinggi endapan dara"
+        "note": "Tepat: Pasien menunjukkan gambaran hifema traumatik grade III, ditandai dengan darah yang mengisi lebih dari 1/2 bilik mata depan namun belum penuh setelah trauma tumpul okuli."
       },
       {
         "key": "D",
@@ -1010,7 +1010,7 @@
     ],
     "answer": "C",
     "diagnosis": "Grade III",
-    "explanation": "Pasien menunjukkan gambaran hifema traumatik grade III, ditandai dengan darah yang mengisi lebih dari 1/2 bilik mata depan namun belum penuh setelah trauma tumpul okuli. Derajat hifema ditentukan dari tinggi endapan darah di bilik mata depan saat pasien dalam posisi tegak. Trauma tumpul menekan bola mata dari arah depan ke belakang sehingga bola mata melebar ke arah ekuator. Akibatnya terjadi regangan pada sudut bilik mata depan yang merobek pembuluh darah di pangkal iris dan badan siliar. Darah kemudian mengendap di bagian inferior karena gravitasi dan membentuk batas permukaan yang dapat diukur. Penentuan derajat penting karena makin tinggi derajat hifema, makin tinggi risiko peningkatan TIO, corneal blood staining, dan perdarahan ulang pada hari ke-2 sampai ke-5. Hifema grade III memerlukan rujukan ke dokter spesialis mata untuk pemantauan TIO dan pertimbangan evakuasi darah bila TIO tidak terkontrol. Tata laksana awal meliputi eleva"
+    "explanation": "Pasien menunjukkan gambaran hifema traumatik grade III, ditandai dengan darah yang mengisi lebih dari 1/2 bilik mata depan namun belum penuh setelah trauma tumpul okuli. Derajat hifema ditentukan dari tinggi endapan darah di bilik mata depan saat pasien dalam posisi tegak. Trauma tumpul menekan bola mata dari arah depan ke belakang sehingga bola mata melebar ke arah ekuator. Akibatnya terjadi regangan pada sudut bilik mata depan yang merobek pembuluh darah di pangkal iris dan badan siliar. Darah kemudian mengendap di bagian inferior karena gravitasi dan membentuk batas permukaan yang dapat diukur. Penentuan derajat penting karena makin tinggi derajat hifema, makin tinggi risiko peningkatan TIO, corneal blood staining, dan perdarahan ulang pada hari ke-2 sampai ke-5. Hifema grade III memerlukan rujukan ke dokter spesialis mata untuk pemantauan TIO dan pertimbangan evakuasi darah bila TIO tidak terkontrol."
   },
   {
     "id": "mat-029",
@@ -1036,7 +1036,7 @@
       {
         "key": "D",
         "text": "Glaukoma primer sudut tertutup akut",
-        "note": "Tepat: Pasien menunjukkan gambaran glaukoma primer sudut tertutup akut. Adanya penurunan visus mendadak dengan nyeri, COA dangkal, pupil mid-dilatasi yang tidak reaktif, dan TIO yang tinggi mengarah ke diagnosis ini. Serangan d"
+        "note": "Tepat: Pasien menunjukkan gambaran glaukoma primer sudut tertutup akut. Adanya penurunan visus mendadak dengan nyeri, COA dangkal, pupil mid-dilatasi yang tidak reaktif, dan TIO yang tinggi mengarah ke diagnosis ini."
       },
       {
         "key": "E",
@@ -1046,7 +1046,7 @@
     ],
     "answer": "D",
     "diagnosis": "Glaukoma primer sudut tertutup akut",
-    "explanation": "Pasien menunjukkan gambaran glaukoma primer sudut tertutup akut. Adanya penurunan visus mendadak dengan nyeri, COA dangkal, pupil mid-dilatasi yang tidak reaktif, dan TIO yang tinggi mengarah ke diagnosis ini. Serangan dicetuskan oleh kondisi gelap yang membuat pupil melebar. Manifestasi klinis pada pasien ini terjadi akibat blok pupil yang menutup sudut bilik mata depan secara tiba-tiba: • COA dangkal terjadi karena aqueous humor terperangkap di bilik mata belakang dan mendorong iris perifer ke depan hingga menutup trabecular meshwork. • Kornea keruh dan visus yang turun mendadak disebabkan oleh edema kornea, karena TIO yang tinggi melampaui kemampuan pompa endotel. • Pupil mid-dilatasi yang tidak reaktif muncul akibat iskemia musculus sphincter pupillae. • Nyeri mata dan mual timbul dari peregangan bola mata yang merangsang nervus trigeminus dan refleks vagal. Pembeda utama dengan glaukoma sudut tertutup sekunder akibat uveitis terlet"
+    "explanation": "Pasien menunjukkan gambaran glaukoma primer sudut tertutup akut. Adanya penurunan visus mendadak dengan nyeri, COA dangkal, pupil mid-dilatasi yang tidak reaktif, dan TIO yang tinggi mengarah ke diagnosis ini. Serangan dicetuskan oleh kondisi gelap yang membuat pupil melebar. Manifestasi klinis pada pasien ini terjadi akibat blok pupil yang menutup sudut bilik mata depan secara tiba-tiba: • COA dangkal terjadi karena aqueous humor terperangkap di bilik mata belakang dan mendorong iris perifer ke depan hingga menutup trabecular meshwork. • Kornea keruh dan visus yang turun mendadak disebabkan oleh edema kornea, karena TIO yang tinggi melampaui kemampuan pompa endotel. • Pupil mid-dilatasi yang tidak reaktif muncul akibat iskemia musculus sphincter pupillae. • Nyeri mata dan mual timbul dari peregangan bola mata yang merangsang nervus trigeminus dan refleks vagal."
   },
   {
     "id": "mat-030",
@@ -1067,7 +1067,7 @@
       {
         "key": "C",
         "text": "Ligature strangulation",
-        "note": "Tepat: Korban menunjukkan gambaran ligature strangulation, ditandai dengan tanda asfiksia berupa kongesti wajah, petekie konjungtiva, dan sianosis disertai jejas jerat yang mendatar dan melingkari leher secara utuh. Letak jejas"
+        "note": "Tepat: Korban menunjukkan gambaran ligature strangulation, ditandai dengan tanda asfiksia berupa kongesti wajah, petekie konjungtiva, dan sianosis disertai jejas jerat yang mendatar dan melingkari leher secara utuh."
       },
       {
         "key": "D",
@@ -1082,7 +1082,7 @@
     ],
     "answer": "C",
     "diagnosis": "Ligature strangulation",
-    "explanation": "Korban menunjukkan gambaran ligature strangulation, ditandai dengan tanda asfiksia berupa kongesti wajah, petekie konjungtiva, dan sianosis disertai jejas jerat yang mendatar dan melingkari leher secara utuh. Letak jejas setinggi kartilago tiroid dengan kedalaman yang sama di seluruh lingkaran memperkuat diagnosis ini. Pada ligature strangulation, tenaga konstriksi berasal dari tarikan pada kedua ujung jerat, bukan dari berat badan korban. Akibatnya, tekanan tersebar merata di sekeliling leher sehingga jejas berjalan mendatar, kontinu, dan sama dalam. Tekanan ini menutup vena jugularis sementara aliran arteri masih sebagian terbuka, maka terjadi kongesti wajah dan petekie yang nyata. Pembeda utama dengan hanging adalah arah, letak, dan kontinuitas jejas. Jejas pada hanging berjalan oblik ke arah simpul, terletak di atas kartilago tiroid, dan terputus di lokasi simpul. Secara medikolegal, ligature strangulation hampir selalu merupakan pe"
+    "explanation": "Korban menunjukkan gambaran ligature strangulation, ditandai dengan tanda asfiksia berupa kongesti wajah, petekie konjungtiva, dan sianosis disertai jejas jerat yang mendatar dan melingkari leher secara utuh. Letak jejas setinggi kartilago tiroid dengan kedalaman yang sama di seluruh lingkaran memperkuat diagnosis ini. Pada ligature strangulation, tenaga konstriksi berasal dari tarikan pada kedua ujung jerat, bukan dari berat badan korban. Akibatnya, tekanan tersebar merata di sekeliling leher sehingga jejas berjalan mendatar, kontinu, dan sama dalam. Tekanan ini menutup vena jugularis sementara aliran arteri masih sebagian terbuka, maka terjadi kongesti wajah dan petekie yang nyata. Pembeda utama dengan hanging adalah arah, letak, dan kontinuitas jejas. Jejas pada hanging berjalan oblik ke arah simpul, terletak di atas kartilago tiroid, dan terputus di lokasi simpul."
   },
   {
     "id": "mat-031",
@@ -1103,7 +1103,7 @@
       {
         "key": "C",
         "text": "Natrium kromoglikat 2% tetes mata",
-        "note": "Tepat: Pasien menunjukkan gambaran konjungtivitis vernal tipe limbal. Adanya gatal kronik berulang pada anak laki-laki dengan sekret mukoid kental dan bintik putih di limbus mengarah ke diagnosis ini. Keluhan yang memberat di s"
+        "note": "Tepat: Pasien menunjukkan gambaran konjungtivitis vernal tipe limbal. Adanya gatal kronik berulang pada anak laki-laki dengan sekret mukoid kental dan bintik putih di limbus mengarah ke diagnosis ini."
       },
       {
         "key": "D",
@@ -1118,7 +1118,7 @@
     ],
     "answer": "C",
     "diagnosis": "Natrium kromoglikat 2% tetes mata",
-    "explanation": "Pasien menunjukkan gambaran konjungtivitis vernal tipe limbal. Adanya gatal kronik berulang pada anak laki-laki dengan sekret mukoid kental dan bintik putih di limbus mengarah ke diagnosis ini. Keluhan yang memberat di siang hari sesuai dengan sifat penyakit yang dipicu cuaca panas dan alergen luar ruangan. Bintik putih kekuningan di limbus tersebut adalah Horner-Trantas dots. Lesi ini merupakan kumpulan eosinofil dan sel epitel yang berdegenerasi di puncak papil limbus. Eosinofil tertarik ke konjungtiva akibat reaksi hipersensitivitas tipe I dan IV yang berlangsung kronik, maka lesi muncul saat penyakit aktif dan menghilang saat remisi. Penyakit ini berlangsung kronik dan kambuhan, maka diperlukan obat yang aman untuk pemakaian jangka panjang. Natrium kromoglikat merupakan pilihan terapi pada kasus tanpa keterlibatan kornea seperti pasien ini. Pasien juga diedukasi untuk menghindari pencetus, memakai kacamata pelindung, dan melakukan k"
+    "explanation": "Pasien menunjukkan gambaran konjungtivitis vernal tipe limbal. Adanya gatal kronik berulang pada anak laki-laki dengan sekret mukoid kental dan bintik putih di limbus mengarah ke diagnosis ini. Keluhan yang memberat di siang hari sesuai dengan sifat penyakit yang dipicu cuaca panas dan alergen luar ruangan. Bintik putih kekuningan di limbus tersebut adalah Horner-Trantas dots. Lesi ini merupakan kumpulan eosinofil dan sel epitel yang berdegenerasi di puncak papil limbus. Eosinofil tertarik ke konjungtiva akibat reaksi hipersensitivitas tipe I dan IV yang berlangsung kronik, maka lesi muncul saat penyakit aktif dan menghilang saat remisi. Penyakit ini berlangsung kronik dan kambuhan, maka diperlukan obat yang aman untuk pemakaian jangka panjang. Natrium kromoglikat merupakan pilihan terapi pada kasus tanpa keterlibatan kornea seperti pasien ini."
   },
   {
     "id": "mat-032",
@@ -1144,7 +1144,7 @@
       {
         "key": "D",
         "text": "Asetazolamid 500 mg",
-        "note": "Tepat: Pasien menunjukkan gambaran glaukoma akut sudut tertutup, yaitu nyeri mata mendadak, penurunan visus, halo, serta mual dan muntah. Adanya COA dangkal, pupil mid-dilatasi, dan TIO yang tinggi mengarah ke diagnosis ini. Ko"
+        "note": "Tepat: Pasien menunjukkan gambaran glaukoma akut sudut tertutup, yaitu nyeri mata mendadak, penurunan visus, halo, serta mual dan muntah. Adanya COA dangkal, pupil mid-dilatasi, dan TIO yang tinggi mengarah ke diagnosis ini."
       },
       {
         "key": "E",
@@ -1170,7 +1170,7 @@
       {
         "key": "B",
         "text": "Plasmodium vivax",
-        "note": "Tepat: Pasien menunjukkan gambaran malaria vivaks yang disebabkan oleh Plasmodium vivax, ditandai dengan trias malaria yang berulang setiap 48 jam dan riwayat perjalanan ke daerah endemis. Diagnosis ditegakkan dari apusan darah"
+        "note": "Tepat: Pasien menunjukkan gambaran malaria vivaks yang disebabkan oleh Plasmodium vivax, ditandai dengan trias malaria yang berulang setiap 48 jam dan riwayat perjalanan ke daerah endemis."
       },
       {
         "key": "C",
@@ -1190,7 +1190,7 @@
     ],
     "answer": "B",
     "diagnosis": "Plasmodium vivax",
-    "explanation": "Pasien menunjukkan gambaran malaria vivaks yang disebabkan oleh Plasmodium vivax, ditandai dengan trias malaria yang berulang setiap 48 jam dan riwayat perjalanan ke daerah endemis. Diagnosis ditegakkan dari apusan darah tipis yang menunjukkan eritrosit membesar, trofozoit ameboid, dan Schüffner dots. Plasmodium vivax menginvasi retikulosit, yaitu eritrosit muda yang berukuran lebih besar, sehingga eritrosit terinfeksi tampak membesar. Parasit kemudian membentuk lekukan kecil dan vesikel pada membran eritrosit untuk pertukaran zat dengan plasma. Struktur ini menyerap pewarna Giemsa dan tampak sebagai bintik merah muda halus yang tersebar merata, yang disebut Schüffner dots. Schüffner dots juga dapat ditemukan pada Plasmodium ovale (terkadang disebut James dots), sehingga pembeda utamanya adalah bentuk eritrosit dan trofozoit. Pada Plasmodium vivax eritrosit membesar dan trofozoit berbentuk ameboid. Spesies vivax jauh lebih sering ditemu",
+    "explanation": "Pasien menunjukkan gambaran malaria vivaks yang disebabkan oleh Plasmodium vivax, ditandai dengan trias malaria yang berulang setiap 48 jam dan riwayat perjalanan ke daerah endemis. Diagnosis ditegakkan dari apusan darah tipis yang menunjukkan eritrosit membesar, trofozoit ameboid, dan Schüffner dots. Plasmodium vivax menginvasi retikulosit, yaitu eritrosit muda yang berukuran lebih besar, sehingga eritrosit terinfeksi tampak membesar. Parasit kemudian membentuk lekukan kecil dan vesikel pada membran eritrosit untuk pertukaran zat dengan plasma. Struktur ini menyerap pewarna Giemsa dan tampak sebagai bintik merah muda halus yang tersebar merata, yang disebut Schüffner dots. Schüffner dots juga dapat ditemukan pada Plasmodium ovale (terkadang disebut James dots), sehingga pembeda utamanya adalah bentuk eritrosit dan trofozoit. Pada Plasmodium vivax eritrosit membesar dan trofozoit berbentuk ameboid.",
     "image": "images/nov26-p159-1.jpg"
   },
   {
@@ -1217,7 +1217,7 @@
       {
         "key": "D",
         "text": "Antibiotik oral",
-        "note": "Tepat: Pasien menunjukkan gambaran dakriosistitis akut rekuren, yaitu edema hiperemis yang nyeri di inferior kantus medial dengan riwayat epifora kronik. Adanya regurgitasi sekret mukopurulen dari pungtum lakrimal saat sakus di"
+        "note": "Tepat: Pasien menunjukkan gambaran dakriosistitis akut rekuren, yaitu edema hiperemis yang nyeri di inferior kantus medial dengan riwayat epifora kronik."
       },
       {
         "key": "E",
@@ -1239,7 +1239,7 @@
       {
         "key": "A",
         "text": "Tirah baring posisi semi-Fowler, pelindung mata, sikloplegik topikal",
-        "note": "Tepat: Pasien menunjukkan gambaran hifema traumatik grade II, ditandai dengan darah yang mengisi 1/3 sampai 1/2 bilik mata depan setelah trauma tumpul okuli. Kornea yang jernih dan TIO yang normal menunjukkan belum ada komplika"
+        "note": "Tepat: Pasien menunjukkan gambaran hifema traumatik grade II, ditandai dengan darah yang mengisi 1/3 sampai 1/2 bilik mata depan setelah trauma tumpul okuli."
       },
       {
         "key": "B",
@@ -1290,7 +1290,7 @@
       {
         "key": "D",
         "text": "Hib",
-        "note": "Tepat: Pasien menunjukkan gambaran pertusis stadium paroksismal, ditandai dengan batuk beruntun yang diakhiri whoop dan muntah setelah batuk, didahului gejala kataral. Limfositosis absolut dan status imunisasi yang tidak lengka"
+        "note": "Tepat: Pasien menunjukkan gambaran pertusis stadium paroksismal, ditandai dengan batuk beruntun yang diakhiri whoop dan muntah setelah batuk, didahului gejala kataral."
       },
       {
         "key": "E",
@@ -1316,7 +1316,7 @@
       {
         "key": "B",
         "text": "OD S-1,00 dan OS S-1,50",
-        "note": "Tepat: Pasien menunjukkan gambaran miopia simpleks ODS derajat ringan. Adanya penglihatan jauh buram yang membaik dengan memicingkan mata dan terkoreksi penuh dengan lensa sferis negatif mengarah ke diagnosis ini. Pada miopia, "
+        "note": "Tepat: Pasien menunjukkan gambaran miopia simpleks ODS derajat ringan. Adanya penglihatan jauh buram yang membaik dengan memicingkan mata dan terkoreksi penuh dengan lensa sferis negatif mengarah ke diagnosis ini."
       },
       {
         "key": "C",
@@ -1367,7 +1367,7 @@
       {
         "key": "E",
         "text": "OD S -1.75, OS S -1.00",
-        "note": "Tepat: Pasien menunjukkan gambaran miopia bilateral, ditandai dengan penurunan visus jauh yang dapat dikoreksi dengan lensa sferis negatif. Pada miopia, bayangan jatuh di depan retina akibat bola mata yang t"
+        "note": "Tepat: Pasien menunjukkan gambaran miopia bilateral, ditandai dengan penurunan visus jauh yang dapat dikoreksi dengan lensa sferis negatif."
       }
     ],
     "answer": "E",
@@ -1384,7 +1384,7 @@
       {
         "key": "A",
         "text": "Katarak senilis imatur",
-        "note": "Tepat: Pasien menunjukkan gambaran katarak senilis imatur, ditandai dengan penurunan visus bertahap tanpa nyeri pada usia lanjut, lensa keruh sebagian, dan shadow test (+). Katarak senilis merupakan katarak "
+        "note": "Tepat: Pasien menunjukkan gambaran katarak senilis imatur, ditandai dengan penurunan visus bertahap tanpa nyeri pada usia lanjut, lensa keruh sebagian, dan shadow test (+)."
       },
       {
         "key": "B",
@@ -1441,7 +1441,7 @@
       {
         "key": "E",
         "text": "Kontrol gula darah dan pemeriksaan HbA1c berkala",
-        "note": "Tepat: Pasien menunjukkan gambaran katarak diabetika, ditandai dengan kekeruhan lensa di korteks posterior pada pasien DM tipe 2 yang tidak terkontrol (GDS 285 mg/dL) selama 8 tahun. Hiperglikemia kronik men"
+        "note": "Tepat: Pasien menunjukkan gambaran katarak diabetika, ditandai dengan kekeruhan lensa di korteks posterior pada pasien DM tipe 2 yang tidak terkontrol (GDS 285 mg/dL) selama 8 tahun."
       }
     ],
     "answer": "E",
@@ -1463,7 +1463,7 @@
       {
         "key": "B",
         "text": "Hepatitis B akut",
-        "note": "Tepat: Pasien menunjukkan gambaran hepatitis B akut, ditandai dengan ikterus, nyeri RUQ, hepatomegali, dan riwayat paparan perkutan 3 bulan sebelumnya yang sesuai dengan masa inkubasi HBV (6 minggu hingga 6 "
+        "note": "Tepat: Pasien menunjukkan gambaran hepatitis B akut, ditandai dengan ikterus, nyeri RUQ, hepatomegali, dan riwayat paparan perkutan 3 bulan sebelumnya yang sesuai dengan masa inkubasi HBV (6 minggu hingga 6."
       },
       {
         "key": "C",
@@ -1505,7 +1505,7 @@
       {
         "key": "C",
         "text": "Anemia hemolitik",
-        "note": "Tepat: Pasien menunjukkan gambaran anemia hemolitik, ditandai oleh anemia normokrom normositer (MCV dan MCH normal) dengan bukti destruksi eritrosit berupa peningkatan bilirubin indirek, peningkatan LDH, ikt"
+        "note": "Tepat: Pasien menunjukkan gambaran anemia hemolitik, ditandai oleh anemia normokrom normositer (MCV dan MCH normal) dengan bukti destruksi eritrosit berupa peningkatan bilirubin indirek, peningkatan LDH, ikt."
       },
       {
         "key": "D",
@@ -1547,7 +1547,7 @@
       {
         "key": "D",
         "text": "Ensefalopati hipertensi",
-        "note": "Tepat: Pasien menunjukkan gambaran ensefalopati hipertensi, ditandai dengan nyeri kepala hebat yang diikuti penurunan kesadaran pada latar hipertensi berat, tanpa defisit neurologis fokal dan tanpa tanda ran"
+        "note": "Tepat: Pasien menunjukkan gambaran ensefalopati hipertensi, ditandai dengan nyeri kepala hebat yang diikuti penurunan kesadaran pada latar hipertensi berat, tanpa defisit neurologis fokal dan tanpa tanda ran."
       },
       {
         "key": "E",
@@ -1580,7 +1580,7 @@
       {
         "key": "C",
         "text": "Sindrom mata kering",
-        "note": "Tepat: Pasien ini menunjukkan gejala kedua mata merah, perih, dan terasa berpasir yang diperberat oleh paparan pendingin ruangan serta membaca lama, yang merupakan gambaran dari sindrom mata kering. Kondisi "
+        "note": "Tepat: Pasien ini menunjukkan gejala kedua mata merah, perih, dan terasa berpasir yang diperberat oleh paparan pendingin ruangan serta membaca lama, yang merupakan gambaran dari sindrom mata kering."
       },
       {
         "key": "D",
@@ -1627,7 +1627,7 @@
       {
         "key": "E",
         "text": "Modifikasi diet rendah lemak jenuh",
-        "note": "Tepat: Pasien menunjukkan gambaran xanthelasma palpebrarum, yaitu deposit kolesterol di dermis palpebra yang terbentuk akibat fagositosis LDL teroksidasi oleh makrofag yang menjadi foam cells. Meskipun sekit"
+        "note": "Tepat: Pasien menunjukkan gambaran xanthelasma palpebrarum, yaitu deposit kolesterol di dermis palpebra yang terbentuk akibat fagositosis LDL teroksidasi oleh makrofag yang menjadi foam cells."
       }
     ],
     "answer": "E",
@@ -1659,7 +1659,7 @@
       {
         "key": "D",
         "text": "Kacamata dengan lensa sferis (+)",
-        "note": "Tepat: Pasien menunjukkan gambaran presbiopia, ditandai dengan gangguan penglihatan dekat pada usia di atas 40 tahun tanpa penurunan visus jauh. Kondisi ini terjadi akibat penurunan elastisitas lensa secara "
+        "note": "Tepat: Pasien menunjukkan gambaran presbiopia, ditandai dengan gangguan penglihatan dekat pada usia di atas 40 tahun tanpa penurunan visus jauh."
       },
       {
         "key": "E",
@@ -1701,7 +1701,7 @@
       {
         "key": "E",
         "text": "Toxic epidermal necrolysis",
-        "note": "Tepat: Pasien menunjukkan gambaran toxic epidermal necrolysis (TEN), ditandai dengan epidermolisis luas mencakup >30% luas permukaan tubuh disertai keterlibatan mukosa (oral dan konjungtiva) setelah paparan "
+        "note": "Tepat: Pasien menunjukkan gambaran toxic epidermal necrolysis (TEN), ditandai dengan epidermolisis luas mencakup >30% luas permukaan tubuh disertai keterlibatan mukosa (oral dan konjungtiva) setelah paparan."
       }
     ],
     "answer": "E",
@@ -1733,7 +1733,7 @@
       {
         "key": "D",
         "text": "Keratitis",
-        "note": "Tepat: Pasien menunjukkan gambaran herpes zoster oftalmikus, yaitu reaktivasi varicella-zoster virus (VZV) pada ganglion sensorik nervus trigeminus cabang oftalmikus (V1). Gambaran khas meliputi vesikel berk"
+        "note": "Tepat: Pasien menunjukkan gambaran herpes zoster oftalmikus, yaitu reaktivasi varicella-zoster virus (VZV) pada ganglion sensorik nervus trigeminus cabang oftalmikus (V1)."
       },
       {
         "key": "E",
@@ -1775,7 +1775,7 @@
       {
         "key": "E",
         "text": "Rotavirus",
-        "note": "Tepat: Pasien menunjukkan gambaran diare akut cair tanpa darah dan lendir pada anak usia balita, dengan pemeriksaan feses yang tidak menunjukkan eritrosit maupun leukosit, konsisten dengan diare non-inflamat"
+        "note": "Tepat: Pasien menunjukkan gambaran diare akut cair tanpa darah dan lendir pada anak usia balita, dengan pemeriksaan feses yang tidak menunjukkan eritrosit maupun leukosit, konsisten dengan diare non-inflamat."
       }
     ],
     "answer": "E",
@@ -1812,7 +1812,7 @@
       {
         "key": "E",
         "text": "Etambutol",
-        "note": "Tepat: Keluhan pada pasien ini merupakan manifestasi neuritis optik retrobulbar akibat toksisitas etambutol- . Etambutol bersifat toksik terhadap saraf optik, terutama pada serabut papillomacular bundle yang"
+        "note": "Tepat: Keluhan pada pasien ini merupakan manifestasi neuritis optik retrobulbar akibat toksisitas etambutol- ."
       }
     ],
     "answer": "E",

@@ -499,7 +499,7 @@
     ],
     "answer": "C",
     "diagnosis": "Ibuprofen",
-    "explanation": "Tata laksana abortif pada seluruh kasus migraine (baik ringan, sedang, maupun berat) dimulai dari analgetik non-spesifik. Terapi ini merupakan terapi lini pertama dan terdiri dari aspirin 500-1000 mg/4- 6 jam, ibuprofen 400-800 mg/6 jam, paracetamol 500-1000 mg/6-8 jam (parasetamol hanya dapat digunakan untuk nyeri ringan sampai sedang), kalium diklofenak 50-100 mg/hari dosis tunggal. Triptan hanya digunakan pada migrain berat jika serangan sebelumnya belum dapat dikendalikan dengan analgesik sederhana. Pada kasus ini tidak diketahui apakah pasien sudah mengonsumsi obat sebelumnya sehingga pilihan yang paling tepat adalah Ibuprofen. Referensi: PPK Neurologi Perdoski 2016"
+    "explanation": "Tata laksana abortif pada seluruh kasus migraine (baik ringan, sedang, maupun berat) dimulai dari analgetik non-spesifik. Terapi ini merupakan terapi lini pertama dan terdiri dari aspirin 500-1000 mg/4- 6 jam, ibuprofen 400-800 mg/6 jam, paracetamol 500-1000 mg/6-8 jam (parasetamol hanya dapat digunakan untuk nyeri ringan sampai sedang), kalium diklofenak 50-100 mg/hari dosis tunggal. Triptan hanya digunakan pada migrain berat jika serangan sebelumnya belum dapat dikendalikan dengan analgesik sederhana. Pada kasus ini tidak diketahui apakah pasien sudah mengonsumsi obat sebelumnya sehingga pilihan yang paling tepat adalah Ibuprofen."
   },
   {
     "id": "neu-064",
@@ -607,7 +607,7 @@
     ],
     "answer": "A",
     "diagnosis": "Cuci luka dengan sabun di air mengalir",
-    "explanation": "Pasien pada kasus ini mengalami vulnus morsum. Pasien dengan luka gigitan perlu diberikan profilaksis pasca pajanan tetanus dan rabies. Namun, sebelum profilaksis tersebut, luka perlu dibersihkan terlebih dahulu. Referensi: Buku Saku Juknis Kasus Gigitan Hewan Penular Rabies di Indonesia 2016, Kemenkes"
+    "explanation": "Pasien pada kasus ini mengalami vulnus morsum. Pasien dengan luka gigitan perlu diberikan profilaksis pasca pajanan tetanus dan rabies. Namun, sebelum profilaksis tersebut, luka perlu dibersihkan terlebih dahulu."
   },
   {
     "id": "neu-067",
@@ -643,7 +643,7 @@
     ],
     "answer": "A",
     "diagnosis": "Imobilisasi servikal, metilprednisolon, dan fisioterapi",
-    "explanation": "Pasien pada kasus ini kemungkinan mengalami radikulopati akibat HNP multi-level pada vertebra servikalis. Jepitan saraf ini akan menyebabkan inflamasi pada saraf tersebut. Tata laksana pada HNP servikalis akan diusahakan secara konservatif terlebih dahulu. Pembedahan baru disarankan bila terapi konservatif tidak adekuat. Tata laksana konservatif antara lain berupa: imobilisasi leher (biasanya selama 1 minggu), penggunaan anti-nyeri steroid (NSAIDs tidak terlalu efektif untuk kasus jepitan saraf, dan opioid memiliki efek samping yang tinggi), dan fisioterapi. Referensi: https://www.ncbi.nlm.nih.gov/books/NBK546618/"
+    "explanation": "Pasien pada kasus ini kemungkinan mengalami radikulopati akibat HNP multi-level pada vertebra servikalis. Jepitan saraf ini akan menyebabkan inflamasi pada saraf tersebut. Tata laksana pada HNP servikalis akan diusahakan secara konservatif terlebih dahulu. Pembedahan baru disarankan bila terapi konservatif tidak adekuat. Tata laksana konservatif antara lain berupa: imobilisasi leher (biasanya selama 1 minggu), penggunaan anti-nyeri steroid (NSAIDs tidak terlalu efektif untuk kasus jepitan saraf, dan opioid memiliki efek samping yang tinggi), dan fisioterapi."
   },
   {
     "id": "neu-068",
@@ -746,12 +746,12 @@
       {
         "key": "E",
         "text": "Asiklovir",
-        "note": "Alasan benar: Asiklovir adalah antivirus yang efektif untuk infeksi HSV dan merupakan terapi kausatif pilihan pada ensefalitis herpes. Kesimpulan Jawaban yang benar adalah E: Asiklovir, karena obat ini efektif melawan HSV dan merupakan terapi kausatif utama un"
+        "note": "Alasan benar: Asiklovir adalah antivirus yang efektif untuk infeksi HSV dan merupakan terapi kausatif pilihan pada ensefalitis herpes."
       }
     ],
     "answer": "D",
     "diagnosis": "Seftazidim",
-    "explanation": "1. Pilihan A: Seftriakson o Alasan salah: Seftriakson adalah antibiotik yang digunakan untuk infeksi bakteri, seperti meningitis bakteri, bukan untuk infeksi virus HSV. 2. Pilihan B: Metronidazole o Alasan salah: Metronidazole efektif terhadap infeksi bakteri anaerob dan beberapa protozoa, tetapi tidak efektif melawan virus seperti HSV. 3. Pilihan C: Sefiksim o Alasan salah: Sefiksim adalah antibiotik yang digunakan untuk infeksi bakteri, khususnya pada infeksi saluran kemih dan pernapasan, bukan untuk infeksi virus. 4. Pilihan D: Seftazidim o Alasan salah: Seftazidim adalah antibiotik yang terutama digunakan untuk infeksi bakteri gram-negatif, bukan untuk infeksi virus HSV. 5. Pilihan E: Asiklovir o Alasan benar: Asiklovir adalah antivirus yang efektif untuk infeksi HSV dan merupakan terapi kausatif pilihan pada ensefalitis herpes. Kesimpulan Jawaban yang benar adalah E: Asiklovir, kare"
+    "explanation": "1. Pilihan A: Seftriakson o Alasan salah: Seftriakson adalah antibiotik yang digunakan untuk infeksi bakteri, seperti meningitis bakteri, bukan untuk infeksi virus HSV. 2. Pilihan B: Metronidazole o Alasan salah: Metronidazole efektif terhadap infeksi bakteri anaerob dan beberapa protozoa, tetapi tidak efektif melawan virus seperti HSV. 3. Pilihan C: Sefiksim o Alasan salah: Sefiksim adalah antibiotik yang digunakan untuk infeksi bakteri, khususnya pada infeksi saluran kemih dan pernapasan, bukan untuk infeksi virus. 4. Pilihan D: Seftazidim o Alasan salah: Seftazidim adalah antibiotik yang terutama digunakan untuk infeksi bakteri gram-negatif, bukan untuk infeksi virus HSV. 5. Pilihan E: Asiklovir o Alasan benar: Asiklovir adalah antivirus yang efektif untuk infeksi HSV dan merupakan terapi kausatif pilihan pada ensefalitis herpes."
   },
   {
     "id": "neu-071",
@@ -782,12 +782,12 @@
       {
         "key": "E",
         "text": "Demensia Pick",
-        "note": "Alasan salah: Demensia Pick adalah bentuk dari demensia frontotemporalis dan biasanya menunjukkan gejala perubahan perilaku atau bahasa tanpa gejala vaskular atau neurologis fokal. Kesimpulan Jawaban yang benar adalah C: Dementia vaskular, karena gejala demens"
+        "note": "Alasan salah: Demensia Pick adalah bentuk dari demensia frontotemporalis dan biasanya menunjukkan gejala perubahan perilaku atau bahasa tanpa gejala vaskular atau neurologis fokal."
       }
     ],
     "answer": "C",
     "diagnosis": "Dementia vaskular",
-    "explanation": "1. Pilihan A: Demensia Alzheimer o Alasan salah: Demensia Alzheimer umumnya tidak disertai dengan gejala neurologis fokal, seperti kelemahan anggota gerak atau wajah asimetris. Alzheimer lebih cenderung terkait dengan gangguan memori progresif tanpa gejala vaskular. 2. Pilihan B: Demensia Lewy bodies o Alasan salah: Demensia Lewy bodies biasanya melibatkan gejala seperti halusinasi visual, fluktuasi kognitif, dan gejala parkinsonisme (tremor, kekakuan). Tidak ada indikasi gejala ini pada kasus ini. 3. Pilihan C: Dementia vaskular o Alasan benar: Demensia vaskular adalah diagnosis yang paling mungkin karena adanya faktor risiko vaskular (hipertensi, diabetes), gejala demensia, dan tanda-tanda neurologis fokal yang mendukung gangguan vaskular di otak. 4. Pilihan D: Demensia frontotemporalis o Alasan salah: Demensia frontotemporalis biasanya muncul dengan perubahan perilaku atau bahasa tanp"
+    "explanation": "1. Pilihan A: Demensia Alzheimer o Alasan salah: Demensia Alzheimer umumnya tidak disertai dengan gejala neurologis fokal, seperti kelemahan anggota gerak atau wajah asimetris. Alzheimer lebih cenderung terkait dengan gangguan memori progresif tanpa gejala vaskular. 2. Pilihan B: Demensia Lewy bodies o Alasan salah: Demensia Lewy bodies biasanya melibatkan gejala seperti halusinasi visual, fluktuasi kognitif, dan gejala parkinsonisme (tremor, kekakuan). Tidak ada indikasi gejala ini pada kasus ini. 3. Pilihan C: Dementia vaskular o Alasan benar: Demensia vaskular adalah diagnosis yang paling mungkin karena adanya faktor risiko vaskular (hipertensi, diabetes), gejala demensia, dan tanda-tanda neurologis fokal yang mendukung gangguan vaskular di otak. 4."
   },
   {
     "id": "neu-072",
@@ -818,12 +818,12 @@
       {
         "key": "E",
         "text": "Fenobarbital",
-        "note": "Alasan salah: Fenobarbital adalah barbiturat yang digunakan sebagai obat antikonvulsan dan sedatif, tidak relevan untuk sindrom terowongan karpal. Kesimpulan Jawaban yang benar adalah B: Prednison, karena prednison dapat mengurangi peradangan di terowongan kar"
+        "note": "Alasan salah: Fenobarbital adalah barbiturat yang digunakan sebagai obat antikonvulsan dan sedatif, tidak relevan untuk sindrom terowongan karpal."
       }
     ],
     "answer": "A",
     "diagnosis": "Metotreksat",
-    "explanation": "1. Pilihan A: Metotreksat o Alasan salah: Metotreksat adalah obat imunosupresif yang digunakan untuk penyakit autoimun seperti rheumatoid arthritis, bukan untuk sindrom terowongan karpal. 2. Pilihan B: Prednison o Alasan benar: Prednison adalah kortikosteroid yang dapat membantu mengurangi peradangan di area terowongan karpal, sehingga mengurangi kompresi saraf medianus dan meredakan gejala. 3. Pilihan C: Asam valproat o Alasan salah: Asam valproat adalah antikonvulsan yang digunakan untuk mengobati epilepsi atau gangguan suasana hati tertentu, bukan untuk sindrom terowongan karpal. 4. Pilihan D: Fenitoin o Alasan salah: Fenitoin adalah antikonvulsan yang digunakan untuk kejang, bukan untuk sindrom terowongan karpal. 5. Pilihan E: Fenobarbital o Alasan salah: Fenobarbital adalah barbiturat yang digunakan sebagai obat antikonvulsan dan sedatif, tidak relevan untuk sindrom terowongan karpa"
+    "explanation": "1. Pilihan A: Metotreksat o Alasan salah: Metotreksat adalah obat imunosupresif yang digunakan untuk penyakit autoimun seperti rheumatoid arthritis, bukan untuk sindrom terowongan karpal. 2. Pilihan B: Prednison o Alasan benar: Prednison adalah kortikosteroid yang dapat membantu mengurangi peradangan di area terowongan karpal, sehingga mengurangi kompresi saraf medianus dan meredakan gejala. 3. Pilihan C: Asam valproat o Alasan salah: Asam valproat adalah antikonvulsan yang digunakan untuk mengobati epilepsi atau gangguan suasana hati tertentu, bukan untuk sindrom terowongan karpal. 4. Pilihan D: Fenitoin o Alasan salah: Fenitoin adalah antikonvulsan yang digunakan untuk kejang, bukan untuk sindrom terowongan karpal. 5."
   },
   {
     "id": "neu-073",
@@ -834,7 +834,7 @@
       {
         "key": "A",
         "text": "Lambert-Eaton syndrome",
-        "note": "Alasan salah: Lambert-Eaton syndrome juga melibatkan kelemahan otot, tetapi kelemahan biasanya membaik dengan aktivitas, berbeda dengan myasthenia gravis yang kelemahannya memburuk dengan aktivitas. Lambert- Eaton juga sering dikaitkan dengan neoplasma, teruta"
+        "note": "Alasan salah: Lambert-Eaton syndrome juga melibatkan kelemahan otot, tetapi kelemahan biasanya membaik dengan aktivitas, berbeda dengan myasthenia gravis yang kelemahannya memburuk dengan aktivitas."
       },
       {
         "key": "B",
@@ -854,12 +854,12 @@
       {
         "key": "E",
         "text": "Guillain-Barre syndrome",
-        "note": "Alasan salah: Guillain-Barre syndrome menyebabkan kelemahan otot yang bersifat ascending (dimulai dari tungkai bawah dan menjalar ke atas) dan biasanya disertai dengan arefleksia. Guillain-Barre tidak menyebabkan ptosis bilateral atau kelemahan otot yang flukt"
+        "note": "Alasan salah: Guillain-Barre syndrome menyebabkan kelemahan otot yang bersifat ascending (dimulai dari tungkai bawah dan menjalar ke atas) dan biasanya disertai dengan arefleksia."
       }
     ],
     "answer": "C",
     "diagnosis": "Myasthenia gravis",
-    "explanation": "1. Pilihan A: Lambert-Eaton syndrome o Alasan salah: Lambert-Eaton syndrome juga melibatkan kelemahan otot, tetapi kelemahan biasanya membaik dengan aktivitas, berbeda dengan myasthenia gravis yang kelemahannya memburuk dengan aktivitas. Lambert- Eaton juga sering dikaitkan dengan neoplasma, terutama kanker paru-paru sel kecil. 2. Pilihan B: Timoma o Alasan salah: Timoma bukanlah diagnosis utama, tetapi timoma sering berhubungan dengan myasthenia gravis. Namun, timoma sendiri adalah tumor pada kelenjar timus dan tidak menyebabkan gejala kelemahan otot secara langsung. 3. Pilihan C: Myasthenia gravis o Alasan benar: Myasthenia gravis adalah diagnosis yang paling mungkin berdasarkan kelemahan otot yang memburuk dengan aktivitas dan ptosis bilateral yang cepat muncul saat pasien diminta melihat ke atas. Ini adalah gejala khas dari myasthenia gravis. 4. Pilihan D: Keracunan organofosfat o Al"
+    "explanation": "1. Pilihan A: Lambert-Eaton syndrome o Alasan salah: Lambert-Eaton syndrome juga melibatkan kelemahan otot, tetapi kelemahan biasanya membaik dengan aktivitas, berbeda dengan myasthenia gravis yang kelemahannya memburuk dengan aktivitas. Lambert- Eaton juga sering dikaitkan dengan neoplasma, terutama kanker paru-paru sel kecil. 2. Pilihan B: Timoma o Alasan salah: Timoma bukanlah diagnosis utama, tetapi timoma sering berhubungan dengan myasthenia gravis. Namun, timoma sendiri adalah tumor pada kelenjar timus dan tidak menyebabkan gejala kelemahan otot secara langsung. 3. Pilihan C: Myasthenia gravis o Alasan benar: Myasthenia gravis adalah diagnosis yang paling mungkin berdasarkan kelemahan otot yang memburuk dengan aktivitas dan ptosis bilateral yang cepat muncul saat pasien diminta melihat ke atas. Ini adalah gejala khas dari myasthenia gravis. 4."
   },
   {
     "id": "neu-074",
@@ -890,12 +890,12 @@
       {
         "key": "E",
         "text": "Bell’s palsy",
-        "note": "Alasan salah: Bell’s palsy menyebabkan kelemahan atau kelumpuhan wajah satu sisi karena gangguan pada saraf wajah (N. VII). Pasien dengan Bell's palsy memiliki onset yang tiba-tiba dan umumnya terbatas pada satu sisi wajah, bukan perlambatan bicara dan hilangn"
+        "note": "Alasan salah: Bell’s palsy menyebabkan kelemahan atau kelumpuhan wajah satu sisi karena gangguan pada saraf wajah (N. VII)."
       }
     ],
     "answer": "A",
     "diagnosis": "Parkinson’s disease",
-    "explanation": "1. Pilihan A: Parkinson’s disease o Alasan benar: Gejala seperti bicara yang lambat, kesulitan dalam mengekspresikan wajah, dan wajah tampak kurang berekspresi sangat khas untuk penyakit Parkinson. 2. Pilihan B: Neuralgia trigeminal o Alasan salah: Neuralgia trigeminal menyebabkan nyeri wajah yang sangat tajam dan intens di area distribusi saraf trigeminal, tetapi tidak menyebabkan bicara lambat atau berkurangnya ekspresi wajah. 3. Pilihan C: Skizofrenia katatonik o Alasan salah: Skizofrenia katatonik dapat menyebabkan perilaku diam dan kurang responsif, tetapi tidak khas dengan gejala motorik lambat dan kurangnya ekspresi wajah seperti pada Parkinson. 4. Pilihan D: Stroke hemoragik o Alasan salah: Stroke hemoragik biasanya menyebabkan gejala neurologis fokal yang lebih tiba-tiba dan dapat berupa kelemahan atau defisit neurologis lainnya. Gejala pada Tn. Adrian berkembang perlahan dan ti"
+    "explanation": "1. Pilihan A: Parkinson’s disease o Alasan benar: Gejala seperti bicara yang lambat, kesulitan dalam mengekspresikan wajah, dan wajah tampak kurang berekspresi sangat khas untuk penyakit Parkinson. 2. Pilihan B: Neuralgia trigeminal o Alasan salah: Neuralgia trigeminal menyebabkan nyeri wajah yang sangat tajam dan intens di area distribusi saraf trigeminal, tetapi tidak menyebabkan bicara lambat atau berkurangnya ekspresi wajah. 3. Pilihan C: Skizofrenia katatonik o Alasan salah: Skizofrenia katatonik dapat menyebabkan perilaku diam dan kurang responsif, tetapi tidak khas dengan gejala motorik lambat dan kurangnya ekspresi wajah seperti pada Parkinson. 4. Pilihan D: Stroke hemoragik o Alasan salah: Stroke hemoragik biasanya menyebabkan gejala neurologis fokal yang lebih tiba-tiba dan dapat berupa kelemahan atau defisit neurologis lainnya. Gejala pada Tn."
   },
   {
     "id": "neu-075",
@@ -926,12 +926,12 @@
       {
         "key": "E",
         "text": "Meningoencephalocele",
-        "note": "Alasan salah: Meningoencephalocele adalah herniasi jaringan otak bersama meninges, umumnya terjadi di area tengkorak (biasanya pada daerah oksipital), bukan pada punggung. Kesimpulan Jawaban yang benar adalah D: Spina bifida, karena gejala benjolan kistik pada"
+        "note": "Alasan salah: Meningoencephalocele adalah herniasi jaringan otak bersama meninges, umumnya terjadi di area tengkorak (biasanya pada daerah oksipital), bukan pada punggung."
       }
     ],
     "answer": "C",
     "diagnosis": "Teratoma",
-    "explanation": "1. Pilihan A: Rachischisis o Alasan salah: Rachischisis adalah bentuk spina bifida yang parah di mana tulang belakang dan tabung saraf tetap terbuka sepenuhnya, dan biasanya menyebabkan kelainan neurologis yang berat. Dalam kasus ini, pemeriksaan neurologis normal. 2. Pilihan B: Syringomyelia o Alasan salah: Syringomyelia adalah kondisi di mana terdapat kista berisi cairan (syrinx) dalam medula spinalis, yang biasanya menyebabkan defisit neurologis. Ini tidak sesuai dengan temuan massa kistik eksternal pada punggung bayi. 3. Pilihan C: Teratoma o Alasan salah: Teratoma adalah tumor yang terdiri dari beberapa jenis jaringan dan biasanya teraba lebih solid daripada kistik. Teratoma juga jarang membesar dengan menangis atau peningkatan tekanan. 4. Pilihan D: Spina bifida o Alasan benar: Spina bifida dengan meningokel sangat sesuai dengan deskripsi benjolan kistik yang membesar saat menangis"
+    "explanation": "1. Pilihan A: Rachischisis o Alasan salah: Rachischisis adalah bentuk spina bifida yang parah di mana tulang belakang dan tabung saraf tetap terbuka sepenuhnya, dan biasanya menyebabkan kelainan neurologis yang berat. Dalam kasus ini, pemeriksaan neurologis normal. 2. Pilihan B: Syringomyelia o Alasan salah: Syringomyelia adalah kondisi di mana terdapat kista berisi cairan (syrinx) dalam medula spinalis, yang biasanya menyebabkan defisit neurologis. Ini tidak sesuai dengan temuan massa kistik eksternal pada punggung bayi. 3. Pilihan C: Teratoma o Alasan salah: Teratoma adalah tumor yang terdiri dari beberapa jenis jaringan dan biasanya teraba lebih solid daripada kistik. Teratoma juga jarang membesar dengan menangis atau peningkatan tekanan. 4."
   },
   {
     "id": "neu-076",
@@ -962,7 +962,7 @@
       {
         "key": "E",
         "text": "SSRI",
-        "note": "Alasan salah: SSRI (Selective Serotonin Reuptake Inhibitor) digunakan untuk mengobati gangguan mood dan kecemasan, bukan untuk kejang atau absence seizure. Kesimpulan Jawaban yang benar adalah D: Asam valproat, karena obat ini efektif untuk mengontrol absence "
+        "note": "Alasan salah: SSRI (Selective Serotonin Reuptake Inhibitor) digunakan untuk mengobati gangguan mood dan kecemasan, bukan untuk kejang atau absence seizure."
       }
     ],
     "answer": "C",
@@ -998,12 +998,12 @@
       {
         "key": "E",
         "text": "Sumatriptan",
-        "note": "Alasan benar: Sumatriptan adalah obat lini pertama yang efektif sebagai terapi abortif untuk serangan akut cluster headache, memberikan bantuan cepat dalam meredakan nyeri. Kesimpulan Jawaban yang benar adalah E: Sumatriptan, karena obat ini efektif sebagai ta"
+        "note": "Alasan benar: Sumatriptan adalah obat lini pertama yang efektif sebagai terapi abortif untuk serangan akut cluster headache, memberikan bantuan cepat dalam meredakan nyeri."
       }
     ],
     "answer": "D",
     "diagnosis": "Verapamil",
-    "explanation": "1. Pilihan A: Gabapentin o Alasan salah: Gabapentin adalah obat antikonvulsan dan digunakan dalam tata laksana nyeri neuropatik atau sebagai pencegahan pada beberapa jenis sakit kepala, tetapi bukan pilihan utama untuk mengatasi serangan akut cluster headache. 2. Pilihan B: Pregabalin o Alasan salah: Pregabalin, seperti gabapentin, digunakan untuk nyeri neuropatik dan gangguan kecemasan. Ini bukan obat pilihan untuk mengatasi serangan akut cluster headache. 3. Pilihan C: Amitriptilin o Alasan salah: Amitriptilin adalah antidepresan trisiklik yang lebih sering digunakan untuk pencegahan sakit kepala jenis migren atau nyeri kronis, bukan untuk mengatasi serangan akut cluster headache. 4. Pilihan D: Verapamil o Alasan salah: Verapamil adalah obat yang sering digunakan sebagai profilaksis untuk cluster headache, tetapi bukan untuk mengatasi serangan akut. 5. Pilihan E: Sumatriptan o Alasan b"
+    "explanation": "1. Pilihan A: Gabapentin o Alasan salah: Gabapentin adalah obat antikonvulsan dan digunakan dalam tata laksana nyeri neuropatik atau sebagai pencegahan pada beberapa jenis sakit kepala, tetapi bukan pilihan utama untuk mengatasi serangan akut cluster headache. 2. Pilihan B: Pregabalin o Alasan salah: Pregabalin, seperti gabapentin, digunakan untuk nyeri neuropatik dan gangguan kecemasan. Ini bukan obat pilihan untuk mengatasi serangan akut cluster headache. 3. Pilihan C: Amitriptilin o Alasan salah: Amitriptilin adalah antidepresan trisiklik yang lebih sering digunakan untuk pencegahan sakit kepala jenis migren atau nyeri kronis, bukan untuk mengatasi serangan akut cluster headache. 4. Pilihan D: Verapamil o Alasan salah: Verapamil adalah obat yang sering digunakan sebagai profilaksis untuk cluster headache, tetapi bukan untuk mengatasi serangan akut. 5."
   },
   {
     "id": "neu-078",
@@ -1024,7 +1024,7 @@
       {
         "key": "C",
         "text": "Palsy N. peroneus",
-        "note": "Alasan benar: Saraf peroneus menginervasi otot-otot yang berfungsi untuk dorsofleksi kaki dan bertanggung jawab atas sensasi di area dorsum pedis. Cedera saraf ini dapat menyebabkan kelemahan dorsofleksi dan hilangnya sensasi di area tersebut, yang sesuai deng"
+        "note": "Alasan benar: Saraf peroneus menginervasi otot-otot yang berfungsi untuk dorsofleksi kaki dan bertanggung jawab atas sensasi di area dorsum pedis."
       },
       {
         "key": "D",
@@ -1034,12 +1034,12 @@
       {
         "key": "E",
         "text": "Ankle sprain",
-        "note": "Alasan salah: Ankle sprain adalah cedera pada ligamen pergelangan kaki yang menyebabkan nyeri dan pembengkakan, tetapi tidak menyebabkan kelemahan dorsofleksi atau gangguan sensorik di dorsum pedis. Kesimpulan Jawaban yang benar adalah C: Palsy N. peroneus, ka"
+        "note": "Alasan salah: Ankle sprain adalah cedera pada ligamen pergelangan kaki yang menyebabkan nyeri dan pembengkakan, tetapi tidak menyebabkan kelemahan dorsofleksi atau gangguan sensorik di dorsum pedis. Kesimpulan Jawaban yang benar adalah C: Palsy N."
       }
     ],
     "answer": "C",
     "diagnosis": "Palsy N. peroneus",
-    "explanation": "1. Pilihan A: Palsy N. femoralis o Alasan salah: Saraf femoralis menginervasi otot-otot di paha anterior dan berperan dalam fleksi pinggul serta ekstensi lutut. Palsy N. femoralis tidak akan menyebabkan kelemahan dorsofleksi atau gangguan sensorik di dorsum pedis. 2. Pilihan B: Palsy N. obturator o Alasan salah: Saraf obturator menginervasi otot-otot adduktor di paha dan bertanggung jawab atas adduksi paha. Palsy saraf ini tidak akan menyebabkan kelemahan dorsofleksi atau gangguan sensorik di area punggung kaki. 3. Pilihan C: Palsy N. peroneus o Alasan benar: Saraf peroneus menginervasi otot-otot yang berfungsi untuk dorsofleksi kaki dan bertanggung jawab atas sensasi di area dorsum pedis. Cedera saraf ini dapat menyebabkan kelemahan dorsofleksi dan hilangnya sensasi di area tersebut, yang sesuai dengan gejala pasien. 4. Pilihan D: Tarsal tunnel syndrome o Alasan salah: Tarsal tunnel syn"
+    "explanation": "1. Pilihan A: Palsy N. femoralis o Alasan salah: Saraf femoralis menginervasi otot-otot di paha anterior dan berperan dalam fleksi pinggul serta ekstensi lutut. Palsy N. femoralis tidak akan menyebabkan kelemahan dorsofleksi atau gangguan sensorik di dorsum pedis. 2. Pilihan B: Palsy N. obturator o Alasan salah: Saraf obturator menginervasi otot-otot adduktor di paha dan bertanggung jawab atas adduksi paha. Palsy saraf ini tidak akan menyebabkan kelemahan dorsofleksi atau gangguan sensorik di area punggung kaki. 3. Pilihan C: Palsy N. peroneus o Alasan benar: Saraf peroneus menginervasi otot-otot yang berfungsi untuk dorsofleksi kaki dan bertanggung jawab atas sensasi di area dorsum pedis. Cedera saraf ini dapat menyebabkan kelemahan dorsofleksi dan hilangnya sensasi di area tersebut, yang sesuai dengan gejala pasien. 4."
   },
   {
     "id": "neu-079",
@@ -1070,12 +1070,12 @@
       {
         "key": "E",
         "text": "Tension-type headache",
-        "note": "Alasan salah: Tension-type headache biasanya menyebabkan nyeri kepala yang terasa seperti ditekan atau tertekan, bukan nyeri tersetrum di wajah. Kesimpulan Jawaban yang benar adalah C: Neuralgia trigeminal, karena nyeri wajah yang seperti tersetrum, berlangsun"
+        "note": "Alasan salah: Tension-type headache biasanya menyebabkan nyeri kepala yang terasa seperti ditekan atau tertekan, bukan nyeri tersetrum di wajah."
       }
     ],
     "answer": "C",
     "diagnosis": "Neuralgia trigeminal",
-    "explanation": "1. Pilihan A: Gangguan TMJ (Temporomandibular Joint) o Alasan salah: Gangguan TMJ dapat menyebabkan nyeri wajah atau rahang, tetapi biasanya berupa nyeri tumpul atau kekakuan yang berhubungan dengan pergerakan rahang, bukan rasa tersetrum singkat yang dipicu oleh aktivitas seperti pada neuralgia trigeminal. 2. Pilihan B: Cluster headache o Alasan salah: Cluster headache adalah jenis sakit kepala yang ditandai dengan nyeri hebat, biasanya di sekitar mata, disertai gejala otonomik seperti mata merah dan berair, tetapi tidak menimbulkan nyeri seperti tersetrum pada wajah. 3. Pilihan C: Neuralgia trigeminal o Alasan benar: Neuralgia trigeminal adalah diagnosis yang paling sesuai karena gejalanya khas berupa nyeri tersetrum yang berlangsung singkat dan sering kali dipicu oleh aktivitas seperti mengunyah atau menyikat gigi. 4. Pilihan D: Post-herpetic neuralgia o Alasan salah: Post-herpetic ne"
+    "explanation": "1. Pilihan A: Gangguan TMJ (Temporomandibular Joint) o Alasan salah: Gangguan TMJ dapat menyebabkan nyeri wajah atau rahang, tetapi biasanya berupa nyeri tumpul atau kekakuan yang berhubungan dengan pergerakan rahang, bukan rasa tersetrum singkat yang dipicu oleh aktivitas seperti pada neuralgia trigeminal. 2. Pilihan B: Cluster headache o Alasan salah: Cluster headache adalah jenis sakit kepala yang ditandai dengan nyeri hebat, biasanya di sekitar mata, disertai gejala otonomik seperti mata merah dan berair, tetapi tidak menimbulkan nyeri seperti tersetrum pada wajah. 3. Pilihan C: Neuralgia trigeminal o Alasan benar: Neuralgia trigeminal adalah diagnosis yang paling sesuai karena gejalanya khas berupa nyeri tersetrum yang berlangsung singkat dan sering kali dipicu oleh aktivitas seperti mengunyah atau menyikat gigi. 4."
   },
   {
     "id": "neu-080",
@@ -1106,12 +1106,12 @@
       {
         "key": "E",
         "text": "Diazepam",
-        "note": "Alasan salah: Diazepam adalah obat sedatif yang dapat digunakan untuk mengurangi kejang, tetapi tidak relevan sebagai pencegahan tetanus. Kesimpulan Jawaban yang benar adalah C: TT (Tetanus Toxoid), karena vaksin ini diberikan pada ibu hamil untuk mencegah tet"
+        "note": "Alasan salah: Diazepam adalah obat sedatif yang dapat digunakan untuk mengurangi kejang, tetapi tidak relevan sebagai pencegahan tetanus."
       }
     ],
     "answer": "B",
     "diagnosis": "HTIG",
-    "explanation": "1. Pilihan A: ATS (Anti Tetanus Serum) o Alasan salah: ATS adalah imunoglobulin yang diberikan pada individu yang tidak kebal terhadap tetanus setelah terpapar luka berisiko. ATS bukan pencegahan jangka panjang dan tidak diberikan pada ibu hamil untuk melindungi bayi. 2. Pilihan B: HTIG (Human Tetanus Immunoglobulin) o Alasan salah: HTIG diberikan untuk profilaksis setelah terpapar luka yang berisiko, bukan sebagai pencegahan jangka panjang pada ibu hamil. 3. Pilihan C: TT (Tetanus Toxoid) o Alasan benar: Tetanus Toxoid adalah vaksin yang diberikan pada ibu hamil atau wanita usia subur untuk mencegah tetanus neonatorum pada bayi dengan membentuk kekebalan jangka panjang pada ibu, yang kemudian diteruskan ke bayi. 4. Pilihan D: Metronidazole o Alasan salah: Metronidazole adalah antibiotik yang digunakan untuk infeksi bakteri anaerob, tetapi tidak mencegah infeksi tetanus yang disebabkan o"
+    "explanation": "1. Pilihan A: ATS (Anti Tetanus Serum) o Alasan salah: ATS adalah imunoglobulin yang diberikan pada individu yang tidak kebal terhadap tetanus setelah terpapar luka berisiko. ATS bukan pencegahan jangka panjang dan tidak diberikan pada ibu hamil untuk melindungi bayi. 2. Pilihan B: HTIG (Human Tetanus Immunoglobulin) o Alasan salah: HTIG diberikan untuk profilaksis setelah terpapar luka yang berisiko, bukan sebagai pencegahan jangka panjang pada ibu hamil. 3. Pilihan C: TT (Tetanus Toxoid) o Alasan benar: Tetanus Toxoid adalah vaksin yang diberikan pada ibu hamil atau wanita usia subur untuk mencegah tetanus neonatorum pada bayi dengan membentuk kekebalan jangka panjang pada ibu, yang kemudian diteruskan ke bayi. 4."
   },
   {
     "id": "neu-081",
@@ -1384,12 +1384,12 @@
       {
         "key": "C",
         "text": "Ensefalitis viral",
-        "note": "Tepat: Pasien menunjukkan gambaran ensefalitis viral, ditandai dengan demam, perubahan perilaku, dan penurunan kesadaran tanpa rangsang meningeal. Analisis LCS kemudian memperkuat diagnosis ini karena didapatkan cairan jernih, "
+        "note": "Tepat: Pasien menunjukkan gambaran ensefalitis viral, ditandai dengan demam, perubahan perilaku, dan penurunan kesadaran tanpa rangsang meningeal."
       },
       {
         "key": "D",
         "text": "Tuberkuloma serebri",
-        "note": "Pilihan ini merupakan lesi desak ruang akibat granuloma Mycobacterium tuberculosis di parenkim otak. Perjalanannya kronik dengan kejang, nyeri kepala, atau defisit neurologis fokal, kemudian diagnosis ditegakkan melalui pencitraan, bukan melalui gambaran demam"
+        "note": "Pilihan ini merupakan lesi desak ruang akibat granuloma Mycobacterium tuberculosis di parenkim otak."
       },
       {
         "key": "E",
@@ -1399,7 +1399,7 @@
     ],
     "answer": "C",
     "diagnosis": "Ensefalitis viral",
-    "explanation": "Pasien menunjukkan gambaran ensefalitis viral, ditandai dengan demam, perubahan perilaku, dan penurunan kesadaran tanpa rangsang meningeal. Analisis LCS kemudian memperkuat diagnosis ini karena didapatkan cairan jernih, dominasi limfosit, glukosa normal, dan protein yang meningkat ringan. Selain itu, pewarnaan Gram tidak menemukan bakteri sehingga infeksi bakterial menjadi kurang mungkin. Pada ensefalitis viral, virus mencapai otak melalui penyebaran hematogen atau retrograde melalui saraf, kemudian menginfeksi neuron dan memicu inflamasi parenkim otak. Akibatnya, gangguan fungsi otak seperti perubahan perilaku dan penurunan kesadaran lebih menonjol dibandingkan tanda iritasi meningen. Virus juga tidak menggunakan glukosa di LCS sehingga kadarnya tetap normal, sedangkan protein meningkat karena gangguan sawar darah otak. Pembeda utama ensefalitis dari meningitis adalah gangguan fungsi otak yang muncul sejak awal, sedangkan pada meningit"
+    "explanation": "Pasien menunjukkan gambaran ensefalitis viral, ditandai dengan demam, perubahan perilaku, dan penurunan kesadaran tanpa rangsang meningeal. Analisis LCS kemudian memperkuat diagnosis ini karena didapatkan cairan jernih, dominasi limfosit, glukosa normal, dan protein yang meningkat ringan. Selain itu, pewarnaan Gram tidak menemukan bakteri sehingga infeksi bakterial menjadi kurang mungkin. Pada ensefalitis viral, virus mencapai otak melalui penyebaran hematogen atau retrograde melalui saraf, kemudian menginfeksi neuron dan memicu inflamasi parenkim otak. Akibatnya, gangguan fungsi otak seperti perubahan perilaku dan penurunan kesadaran lebih menonjol dibandingkan tanda iritasi meningen. Virus juga tidak menggunakan glukosa di LCS sehingga kadarnya tetap normal, sedangkan protein meningkat karena gangguan sawar darah otak."
   },
   {
     "id": "neu-089",
@@ -1430,12 +1430,12 @@
       {
         "key": "E",
         "text": "Menggunakan air mata buatan dan menutup mata kiri dengan eye patch saat tidur",
-        "note": "Tepat: Pasien menunjukkan gambaran Bell palsy dengan lagoftalmos. Kelemahan seluruh otot wajah di satu sisi, termasuk dahi, menandakan paralisis nervus facialis tipe perifer. Mata yang perih dan kering merupakan tanda awal korn"
+        "note": "Tepat: Pasien menunjukkan gambaran Bell palsy dengan lagoftalmos. Kelemahan seluruh otot wajah di satu sisi, termasuk dahi, menandakan paralisis nervus facialis tipe perifer."
       }
     ],
     "answer": "E",
     "diagnosis": "Menggunakan air mata buatan dan menutup mata kiri dengan eye patc",
-    "explanation": "Pasien menunjukkan gambaran Bell palsy dengan lagoftalmos. Kelemahan seluruh otot wajah di satu sisi, termasuk dahi, menandakan paralisis nervus facialis tipe perifer. Mata yang perih dan kering merupakan tanda awal kornea mulai terpapar. Paralisis musculus orbicularis oculi membuat kelopak mata tidak dapat menutup dan refleks berkedip berkurang. Akibatnya lapisan air mata cepat menguap dan tidak tersebar merata di permukaan kornea, terutama saat tidur. Bila dibiarkan, kondisi ini berlanjut menjadi exposure keratitis hingga ulkus kornea yang dapat mengganggu penglihatan secara permanen. Edukasi utama pada Bell palsy dengan lagoftalmos adalah perlindungan kornea. Pasien dianjurkan meneteskan air mata buatan secara berkala pada siang hari, lalu memakai salep lubrikan dan menutup mata dengan eye patch saat tidur. Komplikasi mata merupakan komplikasi Bell palsy yang dapat dicegah, sedangkan kelemahan wajahnya sendiri umumnya pulih dalam beb"
+    "explanation": "Pasien menunjukkan gambaran Bell palsy dengan lagoftalmos. Kelemahan seluruh otot wajah di satu sisi, termasuk dahi, menandakan paralisis nervus facialis tipe perifer. Mata yang perih dan kering merupakan tanda awal kornea mulai terpapar. Paralisis musculus orbicularis oculi membuat kelopak mata tidak dapat menutup dan refleks berkedip berkurang. Akibatnya lapisan air mata cepat menguap dan tidak tersebar merata di permukaan kornea, terutama saat tidur. Bila dibiarkan, kondisi ini berlanjut menjadi exposure keratitis hingga ulkus kornea yang dapat mengganggu penglihatan secara permanen. Edukasi utama pada Bell palsy dengan lagoftalmos adalah perlindungan kornea. Pasien dianjurkan meneteskan air mata buatan secara berkala pada siang hari, lalu memakai salep lubrikan dan menutup mata dengan eye patch saat tidur."
   },
   {
     "id": "neu-090",
@@ -1456,7 +1456,7 @@
       {
         "key": "C",
         "text": "Hematoma subdural",
-        "note": "Tepat: Pasien menunjukkan gambaran hematoma subdural akut, ditandai dengan lesi hiperdens berbentuk bulan sabit yang melewati garis sutura setelah trauma kepala. Penurunan kesadaran yang menetap sejak kejadian tanpa lucid inter"
+        "note": "Tepat: Pasien menunjukkan gambaran hematoma subdural akut, ditandai dengan lesi hiperdens berbentuk bulan sabit yang melewati garis sutura setelah trauma kepala."
       },
       {
         "key": "D",
@@ -1471,7 +1471,7 @@
     ],
     "answer": "C",
     "diagnosis": "Hematoma subdural",
-    "explanation": "Pasien menunjukkan gambaran hematoma subdural akut, ditandai dengan lesi hiperdens berbentuk bulan sabit yang melewati garis sutura setelah trauma kepala. Penurunan kesadaran yang menetap sejak kejadian tanpa lucid interval memperkuat diagnosis ini. Perdarahan berasal dari robekan bridging veins yang melintasi ruang subdural, yaitu ruang potensial antara duramater dan araknoid. Ruang ini tidak dibatasi oleh perlekatan dura pada sutura, maka darah menyebar bebas mengikuti kontur konveksitas hemisfer dan membentuk bulan sabit. Penyebarannya hanya terhenti pada lipatan dura seperti falx cerebri dan tentorium cerebelli. Pembeda utama dengan hematoma epidural adalah bentuk lesi dan hubungannya dengan sutura. Densitas lesi menunjukkan usia perdarahan, yaitu hiperdens pada fase akut, isodens pada fase subakut, dan hipodens pada fase kronik. Pupil anisokor dan midline shift pada pasien ini menandakan efek massa dengan ancaman herniasi unkus, ma"
+    "explanation": "Pasien menunjukkan gambaran hematoma subdural akut, ditandai dengan lesi hiperdens berbentuk bulan sabit yang melewati garis sutura setelah trauma kepala. Penurunan kesadaran yang menetap sejak kejadian tanpa lucid interval memperkuat diagnosis ini. Perdarahan berasal dari robekan bridging veins yang melintasi ruang subdural, yaitu ruang potensial antara duramater dan araknoid. Ruang ini tidak dibatasi oleh perlekatan dura pada sutura, maka darah menyebar bebas mengikuti kontur konveksitas hemisfer dan membentuk bulan sabit. Penyebarannya hanya terhenti pada lipatan dura seperti falx cerebri dan tentorium cerebelli. Pembeda utama dengan hematoma epidural adalah bentuk lesi dan hubungannya dengan sutura. Densitas lesi menunjukkan usia perdarahan, yaitu hiperdens pada fase akut, isodens pada fase subakut, dan hipodens pada fase kronik."
   },
   {
     "id": "neu-091",
@@ -1492,7 +1492,7 @@
       {
         "key": "C",
         "text": "Kalium klorida intravena",
-        "note": "Pilihan ini diberikan pada paralisis periodik hipokalemia, yang muncul mendadak dalam hitungan jam, sering setelah makan tinggi karbohidrat atau aktivitas berat. Pada kondisi tersebut tidak ada gangguan sensorik dan tidak ada pola ascending yang berjalan selam"
+        "note": "Pilihan ini diberikan pada paralisis periodik hipokalemia, yang muncul mendadak dalam hitungan jam, sering setelah makan tinggi karbohidrat atau aktivitas berat."
       },
       {
         "key": "D",
@@ -1502,12 +1502,12 @@
       {
         "key": "E",
         "text": "Imunoglobulin intravena",
-        "note": "Tepat: Pasien menunjukkan gambaran Guillain-Barre syndrome, yaitu kelemahan tipe LMN yang simetris dan bersifat ascending setelah infeksi. Adanya refleks fisiologis yang menurun dan hipestesia pola glove and stocking mengarah k"
+        "note": "Tepat: Pasien menunjukkan gambaran Guillain-Barre syndrome, yaitu kelemahan tipe LMN yang simetris dan bersifat ascending setelah infeksi."
       }
     ],
     "answer": "E",
     "diagnosis": "Imunoglobulin intravena",
-    "explanation": "Pasien menunjukkan gambaran Guillain-Barre syndrome, yaitu kelemahan tipe LMN yang simetris dan bersifat ascending setelah infeksi. Adanya refleks fisiologis yang menurun dan hipestesia pola glove and stocking mengarah ke diagnosis ini karena menunjukkan lesi pada saraf tepi. Selain itu, tidak ada gangguan BAK dan BAB sehingga lesi medula spinalis dapat disingkirkan. Penyakit ini terjadi melalui mekanisme molecular mimicry, yaitu antigen patogen seperti Campylobacter jejuni memiliki struktur yang mirip dengan gangliosida pada saraf tepi. Akibatnya, antibodi yang terbentuk saat infeksi kemudian menyerang selubung mielin atau akson sehingga hantaran saraf terganggu. Kerusakan ini umumnya dimulai dari serabut saraf yang lebih panjang, maka kelemahan muncul lebih dahulu di tungkai dan kemudian naik ke lengan. Oleh karena itu, terapi ditujukan untuk menghentikan proses autoimun, yaitu dengan imunoglobulin intravena atau plasmaferesis yang me"
+    "explanation": "Pasien menunjukkan gambaran Guillain-Barre syndrome, yaitu kelemahan tipe LMN yang simetris dan bersifat ascending setelah infeksi. Adanya refleks fisiologis yang menurun dan hipestesia pola glove and stocking mengarah ke diagnosis ini karena menunjukkan lesi pada saraf tepi. Selain itu, tidak ada gangguan BAK dan BAB sehingga lesi medula spinalis dapat disingkirkan. Penyakit ini terjadi melalui mekanisme molecular mimicry, yaitu antigen patogen seperti Campylobacter jejuni memiliki struktur yang mirip dengan gangliosida pada saraf tepi. Akibatnya, antibodi yang terbentuk saat infeksi kemudian menyerang selubung mielin atau akson sehingga hantaran saraf terganggu. Kerusakan ini umumnya dimulai dari serabut saraf yang lebih panjang, maka kelemahan muncul lebih dahulu di tungkai dan kemudian naik ke lengan."
   },
   {
     "id": "neu-092",
@@ -1518,7 +1518,7 @@
       {
         "key": "A",
         "text": "Amitriptilin",
-        "note": "Tepat: Pasien menunjukkan gambaran polineuropati sensorik distal terkait HIV, ditandai dengan nyeri neuropatik berupa rasa terbakar pada kedua tungkai bawah dalam distribusi stocking pattern, hipestesi, allo"
+        "note": "Tepat: Pasien menunjukkan gambaran polineuropati sensorik distal terkait HIV, ditandai dengan nyeri neuropatik berupa rasa terbakar pada kedua tungkai bawah dalam distribusi stocking pattern, hipestesi, allo."
       },
       {
         "key": "B",
@@ -1560,7 +1560,7 @@
       {
         "key": "B",
         "text": "Injeksi dexametason intravena",
-        "note": "Tepat: Pasien menunjukkan gambaran kompresi medula spinalis setinggi T10, ditandai dengan paraparesis, hilangnya sensasi dari umbilikus ke bawah, hiperrefleksia, dan refleks Babinski bilateral yang merupakan"
+        "note": "Tepat: Pasien menunjukkan gambaran kompresi medula spinalis setinggi T10, ditandai dengan paraparesis, hilangnya sensasi dari umbilikus ke bawah, hiperrefleksia, dan refleks Babinski bilateral yang merupakan."
       },
       {
         "key": "C",
@@ -1607,7 +1607,7 @@
       {
         "key": "D",
         "text": "Karbamazepin oral",
-        "note": "Tepat: Pasien menunjukkan gambaran neuralgia trigeminal, ditandai dengan nyeri paroksismal unilateral seperti tersengat listrik pada distribusi nervus trigeminus (cabang V2 dan V3) yang berlangsung singkat ("
+        "note": "Tepat: Pasien menunjukkan gambaran neuralgia trigeminal, ditandai dengan nyeri paroksismal unilateral seperti tersengat listrik pada distribusi nervus trigeminus (cabang V2 dan V3) yang berlangsung singkat (."
       },
       {
         "key": "E",
@@ -1649,7 +1649,7 @@
       {
         "key": "E",
         "text": "Injeksi kortikosteroid lokal",
-        "note": "Tepat: Pasien menunjukkan gambaran tarsal tunnel syndrome, yaitu neuropati jepitan nervus tibialis posterior saat melewati tarsal tunnel di posterior maleolus medialis. Tinel sign (+) pada lokasi tersebut di"
+        "note": "Tepat: Pasien menunjukkan gambaran tarsal tunnel syndrome, yaitu neuropati jepitan nervus tibialis posterior saat melewati tarsal tunnel di posterior maleolus medialis."
       }
     ],
     "answer": "E",
@@ -1686,7 +1686,7 @@
       {
         "key": "E",
         "text": "Epidural hematoma",
-        "note": "Tepat: Pasien menunjukkan gambaran epidural hematoma (EDH), ditandai dengan riwayat lucid interval (sempat sadar lalu mengalami penurunan kesadaran progresif), pupil anisokor akibat herniasi transtentorial, "
+        "note": "Tepat: Pasien menunjukkan gambaran epidural hematoma (EDH), ditandai dengan riwayat lucid interval (sempat sadar lalu mengalami penurunan kesadaran progresif), pupil anisokor akibat herniasi transtentorial,."
       }
     ],
     "answer": "E",
@@ -1704,7 +1704,7 @@
       {
         "key": "A",
         "text": "Isoniazid selama 6 bulan",
-        "note": "Tepat: Pasien merupakan anak usia di bawah 5 tahun yang merupakan kontak erat dengan pasien TB dan tidak menunjukkan gejala maupun bukti penyakit TB aktif. Menurut pedoman nasional, anak di bawah 5 tahun yan"
+        "note": "Tepat: Pasien merupakan anak usia di bawah 5 tahun yang merupakan kontak erat dengan pasien TB dan tidak menunjukkan gejala maupun bukti penyakit TB aktif."
       },
       {
         "key": "B",
@@ -1742,7 +1742,7 @@
       {
         "key": "A",
         "text": "Dihidroartemisinin-piperakuin oral",
-        "note": "Tepat: Pasien menunjukkan gambaran malaria berat (malaria serebral) akibat infeksi Plasmodium falciparum. Diagnosis ditegakkan berdasarkan penurunan kesadaran (GCS 9), kejang, dan ditemukannya ring form sert"
+        "note": "Tepat: Pasien menunjukkan gambaran malaria berat (malaria serebral) akibat infeksi Plasmodium falciparum."
       },
       {
         "key": "B",
@@ -1800,7 +1800,7 @@
       {
         "key": "E",
         "text": "Cluster headache",
-        "note": "Tepat: Pasien menunjukkan gambaran cluster headache, ditandai dengan nyeri periorbital unilateral yang sangat hebat disertai gejala otonom ipsilateral berupa injeksi konjungtiva, lakrimasi, rinore, dan ptosi"
+        "note": "Tepat: Pasien menunjukkan gambaran cluster headache, ditandai dengan nyeri periorbital unilateral yang sangat hebat disertai gejala otonom ipsilateral berupa injeksi konjungtiva, lakrimasi, rinore, dan ptosi."
       }
     ],
     "answer": "E",
@@ -1827,7 +1827,7 @@
       {
         "key": "C",
         "text": "Sumatriptan",
-        "note": "Tepat: Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun. S"
+        "note": "Tepat: Pasien menunjukkan gambaran migrain tanpa aura, ditandai dengan nyeri kepala unilateral berdenyut disertai mual, muntah, dan fotofobia, dengan riwayat serangan berulang selama lebih dari satu tahun."
       },
       {
         "key": "D",

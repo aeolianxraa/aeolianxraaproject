@@ -105,7 +105,7 @@
     ],
     "answer": "E",
     "diagnosis": "Sefiksim 2x200 mg oral",
-    "explanation": "Pasien pada kasus ini kemungkinan besar mengalami gonore. Terapi lini pertama gonore adalah sefiksim 400 mg PO single dose (lini pertama), seftriakson 250 mg IM single dose (terapi alternatif), kanamisin 2 g IM single dose (terapi alternatif). Biasanya terapi gonore diikuti juga oleh terapi Chlamydia trachomatis, namun pada UKMPPD kali ini hanya diberikan pilihan untuk terapi gonore. Referensi: Pedoman Nasional IMS 2016"
+    "explanation": "Pasien pada kasus ini kemungkinan besar mengalami gonore. Terapi lini pertama gonore adalah sefiksim 400 mg PO single dose (lini pertama), seftriakson 250 mg IM single dose (terapi alternatif), kanamisin 2 g IM single dose (terapi alternatif). Biasanya terapi gonore diikuti juga oleh terapi Chlamydia trachomatis, namun pada UKMPPD kali ini hanya diberikan pilihan untuk terapi gonore."
   },
   {
     "id": "kul-004",
@@ -177,7 +177,7 @@
     ],
     "answer": "A",
     "diagnosis": "Azitromisin 1 g oral SD",
-    "explanation": "Pasien pada kasus ini mengalami ulkus molle. Terapi lini pertama keadaan ini berupa Siprofloksasin 2x500 mg selama 3 hari, Eritromisin 4x500 mg selama 7 hari, dan Azitromisin 1 g SD. Terapi alternatif yang dapat digunakan adalah seftriakson 250 mg IM SD. Referensi: Pedoman Nasional IMS tahun 2016"
+    "explanation": "Pasien pada kasus ini mengalami ulkus molle. Terapi lini pertama keadaan ini berupa Siprofloksasin 2x500 mg selama 3 hari, Eritromisin 4x500 mg selama 7 hari, dan Azitromisin 1 g SD. Terapi alternatif yang dapat digunakan adalah seftriakson 250 mg IM SD."
   },
   {
     "id": "kul-006",
@@ -213,7 +213,7 @@
     ],
     "answer": "D",
     "diagnosis": "Krioterapi",
-    "explanation": "Terapi farmakologis berdasarkan PPK Perdoski 2021 adalah: Tinktura podofilin 25%, asam trikloroasetat 80-90%, dan podofilotoksin 0,5%. Terapi dengan Pembedahan antara lain adalah krioterapi, bedah kauterisasi, laser CO2, dan bedah eksisi. Bedah kauterisasi diutamakan untuk lesi dengan ukuran besar di area anogenital. Krioterapi dilakukan untuk lesi yang lebih kecil di area genitalia eksterna, vagina, serviks, meatus urethra, dan di dalam anus. Bedah eksisi dilakukan bila lesi sangat besar sehingga menyebabkan obstruksi. Referensi: PPK Perdoski 2021"
+    "explanation": "Terapi farmakologis berdasarkan PPK Perdoski 2021 adalah: Tinktura podofilin 25%, asam trikloroasetat 80-90%, dan podofilotoksin 0,5%. Terapi dengan Pembedahan antara lain adalah krioterapi, bedah kauterisasi, laser CO2, dan bedah eksisi. Bedah kauterisasi diutamakan untuk lesi dengan ukuran besar di area anogenital. Krioterapi dilakukan untuk lesi yang lebih kecil di area genitalia eksterna, vagina, serviks, meatus urethra, dan di dalam anus. Bedah eksisi dilakukan bila lesi sangat besar sehingga menyebabkan obstruksi."
   },
   {
     "id": "kul-007",
@@ -285,7 +285,7 @@
     ],
     "answer": "E",
     "diagnosis": "Asiklovir",
-    "explanation": "Pasien pada kasus ini mengalami herpes zoster yang merupakan reaktivasi dari VZV. Terapi utama dari herpes zoster adalah asiklovir dengan pilihan asiklovir 5x800 mg/hari selama 7-10 hari, valasiklovir 3x1000 mg/hari selama 7 hari, atau famsiklovir 3x250 mg/hari selama 7 hari. Antinyeri dapat diberikan sebagai terapi simptomatik. Referensi: PPK Perdoski 2021"
+    "explanation": "Pasien pada kasus ini mengalami herpes zoster yang merupakan reaktivasi dari VZV. Terapi utama dari herpes zoster adalah asiklovir dengan pilihan asiklovir 5x800 mg/hari selama 7-10 hari, valasiklovir 3x1000 mg/hari selama 7 hari, atau famsiklovir 3x250 mg/hari selama 7 hari. Antinyeri dapat diberikan sebagai terapi simptomatik."
   },
   {
     "id": "kul-009",
@@ -321,7 +321,7 @@
     ],
     "answer": "E",
     "diagnosis": "Asiklovir 4x400 mg selama 7 hari",
-    "explanation": "Pasien pada kasus ini kemungkinan mengalami varisela. Keadaan ini biasanya bersifat swasirna. Pemberian antivirus akan lebih efektif bila diberikan dalam waktu 24 jam sejak ruam kulit muncul. Pada anak, terapi asiklovir diberikan dengan dosis 4x10-20 mg/kgBB/hari (maks. 4x800 mg/hari). Pada buku Kulit UI 2016, terapi pada anak dapat hingga 5x20 mg/kgBB/hari (maks. 5x800 mg/hari). Karena pasien pada kasus ini memiliki BB 20 kg, maka dosis asiklovir yang tepat adalah 4-5 x 400 mg selama 7 hari. Referensi: PPK Perdoski 2021"
+    "explanation": "Pasien pada kasus ini kemungkinan mengalami varisela. Keadaan ini biasanya bersifat swasirna. Pemberian antivirus akan lebih efektif bila diberikan dalam waktu 24 jam sejak ruam kulit muncul. Pada anak, terapi asiklovir diberikan dengan dosis 4x10-20 mg/kgBB/hari (maks. 4x800 mg/hari). Pada buku Kulit UI 2016, terapi pada anak dapat hingga 5x20 mg/kgBB/hari (maks. 5x800 mg/hari). Karena pasien pada kasus ini memiliki BB 20 kg, maka dosis asiklovir yang tepat adalah 4-5 x 400 mg selama 7 hari."
   },
   {
     "id": "kul-010",
@@ -357,7 +357,7 @@
     ],
     "answer": "A",
     "diagnosis": "Streptococcus pyogenes",
-    "explanation": "Krusta kuning madu mengarahkan diagnosis ke impetigo krustosa. Impetigo krustosa merupakan bagian dari pioderma superfisialis yang paling sering disebabkan karena Streptococcus pyogenes maupun Staphylococcus aureus. Di buku Kulit UI, etiologi impetigo krustosa tersering adalah Streptococcus B hemolyticus grup A. Referensi: Buku Kulit UI 2016"
+    "explanation": "Krusta kuning madu mengarahkan diagnosis ke impetigo krustosa. Impetigo krustosa merupakan bagian dari pioderma superfisialis yang paling sering disebabkan karena Streptococcus pyogenes maupun Staphylococcus aureus. Di buku Kulit UI, etiologi impetigo krustosa tersering adalah Streptococcus B hemolyticus grup A."
   },
   {
     "id": "kul-011",
@@ -429,7 +429,7 @@
     ],
     "answer": "A",
     "diagnosis": "Terbinafin 1% krim",
-    "explanation": "Pasien pada kasus ini mengalami tinea cruris. Tata laksana utama pada tinea selain tinea capitis dan barbae adalah krim terbinafin 1% yang digunakan 1-2 kali sehari selama 1-2 minggu. Bila lesi kronis / luas, dapat digunakan terapi terbinafin oral sebagai pilihan pertama. Referensi: PPK Perdoski 2021"
+    "explanation": "Pasien pada kasus ini mengalami tinea cruris. Tata laksana utama pada tinea selain tinea capitis dan barbae adalah krim terbinafin 1% yang digunakan 1-2 kali sehari selama 1-2 minggu. Bila lesi kronis / luas, dapat digunakan terapi terbinafin oral sebagai pilihan pertama."
   },
   {
     "id": "kul-013",
@@ -501,7 +501,7 @@
     ],
     "answer": "C",
     "diagnosis": "Biopsi histopatologi",
-    "explanation": "Pasien pada kasus ini mengalami keratosis seboroik yang sering muncul di usia tua. Keratosis seboroik merupakan tumor jinak epidermal yang menyebabkan hiperkeratosis dan akantosis. Pemeriksaan penunjang yang tepat adalah dermoskopi (tidak ada di pilihan jawaban) dan biopsi histopatologi. Penting diingat, biopsi histopatologi biasanya hanya dilakukan pada keratosis seboroik yang atipikal (disertai luka, perdarahan, nyeri, dll). Referensi: PPK Perdoski 2021",
+    "explanation": "Pasien pada kasus ini mengalami keratosis seboroik yang sering muncul di usia tua. Keratosis seboroik merupakan tumor jinak epidermal yang menyebabkan hiperkeratosis dan akantosis. Pemeriksaan penunjang yang tepat adalah dermoskopi (tidak ada di pilihan jawaban) dan biopsi histopatologi. Penting diingat, biopsi histopatologi biasanya hanya dilakukan pada keratosis seboroik yang atipikal (disertai luka, perdarahan, nyeri, dll).",
     "image": "images/aug24-p9-2.jpg"
   },
   {
@@ -713,12 +713,12 @@
       {
         "key": "E",
         "text": "Pemeriksaan Giemsa, hifa pendek dan blastospora",
-        "note": "Alasan benar atau salah: Pemeriksaan Giemsa bukan metode standar untuk mendeteksi infeksi dermatofita. Hifa pendek dan blastospora juga tidak sesuai dengan hasil yang diharapkan pada tinea corporis. Jawaban yang benar adalah D: Pemeriksaan KOH, hifa panjang be"
+        "note": "Alasan benar atau salah: Pemeriksaan Giemsa bukan metode standar untuk mendeteksi infeksi dermatofita. Hifa pendek dan blastospora juga tidak sesuai dengan hasil yang diharapkan pada tinea corporis."
       }
     ],
     "answer": "A",
     "diagnosis": "Pemeriksaan KOH, hifa pendek dan blastospora",
-    "explanation": "1. Pilihan A: Pemeriksaan KOH, hifa pendek dan blastospora Alasan benar atau salah: Ini adalah karakteristik hasil pemeriksaan KOH pada kasus seperti pityriasis versicolor, bukan tinea corporis. 2. Pilihan B: Pemeriksaan KOH, pseudohifa dan blastospora Alasan benar atau salah: Pseudohifa dan blastospora adalah temuan khas dari infeksi Candida, yang biasanya tidak menghasilkan lesi dengan gambaran seperti ini. 3. Pilihan C: Pemeriksaan Gram, hifa pendek dan blastospora Alasan benar atau salah: Pemeriksaan Gram bukanlah metode yang ideal untuk identifikasi hifa jamur superfisial, terutama untuk tinea corporis. KOH lebih umum digunakan. 4. Pilihan D: Pemeriksaan KOH, hifa panjang bersepta Alasan benar atau salah: Hifa panjang bersepta adalah temuan khas dari infeksi dermatofita, seperti pada tinea corporis. Ini adalah jawaban yang paling sesuai dengan gambaran klinis dan temuan yang diharap",
+    "explanation": "1. Pilihan A: Pemeriksaan KOH, hifa pendek dan blastospora Alasan benar atau salah: Ini adalah karakteristik hasil pemeriksaan KOH pada kasus seperti pityriasis versicolor, bukan tinea corporis. 2. Pilihan B: Pemeriksaan KOH, pseudohifa dan blastospora Alasan benar atau salah: Pseudohifa dan blastospora adalah temuan khas dari infeksi Candida, yang biasanya tidak menghasilkan lesi dengan gambaran seperti ini. 3. Pilihan C: Pemeriksaan Gram, hifa pendek dan blastospora Alasan benar atau salah: Pemeriksaan Gram bukanlah metode yang ideal untuk identifikasi hifa jamur superfisial, terutama untuk tinea corporis. KOH lebih umum digunakan. 4. Pilihan D: Pemeriksaan KOH, hifa panjang bersepta Alasan benar atau salah: Hifa panjang bersepta adalah temuan khas dari infeksi dermatofita, seperti pada tinea corporis.",
     "image": "images/feb24-p2-1.jpg"
   },
   {
@@ -750,12 +750,12 @@
       {
         "key": "E",
         "text": "SSSS",
-        "note": "Alasan salah: SSSS biasanya melibatkan pengelupasan kulit yang luas dan nyeri, bukan krusta kuning. SSSS juga biasanya melibatkan kulit yang terpisah lapisan epidermisnya, memberikan tampilan yang berbeda dari impetigo. Kesimpulan Jawaban yang benar adalah C: "
+        "note": "Alasan salah: SSSS biasanya melibatkan pengelupasan kulit yang luas dan nyeri, bukan krusta kuning. SSSS juga biasanya melibatkan kulit yang terpisah lapisan epidermisnya, memberikan tampilan yang berbeda dari impetigo."
       }
     ],
     "answer": "C",
     "diagnosis": "Impetigo krustosa",
-    "explanation": "1. Pilihan A: Impetigo bulosa o Alasan salah: Impetigo bulosa ditandai oleh lesi vesikel atau bula yang berisi cairan kuning jernih. Setelah pecah, bula meninggalkan krusta tipis. Pada gambar, tidak ada tanda bula yang khas dari impetigo bulosa. 2. Pilihan B: Herpes simpleks tipe I o Alasan salah: Herpes simpleks tipe I biasanya muncul sebagai vesikel yang berkelompok, sering di sekitar bibir, dan bisa pecah membentuk ulkus yang nyeri, bukan krusta tebal kuning seperti pada impetigo krustosa. 3. Pilihan C: Impetigo krustosa o Alasan benar: Gambaran lesi krusta tebal berwarna kuning ini sangat khas untuk impetigo krustosa. Ini adalah bentuk impetigo yang lebih sering terjadi pada bayi dan anak-anak, terutama di area wajah. 4. Pilihan D: Impetigo ulserativa o Alasan salah: Impetigo ulserativa adalah bentuk impetigo yang lebih berat, sering ditemukan pada impetigo ekstensif atau yang tidak ",
+    "explanation": "1. Pilihan A: Impetigo bulosa o Alasan salah: Impetigo bulosa ditandai oleh lesi vesikel atau bula yang berisi cairan kuning jernih. Setelah pecah, bula meninggalkan krusta tipis. Pada gambar, tidak ada tanda bula yang khas dari impetigo bulosa. 2. Pilihan B: Herpes simpleks tipe I o Alasan salah: Herpes simpleks tipe I biasanya muncul sebagai vesikel yang berkelompok, sering di sekitar bibir, dan bisa pecah membentuk ulkus yang nyeri, bukan krusta tebal kuning seperti pada impetigo krustosa. 3. Pilihan C: Impetigo krustosa o Alasan benar: Gambaran lesi krusta tebal berwarna kuning ini sangat khas untuk impetigo krustosa. Ini adalah bentuk impetigo yang lebih sering terjadi pada bayi dan anak-anak, terutama di area wajah. 4.",
     "image": "images/feb24-p3-1.jpg"
   },
   {
@@ -767,12 +767,12 @@
       {
         "key": "A",
         "text": "Uji tusuk",
-        "note": "Alasan salah: Uji tusuk (prick test) lebih sering digunakan untuk mendeteksi alergi yang memicu reaksi hipersensitivitas tipe I (immediate hypersensitivity), seperti alergi terhadap serbuk sari atau debu, bukan reaksi hipersensitivitas tipe IV seperti pada der"
+        "note": "Alasan salah: Uji tusuk (prick test) lebih sering digunakan untuk mendeteksi alergi yang memicu reaksi hipersensitivitas tipe I (immediate hypersensitivity), seperti alergi terhadap serbuk sari atau debu, bukan reaksi hipersensitivitas tipe IV seperti pada der."
       },
       {
         "key": "B",
         "text": "Uji tempel",
-        "note": "Alasan benar: Uji tempel (patch test) adalah pemeriksaan yang paling tepat untuk mendiagnosis dermatitis kontak alergi. Prosedur ini mengidentifikasi alergen yang menyebabkan reaksi hipersensitivitas tipe IV dengan menempatkan alergen di kulit dan memantau rea"
+        "note": "Alasan benar: Uji tempel (patch test) adalah pemeriksaan yang paling tepat untuk mendiagnosis dermatitis kontak alergi."
       },
       {
         "key": "C",
@@ -787,7 +787,7 @@
       {
         "key": "E",
         "text": "Food challenge",
-        "note": "Alasan salah: Food challenge digunakan untuk mengidentifikasi alergi makanan dan lebih sesuai untuk reaksi alergi tipe I. Ini tidak relevan untuk kasus dermatitis kontak yang berkaitan dengan paparan bahan kimia pada sabun. Kesimpulan Jawaban yang benar adalah"
+        "note": "Alasan salah: Food challenge digunakan untuk mengidentifikasi alergi makanan dan lebih sesuai untuk reaksi alergi tipe I. Ini tidak relevan untuk kasus dermatitis kontak yang berkaitan dengan paparan bahan kimia pada sabun."
       }
     ],
     "answer": "B",
@@ -823,12 +823,12 @@
       {
         "key": "E",
         "text": "Jaringan parut folikel rambut akibat inflamasi",
-        "note": "Alasan salah: Jaringan parut pada folikel rambut akibat inflamasi biasanya terjadi pada kondisi seperti lichen planopilaris atau lupus eritematosus diskuid. Ini tidak sesuai dengan presentasi kasus, karena telogen effluvium tidak menyebabkan jaringan parut. Ke"
+        "note": "Alasan salah: Jaringan parut pada folikel rambut akibat inflamasi biasanya terjadi pada kondisi seperti lichen planopilaris atau lupus eritematosus diskuid. Ini tidak sesuai dengan presentasi kasus, karena telogen effluvium tidak menyebabkan jaringan parut."
       }
     ],
     "answer": "A",
     "diagnosis": "Perubahan prematur fase anagen menjadi telogen",
-    "explanation": "1. Pilihan A: Perubahan prematur fase anagen menjadi telogen o Alasan benar: Ini adalah mekanisme patofisiologi utama pada telogen effluvium. Stresor seperti demam tinggi menyebabkan peralihan prematur dari fase anagen ke fase telogen, yang mengakibatkan rambut rontok. 2. Pilihan B: Kerusakan folikel rambut akibat proses autoimun o Alasan salah: Kerontokan rambut akibat proses autoimun terjadi pada kondisi seperti alopecia areata, di mana sistem kekebalan tubuh menyerang folikel rambut. Pada kasus ini, tidak ada indikasi proses autoimun. 3. Pilihan C: Infeksi jamur di kulit kepala o Alasan salah: Infeksi jamur di kulit kepala, seperti tinea capitis, dapat menyebabkan kerontokan rambut, tetapi biasanya disertai dengan tanda-tanda infeksi seperti kemerahan, sisik, dan kadang-kadang pustula. Ini tidak sesuai dengan gambaran kasus ini. 4. Pilihan D: Maturasi folikel rambut akibat androgen o "
+    "explanation": "1. Pilihan A: Perubahan prematur fase anagen menjadi telogen o Alasan benar: Ini adalah mekanisme patofisiologi utama pada telogen effluvium. Stresor seperti demam tinggi menyebabkan peralihan prematur dari fase anagen ke fase telogen, yang mengakibatkan rambut rontok. 2. Pilihan B: Kerusakan folikel rambut akibat proses autoimun o Alasan salah: Kerontokan rambut akibat proses autoimun terjadi pada kondisi seperti alopecia areata, di mana sistem kekebalan tubuh menyerang folikel rambut. Pada kasus ini, tidak ada indikasi proses autoimun. 3. Pilihan C: Infeksi jamur di kulit kepala o Alasan salah: Infeksi jamur di kulit kepala, seperti tinea capitis, dapat menyebabkan kerontokan rambut, tetapi biasanya disertai dengan tanda-tanda infeksi seperti kemerahan, sisik, dan kadang-kadang pustula. Ini tidak sesuai dengan gambaran kasus ini. 4."
   },
   {
     "id": "kul-024",
@@ -859,12 +859,12 @@
       {
         "key": "E",
         "text": "Siprofloksasin 2x500 mg 1 hari",
-        "note": "Alasan salah: Siprofloksasin kadang-kadang digunakan sebagai alternatif untuk chancroid, tetapi bukan pilihan utama dibandingkan dengan Azithromycin atau Ceftriaxone. Kesimpulan Jawaban yang benar adalah D: Azithromisin 1 g SD, karena ini adalah terapi lini pe"
+        "note": "Alasan salah: Siprofloksasin kadang-kadang digunakan sebagai alternatif untuk chancroid, tetapi bukan pilihan utama dibandingkan dengan Azithromycin atau Ceftriaxone."
       }
     ],
     "answer": "D",
     "diagnosis": "Azithromisin 1 g SD",
-    "explanation": "1. Pilihan A: Sefiksim 400 mg SD o Alasan salah: Sefiksim tidak secara spesifik direkomendasikan sebagai terapi untuk chancroid. Sefiksim lebih umum digunakan untuk gonore. 2. Pilihan B: Benzatin penisilin 2,4 juta unit SD o Alasan salah: Benzatin penisilin adalah pengobatan standar untuk sifilis, bukan untuk chancroid. Haemophilus ducreyi tidak sensitif terhadap benzatin penisilin. 3. Pilihan C: Doksisiklin 2x100 mg 7 hari o Alasan salah: Doksisiklin adalah pilihan pengobatan untuk infeksi seperti klamidia, namun tidak secara efektif menargetkan Haemophilus ducreyi dan tidak direkomendasikan untuk chancroid. 4. Pilihan D: Azithromisin 1 g SD o Alasan benar: Azithromycin 1 gram dosis tunggal adalah salah satu pilihan terapi lini pertama untuk chancroid yang efektif terhadap Haemophilus ducreyi dan mudah diberikan dalam satu dosis. 5. Pilihan E: Siprofloksasin 2x500 mg 1 hari o Alasan sal"
+    "explanation": "1. Pilihan A: Sefiksim 400 mg SD o Alasan salah: Sefiksim tidak secara spesifik direkomendasikan sebagai terapi untuk chancroid. Sefiksim lebih umum digunakan untuk gonore. 2. Pilihan B: Benzatin penisilin 2,4 juta unit SD o Alasan salah: Benzatin penisilin adalah pengobatan standar untuk sifilis, bukan untuk chancroid. Haemophilus ducreyi tidak sensitif terhadap benzatin penisilin. 3. Pilihan C: Doksisiklin 2x100 mg 7 hari o Alasan salah: Doksisiklin adalah pilihan pengobatan untuk infeksi seperti klamidia, namun tidak secara efektif menargetkan Haemophilus ducreyi dan tidak direkomendasikan untuk chancroid. 4. Pilihan D: Azithromisin 1 g SD o Alasan benar: Azithromycin 1 gram dosis tunggal adalah salah satu pilihan terapi lini pertama untuk chancroid yang efektif terhadap Haemophilus ducreyi dan mudah diberikan dalam satu dosis. 5."
   },
   {
     "id": "kul-025",
@@ -895,12 +895,12 @@
       {
         "key": "E",
         "text": "Tzanck smear",
-        "note": "Alasan salah: Tzanck smear digunakan untuk mendeteksi sel raksasa multinukleasi pada infeksi virus, seperti herpes simplex atau varicella zoster, bukan untuk infeksi jamur. Kesimpulan Jawaban yang benar adalah B: KOH Stain, karena ini adalah pemeriksaan yang p"
+        "note": "Alasan salah: Tzanck smear digunakan untuk mendeteksi sel raksasa multinukleasi pada infeksi virus, seperti herpes simplex atau varicella zoster, bukan untuk infeksi jamur."
       }
     ],
     "answer": "A",
     "diagnosis": "Kultur sputum",
-    "explanation": "1. Pilihan A: Kultur sputum o Alasan salah: Kultur sputum tidak relevan dalam kasus ini, karena keluhannya berada pada kulit wajah dan tidak ada gejala saluran napas yang membutuhkan pemeriksaan sputum. 2. Pilihan B: KOH Stain o Alasan benar: KOH Stain adalah pemeriksaan yang tepat untuk mendeteksi adanya infeksi jamur. KOH dapat melarutkan sel-sel kulit dan memungkinkan visualisasi hifa jamur di bawah mikroskop. 3. Pilihan C: Biopsi eksisi o Alasan salah: Biopsi eksisi tidak diperlukan untuk diagnosis infeksi jamur superfisial, kecuali jika lesi menunjukkan tanda-tanda yang mencurigakan untuk kondisi lain yang lebih serius. 4. Pilihan D: Gram Stain o Alasan salah: Gram Stain digunakan untuk mendeteksi bakteri, bukan jamur. Pada infeksi jamur dermatofita, Gram Stain tidak akan memberikan hasil yang bermanfaat. 5. Pilihan E: Tzanck smear o Alasan salah: Tzanck smear digunakan untuk mendet"
+    "explanation": "1. Pilihan A: Kultur sputum o Alasan salah: Kultur sputum tidak relevan dalam kasus ini, karena keluhannya berada pada kulit wajah dan tidak ada gejala saluran napas yang membutuhkan pemeriksaan sputum. 2. Pilihan B: KOH Stain o Alasan benar: KOH Stain adalah pemeriksaan yang tepat untuk mendeteksi adanya infeksi jamur. KOH dapat melarutkan sel-sel kulit dan memungkinkan visualisasi hifa jamur di bawah mikroskop. 3. Pilihan C: Biopsi eksisi o Alasan salah: Biopsi eksisi tidak diperlukan untuk diagnosis infeksi jamur superfisial, kecuali jika lesi menunjukkan tanda-tanda yang mencurigakan untuk kondisi lain yang lebih serius. 4. Pilihan D: Gram Stain o Alasan salah: Gram Stain digunakan untuk mendeteksi bakteri, bukan jamur. Pada infeksi jamur dermatofita, Gram Stain tidak akan memberikan hasil yang bermanfaat. 5."
   },
   {
     "id": "kul-026",
@@ -916,27 +916,27 @@
       {
         "key": "B",
         "text": "Lupus vulgaris",
-        "note": "Alasan salah: Lupus vulgaris adalah bentuk tuberkulosis kulit kronis, yang biasanya muncul sebagai lesi berbentuk plak atau nodul kemerahan yang progresif dan seringkali ulseratif. Lupus vulgaris tidak menyebabkan rasa baal atau hipopigmentasi, serta tidak aka"
+        "note": "Alasan salah: Lupus vulgaris adalah bentuk tuberkulosis kulit kronis, yang biasanya muncul sebagai lesi berbentuk plak atau nodul kemerahan yang progresif dan seringkali ulseratif."
       },
       {
         "key": "C",
         "text": "Skrofuloderma",
-        "note": "Alasan salah: Skrofuloderma adalah infeksi TB kulit yang terjadi sekunder akibat penyebaran dari tuberkulosis kelenjar getah bening di bawah kulit. Biasanya, skrofuloderma menyebabkan lesi ulseratif di atas kelenjar yang terinfeksi, bukan bercak hipopigmentasi"
+        "note": "Alasan salah: Skrofuloderma adalah infeksi TB kulit yang terjadi sekunder akibat penyebaran dari tuberkulosis kelenjar getah bening di bawah kulit."
       },
       {
         "key": "D",
         "text": "Liken simpleks kronis",
-        "note": "Alasan salah: Liken simpleks kronis adalah kondisi kulit yang disebabkan oleh garukan atau gesekan kronis, menyebabkan plak kulit yang menebal dan likenifikasi. Kondisi ini tidak menyebabkan hipopigmentasi atau rasa baal, serta tidak ada keterkaitan dengan BTA"
+        "note": "Alasan salah: Liken simpleks kronis adalah kondisi kulit yang disebabkan oleh garukan atau gesekan kronis, menyebabkan plak kulit yang menebal dan likenifikasi."
       },
       {
         "key": "E",
         "text": "Pityriasis alba",
-        "note": "Alasan salah: Pityriasis alba adalah kondisi kulit yang umum pada anak-anak, ditandai oleh bercak hipopigmentasi halus tanpa baal. Kondisi ini tidak disertai dengan hasil BTA positif dan tidak menunjukkan rasa baal seperti pada Morbus Hansen. Kesimpulan Jawaba"
+        "note": "Alasan salah: Pityriasis alba adalah kondisi kulit yang umum pada anak-anak, ditandai oleh bercak hipopigmentasi halus tanpa baal. Kondisi ini tidak disertai dengan hasil BTA positif dan tidak menunjukkan rasa baal seperti pada Morbus Hansen."
       }
     ],
     "answer": "A",
     "diagnosis": "Morbus Hansen",
-    "explanation": "1. Pilihan A: Morbus Hansen o Alasan benar: Morbus Hansen sangat sesuai dengan gejala bercak hipopigmentasi disertai rasa baal dan hasil BTA positif. Diagnosis ini diperkuat dengan tanda-tanda khas dari kusta, yaitu adanya hipopigmentasi dengan baal pada kulit. 2. Pilihan B: Lupus vulgaris o Alasan salah: Lupus vulgaris adalah bentuk tuberkulosis kulit kronis, yang biasanya muncul sebagai lesi berbentuk plak atau nodul kemerahan yang progresif dan seringkali ulseratif. Lupus vulgaris tidak menyebabkan rasa baal atau hipopigmentasi, serta tidak akan menunjukkan BTA positif pada pemeriksaan kulit. 3. Pilihan C: Skrofuloderma o Alasan salah: Skrofuloderma adalah infeksi TB kulit yang terjadi sekunder akibat penyebaran dari tuberkulosis kelenjar getah bening di bawah kulit. Biasanya, skrofuloderma menyebabkan lesi ulseratif di atas kelenjar yang terinfeksi, bukan bercak hipopigmentasi dengan"
+    "explanation": "1. Pilihan A: Morbus Hansen o Alasan benar: Morbus Hansen sangat sesuai dengan gejala bercak hipopigmentasi disertai rasa baal dan hasil BTA positif. Diagnosis ini diperkuat dengan tanda-tanda khas dari kusta, yaitu adanya hipopigmentasi dengan baal pada kulit. 2. Pilihan B: Lupus vulgaris o Alasan salah: Lupus vulgaris adalah bentuk tuberkulosis kulit kronis, yang biasanya muncul sebagai lesi berbentuk plak atau nodul kemerahan yang progresif dan seringkali ulseratif. Lupus vulgaris tidak menyebabkan rasa baal atau hipopigmentasi, serta tidak akan menunjukkan BTA positif pada pemeriksaan kulit. 3. Pilihan C: Skrofuloderma o Alasan salah: Skrofuloderma adalah infeksi TB kulit yang terjadi sekunder akibat penyebaran dari tuberkulosis kelenjar getah bening di bawah kulit."
   },
   {
     "id": "kul-027",
@@ -952,7 +952,7 @@
       {
         "key": "B",
         "text": "Niacinamide",
-        "note": "Alasan benar: Niacinamide adalah bentuk vitamin B3 yang sering digunakan untuk memudarkan hiperpigmentasi. Niacinamide bekerja dengan menghambat transfer melanin ke permukaan kulit dan membantu memperbaiki warna kulit secara bertahap, sehingga efektif untuk me"
+        "note": "Alasan benar: Niacinamide adalah bentuk vitamin B3 yang sering digunakan untuk memudarkan hiperpigmentasi."
       },
       {
         "key": "C",
@@ -967,12 +967,12 @@
       {
         "key": "E",
         "text": "Asam askorbat",
-        "note": "Alasan benar, namun bukan pilihan utama: Asam askorbat (Vitamin C) memiliki sifat antioksidan dan dapat membantu mencerahkan kulit, tetapi niacinamide sering lebih direkomendasikan untuk hiperpigmentasi pasca inflamasi karena efeknya yang lebih langsung pada t"
+        "note": "Alasan benar, namun bukan pilihan utama: Asam askorbat (Vitamin C) memiliki sifat antioksidan dan dapat membantu mencerahkan kulit, tetapi niacinamide sering lebih direkomendasikan untuk hiperpigmentasi pasca inflamasi karena efeknya yang lebih langsung pada t."
       }
     ],
     "answer": "A",
     "diagnosis": "Asam hyaluronat",
-    "explanation": "1. Pilihan A: Asam hyaluronat o Alasan salah: Asam hyaluronat adalah humektan yang membantu melembabkan kulit tetapi tidak memiliki efek mencerahkan atau mengurangi hiperpigmentasi secara langsung. 2. Pilihan B: Niacinamide o Alasan benar: Niacinamide adalah bentuk vitamin B3 yang sering digunakan untuk memudarkan hiperpigmentasi. Niacinamide bekerja dengan menghambat transfer melanin ke permukaan kulit dan membantu memperbaiki warna kulit secara bertahap, sehingga efektif untuk mengatasi hiperpigmentasi pasca inflamasi. 3. Pilihan C: Asam salisilat o Alasan salah: Asam salisilat adalah agen eksfoliasi yang lebih sering digunakan untuk mengatasi jerawat dan komedo. Meskipun membantu mengelupas lapisan kulit, asam ini bukan pilihan utama untuk mengurangi hiperpigmentasi bekas luka. 4. Pilihan D: Hidrokortison o Alasan salah: Hidrokortison adalah steroid topikal yang digunakan untuk mengur"
+    "explanation": "1. Pilihan A: Asam hyaluronat o Alasan salah: Asam hyaluronat adalah humektan yang membantu melembabkan kulit tetapi tidak memiliki efek mencerahkan atau mengurangi hiperpigmentasi secara langsung. 2. Pilihan B: Niacinamide o Alasan benar: Niacinamide adalah bentuk vitamin B3 yang sering digunakan untuk memudarkan hiperpigmentasi. Niacinamide bekerja dengan menghambat transfer melanin ke permukaan kulit dan membantu memperbaiki warna kulit secara bertahap, sehingga efektif untuk mengatasi hiperpigmentasi pasca inflamasi. 3. Pilihan C: Asam salisilat o Alasan salah: Asam salisilat adalah agen eksfoliasi yang lebih sering digunakan untuk mengatasi jerawat dan komedo. Meskipun membantu mengelupas lapisan kulit, asam ini bukan pilihan utama untuk mengurangi hiperpigmentasi bekas luka. 4."
   },
   {
     "id": "kul-028",
@@ -988,12 +988,12 @@
       {
         "key": "B",
         "text": "Henoch Schonlein purpura",
-        "note": "Alasan salah: Henoch-Schonlein purpura adalah vaskulitis sistemik yang biasanya melibatkan ruam purpura pada ekstremitas bawah dan disertai dengan gejala sistemik lainnya, seperti nyeri perut dan nyeri sendi. Kondisi ini tidak cocok dengan deskripsi benjolan m"
+        "note": "Alasan salah: Henoch-Schonlein purpura adalah vaskulitis sistemik yang biasanya melibatkan ruam purpura pada ekstremitas bawah dan disertai dengan gejala sistemik lainnya, seperti nyeri perut dan nyeri sendi."
       },
       {
         "key": "C",
         "text": "Port wine stain",
-        "note": "Alasan salah: Port wine stain (nevus flammeus) adalah malformasi kapiler yang tampak sebagai bercak berwarna merah atau ungu yang tidak hilang seiring waktu. Namun, port wine stain biasanya bersifat datar, bukan benjolan atau plak, dan tidak mengalami perubaha"
+        "note": "Alasan salah: Port wine stain (nevus flammeus) adalah malformasi kapiler yang tampak sebagai bercak berwarna merah atau ungu yang tidak hilang seiring waktu."
       },
       {
         "key": "D",
@@ -1003,12 +1003,12 @@
       {
         "key": "E",
         "text": "Granuloma piogenikum",
-        "note": "Alasan salah: Granuloma piogenikum adalah lesi vaskular yang dapat terjadi setelah trauma kecil dan biasanya muncul sebagai nodul berwarna merah cerah yang mudah berdarah. Namun, granuloma piogenikum lebih jarang ditemukan pada bayi dan biasanya muncul di area"
+        "note": "Alasan salah: Granuloma piogenikum adalah lesi vaskular yang dapat terjadi setelah trauma kecil dan biasanya muncul sebagai nodul berwarna merah cerah yang mudah berdarah."
       }
     ],
     "answer": "A",
     "diagnosis": "Infantile Hemangioma",
-    "explanation": "1. Pilihan A: Infantile Hemangioma o Alasan benar: Infantile hemangioma adalah tumor vaskular jinak yang sering muncul pada bayi dengan ciri-ciri seperti benjolan berwarna merah terang, tidak nyeri, dan tidak blanching. Ini adalah diagnosis yang paling sesuai dengan gejala yang disebutkan. 2. Pilihan B: Henoch-Schonlein purpura o Alasan salah: Henoch-Schonlein purpura adalah vaskulitis sistemik yang biasanya melibatkan ruam purpura pada ekstremitas bawah dan disertai dengan gejala sistemik lainnya, seperti nyeri perut dan nyeri sendi. Kondisi ini tidak cocok dengan deskripsi benjolan merah muda yang terlihat pada wajah. 3. Pilihan C: Port wine stain o Alasan salah: Port wine stain (nevus flammeus) adalah malformasi kapiler yang tampak sebagai bercak berwarna merah atau ungu yang tidak hilang seiring waktu. Namun, port wine stain biasanya bersifat datar, bukan benjolan atau plak, dan tida"
+    "explanation": "1. Pilihan A: Infantile Hemangioma o Alasan benar: Infantile hemangioma adalah tumor vaskular jinak yang sering muncul pada bayi dengan ciri-ciri seperti benjolan berwarna merah terang, tidak nyeri, dan tidak blanching. Ini adalah diagnosis yang paling sesuai dengan gejala yang disebutkan. 2. Pilihan B: Henoch-Schonlein purpura o Alasan salah: Henoch-Schonlein purpura adalah vaskulitis sistemik yang biasanya melibatkan ruam purpura pada ekstremitas bawah dan disertai dengan gejala sistemik lainnya, seperti nyeri perut dan nyeri sendi. Kondisi ini tidak cocok dengan deskripsi benjolan merah muda yang terlihat pada wajah. 3. Pilihan C: Port wine stain o Alasan salah: Port wine stain (nevus flammeus) adalah malformasi kapiler yang tampak sebagai bercak berwarna merah atau ungu yang tidak hilang seiring waktu."
   },
   {
     "id": "kul-029",
@@ -1039,12 +1039,12 @@
       {
         "key": "E",
         "text": "Malathion 0,5% dibiarkan 10 menit",
-        "note": "Alasan salah: Malathion 0,5% adalah alternatif, tetapi biasanya digunakan jika pengobatan dengan permetrin tidak efektif. Permetrin 1% lebih umum direkomendasikan sebagai terapi awal. Kesimpulan Jawaban yang benar adalah C: Permetrin 1% dibiarkan 10 menit, kar"
+        "note": "Alasan salah: Malathion 0,5% adalah alternatif, tetapi biasanya digunakan jika pengobatan dengan permetrin tidak efektif. Permetrin 1% lebih umum direkomendasikan sebagai terapi awal."
       }
     ],
     "answer": "B",
     "diagnosis": "Permethrin 5% dibiarkan 10 menit",
-    "explanation": "1. Pilihan A: Permetrin 1% dibiarkan 8 jam lalu dibilas o Alasan salah: Durasi 8 jam terlalu lama untuk permetrin 1%. Biasanya, cukup didiamkan selama 10 menit. 2. Pilihan B: Permethrin 5% dibiarkan 10 menit o Alasan salah: Permethrin 5% digunakan untuk skabies, bukan untuk pedikulosis kapitis. Konsentrasi ini terlalu tinggi untuk aplikasi di kulit kepala anak. 3. Pilihan C: Permetrin 1% dibiarkan 10 menit o Alasan benar: Permetrin 1% dengan durasi aplikasi 10 menit adalah tata laksana yang tepat dan sesuai rekomendasi untuk pedikulosis kapitis. Ini efektif untuk membasmi kutu kepala dan telur kutu (nits). 4. Pilihan D: Permethrin 10% dibiarikan semalaman o Alasan salah: Permethrin 10% tidak digunakan untuk pedikulosis kapitis. Konsentrasi ini sangat tinggi dan dapat menyebabkan iritasi kulit kepala. 5. Pilihan E: Malathion 0,5% dibiarkan 10 menit o Alasan salah: Malathion 0,5% adalah al"
+    "explanation": "1. Pilihan A: Permetrin 1% dibiarkan 8 jam lalu dibilas o Alasan salah: Durasi 8 jam terlalu lama untuk permetrin 1%. Biasanya, cukup didiamkan selama 10 menit. 2. Pilihan B: Permethrin 5% dibiarkan 10 menit o Alasan salah: Permethrin 5% digunakan untuk skabies, bukan untuk pedikulosis kapitis. Konsentrasi ini terlalu tinggi untuk aplikasi di kulit kepala anak. 3. Pilihan C: Permetrin 1% dibiarkan 10 menit o Alasan benar: Permetrin 1% dengan durasi aplikasi 10 menit adalah tata laksana yang tepat dan sesuai rekomendasi untuk pedikulosis kapitis. Ini efektif untuk membasmi kutu kepala dan telur kutu (nits). 4. Pilihan D: Permethrin 10% dibiarikan semalaman o Alasan salah: Permethrin 10% tidak digunakan untuk pedikulosis kapitis. Konsentrasi ini sangat tinggi dan dapat menyebabkan iritasi kulit kepala. 5."
   },
   {
     "id": "kul-030",
@@ -1075,12 +1075,12 @@
       {
         "key": "E",
         "text": "Krotamiton krim 10% didiamkan selama 10 menit",
-        "note": "Alasan salah: Krotamiton krim tidak seefektif permetrin 5% untuk pengobatan skabies, dan waktu aplikasinya juga tidak sesuai. Krotamiton lebih sering digunakan untuk mengurangi gatal, bukan sebagai terapi utama skabies. Kesimpulan Jawaban yang benar adalah A: "
+        "note": "Alasan salah: Krotamiton krim tidak seefektif permetrin 5% untuk pengobatan skabies, dan waktu aplikasinya juga tidak sesuai. Krotamiton lebih sering digunakan untuk mengurangi gatal, bukan sebagai terapi utama skabies."
       }
     ],
     "answer": "A",
     "diagnosis": "Permetrin 5% didiamkan selama 8 jam",
-    "explanation": "1. Pilihan A: Permetrin 5% didiamkan selama 8 jam o Alasan benar: Permetrin 5% adalah pengobatan lini pertama untuk skabies dan efektif membunuh tungau skabies. Aplikasi selama 8 jam (biasanya semalaman) adalah waktu yang tepat untuk memastikan efektivitasnya. 2. Pilihan B: Permetrin 1% didiamkan selama 10 menit o Alasan salah: Permetrin 1% digunakan untuk pedikulosis kapitis (kutu kepala), bukan skabies. Konsentrasi ini terlalu rendah untuk membasmi tungau skabies. 3. Pilihan C: Lindane 1% didiamkan selama 10 menit o Alasan salah: Lindane dapat digunakan untuk skabies, tetapi karena risiko toksisitasnya yang lebih tinggi, terutama pada anak-anak, penggunaannya lebih jarang direkomendasikan dan tidak menjadi pilihan pertama. 4. Pilihan D: Benzil benzoat didiamkan selama 8 jam o Alasan benar sebagai alternatif: Benzil benzoat dapat digunakan untuk skabies dan biasanya dioleskan selama 8-1"
+    "explanation": "1. Pilihan A: Permetrin 5% didiamkan selama 8 jam o Alasan benar: Permetrin 5% adalah pengobatan lini pertama untuk skabies dan efektif membunuh tungau skabies. Aplikasi selama 8 jam (biasanya semalaman) adalah waktu yang tepat untuk memastikan efektivitasnya. 2. Pilihan B: Permetrin 1% didiamkan selama 10 menit o Alasan salah: Permetrin 1% digunakan untuk pedikulosis kapitis (kutu kepala), bukan skabies. Konsentrasi ini terlalu rendah untuk membasmi tungau skabies. 3. Pilihan C: Lindane 1% didiamkan selama 10 menit o Alasan salah: Lindane dapat digunakan untuk skabies, tetapi karena risiko toksisitasnya yang lebih tinggi, terutama pada anak-anak, penggunaannya lebih jarang direkomendasikan dan tidak menjadi pilihan pertama. 4."
   },
   {
     "id": "kul-031",
@@ -1091,7 +1091,7 @@
       {
         "key": "A",
         "text": "Karsinoma sel basal",
-        "note": "Alasan salah: Karsinoma sel basal (basal cell carcinoma, BCC) juga sering muncul pada area yang terpapar sinar matahari, tetapi biasanya tidak menunjukkan keratin pearls pada histopatologi. BCC biasanya menunjukkan nodul berwarna mutiara dengan telangiektasia,"
+        "note": "Alasan salah: Karsinoma sel basal (basal cell carcinoma, BCC) juga sering muncul pada area yang terpapar sinar matahari, tetapi biasanya tidak menunjukkan keratin pearls pada histopatologi."
       },
       {
         "key": "B",
@@ -1111,12 +1111,12 @@
       {
         "key": "E",
         "text": "Keratosis seboroik",
-        "note": "Alasan salah: Keratosis seboroik adalah lesi kulit jinak yang tampak seperti papul atau plak yang berwarna coklat kehitaman, tampak berminyak, dan tidak memiliki karakteristik pearl horn pada histopatologi. Kesimpulan Jawaban yang benar adalah C: Karsinoma sel"
+        "note": "Alasan salah: Keratosis seboroik adalah lesi kulit jinak yang tampak seperti papul atau plak yang berwarna coklat kehitaman, tampak berminyak, dan tidak memiliki karakteristik pearl horn pada histopatologi."
       }
     ],
     "answer": "C",
     "diagnosis": "Karsinoma sel skuamosa",
-    "explanation": "1. Pilihan A: Karsinoma sel basal o Alasan salah: Karsinoma sel basal (basal cell carcinoma, BCC) juga sering muncul pada area yang terpapar sinar matahari, tetapi biasanya tidak menunjukkan keratin pearls pada histopatologi. BCC biasanya menunjukkan nodul berwarna mutiara dengan telangiektasia, bukan pearl horn. 2. Pilihan B: Melanoma maligna o Alasan salah: Melanoma maligna biasanya muncul sebagai lesi berpigmen yang asimetris dan berubah bentuk atau warna. Melanoma tidak menunjukkan keratin pearls atau pearl horn pada histopatologi. 3. Pilihan C: Karsinoma sel skuamosa o Alasan benar: Karsinoma sel skuamosa sesuai dengan gejala nodul yang berdarah dan temuan histopatologi berupa pearl horn (keratin pearls). SCC sering muncul pada area kulit yang terpapar sinar matahari dalam jangka panjang. 4. Pilihan D: Paget’s disease o Alasan salah: Paget’s disease pada kulit biasanya muncul di are"
+    "explanation": "1. Pilihan A: Karsinoma sel basal o Alasan salah: Karsinoma sel basal (basal cell carcinoma, BCC) juga sering muncul pada area yang terpapar sinar matahari, tetapi biasanya tidak menunjukkan keratin pearls pada histopatologi. BCC biasanya menunjukkan nodul berwarna mutiara dengan telangiektasia, bukan pearl horn. 2. Pilihan B: Melanoma maligna o Alasan salah: Melanoma maligna biasanya muncul sebagai lesi berpigmen yang asimetris dan berubah bentuk atau warna. Melanoma tidak menunjukkan keratin pearls atau pearl horn pada histopatologi. 3. Pilihan C: Karsinoma sel skuamosa o Alasan benar: Karsinoma sel skuamosa sesuai dengan gejala nodul yang berdarah dan temuan histopatologi berupa pearl horn (keratin pearls). SCC sering muncul pada area kulit yang terpapar sinar matahari dalam jangka panjang. 4."
   },
   {
     "id": "kul-032",
@@ -1132,7 +1132,7 @@
       {
         "key": "B",
         "text": "Terbinafin krim",
-        "note": "Alasan benar: Terbinafin krim juga merupakan pilihan yang sangat efektif untuk infeksi dermatofita superfisial. Terbinafin bekerja dengan menghambat enzim skualen epoksidase, yang merusak membran sel jamur. Namun, antara ketokonazol dan terbinafin, keduanya sa"
+        "note": "Alasan benar: Terbinafin krim juga merupakan pilihan yang sangat efektif untuk infeksi dermatofita superfisial. Terbinafin bekerja dengan menghambat enzim skualen epoksidase, yang merusak membran sel jamur."
       },
       {
         "key": "C",
@@ -1147,12 +1147,12 @@
       {
         "key": "E",
         "text": "Griseofulvin oral",
-        "note": "Alasan salah: Griseofulvin oral dapat digunakan untuk infeksi dermatofita yang luas atau tidak responsif terhadap terapi topikal. Namun, pada kasus ini, penggunaan antijamur topikal sudah memadai. Kesimpulan Jawaban yang paling tepat adalah A: Ketokonazol krim"
+        "note": "Alasan salah: Griseofulvin oral dapat digunakan untuk infeksi dermatofita yang luas atau tidak responsif terhadap terapi topikal. Namun, pada kasus ini, penggunaan antijamur topikal sudah memadai."
       }
     ],
     "answer": "A",
     "diagnosis": "Ketokonazol krim",
-    "explanation": "1. Pilihan A: Ketokonazol krim o Alasan benar: Ketokonazol krim adalah antijamur topikal yang efektif terhadap dermatofita, termasuk infeksi seperti tinea corporis atau tinea cruris. Ketokonazol krim umumnya efektif dan aman untuk digunakan di area lipatan kulit seperti aksila. 2. Pilihan B: Terbinafin krim o Alasan benar: Terbinafin krim juga merupakan pilihan yang sangat efektif untuk infeksi dermatofita superfisial. Terbinafin bekerja dengan menghambat enzim skualen epoksidase, yang merusak membran sel jamur. Namun, antara ketokonazol dan terbinafin, keduanya sama-sama efektif untuk infeksi ini. 3. Pilihan C: Mupirosin krim o Alasan salah: Mupirosin adalah antibiotik topikal yang efektif terhadap bakteri seperti Staphylococcus aureus, tetapi tidak efektif melawan infeksi jamur. 4. Pilihan D: Asam fusidat krim o Alasan salah: Asam fusidat adalah antibiotik topikal yang digunakan untuk "
+    "explanation": "1. Pilihan A: Ketokonazol krim o Alasan benar: Ketokonazol krim adalah antijamur topikal yang efektif terhadap dermatofita, termasuk infeksi seperti tinea corporis atau tinea cruris. Ketokonazol krim umumnya efektif dan aman untuk digunakan di area lipatan kulit seperti aksila. 2. Pilihan B: Terbinafin krim o Alasan benar: Terbinafin krim juga merupakan pilihan yang sangat efektif untuk infeksi dermatofita superfisial. Terbinafin bekerja dengan menghambat enzim skualen epoksidase, yang merusak membran sel jamur. Namun, antara ketokonazol dan terbinafin, keduanya sama-sama efektif untuk infeksi ini. 3. Pilihan C: Mupirosin krim o Alasan salah: Mupirosin adalah antibiotik topikal yang efektif terhadap bakteri seperti Staphylococcus aureus, tetapi tidak efektif melawan infeksi jamur. 4."
   },
   {
     "id": "kul-033",
@@ -1183,12 +1183,12 @@
       {
         "key": "E",
         "text": "Trichophyton tonsurans",
-        "note": "Alasan salah: Trichophyton tonsurans adalah penyebab umum tinea capitis, terutama di Amerika Utara. Namun, T. tonsurans tidak menunjukkan fluoresensi di bawah lampu Wood. Kesimpulan Jawaban yang benar adalah B: Microsporum canis, karena M. canis menyebabkan ti"
+        "note": "Alasan salah: Trichophyton tonsurans adalah penyebab umum tinea capitis, terutama di Amerika Utara. Namun, T. tonsurans tidak menunjukkan fluoresensi di bawah lampu Wood. Kesimpulan Jawaban yang benar adalah B: Microsporum canis, karena M."
       }
     ],
     "answer": "B",
     "diagnosis": "Microsporum canis",
-    "explanation": "1. Pilihan A: Trychophyton rubrum o Alasan salah: Trichophyton rubrum adalah agen penyebab tinea pada kulit dan kuku, namun jarang menyebabkan tinea capitis. Selain itu, T. rubrum tidak menunjukkan fluoresensi hijau-kekuningan di bawah lampu Wood. 2. Pilihan B: Microsporum canis o Alasan benar: Microsporum canis adalah penyebab umum tinea capitis, terutama yang ditularkan dari hewan peliharaan seperti kucing. Infeksi M. canis menunjukkan fluoresensi hijau-kekuningan di bawah lampu Wood, yang sesuai dengan temuan pada kasus ini. 3. Pilihan C: Microsporum gypseum o Alasan salah: Microsporum gypseum adalah jamur geofilik (berasal dari tanah) yang juga dapat menyebabkan tinea capitis, namun jarang menunjukkan fluoresensi di bawah lampu Wood. 4. Pilihan D: Trychophyton mentagrophytes o Alasan salah: Trychophyton mentagrophytes adalah agen penyebab tinea pada kulit, kuku, dan terkadang tinea c"
+    "explanation": "1. Pilihan A: Trychophyton rubrum o Alasan salah: Trichophyton rubrum adalah agen penyebab tinea pada kulit dan kuku, namun jarang menyebabkan tinea capitis. Selain itu, T. rubrum tidak menunjukkan fluoresensi hijau-kekuningan di bawah lampu Wood. 2. Pilihan B: Microsporum canis o Alasan benar: Microsporum canis adalah penyebab umum tinea capitis, terutama yang ditularkan dari hewan peliharaan seperti kucing. Infeksi M. canis menunjukkan fluoresensi hijau-kekuningan di bawah lampu Wood, yang sesuai dengan temuan pada kasus ini. 3. Pilihan C: Microsporum gypseum o Alasan salah: Microsporum gypseum adalah jamur geofilik (berasal dari tanah) yang juga dapat menyebabkan tinea capitis, namun jarang menunjukkan fluoresensi di bawah lampu Wood. 4."
   },
   {
     "id": "kul-034",
@@ -1298,7 +1298,7 @@
     ],
     "answer": "D",
     "diagnosis": "Telogen effluvium",
-    "explanation": "Diagnosis yang paling mungkin pada kasus ini adalah: D. Telogen Effluvium Penjelasan: • Telogen Effluvium adalah jenis kerontokan rambut yang terjadi ketika sejumlah besar folikel rambut memasuki fase telogen (fase istirahat) akibat stres fisik atau emosional. Pada fase ini, rambut mudah rontok, yang sering terpicu oleh faktor-faktor seperti stres, trauma emosional, penyakit, atau perubahan hormonal. • Dalam kasus ini, Tn. Alden mengalami stres emosional yang signifikan akibat PHK dan masalah dalam kehidupan pribadi, yang merupakan faktor pemicu umum telogen effluvium. • Hair pull test positif (+), yang berarti rambut mudah terlepas saat ditarik dengan lembut, mendukung diagnosis telogen effluvium. Pada telogen effluvium, umumnya tidak ditemukan lesi atau inflamasi di kulit kepala. Alasan Pilihan Lain Tidak Tepat: • A. Alopesia Androgenetik: Merupakan jenis kerontokan rambut yang bersifa"
+    "explanation": "Diagnosis yang paling mungkin pada kasus ini adalah: D. Telogen Effluvium Penjelasan: • Telogen Effluvium adalah jenis kerontokan rambut yang terjadi ketika sejumlah besar folikel rambut memasuki fase telogen (fase istirahat) akibat stres fisik atau emosional. Pada fase ini, rambut mudah rontok, yang sering terpicu oleh faktor-faktor seperti stres, trauma emosional, penyakit, atau perubahan hormonal. • Dalam kasus ini, Tn. Alden mengalami stres emosional yang signifikan akibat PHK dan masalah dalam kehidupan pribadi, yang merupakan faktor pemicu umum telogen effluvium. • Hair pull test positif (+), yang berarti rambut mudah terlepas saat ditarik dengan lembut, mendukung diagnosis telogen effluvium. Pada telogen effluvium, umumnya tidak ditemukan lesi atau inflamasi di kulit kepala. Alasan Pilihan Lain Tidak Tepat: • A."
   },
   {
     "id": "kul-037",
@@ -1334,7 +1334,7 @@
     ],
     "answer": "C",
     "diagnosis": "Krim klobetasol",
-    "explanation": "Diagnosis yang paling mungkin pada kasus ini adalah neurodermatitis atau lichen simplex chronicus, yaitu kondisi yang ditandai dengan rasa gatal yang intens yang dapat diperburuk oleh stres, dan menghasilkan likenifikasi (penebalan kulit akibat garukan atau gesekan berulang). Tata Laksana yang Tepat: C. Krim klobetasol Penjelasan: • Krim klobetasol adalah kortikosteroid topikal poten yang dapat membantu mengurangi peradangan dan mengurangi rasa gatal pada area yang mengalami likenifikasi. Kortikosteroid topikal sering digunakan untuk mengontrol flare-up dan mengurangi inflamasi pada area yang sering digaruk akibat gatal kronis. • Kortikosteroid topikal efektif dalam mengurangi likenifikasi yang terkait dengan garukan berulang, yang merupakan karakteristik utama neurodermatitis. Alasan Pilihan Lain Tidak Tepat: • A. Krim antihistamin: Tidak efektif untuk mengobati likenifikasi atau neurod"
+    "explanation": "Diagnosis yang paling mungkin pada kasus ini adalah neurodermatitis atau lichen simplex chronicus, yaitu kondisi yang ditandai dengan rasa gatal yang intens yang dapat diperburuk oleh stres, dan menghasilkan likenifikasi (penebalan kulit akibat garukan atau gesekan berulang). Tata Laksana yang Tepat: C. Krim klobetasol Penjelasan: • Krim klobetasol adalah kortikosteroid topikal poten yang dapat membantu mengurangi peradangan dan mengurangi rasa gatal pada area yang mengalami likenifikasi. Kortikosteroid topikal sering digunakan untuk mengontrol flare-up dan mengurangi inflamasi pada area yang sering digaruk akibat gatal kronis. • Kortikosteroid topikal efektif dalam mengurangi likenifikasi yang terkait dengan garukan berulang, yang merupakan karakteristik utama neurodermatitis. Alasan Pilihan Lain Tidak Tepat: • A."
   },
   {
     "id": "kul-038",
@@ -1370,7 +1370,7 @@
     ],
     "answer": "B",
     "diagnosis": "Salisilat",
-    "explanation": "Berdasarkan gambar dan deskripsi klinis, kemungkinan besar Tn. Grant mengalami ikhtiosis (ichthyosis), yaitu kelainan kulit yang ditandai oleh kulit kering, bersisik, dan kasar. Ikhtiosis biasanya bersifat kronis dan dapat memburuk pada musim dingin atau dalam kondisi lingkungan yang kering. Tata Laksana yang Tepat: B. Salisilat Penjelasan: • Salisilat topikal (biasanya dalam bentuk krim atau losion asam salisilat) adalah pilihan yang tepat untuk kondisi kulit bersisik kronis seperti ikhtiosis. Salisilat memiliki sifat keratolitik yang membantu mengelupas lapisan kulit yang menebal dan bersisik, sehingga membuat kulit lebih halus dan meningkatkan penetrasi pelembap. • Penggunaan emolien juga penting, tetapi karena pasien sudah menggunakan pelembap setiap hari, tambahan asam salisilat dapat membantu meningkatkan efektivitas pengelupasan. Alasan Pilihan Lain Tidak Tepat: • A. Emolien: Mesk"
+    "explanation": "Berdasarkan gambar dan deskripsi klinis, kemungkinan besar Tn. Grant mengalami ikhtiosis (ichthyosis), yaitu kelainan kulit yang ditandai oleh kulit kering, bersisik, dan kasar. Ikhtiosis biasanya bersifat kronis dan dapat memburuk pada musim dingin atau dalam kondisi lingkungan yang kering. Tata Laksana yang Tepat: B. Salisilat Penjelasan: • Salisilat topikal (biasanya dalam bentuk krim atau losion asam salisilat) adalah pilihan yang tepat untuk kondisi kulit bersisik kronis seperti ikhtiosis. Salisilat memiliki sifat keratolitik yang membantu mengelupas lapisan kulit yang menebal dan bersisik, sehingga membuat kulit lebih halus dan meningkatkan penetrasi pelembap. • Penggunaan emolien juga penting, tetapi karena pasien sudah menggunakan pelembap setiap hari, tambahan asam salisilat dapat membantu meningkatkan efektivitas pengelupasan. Alasan Pilihan Lain Tidak Tepat: • A."
   },
   {
     "id": "kul-039",
@@ -1406,7 +1406,7 @@
     ],
     "answer": "C",
     "diagnosis": "Imiquimod krim 5%",
-    "explanation": "Tata laksana yang paling tepat untuk kasus ini adalah: C. Imiquimod krim 5% Penjelasan: • Imiquimod krim 5% adalah imunomodulator topikal yang dapat digunakan untuk pengobatan kutil kelamin (genital warts) yang disebabkan oleh infeksi HPV (Human Papillomavirus). Obat ini bekerja dengan merangsang respons imun tubuh untuk melawan virus, sehingga secara bertahap dapat menghilangkan kutil. • Imiquimod krim adalah pilihan yang tepat karena dapat digunakan sebagai pengobatan mandiri di rumah oleh pasien, dengan aplikasi 3 kali seminggu selama beberapa minggu. Alasan Pilihan Lain Tidak Tepat: • A. Asam trikloroasetat (TCA) 80-90%: TCA adalah agen kauter kimia yang efektif untuk menghilangkan kutil, namun ini umumnya diterapkan di klinik oleh tenaga medis karena dapat menyebabkan iritasi dan luka bakar jika digunakan tanpa pengawasan. • B. Podofilin topikal: Podofilin adalah agen sitotoksik yan"
+    "explanation": "Tata laksana yang paling tepat untuk kasus ini adalah: C. Imiquimod krim 5% Penjelasan: • Imiquimod krim 5% adalah imunomodulator topikal yang dapat digunakan untuk pengobatan kutil kelamin (genital warts) yang disebabkan oleh infeksi HPV (Human Papillomavirus). Obat ini bekerja dengan merangsang respons imun tubuh untuk melawan virus, sehingga secara bertahap dapat menghilangkan kutil. • Imiquimod krim adalah pilihan yang tepat karena dapat digunakan sebagai pengobatan mandiri di rumah oleh pasien, dengan aplikasi 3 kali seminggu selama beberapa minggu. Alasan Pilihan Lain Tidak Tepat: • A. Asam trikloroasetat (TCA) 80-90%: TCA adalah agen kauter kimia yang efektif untuk menghilangkan kutil, namun ini umumnya diterapkan di klinik oleh tenaga medis karena dapat menyebabkan iritasi dan luka bakar jika digunakan tanpa pengawasan. • B."
   },
   {
     "id": "kul-040",
@@ -1442,7 +1442,7 @@
     ],
     "answer": "A",
     "diagnosis": "Permetrin 5% 8 jam diulang 1 minggu kemudian",
-    "explanation": "Tata laksana yang paling tepat untuk kasus ini adalah: A. Permetrin 5% 8 jam diulang 1 minggu kemudian Penjelasan: • Permetrin 5% adalah pengobatan pilihan pertama untuk skabies (scabies), yang sesuai dengan gejala yang dialami oleh pasien, seperti gatal parah terutama pada malam hari, lesi di sela-sela jari tangan dan kaki, serta adanya anggota asrama lain yang mengalami keluhan serupa. • Cara penggunaan: Permetrin 5% diaplikasikan secara merata ke seluruh tubuh dari leher ke bawah (termasuk area sela jari dan kaki), dibiarkan selama 8 jam, kemudian dicuci bersih. Aplikasi diulang 1 minggu kemudian untuk memastikan eradikasi tungau dan telur yang mungkin tersisa. Alasan Pilihan Lain Tidak Tepat: • B. Permethrin 5% seluruh badan 24 jam: Waktu aplikasi yang disarankan untuk permetrin 5% adalah 8-12 jam, tidak perlu hingga 24 jam. • C. Permethrin 1% selama 2 minggu: Permetrin 1% umumnya di"
+    "explanation": "Tata laksana yang paling tepat untuk kasus ini adalah: A. Permetrin 5% 8 jam diulang 1 minggu kemudian Penjelasan: • Permetrin 5% adalah pengobatan pilihan pertama untuk skabies (scabies), yang sesuai dengan gejala yang dialami oleh pasien, seperti gatal parah terutama pada malam hari, lesi di sela-sela jari tangan dan kaki, serta adanya anggota asrama lain yang mengalami keluhan serupa. • Cara penggunaan: Permetrin 5% diaplikasikan secara merata ke seluruh tubuh dari leher ke bawah (termasuk area sela jari dan kaki), dibiarkan selama 8 jam, kemudian dicuci bersih. Aplikasi diulang 1 minggu kemudian untuk memastikan eradikasi tungau dan telur yang mungkin tersisa. Alasan Pilihan Lain Tidak Tepat: • B. Permethrin 5% seluruh badan 24 jam: Waktu aplikasi yang disarankan untuk permetrin 5% adalah 8-12 jam, tidak perlu hingga 24 jam. • C."
   },
   {
     "id": "kul-041",
@@ -1478,7 +1478,7 @@
     ],
     "answer": "D",
     "diagnosis": "Perubahan hormonal",
-    "explanation": "Penyebab erupsi yang paling tepat pada kasus ini adalah: D. Perubahan hormonal Penjelasan: • Pada usia remaja, perubahan hormonal adalah penyebab utama timbulnya jerawat (acne vulgaris). Perubahan hormon, terutama peningkatan hormon androgen, dapat meningkatkan produksi sebum di kelenjar minyak kulit, yang sering memicu jerawat. • Pada kasus ini, pasien melaporkan bahwa jerawat muncul terutama menjelang menstruasi, yang menunjukkan keterkaitan dengan perubahan hormonal. • Makanan tertentu, seperti cokelat, mungkin juga mempengaruhi jerawat pada sebagian orang, tetapi faktor utama pada usia remaja biasanya adalah perubahan hormon. Alasan Pilihan Lain Tidak Tepat: • A. Paparan sinar matahari: Paparan sinar matahari dapat memengaruhi kondisi kulit, tetapi bukan penyebab utama jerawat pada remaja. • B. Penuaan: Penuaan tidak relevan dalam konteks ini karena pasien masih berusia remaja. Penua"
+    "explanation": "Penyebab erupsi yang paling tepat pada kasus ini adalah: D. Perubahan hormonal Penjelasan: • Pada usia remaja, perubahan hormonal adalah penyebab utama timbulnya jerawat (acne vulgaris). Perubahan hormon, terutama peningkatan hormon androgen, dapat meningkatkan produksi sebum di kelenjar minyak kulit, yang sering memicu jerawat. • Pada kasus ini, pasien melaporkan bahwa jerawat muncul terutama menjelang menstruasi, yang menunjukkan keterkaitan dengan perubahan hormonal. • Makanan tertentu, seperti cokelat, mungkin juga mempengaruhi jerawat pada sebagian orang, tetapi faktor utama pada usia remaja biasanya adalah perubahan hormon. Alasan Pilihan Lain Tidak Tepat: • A. Paparan sinar matahari: Paparan sinar matahari dapat memengaruhi kondisi kulit, tetapi bukan penyebab utama jerawat pada remaja. • B. Penuaan: Penuaan tidak relevan dalam konteks ini karena pasien masih berusia remaja."
   },
   {
     "id": "kul-042",
@@ -1494,7 +1494,7 @@
       {
         "key": "B",
         "text": "Karsinoma sel skuamosa",
-        "note": "Tepat: Pasien menunjukkan gambaran karsinoma sel skuamosa, ditandai dengan nodul hiperkeratotik berindurasi yang mudah berdarah pada area kulit dengan pajanan sinar matahari kronik. Diagnosis dipastikan oleh histopatologi berup"
+        "note": "Tepat: Pasien menunjukkan gambaran karsinoma sel skuamosa, ditandai dengan nodul hiperkeratotik berindurasi yang mudah berdarah pada area kulit dengan pajanan sinar matahari kronik."
       },
       {
         "key": "C",
@@ -1545,12 +1545,12 @@
       {
         "key": "E",
         "text": "Cross-linking IgE pada permukaan sel mast oleh alergen",
-        "note": "Tepat: Pasien menunjukkan gambaran urtikaria akut dengan angioedema akibat alergi makanan, yang merupakan reaksi hipersensitivitas tipe I. Adanya gejala yang muncul dalam hitungan menit setelah paparan ulang terhadap alergen ya"
+        "note": "Tepat: Pasien menunjukkan gambaran urtikaria akut dengan angioedema akibat alergi makanan, yang merupakan reaksi hipersensitivitas tipe I."
       }
     ],
     "answer": "E",
     "diagnosis": "Cross-linking IgE pada permukaan sel mast oleh alergen",
-    "explanation": "Pasien menunjukkan gambaran urtikaria akut dengan angioedema akibat alergi makanan, yang merupakan reaksi hipersensitivitas tipe I. Adanya gejala yang muncul dalam hitungan menit setelah paparan ulang terhadap alergen yang sama mengarah ke diagnosis ini. Pada paparan pertama, alergen memicu limfosit Th2 menghasilkan IL-4 sehingga sel B membentuk IgE, yang kemudian melekat pada reseptor FcεRI di permukaan sel mast. Pada paparan berikutnya alergen mengikat silang dua molekul IgE yang berdekatan, maka sel mast mengalami degranulasi. Akibatnya histamin dilepaskan dan menimbulkan vasodilatasi serta peningkatan permeabilitas kapiler, yang tampak sebagai urtika dan edema bibir. Pembeda utama tipe I dari tipe lain adalah onset yang cepat dan adanya riwayat sensitisasi sebelumnya. Reaksi tipe II dan III memerlukan waktu berjam-jam sampai berhari-hari, sedangkan tipe IV baru muncul setelah 48 sampai 72 jam. Pasien perlu dipantau karena reaksi tip"
+    "explanation": "Pasien menunjukkan gambaran urtikaria akut dengan angioedema akibat alergi makanan, yang merupakan reaksi hipersensitivitas tipe I. Adanya gejala yang muncul dalam hitungan menit setelah paparan ulang terhadap alergen yang sama mengarah ke diagnosis ini. Pada paparan pertama, alergen memicu limfosit Th2 menghasilkan IL-4 sehingga sel B membentuk IgE, yang kemudian melekat pada reseptor FcεRI di permukaan sel mast. Pada paparan berikutnya alergen mengikat silang dua molekul IgE yang berdekatan, maka sel mast mengalami degranulasi. Akibatnya histamin dilepaskan dan menimbulkan vasodilatasi serta peningkatan permeabilitas kapiler, yang tampak sebagai urtika dan edema bibir. Pembeda utama tipe I dari tipe lain adalah onset yang cepat dan adanya riwayat sensitisasi sebelumnya. Reaksi tipe II dan III memerlukan waktu berjam-jam sampai berhari-hari, sedangkan tipe IV baru muncul setelah 48 sampai 72 jam."
   },
   {
     "id": "kul-044",
@@ -1561,7 +1561,7 @@
       {
         "key": "A",
         "text": "Pasangan seksual perlu diperiksa dan diobati meskipun tanpa keluhan",
-        "note": "Tepat: Pasien menunjukkan gambaran uretritis gonore, ditandai dengan duh tubuh uretra mukopurulen dan disuria setelah kontak seksual berisiko, kemudian dikonfirmasi oleh temuan diplokokus Gram negatif intraseluler. Oleh karena "
+        "note": "Tepat: Pasien menunjukkan gambaran uretritis gonore, ditandai dengan duh tubuh uretra mukopurulen dan disuria setelah kontak seksual berisiko, kemudian dikonfirmasi oleh temuan diplokokus Gram negatif intraseluler."
       },
       {
         "key": "B",
@@ -1586,7 +1586,7 @@
     ],
     "answer": "A",
     "diagnosis": "Pasangan seksual perlu diperiksa dan diobati meskipun tanpa keluh",
-    "explanation": "Pasien menunjukkan gambaran uretritis gonore, ditandai dengan duh tubuh uretra mukopurulen dan disuria setelah kontak seksual berisiko, kemudian dikonfirmasi oleh temuan diplokokus Gram negatif intraseluler. Oleh karena itu, edukasi yang paling tepat adalah pemeriksaan dan pengobatan pasangan seksual, termasuk istri pasien. Neisseria gonorrhoeae menular melalui kontak mukosa saat hubungan seksual, sehingga istri yang berhubungan setelah pasien terinfeksi sudah berisiko tertular. Selain itu, infeksi pada perempuan sering berupa servisitis tanpa gejala, sehingga pasangan dapat tidak menyadari dirinya terinfeksi. Akibatnya, pasangan yang tidak diobati dapat menularkan kembali kepada pasien sebagai fenomena ping-pong, kemudian berisiko mengalami penyakit radang panggul dan infertilitas. Tata laksana IMS tidak berhenti pada pemberian antibiotik, tetapi juga mencakup notifikasi pasangan, konseling, dan promosi kondom. Oleh karena itu, pasanga"
+    "explanation": "Pasien menunjukkan gambaran uretritis gonore, ditandai dengan duh tubuh uretra mukopurulen dan disuria setelah kontak seksual berisiko, kemudian dikonfirmasi oleh temuan diplokokus Gram negatif intraseluler. Oleh karena itu, edukasi yang paling tepat adalah pemeriksaan dan pengobatan pasangan seksual, termasuk istri pasien. Neisseria gonorrhoeae menular melalui kontak mukosa saat hubungan seksual, sehingga istri yang berhubungan setelah pasien terinfeksi sudah berisiko tertular. Selain itu, infeksi pada perempuan sering berupa servisitis tanpa gejala, sehingga pasangan dapat tidak menyadari dirinya terinfeksi. Akibatnya, pasangan yang tidak diobati dapat menularkan kembali kepada pasien sebagai fenomena ping-pong, kemudian berisiko mengalami penyakit radang panggul dan infertilitas. Tata laksana IMS tidak berhenti pada pemberian antibiotik, tetapi juga mencakup notifikasi pasangan, konseling, dan promosi kondom."
   },
   {
     "id": "kul-045",
@@ -1617,12 +1617,12 @@
       {
         "key": "E",
         "text": "Mencuci wajah 2 kali sehari dengan sabun pH seimbang",
-        "note": "Tepat: Pasien menunjukkan gambaran akne vulgaris, ditandai dengan lesi polimorfik berupa komedo, papul eritematosa, dan nodul di wajah pada usia remaja. Komedo merupakan lesi patognomonik sehingga dapat membedakan akne vulgaris"
+        "note": "Tepat: Pasien menunjukkan gambaran akne vulgaris, ditandai dengan lesi polimorfik berupa komedo, papul eritematosa, dan nodul di wajah pada usia remaja."
       }
     ],
     "answer": "E",
     "diagnosis": "Mencuci wajah 2 kali sehari dengan sabun pH seimbang",
-    "explanation": "Pasien menunjukkan gambaran akne vulgaris, ditandai dengan lesi polimorfik berupa komedo, papul eritematosa, dan nodul di wajah pada usia remaja. Komedo merupakan lesi patognomonik sehingga dapat membedakan akne vulgaris dari erupsi akneiformis dan dermatosis wajah lainnya. Selain itu, kebiasaan memencet lesi dan kebersihan wajah yang kurang dapat memperberat kondisi pasien. Akne vulgaris terjadi akibat empat proses yang saling berkaitan pada unit pilosebasea. Peningkatan androgen saat pubertas merangsang produksi sebum, kemudian hiperkeratinisasi folikel menyumbat muara folikel sehingga terbentuk komedo. Akibatnya, Cutibacterium acnes dapat berkembang di dalam folikel yang tersumbat dan memicu inflamasi, sehingga muncul papul dan nodul. Edukasi perawatan kulit merupakan bagian dari tata laksana akne vulgaris pada semua derajat. Pasien dianjurkan mencuci wajah 2 kali sehari dengan sabun pH seimbang karena dapat mengangkat sebum berlebih"
+    "explanation": "Pasien menunjukkan gambaran akne vulgaris, ditandai dengan lesi polimorfik berupa komedo, papul eritematosa, dan nodul di wajah pada usia remaja. Komedo merupakan lesi patognomonik sehingga dapat membedakan akne vulgaris dari erupsi akneiformis dan dermatosis wajah lainnya. Selain itu, kebiasaan memencet lesi dan kebersihan wajah yang kurang dapat memperberat kondisi pasien. Akne vulgaris terjadi akibat empat proses yang saling berkaitan pada unit pilosebasea. Peningkatan androgen saat pubertas merangsang produksi sebum, kemudian hiperkeratinisasi folikel menyumbat muara folikel sehingga terbentuk komedo. Akibatnya, Cutibacterium acnes dapat berkembang di dalam folikel yang tersumbat dan memicu inflamasi, sehingga muncul papul dan nodul. Edukasi perawatan kulit merupakan bagian dari tata laksana akne vulgaris pada semua derajat."
   },
   {
     "id": "kul-046",
@@ -1643,7 +1643,7 @@
       {
         "key": "C",
         "text": "Merendam pakaian, handuk, dan seprai dengan air panas",
-        "note": "Tepat: Pasien menunjukkan gambaran skabies, ditandai dengan gatal nokturnal, lesi di sela jari dan pergelangan tangan, serta keluhan serupa pada teman sekamar. Garis keabuan berkelok di sela jari merupakan kanalikuli, yaitu les"
+        "note": "Tepat: Pasien menunjukkan gambaran skabies, ditandai dengan gatal nokturnal, lesi di sela jari dan pergelangan tangan, serta keluhan serupa pada teman sekamar."
       },
       {
         "key": "D",
@@ -1669,12 +1669,12 @@
       {
         "key": "A",
         "text": "Liken simpleks kronikus",
-        "note": "Pilihan ini merupakan penebalan kulit akibat siklus gatal dan garuk yang berulang, dengan gatal hebat sebagai keluhan utama. Lesinya berupa plak likenifikasi dengan garis kulit yang semakin jelas, umumnya di tengkuk, pergelangan kaki, atau tungkai bawah, tanpa"
+        "note": "Pilihan ini merupakan penebalan kulit akibat siklus gatal dan garuk yang berulang, dengan gatal hebat sebagai keluhan utama."
       },
       {
         "key": "B",
         "text": "Psoriasis vulgaris",
-        "note": "Tepat: Pasien menunjukkan gambaran psoriasis vulgaris, ditandai oleh plak eritematosa berbatas tegas dengan skuama tebal putih keperakan di area ekstensor yang bersifat kronik residif. Bintik perdarahan yang muncul setelah skua"
+        "note": "Tepat: Pasien menunjukkan gambaran psoriasis vulgaris, ditandai oleh plak eritematosa berbatas tegas dengan skuama tebal putih keperakan di area ekstensor yang bersifat kronik residif."
       },
       {
         "key": "C",
@@ -1684,7 +1684,7 @@
       {
         "key": "D",
         "text": "Pitiriasis rosea",
-        "note": "Pilihan ini bersifat akut dan sembuh sendiri dalam 6-8 minggu, sehingga tidak sesuai dengan perjalanan kronik residif pada kasus ini. Lesi diawali oleh herald patch, kemudian diikuti makula eritematosa oval dengan skuama halus kolaret yang tersusun seperti poh"
+        "note": "Pilihan ini bersifat akut dan sembuh sendiri dalam 6-8 minggu, sehingga tidak sesuai dengan perjalanan kronik residif pada kasus ini."
       },
       {
         "key": "E",
@@ -1694,7 +1694,7 @@
     ],
     "answer": "B",
     "diagnosis": "Psoriasis vulgaris",
-    "explanation": "Pasien menunjukkan gambaran psoriasis vulgaris, ditandai oleh plak eritematosa berbatas tegas dengan skuama tebal putih keperakan di area ekstensor yang bersifat kronik residif. Bintik perdarahan yang muncul setelah skuama dikelupas merupakan Auspitz sign. Selain itu, stres psikis merupakan salah satu pemicu kekambuhan yang sering ditemukan pada penyakit ini. Psoriasis terjadi akibat aktivasi sel T, terutama jalur Th1 dan Th17, sehingga keratinosit berproliferasi berlebihan dan waktu pergantian epidermis memendek dari sekitar 28 hari menjadi 3-4 hari. Akibatnya, terbentuk parakeratosis yang tampak sebagai skuama tebal berlapis, kemudian rete ridges memanjang dan epidermis di atas papila dermis menipis. Kapiler pada ujung papila dermis juga melebar dan berkelok, sehingga pengelupasan skuama dapat merobek kapiler tersebut dan menimbulkan bintik perdarahan. Selain Auspitz sign, psoriasis juga dapat menunjukkan fenomena tetesan lilin dan fe"
+    "explanation": "Pasien menunjukkan gambaran psoriasis vulgaris, ditandai oleh plak eritematosa berbatas tegas dengan skuama tebal putih keperakan di area ekstensor yang bersifat kronik residif. Bintik perdarahan yang muncul setelah skuama dikelupas merupakan Auspitz sign. Selain itu, stres psikis merupakan salah satu pemicu kekambuhan yang sering ditemukan pada penyakit ini. Psoriasis terjadi akibat aktivasi sel T, terutama jalur Th1 dan Th17, sehingga keratinosit berproliferasi berlebihan dan waktu pergantian epidermis memendek dari sekitar 28 hari menjadi 3-4 hari. Akibatnya, terbentuk parakeratosis yang tampak sebagai skuama tebal berlapis, kemudian rete ridges memanjang dan epidermis di atas papila dermis menipis. Kapiler pada ujung papila dermis juga melebar dan berkelok, sehingga pengelupasan skuama dapat merobek kapiler tersebut dan menimbulkan bintik perdarahan."
   },
   {
     "id": "kul-048",
@@ -1705,7 +1705,7 @@
       {
         "key": "A",
         "text": "Mengenali jenis seafood pencetus dan menghindarinya",
-        "note": "Tepat: Pasien menunjukkan gambaran alergi makanan terhadap krustasea, yang merupakan reaksi hipersensi- tivitas tipe I. Adanya urtikaria dan angioedema yang berulang dalam hitungan menit setelah makan udang dan kepiting mengara"
+        "note": "Tepat: Pasien menunjukkan gambaran alergi makanan terhadap krustasea, yang merupakan reaksi hipersensi- tivitas tipe I."
       },
       {
         "key": "B",
@@ -1756,7 +1756,7 @@
       {
         "key": "D",
         "text": "Salep klobetasol propionat 0,05%",
-        "note": "Tepat: Pasien menunjukkan gambaran liken simpleks kronikus, ditandai oleh plak soliter berbatas tegas dengan likenifikasi tebal dan ekskoriasi akibat garukan berulang. Gatal yang memberat pada malam hari dan saat stres memperku"
+        "note": "Tepat: Pasien menunjukkan gambaran liken simpleks kronikus, ditandai oleh plak soliter berbatas tegas dengan likenifikasi tebal dan ekskoriasi akibat garukan berulang."
       },
       {
         "key": "E",
@@ -1766,7 +1766,7 @@
     ],
     "answer": "D",
     "diagnosis": "Salep klobetasol propionat 0,05%",
-    "explanation": "Pasien menunjukkan gambaran liken simpleks kronikus, ditandai oleh plak soliter berbatas tegas dengan likenifikasi tebal dan ekskoriasi akibat garukan berulang. Gatal yang memberat pada malam hari dan saat stres memperkuat diagnosis ini. Selain itu, pergelangan kaki merupakan salah satu lokasi predileksi karena mudah dijangkau untuk digaruk. Penyakit ini terjadi akibat siklus gatal dan garuk yang terus berulang. Garukan menimbulkan trauma mekanik pada epidermis sehingga terjadi hiperplasia epidermis berupa akantosis dan hiperkeratosis, kemudian kulit menebal dan garis kulit tampak semakin jelas. Akibatnya, ambang gatal pada lesi menurun dan pasien semakin sering menggaruk, sehingga lesi makin tebal. Tata laksana utama bertujuan memutus siklus gatal dan garuk dengan kortikosteroid topikal. Lesi dengan likenifikasi tebal di area berkulit tebal sulit ditembus obat, sehingga dipilih potensi sangat kuat kelas I seperti klobetasol propionat 0"
+    "explanation": "Pasien menunjukkan gambaran liken simpleks kronikus, ditandai oleh plak soliter berbatas tegas dengan likenifikasi tebal dan ekskoriasi akibat garukan berulang. Gatal yang memberat pada malam hari dan saat stres memperkuat diagnosis ini. Selain itu, pergelangan kaki merupakan salah satu lokasi predileksi karena mudah dijangkau untuk digaruk. Penyakit ini terjadi akibat siklus gatal dan garuk yang terus berulang. Garukan menimbulkan trauma mekanik pada epidermis sehingga terjadi hiperplasia epidermis berupa akantosis dan hiperkeratosis, kemudian kulit menebal dan garis kulit tampak semakin jelas. Akibatnya, ambang gatal pada lesi menurun dan pasien semakin sering menggaruk, sehingga lesi makin tebal. Tata laksana utama bertujuan memutus siklus gatal dan garuk dengan kortikosteroid topikal."
   },
   {
     "id": "kul-050",
@@ -1797,11 +1797,11 @@
       {
         "key": "E",
         "text": "Menghentikan asam mefenamat dan rawat inap",
-        "note": "Tepat: Pasien menunjukkan gambaran sindrom Stevens-Johnson, ditandai dengan bula kendur di atas makula eritematosa keunguan, Nikolsky sign (+), dan keterlibatan mukosa bibir setelah 1 minggu mengonsumsi NSAID. Luas pelepasan ep"
+        "note": "Tepat: Pasien menunjukkan gambaran sindrom Stevens-Johnson, ditandai dengan bula kendur di atas makula eritematosa keunguan, Nikolsky sign (+), dan keterlibatan mukosa bibir setelah 1 minggu mengonsumsi NSAID."
       }
     ],
     "answer": "E",
     "diagnosis": "Menghentikan asam mefenamat dan rawat inap",
-    "explanation": "Pasien menunjukkan gambaran sindrom Stevens-Johnson, ditandai dengan bula kendur di atas makula eritematosa keunguan, Nikolsky sign (+), dan keterlibatan mukosa bibir setelah 1 minggu mengonsumsi NSAID. Luas pelepasan epidermis kurang dari 10% membedakannya dari overlap SJS-TEN (10-30%) dan nekrolisis epidermal toksik (lebih dari 30%). Nikolsky sign pada kasus ini terjadi akibat reaksi hipersensitivitas tipe IV terhadap obat. Sel T sitotoksik CD8 dan sel NK melepaskan granulysin serta mengaktifkan jalur Fas-FasL, maka terjadi apoptosis keratinosit yang luas pada seluruh ketebalan epidermis. Akibatnya epidermis yang nekrotik kehilangan perlekatan dengan dermis dan mudah terkelupas saat kulit digeser, membentuk bula kendur yang cepat pecah. Langkah awal yang paling menentukan prognosis adalah menghentikan obat tersangka sesegera mungkin, karena reaksi akan terus meluas selama obat masih dikonsumsi. Pasien perlu rawat inap untuk pemantauan"
+    "explanation": "Pasien menunjukkan gambaran sindrom Stevens-Johnson, ditandai dengan bula kendur di atas makula eritematosa keunguan, Nikolsky sign (+), dan keterlibatan mukosa bibir setelah 1 minggu mengonsumsi NSAID. Luas pelepasan epidermis kurang dari 10% membedakannya dari overlap SJS-TEN (10-30%) dan nekrolisis epidermal toksik (lebih dari 30%). Nikolsky sign pada kasus ini terjadi akibat reaksi hipersensitivitas tipe IV terhadap obat. Sel T sitotoksik CD8 dan sel NK melepaskan granulysin serta mengaktifkan jalur Fas-FasL, maka terjadi apoptosis keratinosit yang luas pada seluruh ketebalan epidermis. Akibatnya epidermis yang nekrotik kehilangan perlekatan dengan dermis dan mudah terkelupas saat kulit digeser, membentuk bula kendur yang cepat pecah. Langkah awal yang paling menentukan prognosis adalah menghentikan obat tersangka sesegera mungkin, karena reaksi akan terus meluas selama obat masih dikonsumsi."
   }
 ]

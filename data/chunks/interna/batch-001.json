@@ -432,7 +432,7 @@
     ],
     "answer": "E",
     "diagnosis": "Glukosa oral murni",
-    "explanation": "Pasien pada kasus ini mengalami hipoglikemia. Keadaan ini perlu diterapi tergantung derajat kesadaran pasien. Pada pasien dengan hipoglikemia ringan (masih sadar) terapi yang tepat adalah dengan menggunakan glukosa murni sebanyak 15-20 g (2-3 sendok makan gula pasir) yang dilarutkan dalam air. Referensi: Pedoman Pengelolaan dan Pencegahan Diabetes Melitus Tipe 2 di Indonesia 2021, PERKENI"
+    "explanation": "Pasien pada kasus ini mengalami hipoglikemia. Keadaan ini perlu diterapi tergantung derajat kesadaran pasien. Pada pasien dengan hipoglikemia ringan (masih sadar) terapi yang tepat adalah dengan menggunakan glukosa murni sebanyak 15-20 g (2-3 sendok makan gula pasir) yang dilarutkan dalam air."
   },
   {
     "id": "int-012",
@@ -504,7 +504,7 @@
     ],
     "answer": "B",
     "diagnosis": "Simvastatin",
-    "explanation": "Pasien pada kasus ini mengalami sindrom metabolik. Terdapat beberapa kriteria sindrom metabolik yang digunakan, pada kesempatan ini kita akan merujuk pada kriteria NCEP/ATP III tahun 2005 yakni:"
+    "explanation": "Pasien pada kasus ini mengalami sindrom metabolik. Terdapat beberapa kriteria sindrom metabolik yang digunakan, pada kesempatan ini kita akan merujuk pada kriteria NCEP/ATP III tahun 2005 yakni:."
   },
   {
     "id": "int-014",
@@ -684,7 +684,7 @@
     ],
     "answer": "B",
     "diagnosis": "Flukonazol 150-300 mg selama 2 minggu",
-    "explanation": "Pasien pada kasus ini kemungkinan besar mengalami kandidiasis oral yang rekuren. Terapi yang disarankan untuk kandidiasis oral berdasarkan buku PAPDI edisi 6 adalah klotrimazol 5x10 mg/hari selama 7-14 hari. Terapi lainnya yang dapat digunakan sebagai alternatif adalah nistatin suspensi 4x400.000-600.000 unit/hari selama 7-14 hari dan fluconazole 200 mg/hari selama 7-14 hari. Gentian violet dulu dapat dijadikan terapi namun saat ini sudah ditinggalkan karena kesulitan aplikasi dan risiko iritasi (Gentian violet sudah tidak ada dalam formularium nasional 2023). Itrakonazol tidak banyak disarankan untuk kandidiasis oral. Referensi: PAPDI Edisi 6, Harrison’s Edisi 22"
+    "explanation": "Pasien pada kasus ini kemungkinan besar mengalami kandidiasis oral yang rekuren. Terapi yang disarankan untuk kandidiasis oral berdasarkan buku PAPDI edisi 6 adalah klotrimazol 5x10 mg/hari selama 7-14 hari. Terapi lainnya yang dapat digunakan sebagai alternatif adalah nistatin suspensi 4x400.000-600.000 unit/hari selama 7-14 hari dan fluconazole 200 mg/hari selama 7-14 hari. Gentian violet dulu dapat dijadikan terapi namun saat ini sudah ditinggalkan karena kesulitan aplikasi dan risiko iritasi (Gentian violet sudah tidak ada dalam formularium nasional 2023). Itrakonazol tidak banyak disarankan untuk kandidiasis oral."
   },
   {
     "id": "int-019",
@@ -828,7 +828,7 @@
     ],
     "answer": "D",
     "diagnosis": "Pemeriksaan HBV DNA",
-    "explanation": "Pada terapi hepatitis B kronik dengan HBeAg (+), langkah terapi didasarkan pada angka HBV DNA dan nilai ALT (SGPT):"
+    "explanation": "Pada terapi hepatitis B kronik dengan HBeAg (+), langkah terapi didasarkan pada angka HBV DNA dan nilai ALT (SGPT):."
   },
   {
     "id": "int-023",
@@ -864,7 +864,7 @@
     ],
     "answer": "A",
     "diagnosis": "Rujuk pasien ke spesialis",
-    "explanation": "Pasien pada kasus ini mengalami hepatitis C. Terapi biasanya diberikan pada semua pasien dengan hepatitis C kronik (dan dapat dipertimbangkan untuk hepatitis C akut). Terapi lini pertama saat ini adalah dengan menggunakan direct-acting antivirus (DAA) seperti sofosbuvir. Terapi ini tidak disediakan di FKTP sehingga perlu dilakukan rujukan. Referensi:"
+    "explanation": "Pasien pada kasus ini mengalami hepatitis C. Terapi biasanya diberikan pada semua pasien dengan hepatitis C kronik (dan dapat dipertimbangkan untuk hepatitis C akut). Terapi lini pertama saat ini adalah dengan menggunakan direct-acting antivirus (DAA) seperti sofosbuvir. Terapi ini tidak disediakan di FKTP sehingga perlu dilakukan rujukan."
   },
   {
     "id": "int-024",
@@ -972,7 +972,7 @@
     ],
     "answer": "A",
     "diagnosis": "Cairan intravena",
-    "explanation": "Pasien pada kasus ini mengalami tanda peritonitis. Pada kasus ini diperlukan pemberian resusitasi cairan langsung (tidak perlu menunggu pasien dalam keadaan syok). Terapi antibiotik intravena juga dapat diberikan setelah akses cairan intravena telah terbentuk. Referensi: PNPK Infeksi Intraabdominal (Peritonitis) 2017, Kemenkes"
+    "explanation": "Pasien pada kasus ini mengalami tanda peritonitis. Pada kasus ini diperlukan pemberian resusitasi cairan langsung (tidak perlu menunggu pasien dalam keadaan syok). Terapi antibiotik intravena juga dapat diberikan setelah akses cairan intravena telah terbentuk."
   },
   {
     "id": "int-027",
@@ -1044,7 +1044,7 @@
     ],
     "answer": "A",
     "diagnosis": "Artesunate",
-    "explanation": "Pasien pada kasus ini mengalami malaria serebral, yaitu salah satu bentuk malaria berat. Malaria serebral pada kasus ini dibuktikan dengan adanya GCS <11 disertai dengan adanya gametosit Plasmodium (Plasmodium falciparum merupakan penyebab tersering malaria serebral). Terapi malaria berat adalah dengan menggunakan artesunat IV hingga pasien dapat menoleransi obat anti-malaria oral. Referensi: Buku Saku Tata Laksana Kasus Malaria 2020 (Algoritma 9), Kemenkes"
+    "explanation": "Pasien pada kasus ini mengalami malaria serebral, yaitu salah satu bentuk malaria berat. Malaria serebral pada kasus ini dibuktikan dengan adanya GCS <11 disertai dengan adanya gametosit Plasmodium (Plasmodium falciparum merupakan penyebab tersering malaria serebral). Terapi malaria berat adalah dengan menggunakan artesunat IV hingga pasien dapat menoleransi obat anti-malaria oral."
   },
   {
     "id": "int-029",
@@ -1080,7 +1080,7 @@
     ],
     "answer": "C",
     "diagnosis": "Transfusi PRC",
-    "explanation": "Pasien pada kasus ini kemungkinan besar mengalami black-water fever yang merupakan manifestasi malaria berat. Dengan hemoglobin 5% dan ongoing bleeding, pasien membutuhkan stabilisasi berupa transfusi darah. Setelahnya, pasien dapat menerima terapi anti-malaria intravena seperti artesunat. Referensi: Buku Saku Tata Laksana Kasus Malaria 2020, Kemenkes"
+    "explanation": "Pasien pada kasus ini kemungkinan besar mengalami black-water fever yang merupakan manifestasi malaria berat. Dengan hemoglobin 5% dan ongoing bleeding, pasien membutuhkan stabilisasi berupa transfusi darah. Setelahnya, pasien dapat menerima terapi anti-malaria intravena seperti artesunat."
   },
   {
     "id": "int-030",
@@ -1152,7 +1152,7 @@
     ],
     "answer": "E",
     "diagnosis": "RL 10 cc/kgBB selama 60 menit",
-    "explanation": "Pasien pada kasus ini mengalami Dengue dengan syok terkompensasi yang dibuktikan dengan hipotensi disertai tekanan nadi yang lemah, serta nadi radialis yang teraba lemah. Pada kasus ini terapi cairan dimulai dengan RL 5-10 cc/kg selama 60 menit kemudian perlu dilakukan evaluasi ulang. Referensi: PNPK Dengue Dewasa 2020, Kemenkes"
+    "explanation": "Pasien pada kasus ini mengalami Dengue dengan syok terkompensasi yang dibuktikan dengan hipotensi disertai tekanan nadi yang lemah, serta nadi radialis yang teraba lemah. Pada kasus ini terapi cairan dimulai dengan RL 5-10 cc/kg selama 60 menit kemudian perlu dilakukan evaluasi ulang."
   },
   {
     "id": "int-032",
@@ -1188,7 +1188,7 @@
     ],
     "answer": "B",
     "diagnosis": "Doksisiklin 2x100 mg selama 7 hari",
-    "explanation": "Doksisiklin merupakan terapi lini pertama untuk leptospirosis ringan. Penyakit ini disebabkan oleh bakteri Leptospira interrogans dan dapat berubah menjadi berat (Weil’s disease) yang memiliki gejala ikterik, manifestasi perdarahan, anuria/oliguria, sesak napas (ARDS), aritmia jantung. Tata laksana lini pertama leptospirosis ringan adalah doksisiklin oral 2x100 mg selama 10 hari. Pada leptospirosis berat dapat diberikan Penisilin G 1,2 juta IU IV setiap 6 jam. Referensi:"
+    "explanation": "Doksisiklin merupakan terapi lini pertama untuk leptospirosis ringan. Penyakit ini disebabkan oleh bakteri Leptospira interrogans dan dapat berubah menjadi berat (Weil’s disease) yang memiliki gejala ikterik, manifestasi perdarahan, anuria/oliguria, sesak napas (ARDS), aritmia jantung. Tata laksana lini pertama leptospirosis ringan adalah doksisiklin oral 2x100 mg selama 10 hari. Pada leptospirosis berat dapat diberikan Penisilin G 1,2 juta IU IV setiap 6 jam."
   },
   {
     "id": "int-033",
@@ -1224,7 +1224,7 @@
     ],
     "answer": "D",
     "diagnosis": "Seftriakson 2x500 mg/hari",
-    "explanation": "Pasien pada kasus ini mengalami Weil’s disease, yaitu bentuk berat dari leptospirosis. Dalam Juknis Leptospirosis tahun 2017, terdapat beberapa pilihan terapi untuk penyakit ini, yakni:"
+    "explanation": "Pasien pada kasus ini mengalami Weil’s disease, yaitu bentuk berat dari leptospirosis."
   },
   {
     "id": "int-034",
@@ -1514,7 +1514,7 @@
     ],
     "answer": "B",
     "diagnosis": "Nitrogliserin dan furosemid",
-    "explanation": "Pasien pada kasus ini mengalami krisis hipertensi disertai dengan edema paru akut. Pada keadaan ini terapi yang paling tepat adalah menggunakan nitroprusida / nitrogliserin disertai dengan furosemid. Referensi: PNPK Tata Laksana Hipertensi Dewasa 2021, Kemenkes"
+    "explanation": "Pasien pada kasus ini mengalami krisis hipertensi disertai dengan edema paru akut. Pada keadaan ini terapi yang paling tepat adalah menggunakan nitroprusida / nitrogliserin disertai dengan furosemid."
   },
   {
     "id": "int-042",
@@ -1622,7 +1622,7 @@
     ],
     "answer": "C",
     "diagnosis": "Tumor pulmo kanan",
-    "explanation": "atau A Kavitas pada paru merupakan rongga berisi udara yang biasanya terbentuk di dalam konsolidasi paru ataupun massa di paru. Kavitas dapat disebabkan oleh lesi jinak maupun ganas. Diagnosis banding penyakit paru yang menunjukkan manifestasi kavitas antara lain adalah:"
+    "explanation": "atau A Kavitas pada paru merupakan rongga berisi udara yang biasanya terbentuk di dalam konsolidasi paru ataupun massa di paru. Kavitas dapat disebabkan oleh lesi jinak maupun ganas."
   },
   {
     "id": "int-045",
@@ -1730,7 +1730,7 @@
     ],
     "answer": "D",
     "diagnosis": "LABA + Steroid inhalasi",
-    "explanation": "Pasien pada kasus ini mengalami asma persisten sedang yang dibuktikan dengan adanya gejala malam >1 kali/minggu. Terapi utama pada asma persisten di orang dewasa adalah penggunaan controller berupa ICS + LABA disertai dengan reliever bila terjadi serangan. Referensi: Asma Pedoman Diagnosis & Penatalaksanaan di Indonesia 2021, PDPI"
+    "explanation": "Pasien pada kasus ini mengalami asma persisten sedang yang dibuktikan dengan adanya gejala malam >1 kali/minggu. Terapi utama pada asma persisten di orang dewasa adalah penggunaan controller berupa ICS + LABA disertai dengan reliever bila terjadi serangan."
   },
   {
     "id": "int-048",
@@ -1766,7 +1766,7 @@
     ],
     "answer": "B",
     "diagnosis": "2RHZE / 4RH",
-    "explanation": "Pasien ini merupakan pasien terduga TB resistan obat karena merupakan pasien TB yang kembali setelah putus berobat (berobat > 28 dosis). Pasien ini memerlukan perujukan terlebih dahulu untuk dilakukan pemeriksaan laboratorium TB. Alur pemeriksaan penunjang yang disarankan adalah pemeriksaan TCM TB. Bila hasilnya M.Tb rifampicin sensitive, maka terapi yang digunakan adalah pengobatan OAT Kategori 1 sambil menunggu hasil uji kepekaan INH. OAT Kategori 2 sudah tidak digunakan lagi sejak tahun 2021. Kortikosteroid hanya direkomendasikan pada TB sistem saraf pusat dan pericardial. Referensi:"
+    "explanation": "Pasien ini merupakan pasien terduga TB resistan obat karena merupakan pasien TB yang kembali setelah putus berobat (berobat > 28 dosis). Pasien ini memerlukan perujukan terlebih dahulu untuk dilakukan pemeriksaan laboratorium TB. Alur pemeriksaan penunjang yang disarankan adalah pemeriksaan TCM TB. Bila hasilnya M.Tb rifampicin sensitive, maka terapi yang digunakan adalah pengobatan OAT Kategori 1 sambil menunggu hasil uji kepekaan INH. OAT Kategori 2 sudah tidak digunakan lagi sejak tahun 2021. Kortikosteroid hanya direkomendasikan pada TB sistem saraf pusat dan pericardial."
   },
   {
     "id": "int-049",

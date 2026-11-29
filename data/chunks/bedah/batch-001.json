@@ -1037,7 +1037,7 @@
       {
         "key": "B",
         "text": "Metilprednisolon PO",
-        "note": "Alasan salah: Metilprednisolon adalah kortikosteroid yang biasanya tidak digunakan sebagai lini pertama dalam tata laksana osteoartritis. Kortikosteroid lebih cocok untuk penyakit inflamasi autoimun atau bisa diberikan dalam bentuk injeksi intra-artikular pada"
+        "note": "Alasan salah: Metilprednisolon adalah kortikosteroid yang biasanya tidak digunakan sebagai lini pertama dalam tata laksana osteoartritis."
       },
       {
         "key": "C",
@@ -1052,12 +1052,12 @@
       {
         "key": "E",
         "text": "Parasetamol IV",
-        "note": "Alasan salah: Parasetamol IV bisa digunakan untuk nyeri, tetapi tidak seefektif NSAID untuk peradangan pada osteoartritis. Parasetamol oral bisa dipertimbangkan sebagai alternatif, tetapi bentuk IV jarang digunakan untuk kondisi kronis seperti ini. Kesimpulan "
+        "note": "Alasan salah: Parasetamol IV bisa digunakan untuk nyeri, tetapi tidak seefektif NSAID untuk peradangan pada osteoartritis. Parasetamol oral bisa dipertimbangkan sebagai alternatif, tetapi bentuk IV jarang digunakan untuk kondisi kronis seperti ini."
       }
     ],
     "answer": "A",
     "diagnosis": "Natrium diklofenak PO",
-    "explanation": "1. Pilihan A: Natrium diklofenak PO o Alasan benar: Natrium diklofenak sebagai NSAID efektif untuk mengurangi nyeri dan inflamasi pada osteoartritis, yang cocok untuk kasus ini. 2. Pilihan B: Metilprednisolon PO o Alasan salah: Metilprednisolon adalah kortikosteroid yang biasanya tidak digunakan sebagai lini pertama dalam tata laksana osteoartritis. Kortikosteroid lebih cocok untuk penyakit inflamasi autoimun atau bisa diberikan dalam bentuk injeksi intra-artikular pada kasus osteoartritis yang sangat parah. 3. Pilihan C: Ketorolac IV o Alasan salah: Ketorolac adalah NSAID yang diberikan secara intravena dan biasanya digunakan untuk nyeri akut jangka pendek, bukan untuk nyeri kronis seperti pada osteoartritis. 4. Pilihan D: Metotreksat PO o Alasan salah: Metotreksat adalah obat imunosupresif yang digunakan untuk penyakit autoimun seperti rheumatoid arthritis, bukan osteoartritis. 5. Pili"
+    "explanation": "1. Pilihan A: Natrium diklofenak PO o Alasan benar: Natrium diklofenak sebagai NSAID efektif untuk mengurangi nyeri dan inflamasi pada osteoartritis, yang cocok untuk kasus ini. 2. Pilihan B: Metilprednisolon PO o Alasan salah: Metilprednisolon adalah kortikosteroid yang biasanya tidak digunakan sebagai lini pertama dalam tata laksana osteoartritis. Kortikosteroid lebih cocok untuk penyakit inflamasi autoimun atau bisa diberikan dalam bentuk injeksi intra-artikular pada kasus osteoartritis yang sangat parah. 3. Pilihan C: Ketorolac IV o Alasan salah: Ketorolac adalah NSAID yang diberikan secara intravena dan biasanya digunakan untuk nyeri akut jangka pendek, bukan untuk nyeri kronis seperti pada osteoartritis. 4. Pilihan D: Metotreksat PO o Alasan salah: Metotreksat adalah obat imunosupresif yang digunakan untuk penyakit autoimun seperti rheumatoid arthritis, bukan osteoartritis. 5."
   },
   {
     "id": "bed-028",
@@ -1073,7 +1073,7 @@
       {
         "key": "B",
         "text": "Elastic bandage & skin traction",
-        "note": "Alasan salah: Elastic bandage tidak memberikan stabilisasi yang cukup pada fraktur atau dislokasi berat. Skin traction kadang digunakan sebagai temporisasi pada fraktur femur, tetapi tidak seefektif fiksasi eksterna dalam kasus fraktur kompleks atau dislokasi "
+        "note": "Alasan salah: Elastic bandage tidak memberikan stabilisasi yang cukup pada fraktur atau dislokasi berat."
       },
       {
         "key": "C",
@@ -1088,12 +1088,12 @@
       {
         "key": "E",
         "text": "Reduksi terbuka & fiksasi interna",
-        "note": "Alasan salah: ORIF adalah penanganan definitif dan dilakukan di ruang operasi. Pada trauma akut, stabilisasi sementara melalui fiksasi eksterna lebih disarankan sebagai langkah awal sebelum operasi definitif. Kesimpulan Jawaban yang benar adalah D: Fiksasi eks"
+        "note": "Alasan salah: ORIF adalah penanganan definitif dan dilakukan di ruang operasi. Pada trauma akut, stabilisasi sementara melalui fiksasi eksterna lebih disarankan sebagai langkah awal sebelum operasi definitif."
       }
     ],
     "answer": "D",
     "diagnosis": "Fiksasi eksterna",
-    "explanation": "1. Pilihan A: Pasang splint sepanjang tungkai kiri o Alasan salah: Pasang splint tidak cukup untuk menstabilkan dislokasi pinggul yang kompleks atau fraktur dengan krepitasi. Splint biasanya digunakan untuk cedera ringan atau sebagai penanganan sementara. 2. Pilihan B: Elastic bandage & skin traction o Alasan salah: Elastic bandage tidak memberikan stabilisasi yang cukup pada fraktur atau dislokasi berat. Skin traction kadang digunakan sebagai temporisasi pada fraktur femur, tetapi tidak seefektif fiksasi eksterna dalam kasus fraktur kompleks atau dislokasi pinggul. 3. Pilihan C: Pelvic binder o Alasan salah: Pelvic binder biasanya digunakan pada kasus fraktur pelvis yang tidak stabil untuk menstabilkan dan mengurangi perdarahan pelvis. Tidak sesuai untuk fraktur tungkai atau dislokasi pinggul. 4. Pilihan D: Fiksasi eksterna o Alasan benar: Fiksasi eksterna adalah pilihan yang efektif un"
+    "explanation": "1. Pilihan A: Pasang splint sepanjang tungkai kiri o Alasan salah: Pasang splint tidak cukup untuk menstabilkan dislokasi pinggul yang kompleks atau fraktur dengan krepitasi. Splint biasanya digunakan untuk cedera ringan atau sebagai penanganan sementara. 2. Pilihan B: Elastic bandage & skin traction o Alasan salah: Elastic bandage tidak memberikan stabilisasi yang cukup pada fraktur atau dislokasi berat. Skin traction kadang digunakan sebagai temporisasi pada fraktur femur, tetapi tidak seefektif fiksasi eksterna dalam kasus fraktur kompleks atau dislokasi pinggul. 3. Pilihan C: Pelvic binder o Alasan salah: Pelvic binder biasanya digunakan pada kasus fraktur pelvis yang tidak stabil untuk menstabilkan dan mengurangi perdarahan pelvis. Tidak sesuai untuk fraktur tungkai atau dislokasi pinggul. 4."
   },
   {
     "id": "bed-029",
@@ -1124,12 +1124,12 @@
       {
         "key": "E",
         "text": "Reduksi terbuka",
-        "note": "Alasan salah: Reduksi terbuka adalah prosedur bedah untuk mengembalikan posisi tulang dan dilakukan sebagai penanganan definitif, bukan sebagai tata laksana awal. Kesimpulan Jawaban yang benar adalah B: Imobilisasi, karena ini adalah langkah awal yang paling p"
+        "note": "Alasan salah: Reduksi terbuka adalah prosedur bedah untuk mengembalikan posisi tulang dan dilakukan sebagai penanganan definitif, bukan sebagai tata laksana awal."
       }
     ],
     "answer": "B",
     "diagnosis": "Imobilisasi",
-    "explanation": "1. Pilihan A: Analgetik oral o Alasan salah: Analgetik dapat diberikan untuk mengurangi nyeri, tetapi bukan langkah awal yang paling utama dalam penanganan fraktur atau cedera yang dicurigai fraktur. Imobilisasi adalah prioritas utama untuk stabilisasi. 2. Pilihan B: Imobilisasi o Alasan benar: Imobilisasi adalah langkah awal yang tepat pada kasus fraktur untuk menstabilkan area yang cedera dan mencegah pergerakan yang dapat memperburuk kondisi. 3. Pilihan C: Kompres es o Alasan salah: Kompres es dapat membantu mengurangi pembengkakan dan nyeri, tetapi tidak cukup untuk menangani fraktur atau deformitas. Imobilisasi harus dilakukan terlebih dahulu. 4. Pilihan D: Elevasi tungkai o Alasan salah: Elevasi tungkai dapat membantu mengurangi pembengkakan, tetapi tidak menggantikan kebutuhan untuk imobilisasi pada fraktur. 5. Pilihan E: Reduksi terbuka o Alasan salah: Reduksi terbuka adalah pros"
+    "explanation": "1. Pilihan A: Analgetik oral o Alasan salah: Analgetik dapat diberikan untuk mengurangi nyeri, tetapi bukan langkah awal yang paling utama dalam penanganan fraktur atau cedera yang dicurigai fraktur. Imobilisasi adalah prioritas utama untuk stabilisasi. 2. Pilihan B: Imobilisasi o Alasan benar: Imobilisasi adalah langkah awal yang tepat pada kasus fraktur untuk menstabilkan area yang cedera dan mencegah pergerakan yang dapat memperburuk kondisi. 3. Pilihan C: Kompres es o Alasan salah: Kompres es dapat membantu mengurangi pembengkakan dan nyeri, tetapi tidak cukup untuk menangani fraktur atau deformitas. Imobilisasi harus dilakukan terlebih dahulu. 4. Pilihan D: Elevasi tungkai o Alasan salah: Elevasi tungkai dapat membantu mengurangi pembengkakan, tetapi tidak menggantikan kebutuhan untuk imobilisasi pada fraktur. 5."
   },
   {
     "id": "bed-030",
@@ -1160,12 +1160,12 @@
       {
         "key": "E",
         "text": "Ruptur tendon Achilles",
-        "note": "Alasan salah: Ruptur tendon Achilles biasanya menyebabkan nyeri akut yang signifikan disertai dengan kelemahan atau ketidakmampuan untuk melakukan plantarfleksi (mengangkat kaki ke atas). Kasus ini menunjukkan nyeri kronis tanpa tanda-tanda ruptur. Kesimpulan "
+        "note": "Alasan salah: Ruptur tendon Achilles biasanya menyebabkan nyeri akut yang signifikan disertai dengan kelemahan atau ketidakmampuan untuk melakukan plantarfleksi (mengangkat kaki ke atas). Kasus ini menunjukkan nyeri kronis tanpa tanda-tanda ruptur."
       }
     ],
     "answer": "C",
     "diagnosis": "Tendinitis Achilles",
-    "explanation": "1. Pilihan A: Plantar fasciitis o Alasan salah: Plantar fasciitis ditandai oleh nyeri di tumit bagian bawah, terutama saat pertama kali bangun tidur atau setelah duduk lama, dan bukan 2 cm di atas kalkaneus. Nyeri juga tidak biasanya memburuk dengan dorsifleksi. 2. Pilihan B: Calcaneal spur o Alasan salah: Calcaneal spur atau taji kalkaneus biasanya menyebabkan nyeri di bagian bawah tumit, dan sering terkait dengan plantar fasciitis. Nyeri pada kondisi ini tidak spesifik berada di 2 cm di atas kalkaneus atau memburuk dengan dorsifleksi. 3. Pilihan C: Tendinitis Achilles o Alasan benar: Tendinitis Achilles sangat sesuai dengan gejala yang dialami pasien, yaitu nyeri 2 cm di atas kalkaneus yang memburuk dengan dorsifleksi. Kondisi ini disebabkan oleh peradangan pada tendon Achilles. 4. Pilihan D: Bursitis retrocalcaneus o Alasan salah: Bursitis retrocalcaneus adalah peradangan pada bursa d"
+    "explanation": "1. Pilihan A: Plantar fasciitis o Alasan salah: Plantar fasciitis ditandai oleh nyeri di tumit bagian bawah, terutama saat pertama kali bangun tidur atau setelah duduk lama, dan bukan 2 cm di atas kalkaneus. Nyeri juga tidak biasanya memburuk dengan dorsifleksi. 2. Pilihan B: Calcaneal spur o Alasan salah: Calcaneal spur atau taji kalkaneus biasanya menyebabkan nyeri di bagian bawah tumit, dan sering terkait dengan plantar fasciitis. Nyeri pada kondisi ini tidak spesifik berada di 2 cm di atas kalkaneus atau memburuk dengan dorsifleksi. 3. Pilihan C: Tendinitis Achilles o Alasan benar: Tendinitis Achilles sangat sesuai dengan gejala yang dialami pasien, yaitu nyeri 2 cm di atas kalkaneus yang memburuk dengan dorsifleksi. Kondisi ini disebabkan oleh peradangan pada tendon Achilles. 4."
   },
   {
     "id": "bed-031",
@@ -1196,12 +1196,12 @@
       {
         "key": "E",
         "text": "Metotreksat 1x25 mg",
-        "note": "Alasan salah: Metotreksat adalah obat imunosupresif yang digunakan untuk penyakit autoimun seperti rheumatoid arthritis, bukan untuk gout. Kesimpulan Jawaban yang benar adalah C: Kolkisin 3x0,5 mg, karena ini adalah obat yang tepat untuk mengatasi nyeri dan pe"
+        "note": "Alasan salah: Metotreksat adalah obat imunosupresif yang digunakan untuk penyakit autoimun seperti rheumatoid arthritis, bukan untuk gout."
       }
     ],
     "answer": "B",
     "diagnosis": "Febuxostat 1x60 mg",
-    "explanation": "1. Pilihan A: Allopurinol 1x100 mg o Alasan salah: Allopurinol adalah agen urikosurik yang digunakan untuk menurunkan kadar asam urat jangka panjang. Tidak disarankan diberikan selama serangan gout akut karena dapat memperburuk serangan. 2. Pilihan B: Febuxostat 1x60 mg o Alasan salah: Febuxostat juga merupakan obat untuk menurunkan kadar asam urat jangka panjang, dan tidak digunakan untuk serangan akut gout. 3. Pilihan C: Kolkisin 3x0,5 mg o Alasan benar: Kolkisin adalah obat pilihan untuk mengatasi serangan gout akut. Ini membantu mengurangi peradangan dan nyeri dalam serangan akut. 4. Pilihan D: Probenesid 2x250 mg o Alasan salah: Probenesid adalah obat urikosurik yang digunakan untuk meningkatkan ekskresi asam urat dalam jangka panjang, bukan untuk serangan akut. 5. Pilihan E: Metotreksat 1x25 mg o Alasan salah: Metotreksat adalah obat imunosupresif yang digunakan untuk penyakit auto"
+    "explanation": "1. Pilihan A: Allopurinol 1x100 mg o Alasan salah: Allopurinol adalah agen urikosurik yang digunakan untuk menurunkan kadar asam urat jangka panjang. Tidak disarankan diberikan selama serangan gout akut karena dapat memperburuk serangan. 2. Pilihan B: Febuxostat 1x60 mg o Alasan salah: Febuxostat juga merupakan obat untuk menurunkan kadar asam urat jangka panjang, dan tidak digunakan untuk serangan akut gout. 3. Pilihan C: Kolkisin 3x0,5 mg o Alasan benar: Kolkisin adalah obat pilihan untuk mengatasi serangan gout akut. Ini membantu mengurangi peradangan dan nyeri dalam serangan akut. 4. Pilihan D: Probenesid 2x250 mg o Alasan salah: Probenesid adalah obat urikosurik yang digunakan untuk meningkatkan ekskresi asam urat dalam jangka panjang, bukan untuk serangan akut. 5."
   },
   {
     "id": "bed-032",
@@ -1232,12 +1232,12 @@
       {
         "key": "E",
         "text": "Fiksasi interna",
-        "note": "Alasan salah: Fiksasi interna biasanya digunakan jika ada pergeseran fragmen yang signifikan atau komplikasi, yang tidak ditemukan pada kasus ini. Kesimpulan Jawaban yang benar adalah A: Arm sling, karena ini adalah tata laksana awal yang paling tepat dan cuku"
+        "note": "Alasan salah: Fiksasi interna biasanya digunakan jika ada pergeseran fragmen yang signifikan atau komplikasi, yang tidak ditemukan pada kasus ini."
       }
     ],
     "answer": "A",
     "diagnosis": "Arm sling",
-    "explanation": "1. Pilihan A: Arm sling o Alasan benar: Arm sling merupakan tata laksana awal yang tepat untuk fraktur klavikula sederhana tanpa komplikasi, karena dapat membantu mengurangi nyeri dan menstabilkan area yang cedera. 2. Pilihan B: RICE o Alasan salah: RICE (Rest, Ice, Compression, Elevation) adalah pendekatan yang digunakan untuk cedera jaringan lunak seperti keseleo, tetapi tidak cukup untuk menangani fraktur klavikula. 3. Pilihan C: Figure of 8 o Alasan kurang tepat: Figure of 8 brace kadang digunakan pada fraktur klavikula untuk menjaga alignment, tetapi pada fraktur klavikula tanpa komplikasi seperti ini, arm sling lebih sering digunakan karena lebih nyaman bagi pasien. 4. Pilihan D: Reduksi terbuka o Alasan salah: Reduksi terbuka adalah prosedur bedah yang tidak diperlukan pada fraktur klavikula sederhana tanpa pergeseran signifikan atau komplikasi. 5. Pilihan E: Fiksasi interna o Ala"
+    "explanation": "1. Pilihan A: Arm sling o Alasan benar: Arm sling merupakan tata laksana awal yang tepat untuk fraktur klavikula sederhana tanpa komplikasi, karena dapat membantu mengurangi nyeri dan menstabilkan area yang cedera. 2. Pilihan B: RICE o Alasan salah: RICE (Rest, Ice, Compression, Elevation) adalah pendekatan yang digunakan untuk cedera jaringan lunak seperti keseleo, tetapi tidak cukup untuk menangani fraktur klavikula. 3. Pilihan C: Figure of 8 o Alasan kurang tepat: Figure of 8 brace kadang digunakan pada fraktur klavikula untuk menjaga alignment, tetapi pada fraktur klavikula tanpa komplikasi seperti ini, arm sling lebih sering digunakan karena lebih nyaman bagi pasien. 4. Pilihan D: Reduksi terbuka o Alasan salah: Reduksi terbuka adalah prosedur bedah yang tidak diperlukan pada fraktur klavikula sederhana tanpa pergeseran signifikan atau komplikasi. 5."
   },
   {
     "id": "bed-033",
@@ -1268,12 +1268,12 @@
       {
         "key": "E",
         "text": "Patrick test",
-        "note": "Alasan salah: Patrick test (FABER test) digunakan untuk menilai masalah pada sendi sakroiliaka atau pinggul, bukan pada tendon Achilles. Kesimpulan Jawaban yang benar adalah B: Thompson test, karena ini adalah pemeriksaan yang paling tepat untuk mendeteksi rup"
+        "note": "Alasan salah: Patrick test (FABER test) digunakan untuk menilai masalah pada sendi sakroiliaka atau pinggul, bukan pada tendon Achilles."
       }
     ],
     "answer": "A",
     "diagnosis": "Apley grind test",
-    "explanation": "1. Pilihan A: Apley grind test o Alasan salah: Apley grind test digunakan untuk menilai cedera pada meniskus di lutut, bukan untuk tendon Achilles. 2. Pilihan B: Thompson test o Alasan benar: Thompson test adalah pemeriksaan yang tepat untuk mendeteksi ruptur tendon Achilles, sesuai dengan gejala yang dialami Tn. Kuzma. 3. Pilihan C: Thessaly test o Alasan salah: Thessaly test juga digunakan untuk menilai cedera meniskus di lutut, bukan untuk tendon Achilles. 4. Pilihan D: McMurray test o Alasan salah: McMurray test digunakan untuk menilai kerusakan atau robekan meniskus pada lutut, bukan untuk tendon Achilles. 5. Pilihan E: Patrick test o Alasan salah: Patrick test (FABER test) digunakan untuk menilai masalah pada sendi sakroiliaka atau pinggul, bukan pada tendon Achilles. Kesimpulan Jawaban yang benar adalah B: Thompson test, karena ini adalah pemeriksaan yang paling tepat untuk mendet"
+    "explanation": "1. Pilihan A: Apley grind test o Alasan salah: Apley grind test digunakan untuk menilai cedera pada meniskus di lutut, bukan untuk tendon Achilles. 2. Pilihan B: Thompson test o Alasan benar: Thompson test adalah pemeriksaan yang tepat untuk mendeteksi ruptur tendon Achilles, sesuai dengan gejala yang dialami Tn. Kuzma. 3. Pilihan C: Thessaly test o Alasan salah: Thessaly test juga digunakan untuk menilai cedera meniskus di lutut, bukan untuk tendon Achilles. 4. Pilihan D: McMurray test o Alasan salah: McMurray test digunakan untuk menilai kerusakan atau robekan meniskus pada lutut, bukan untuk tendon Achilles. 5. Pilihan E: Patrick test o Alasan salah: Patrick test (FABER test) digunakan untuk menilai masalah pada sendi sakroiliaka atau pinggul, bukan pada tendon Achilles."
   },
   {
     "id": "bed-034",
@@ -1304,12 +1304,12 @@
       {
         "key": "E",
         "text": "Ruptur ligamentum cruciatum posterior",
-        "note": "Alasan salah: Cedera PCL biasanya akan menunjukkan hasil positif pada posterior drawer test, yang tidak ditemukan pada kasus ini. Kesimpulan Jawaban yang benar adalah B: Cedera meniskus medial dan lateral, karena hasil positif pada McMurray dan Apley grind tes"
+        "note": "Alasan salah: Cedera PCL biasanya akan menunjukkan hasil positif pada posterior drawer test, yang tidak ditemukan pada kasus ini."
       }
     ],
     "answer": "B",
     "diagnosis": "Cedera meniskus medial dan lateral",
-    "explanation": "1. Pilihan A: Bursitis patella o Alasan salah: Bursitis patella biasanya menyebabkan nyeri di depan lutut dan tidak menunjukkan hasil positif pada McMurray atau Apley grind test. Ini lebih terkait dengan iritasi bursa di sekitar patella. 2. Pilihan B: Cedera meniskus medial dan lateral o Alasan benar: Cedera meniskus sesuai dengan hasil positif pada McMurray test dan Apley grind test, terutama setelah gerakan rotasi yang berisiko menimbulkan robekan meniskus. 3. Pilihan C: Ruptur ligamentum kolateral o Alasan salah: Cedera ligamentum kolateral (MCL atau LCL) biasanya tidak terdeteksi dengan McMurray atau Apley grind test. Tes yang lebih spesifik untuk ligamentum kolateral adalah tes valgus/varus stress. 4. Pilihan D: Dislokasi patella o Alasan salah: Dislokasi patella umumnya menyebabkan nyeri di area patella, dan tes McMurray atau Apley grind biasanya tidak positif. Dislokasi patella bi"
+    "explanation": "1. Pilihan A: Bursitis patella o Alasan salah: Bursitis patella biasanya menyebabkan nyeri di depan lutut dan tidak menunjukkan hasil positif pada McMurray atau Apley grind test. Ini lebih terkait dengan iritasi bursa di sekitar patella. 2. Pilihan B: Cedera meniskus medial dan lateral o Alasan benar: Cedera meniskus sesuai dengan hasil positif pada McMurray test dan Apley grind test, terutama setelah gerakan rotasi yang berisiko menimbulkan robekan meniskus. 3. Pilihan C: Ruptur ligamentum kolateral o Alasan salah: Cedera ligamentum kolateral (MCL atau LCL) biasanya tidak terdeteksi dengan McMurray atau Apley grind test. Tes yang lebih spesifik untuk ligamentum kolateral adalah tes valgus/varus stress. 4. Pilihan D: Dislokasi patella o Alasan salah: Dislokasi patella umumnya menyebabkan nyeri di area patella, dan tes McMurray atau Apley grind biasanya tidak positif."
   },
   {
     "id": "bed-035",
@@ -1345,7 +1345,7 @@
     ],
     "answer": "C",
     "diagnosis": "Fraktur tibia sinistra + osteomielitis kronis",
-    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Kendall, 50 tahun, dengan luka bernanah pada tungkai bawah kiri. • Riwayat: Beberapa bulan lalu mengalami kecelakaan dan berobat ke dukun tulang. • Pemeriksaan Fisik: Fistula dengan pus (nanah) keluar dari area luka. • Pemeriksaan Rontgen: Menunjukkan garis lusen pada os tibia, adanya callus, dan sequestrum. Diagnosis yang Paling Tepat: C. Fraktur tibia sinistra + osteomielitis kronis Penjelasan Alasan Jawaban: • Osteomielitis Kronis: Osteomielitis kronis adalah infeksi tulang jangka panjang yang sering terjadi setelah trauma atau operasi yang tidak ditangani dengan baik. Adanya fistula dengan keluarnya pus, dan penemuan sequestrum (fragmen tulang mati yang terpisah) pada rontgen merupakan tanda khas osteomielitis kronis. • Fraktur yang Tidak Tertangani dengan Baik: Karena pasien sebelumnya hanya berobat ke dukun tulang, kemungkinan besar fraktur awal"
+    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Kendall, 50 tahun, dengan luka bernanah pada tungkai bawah kiri. • Riwayat: Beberapa bulan lalu mengalami kecelakaan dan berobat ke dukun tulang. • Pemeriksaan Fisik: Fistula dengan pus (nanah) keluar dari area luka. • Pemeriksaan Rontgen: Menunjukkan garis lusen pada os tibia, adanya callus, dan sequestrum. Diagnosis yang Paling Tepat: C. Fraktur tibia sinistra + osteomielitis kronis Penjelasan Alasan Jawaban: • Osteomielitis Kronis: Osteomielitis kronis adalah infeksi tulang jangka panjang yang sering terjadi setelah trauma atau operasi yang tidak ditangani dengan baik. Adanya fistula dengan keluarnya pus, dan penemuan sequestrum (fragmen tulang mati yang terpisah) pada rontgen merupakan tanda khas osteomielitis kronis."
   },
   {
     "id": "bed-036",
@@ -1381,7 +1381,7 @@
     ],
     "answer": "A",
     "diagnosis": "Modifikasi aktivitas dan pemberian anti-inflamasi non-steroid",
-    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Brenna, 35 tahun. • Keluhan: Nyeri punggung menusuk yang menjalar hingga tungkai bawah. • Riwayat: Keluhan sudah lama, dengan diagnosis skoliosis sebelumnya. • Pemeriksaan: Gaya berjalan menunjukkan gerakan kompensasi untuk menghindari nyeri. Diagnosis Kemungkinan: • Kemungkinan nyeri punggung kronis yang terkait dengan skoliosis dan menyebabkan nyeri yang menjalar hingga tungkai bawah. Ini bisa mengarah pada kondisi seperti sindrom nyeri radikuler atau saraf terjepit. Jawaban yang Benar: A. Modifikasi aktivitas dan pemberian anti-inflamasi non-steroid Penjelasan Alasan Jawaban: • Modifikasi Aktivitas: Disarankan untuk mengurangi aktivitas atau gerakan yang memperparah nyeri. Hal ini membantu mengurangi tekanan pada saraf dan area yang mengalami peradangan. • Anti-Inflamasi Non-Steroid (AINS): AINS efektif untuk mengurangi peradangan dan nyeri tanpa i"
+    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Brenna, 35 tahun. • Keluhan: Nyeri punggung menusuk yang menjalar hingga tungkai bawah. • Riwayat: Keluhan sudah lama, dengan diagnosis skoliosis sebelumnya. • Pemeriksaan: Gaya berjalan menunjukkan gerakan kompensasi untuk menghindari nyeri. Diagnosis Kemungkinan: • Kemungkinan nyeri punggung kronis yang terkait dengan skoliosis dan menyebabkan nyeri yang menjalar hingga tungkai bawah. Ini bisa mengarah pada kondisi seperti sindrom nyeri radikuler atau saraf terjepit. Jawaban yang Benar: A. Modifikasi aktivitas dan pemberian anti-inflamasi non-steroid Penjelasan Alasan Jawaban: • Modifikasi Aktivitas: Disarankan untuk mengurangi aktivitas atau gerakan yang memperparah nyeri. Hal ini membantu mengurangi tekanan pada saraf dan area yang mengalami peradangan."
   },
   {
     "id": "bed-037",
@@ -1417,7 +1417,7 @@
     ],
     "answer": "B",
     "diagnosis": "Tenosinovitis supurativa",
-    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Aiden, 22 tahun. • Keluhan Utama: Nyeri pada jari telunjuk kiri setelah tertusuk duri, yang memberat saat meluruskan jari. • Pemeriksaan Fisik: Jari telunjuk dalam posisi sedikit fleksi, disertai pembengkakan dan nyeri tekan. Diagnosis yang Paling Tepat: B. Tenosinovitis supurativa Penjelasan Alasan Jawaban: • Tenosinovitis Supurativa (Infectious Tenosynovitis): Tenosinovitis supurativa adalah infeksi pada selubung tendon yang biasanya disebabkan oleh trauma penetratif, seperti tusukan duri, yang memungkinkan bakteri masuk dan menyebabkan peradangan serta infeksi. • Gejala Khas: o Nyeri yang memberat saat meluruskan jari: Karena tendon yang meradang akan menegang saat jari diluruskan. o Posisi jari sedikit fleksi: Pada tenosinovitis infeksius, pasien sering mempertahankan posisi ini untuk mengurangi rasa nyeri. o Pembengkakan dan nyeri tekan: Keduanya"
+    "explanation": "Analisis Singkat Soal: • Pasien: Tn. Aiden, 22 tahun. • Keluhan Utama: Nyeri pada jari telunjuk kiri setelah tertusuk duri, yang memberat saat meluruskan jari. • Pemeriksaan Fisik: Jari telunjuk dalam posisi sedikit fleksi, disertai pembengkakan dan nyeri tekan. Diagnosis yang Paling Tepat: B. Tenosinovitis supurativa Penjelasan Alasan Jawaban: • Tenosinovitis Supurativa (Infectious Tenosynovitis): Tenosinovitis supurativa adalah infeksi pada selubung tendon yang biasanya disebabkan oleh trauma penetratif, seperti tusukan duri, yang memungkinkan bakteri masuk dan menyebabkan peradangan serta infeksi. • Gejala Khas: o Nyeri yang memberat saat meluruskan jari: Karena tendon yang meradang akan menegang saat jari diluruskan. o Posisi jari sedikit fleksi: Pada tenosinovitis infeksius, pasien sering mempertahankan posisi ini untuk mengurangi rasa nyeri."
   },
   {
     "id": "bed-038",
@@ -1453,7 +1453,7 @@
     ],
     "answer": "D",
     "diagnosis": "Menurunkan berat badan dan analgetik oral",
-    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Alma, 70 tahun, dengan keluhan nyeri sendi. • Temuan Fisik dan Radiologi: BMI 29 kg/m² (overweight), ROM lutut kanan berkurang karena nyeri, dan radiologi menunjukkan osteofit besar serta penyempitan celah sendi, yang mengindikasikan osteoartritis. • Riwayat Pengobatan: Pasien belum pernah mengonsumsi obat untuk keluhan ini. Jawaban yang Benar: D. Menurunkan berat badan dan analgetik oral Penjelasan Alasan Jawaban: • Osteoartritis Lutut: Gejala seperti nyeri sendi, keterbatasan ROM, serta tanda radiologi (osteofit dan penyempitan celah sendi) sesuai dengan osteoartritis. Pasien dengan BMI 29 kg/m² akan mendapat manfaat dari penurunan berat badan untuk mengurangi tekanan pada sendi lutut. • Pendekatan Terapi Awal: o Menurunkan Berat Badan: Penurunan berat badan dapat mengurangi beban pada sendi lutut, yang berpotensi memperlambat progresi osteoartritis"
+    "explanation": "Analisis Singkat Soal: • Pasien: Ny. Alma, 70 tahun, dengan keluhan nyeri sendi. • Temuan Fisik dan Radiologi: BMI 29 kg/m² (overweight), ROM lutut kanan berkurang karena nyeri, dan radiologi menunjukkan osteofit besar serta penyempitan celah sendi, yang mengindikasikan osteoartritis. • Riwayat Pengobatan: Pasien belum pernah mengonsumsi obat untuk keluhan ini. Jawaban yang Benar: D. Menurunkan berat badan dan analgetik oral Penjelasan Alasan Jawaban: • Osteoartritis Lutut: Gejala seperti nyeri sendi, keterbatasan ROM, serta tanda radiologi (osteofit dan penyempitan celah sendi) sesuai dengan osteoartritis. Pasien dengan BMI 29 kg/m² akan mendapat manfaat dari penurunan berat badan untuk mengurangi tekanan pada sendi lutut."
   },
   {
     "id": "bed-039",
@@ -1479,7 +1479,7 @@
       {
         "key": "D",
         "text": "Fisik",
-        "note": "Tepat: Pasien menunjukkan gambaran luka bakar derajat II akibat uap panas, yang termasuk cedera akibat faktor bahaya fisik. Bula dengan dasar luka merah muda, basah, dan nyeri menandakan kerusakan sampai lapisan dermis akibat p"
+        "note": "Tepat: Pasien menunjukkan gambaran luka bakar derajat II akibat uap panas, yang termasuk cedera akibat faktor bahaya fisik."
       },
       {
         "key": "E",
@@ -1515,7 +1515,7 @@
       {
         "key": "D",
         "text": "Perkusi redup, auskultasi egofoni",
-        "note": "Tepat: Pasien menunjukkan gambaran hematotoraks, ditandai dengan sesak napas, gerakan dada tertinggal, dan aspirasi darah dari rongga pleura setelah trauma tumpul toraks. Cairan di rongga pleura menghasilkan perkusi redup, suar"
+        "note": "Tepat: Pasien menunjukkan gambaran hematotoraks, ditandai dengan sesak napas, gerakan dada tertinggal, dan aspirasi darah dari rongga pleura setelah trauma tumpul toraks."
       },
       {
         "key": "E",
@@ -1541,7 +1541,7 @@
       {
         "key": "B",
         "text": "Rujuk untuk reduksi operatif",
-        "note": "Tepat: Pasien menunjukkan gambaran intususepsi yang gagal direduksi secara nonoperatif. Adanya kolik hilang timbul, BAB berlendir darah, massa berbentuk sosis, dan target sign pada USG mengarah ke diagnosis ini. Pada intususeps"
+        "note": "Tepat: Pasien menunjukkan gambaran intususepsi yang gagal direduksi secara nonoperatif. Adanya kolik hilang timbul, BAB berlendir darah, massa berbentuk sosis, dan target sign pada USG mengarah ke diagnosis ini."
       },
       {
         "key": "C",
@@ -1582,7 +1582,7 @@
       {
         "key": "C",
         "text": "Hemoroid interna derajat II",
-        "note": "Tepat: Pasien ini menunjukkan gejala benjolan yang keluar dari dubur saat mengejan dan dapat masuk kembali secara spontan, yang merupakan gambaran dari hemoroid interna derajat II. Hemoroid interna berasal d"
+        "note": "Tepat: Pasien ini menunjukkan gejala benjolan yang keluar dari dubur saat mengejan dan dapat masuk kembali secara spontan, yang merupakan gambaran dari hemoroid interna derajat II."
       },
       {
         "key": "D",
@@ -1614,7 +1614,7 @@
       {
         "key": "B",
         "text": "Mioglobinuria akibat rabdomiolisis",
-        "note": "Tepat: Pasien menunjukkan gambaran rabdomiolisis akibat luka bakar listrik, dengan urin hitam kecoklatan yang disebabkan oleh mioglobinuria. Arus listrik tegangan tinggi melewati jaringan tubuh dari entry po"
+        "note": "Tepat: Pasien menunjukkan gambaran rabdomiolisis akibat luka bakar listrik, dengan urin hitam kecoklatan yang disebabkan oleh mioglobinuria."
       },
       {
         "key": "C",
@@ -1646,7 +1646,7 @@
       {
         "key": "A",
         "text": "Kateterisasi intermiten dan rujuk bedah saraf",
-        "note": "Tepat: Pasien menunjukkan gambaran sindrom kauda ekuina akibat cedera vertebra akut, ditandai dengan retensi urin, kelemahan kedua tungkai, saddle anesthesia, dan penurunan tonus sfingter ani setelah riwayat"
+        "note": "Tepat: Pasien menunjukkan gambaran sindrom kauda ekuina akibat cedera vertebra akut, ditandai dengan retensi urin, kelemahan kedua tungkai, saddle anesthesia, dan penurunan tonus sfingter ani setelah riwayat."
       },
       {
         "key": "B",
@@ -1703,7 +1703,7 @@
       {
         "key": "E",
         "text": "Hernia inguinalis lateralis inkarserata",
-        "note": "Tepat: Pasien menunjukkan gambaran hernia inguinalis lateralis inkarserata, ditandai dengan benjolan inguinoskrotal yang sebelumnya reponibel kini menjadi ireponibel, disertai tanda obstruksi usus berupa mua"
+        "note": "Tepat: Pasien menunjukkan gambaran hernia inguinalis lateralis inkarserata, ditandai dengan benjolan inguinoskrotal yang sebelumnya reponibel kini menjadi ireponibel, disertai tanda obstruksi usus berupa mua."
       }
     ],
     "answer": "E",
@@ -1740,7 +1740,7 @@
       {
         "key": "E",
         "text": "MRI lumbosacral",
-        "note": "Tepat: Pasien menunjukkan gambaran fraktur kompresi vertebra akibat osteoporosis dengan radiculopathy lumbar, ditandai dengan penurunan tinggi badan progresif tanpa trauma, nyeri pinggang bawah, serta nyeri "
+        "note": "Tepat: Pasien menunjukkan gambaran fraktur kompresi vertebra akibat osteoporosis dengan radiculopathy lumbar, ditandai dengan penurunan tinggi badan progresif tanpa trauma, nyeri pinggang bawah, serta nyeri."
       }
     ],
     "answer": "E",
@@ -1767,7 +1767,7 @@
       {
         "key": "C",
         "text": "Ketorolak intravena",
-        "note": "Tepat: Pasien menunjukkan gambaran nefrolitiasis dextra dengan kolik renal, ditandai dengan nyeri pinggang kanan yang menjalar ke perut bawah, nyeri ketok CVA (+), dan opasitas radioopak pada foto BNO. Batu "
+        "note": "Tepat: Pasien menunjukkan gambaran nefrolitiasis dextra dengan kolik renal, ditandai dengan nyeri pinggang kanan yang menjalar ke perut bawah, nyeri ketok CVA (+), dan opasitas radioopak pada foto BNO."
       },
       {
         "key": "D",
@@ -1800,7 +1800,7 @@
       {
         "key": "B",
         "text": "Hambatan aliran vena akibat terpuntirnya korda spermatika",
-        "note": "Tepat: Pasien menunjukkan gambaran torsio testis, ditandai dengan nyeri testis mendadak pada remaja, testis letak tinggi dengan aksis horizontal (bell-clapper deformity), refleks kremaster yang menghilang, d"
+        "note": "Tepat: Pasien menunjukkan gambaran torsio testis, ditandai dengan nyeri testis mendadak pada remaja, testis letak tinggi dengan aksis horizontal (bell-clapper deformity), refleks kremaster yang menghilang, d."
       },
       {
         "key": "C",
@@ -1837,7 +1837,7 @@
       {
         "key": "B",
         "text": "Pemasangan bidai posterior",
-        "note": "Tepat: Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen. Tidak ditemukan g"
+        "note": "Tepat: Pasien menunjukkan gambaran fraktur tertutup tibia 1/3 tengah dengan pergeseran, ditandai dengan deformitas, krepitasi, gerakan abnormal, dan diskontinuitas tulang pada foto rontgen."
       },
       {
         "key": "C",
@@ -1870,7 +1870,7 @@
       {
         "key": "A",
         "text": "CT scan abdomen dengan kontras",
-        "note": "Tepat: Pasien menunjukkan gambaran luka tusuk abdomen anterior pada kondisi hemodinamik stabil tanpa tanda peritonitis maupun eviserasi. Menurut ATLS edisi 11, indikasi laparotomi darurat pada trauma tembus "
+        "note": "Tepat: Pasien menunjukkan gambaran luka tusuk abdomen anterior pada kondisi hemodinamik stabil tanpa tanda peritonitis maupun eviserasi."
       },
       {
         "key": "B",
