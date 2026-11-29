@@ -28356,5 +28356,757 @@
     "diagnosis": "Membedakan injeksi konjungtiva dari injeksi siliar",
     "explanation": "Pada kasus mata merah dengan injeksi difus, uji fenilefrin (blanching test) dilakukan untuk membedakan injeksi konjungtiva dari injeksi siliar. Fenilefrin merupakan agonis alfa-1 adrenergik yang menyebabkan vasokonstriksi pembuluh darah superfisial konjungtiva. Jika injeksi menghilang setelah pemberian fenilefrin, hal ini menunjukkan injeksi konjungtiva yang berasal dari arteri konjungtivalis posterior, yaitu pembuluh superfisial yang mengarahkan pada diagnosis konjungtivitis. Jika injeksi menetap, hal ini menunjukkan injeksi siliar yang berasal dari arteri siliaris anterior, yaitu pembuluh profunda yang mengarahkan pada patologi lebih dalam seperti uveitis anterior, keratitis, atau glaukoma akut.",
     "pearl": "Pada kasus mata merah dengan injeksi difus, uji fenilefrin (blanching test) dilakukan untuk membedakan injeksi konjungtiva dari injeksi siliar."
+  },
+  {
+    "stase": "Neurologi",
+    "topic": "Metastasis Tumor Serebri",
+    "image": "images/fr25-brain-metastasis.jpg",
+    "vignette": "Seorang perempuan, usia 54 tahun, dibawa keluarga ke IGD karena penurunan kesadaran dan kelemahan anggota gerak sisi kiri yang memberat sejak 1 minggu terakhir. Pasien memiliki riwayat benjolan pada payudara kanan sejak 2 tahun yang membesar, berulkus, dan mengeluarkan cairan berbau busuk namun tidak pernah diobati, disertai penurunan berat badan drastis. Tanda vital dalam batas normal. Pada pemeriksaan neurologis ditemukan hemiparesis sinistra. Hasil MRI kepala tampak seperti pada gambar berikut. Apakah diagnosis yang paling mungkin pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Toksoplasmosis serebri",
+        "note": "Biasanya pada pasien HIV/AIDS dengan CD4 <100 dan lesi cincin multipel di ganglia basalis."
+      },
+      {
+        "key": "B",
+        "text": "Tuberkuloma serebri",
+        "note": "Sering disertai riwayat TB paru/kontak TB dan demam subfebris kronik."
+      },
+      {
+        "key": "C",
+        "text": "Metastasis tumor serebri",
+        "note": "Tepat: massa intrakranial dengan edema vasogenik luas pada pasien dengan keganasan primer payudara (karsinoma mammae) lanjut."
+      },
+      {
+        "key": "D",
+        "text": "Adenoma hipofisis",
+        "note": "Berlokasi di sella tursika dan khas menimbulkan hemianopia bitemporal."
+      },
+      {
+        "key": "E",
+        "text": "Meningioma",
+        "note": "Tumor ekstra-aksial berbasis dura (dural tail sign) yang tumbuh lambat tanpa kaitan langsung dengan ulkus payudara ganas."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Metastasis Tumor Serebri ec Karsinoma Mammae",
+    "explanation": "Adanya massa intrakranial menyangat kontras dengan edema vasogenik luas di sekitarnya pada pasien perempuan dengan keganasan primer payudara yang tidak diterapi (benjolan berulkus bau busuk + penurunan berat badan) sangat mengarah pada metastasis tumor serebri. Karsinoma mammae merupakan salah satu tumor primer tersering yang bermetastasis ke otak.",
+    "pearl": "Keganasan primer lanjut (payudara/paru) + defisit neurologis fokal + massa intrakranial dengan edema vasogenik → Metastasis tumor serebri.",
+    "id": "neu-105"
+  },
+  {
+    "stase": "Mata",
+    "topic": "Konjungtivitis Vernal",
+    "image": "images/fr25-konj-vernal.jpg",
+    "vignette": "Seorang anak laki-laki, usia 9 tahun, dibawa ibunya ke puskesmas dengan keluhan kedua mata sangat gatal, merah, dan berair sejak 2 minggu terakhir. Keluhan serupa sering berulang terutama saat cuaca panas dan berdebu. Pasien memiliki riwayat rinitis alergi. Pada pemeriksaan oftalmologi didapatkan visus ODS 6/6, sekret mukoid kental, dan saat eversi palpebra superior tampak gambaran seperti pada gambar berikut. Apakah tata laksana farmakologis yang paling tepat untuk pasien ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetes mata kloramfenikol 0,5%",
+        "note": "Antibiotik untuk konjungtivitis bakteri (sekret mukopurulen, tidak dominan gatal/cobblestone)."
+      },
+      {
+        "key": "B",
+        "text": "Salep mata asiklovir 3%",
+        "note": "Antiviral untuk keratitis herpes simpleks dengan lesi dendritik kornea."
+      },
+      {
+        "key": "C",
+        "text": "Tetes mata natamisin 5%",
+        "note": "Antijamur untuk keratitis jamur pasca trauma tumbuhan."
+      },
+      {
+        "key": "D",
+        "text": "Mast cell stabilizer disertai kortikosteroid topikal jangka pendek",
+        "note": "Tepat: terapi lini utama konjungtivitis vernal adalah mast cell stabilizer (natrium kromoglikat/olopatadin) ditambah kortikosteroid topikal jangka pendek saat eksaserbasi berat."
+      },
+      {
+        "key": "E",
+        "text": "Tetes mata pilokarpin 2%",
+        "note": "Miotikum untuk glaukoma sudut tertutup akut, bukan alergi konjungtiva."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Konjungtivitis Vernal",
+    "explanation": "Gambaran giant papillae (cobblestone appearance) pada konjungtiva tarsalis superior disertai mata gatal hebat bilateral yang rekuren pada anak dengan riwayat atopi merupakan tanda patognomonik konjungtivitis vernal. Tata laksana meliputi hindari alergen, kompres dingin, mast cell stabilizer sebagai terapi pemeliharaan, serta kortikosteroid topikal jangka pendek pada fase berat.",
+    "pearl": "Anak + atopi + gatal hebat bilateral + cobblestone tarsus superior → Konjungtivitis Vernal → Mast cell stabilizer + KS topikal jangka pendek.",
+    "id": "mat-061"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Malaria Falciparum",
+    "image": "images/fr25-malaria-falciparum.jpg",
+    "vignette": "Seorang laki-laki, usia 32 tahun, datang ke puskesmas dengan keluhan demam tinggi disertai menggigil dan berkeringat sejak 4 hari yang lalu. Pasien baru saja pulang bertugas dari daerah endemis di Kalimantan 1 minggu sebelumnya. Pada pemeriksaan apusan darah tepi dengan pewarnaan Giemsa ditemukan gambaran seperti pada gambar berikut. Apakah etiologi yang paling tepat pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Plasmodium vivax",
+        "note": "Eritrosit membesar dengan titik Schüffner dan trofozoit amoeboid, gametosit berbentuk bulat."
+      },
+      {
+        "key": "B",
+        "text": "Plasmodium falciparum",
+        "note": "Tepat: tampak gametosit berbentuk bulan sabit/pisang (banana/crescent-shaped) yang patognomonik untuk P. falciparum."
+      },
+      {
+        "key": "C",
+        "text": "Plasmodium ovale",
+        "note": "Eritrosit membesar, oval, berfimbria dengan titik James/Schüffner."
+      },
+      {
+        "key": "D",
+        "text": "Plasmodium malariae",
+        "note": "Khas ditemukan trofozoit berbentuk pita (band form) dan skizon roset."
+      },
+      {
+        "key": "E",
+        "text": "Plasmodium knowlesi",
+        "note": "Morfologi mirip P. malariae dan P. falciparum dengan siklus demam 24 jam (quotidian)."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Malaria Falciparum",
+    "explanation": "Pada apusan darah tepi tampak jelas gametosit berbentuk bulan sabit atau pisang (crescent/banana-shaped), yang merupakan gambaran patognomonik Plasmodium falciparum. Terapi lini pertama malaria falciparum tanpa komplikasi di Indonesia adalah DHP (Dihidroartemisinin-Piperakuin) selama 3 hari ditambah Primakuin dosis tunggal pada hari ke-1.",
+    "pearl": "Gametosit bentuk pisang/bulan sabit (banana-shaped) → Plasmodium falciparum → DHP 3 hari + Primakuin 1 hari.",
+    "id": "int-174"
+  },
+  {
+    "stase": "Kulit",
+    "topic": "Xanthelasma / Xanthoma",
+    "image": "images/fr25-xanthelasma.jpg",
+    "vignette": "Seorang perempuan, usia 49 tahun, datang ke klinik dengan keluhan muncul plak kekuningan lunak di kedua kelopak mata bagian dalam sejak 1 tahun terakhir. Lesi tidak nyeri dan tidak gatal. Pasien memiliki riwayat hiperkolesterolemia dengan kadar LDL 210 mg/dL. Status lokalis tampak seperti pada gambar berikut. Apakah diagnosis yang paling mungkin pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hiperplasia sebasea",
+        "note": "Papul kekuningan dengan umbilikasi sentral biasanya di dahi/pipi, tidak khas simetris di kantus medial."
+      },
+      {
+        "key": "B",
+        "text": "Nevus sebaseus",
+        "note": "Plak kongenital kekuningan tanpa rambut yang khas di kulit kepala."
+      },
+      {
+        "key": "C",
+        "text": "Siringoma",
+        "note": "Papul multipel kecil sewarna kulit/kekuningan di kelopak mata bawah, bukan plak kuning datar terkait dislipidemia."
+      },
+      {
+        "key": "D",
+        "text": "Xanthoma (Xanthelasma palpebrarum)",
+        "note": "Tepat: plak kekuningan simetris di kantus medial palpebra akibat deposit lipid (sel busa/foam cells) di dermis, berkaitan erat dengan hiperkolesterolemia."
+      },
+      {
+        "key": "E",
+        "text": "Milia",
+        "note": "Kista keratin kecil putih mutiara berdiameter 1–2 mm, bukan plak kekuningan."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Xanthelasma Palpebrarum (Xanthoma)",
+    "explanation": "Xanthelasma palpebrarum merupakan bentuk tersering dari xanthoma kutaneus berupa plak kekuningan berbatas tegas dan simetris di area kantus medial palpebra akibat akumulasi makrofag berisi lipid (foam cells) di dermis superfisial. Kondisi ini sering berkaitan dengan hiperkolesterolemia/dislipidemia.",
+    "pearl": "Plak kekuningan lunak simetris di kantus medial kelopak mata + hiperkolesterolemia → Xanthelasma (Xanthoma).",
+    "id": "kul-067"
+  },
+  {
+    "stase": "Anak",
+    "topic": "Henoch-Schönlein Purpura (IgA Vasculitis)",
+    "image": "images/fr25-hsp-purpura.jpg",
+    "vignette": "Seorang anak laki-laki, usia 4 tahun, dibawa orang tuanya ke IGD karena muncul bintik-bintik merah keunguan pada kedua tungkai bawah sejak 3 hari yang lalu disertai nyeri perut hilang timbul dan nyeri sendi pergelangan kaki. Hasil laboratorium menunjukkan trombosit 300.000/µL dan biopsi kulit menunjukkan deposit IgA pada dinding pembuluh darah kecil. Gambaran klinis tampak seperti pada gambar berikut. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Henoch-Schönlein Purpura (Vaskulitis IgA)",
+        "note": "Tepat: palpable purpura simetris di ekstremitas bawah + nyeri perut + artralgia + trombosit normal + deposit IgA."
+      },
+      {
+        "key": "B",
+        "text": "Eritema multiforme",
+        "note": "Khas berupa lesi target (iris lesion), bukan palpable purpura dengan deposit IgA."
+      },
+      {
+        "key": "C",
+        "text": "Immune Thrombocytopenic Purpura (ITP)",
+        "note": "ITP wajib disertai trombositopenia berat (<100.000/µL), sedangkan trombosit pasien normal."
+      },
+      {
+        "key": "D",
+        "text": "Penyakit Kawasaki",
+        "note": "Demam ≥5 hari, konjungtivitis bilateral non-eksudatif, strawberry tongue, limfadenopati servikal."
+      },
+      {
+        "key": "E",
+        "text": "Meningokoksemia",
+        "note": "Disertai demam tinggi, tanda sepsis/syok berat, dan purpura fulminans progresif cepat."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Henoch-Schönlein Purpura (IgA Vasculitis)",
+    "explanation": "Henoch-Schönlein Purpura (HSP) atau vaskulitis IgA adalah vaskulitis pembuluh darah kecil tersering pada anak dengan tetrad klasik: palpable purpura (tanpa trombositopenia) di ekstremitas bawah/bokong, artralgia/artritis, nyeri perut, dan gangguan ginjal. Trombosit yang normal (300.000/µL) membedakannya secara tegas dari ITP.",
+    "pearl": "Anak + palpable purpura tungkai bawah + nyeri perut + trombosit NORMAL + deposit IgA → Henoch-Schönlein Purpura (HSP).",
+    "id": "ank-009"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Taeniasis Saginata",
+    "image": "images/fr25-taenia-saginata.jpg",
+    "vignette": "Seorang laki-laki, usia 34 tahun, datang ke puskesmas dengan keluhan nyeri perut ringan, mual, dan merasa ada potongan pipih putih bergerak keluar bersama fesesnya sejak 1 minggu terakhir. Pasien mengaku gemar mengonsumsi daging sapi setengah matang. Pada pemeriksaan mikroskopis segmen proglotid gravid ditemukan gambaran seperti pada gambar berikut (cabang uterus lateral >15 buah). Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Taeniasis saginata",
+        "note": "Tepat: riwayat konsumsi daging sapi kurang matang dengan proglotid gravid bercabang uterus lateral >15 (15–30 cabang)."
+      },
+      {
+        "key": "B",
+        "text": "Taeniasis solium",
+        "note": "Ditularkan melalui daging babi kurang matang; proglotid gravid hanya memiliki 7–13 cabang uterus lateral."
+      },
+      {
+        "key": "C",
+        "text": "Askariasis",
+        "note": "Cacing gilig (Nematoda) berbentuk silindris, tidak bersegmen/proglotid."
+      },
+      {
+        "key": "D",
+        "text": "Skistosomiasis",
+        "note": "Trematoda darah yang ditularkan melalui penetrasi serkaria di air tawar."
+      },
+      {
+        "key": "E",
+        "text": "Diphyllobothriasis",
+        "note": "Ditularkan melalui ikan air tawar mentah; uterus berbentuk roset di tengah."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Taeniasis Saginata",
+    "explanation": "Taenia saginata (cacing pita sapi) ditularkan melalui konsumsi daging sapi kurang matang yang mengandung sistiserkus bovis. Ciri khas proglotid gravid T. saginata adalah memiliki percabangan uterus lateral lebih dari 15 cabang (15–30 cabang), berbeda dengan T. solium (7–13 cabang). Terapi pilihan adalah Prazikuantel dosis tunggal.",
+    "pearl": "Daging sapi setengah matang + proglotid gravid >15 cabang uterus → Taeniasis saginata → Prazikuantel.",
+    "id": "int-175"
+  },
+  {
+    "stase": "Bedah",
+    "topic": "Limfedema",
+    "image": "images/fr25-limfedema.jpg",
+    "vignette": "Seorang perempuan, usia 56 tahun, datang ke poliklinik dengan keluhan pembengkakan progresif pada tungkai kiri sejak 1 tahun terakhir. Pasien memiliki riwayat operasi diseksi kelenjar getah bening dan kemoterapi untuk karsinoma serviks 2 tahun yang lalu. Pada pemeriksaan fisik didapatkan edema non-pitting keras pada tungkai kiri dengan Stemmer sign (+), seperti tampak pada gambar berikut. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Limfedema sekunder",
+        "note": "Tepat: edema kronik non-pitting unilateral dengan Stemmer sign (+) pasca diseksi KGB/kemoterapi keganasan."
+      },
+      {
+        "key": "B",
+        "text": "Limfadenitis akut",
+        "note": "Ditandai pembesaran KGB nyeri, merah, hangat, dan demam akut."
+      },
+      {
+        "key": "C",
+        "text": "Chronic venous insufficiency (CVI)",
+        "note": "Khas edema pitting membaik dengan elevasi, hiperpigmentasi hemosiderin, dan varises; Stemmer sign (-)."
+      },
+      {
+        "key": "D",
+        "text": "Deep vein thrombosis (DVT)",
+        "note": "Edema unilateral akut disertai nyeri betis, hangat, dan Homans sign (+)."
+      },
+      {
+        "key": "E",
+        "text": "Selulitis",
+        "note": "Infeksi kulit akut dengan eritema batas tidak tegas, nyeri tekan, hangat, dan demam."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Limfedema Sekunder",
+    "explanation": "Limfedema sekunder terjadi akibat obstruksi atau kerusakan aliran limfatik (sering pasca diseksi KGB, radioterapi, atau filariasis). Tanda klinis patognomoniknya adalah Stemmer sign positif (kulit di pangkal jari kaki kedua tidak dapat dicubit/diangkat karena fibrosis dan penebalan dermis).",
+    "pearl": "Tungkai bengkak kronik unilateral + riwayat operasi KGB/keganasan + Stemmer sign (+) → Limfedema.",
+    "id": "bed-058"
+  },
+  {
+    "stase": "Kulit",
+    "topic": "Dermatitis Popok Iritan",
+    "image": "images/fr25-diaper-dermatitis.jpg",
+    "vignette": "Seorang bayi perempuan, usia 7 bulan, dibawa ibunya ke puskesmas karena ruam kemerahan di area bokong dan sekitar genital sejak 4 hari yang lalu. Ibu mengaku jarang mengganti popok sekali pakai pada malam hari. Pada pemeriksaan fisik tampak plak eritematosa pada area cembung yang berkontak dengan popok dengan lipatan kulit (inguinal) relatif bebas lesi, seperti tampak pada gambar berikut. Apakah diagnosis yang paling mungkin?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dermatitis popok iritan",
+        "note": "Tepat: eritema pada area kontak popok yang cembung dan menyisakan lipatan kulit (sparing of skin folds) akibat iritasi urin/feses."
+      },
+      {
+        "key": "B",
+        "text": "Kandidiasis intertriginosa",
+        "note": "Khas mengenai lipatan kulit (inguinal) dengan plak merah terang dan lesi satelit papulopustular."
+      },
+      {
+        "key": "C",
+        "text": "Dermatitis seboroik infantil",
+        "note": "Plak eritematosa dengan skuama berminyak kekuningan di lipatan dan kulit kepala (cradle cap)."
+      },
+      {
+        "key": "D",
+        "text": "Psoriasis inversa",
+        "note": "Plak merah mengilap berbatas tegas terutama di dalam lipatan kulit."
+      },
+      {
+        "key": "E",
+        "text": "Impetigo bulosa",
+        "note": "Bula kendur berisi cairan yang pecah meninggalkan kolaret."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Dermatitis Popok Iritan",
+    "explanation": "Dermatitis popok iritan (irritant diaper dermatitis) disebabkan kontak berkepanjangan dengan urin dan feses pada popok yang lembap. Ciri khasnya adalah distribusi eritema berbentuk huruf W/U pada area cembung dengan lipatan kulit (skin folds) yang relatif terhindar — berbeda dari kandidiasis popok yang mengenai lipatan dan memiliki lesi satelit.",
+    "pearl": "Ruam popok + lipatan kulit bebas (sparing folds) → Dermatitis popok iritan (jaga kering + zinc oxide). Bila kena lipatan + lesi satelit → Kandida.",
+    "id": "kul-068"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Fenomena Raynaud",
+    "image": "images/fr25-raynaud.jpg",
+    "vignette": "Seorang perempuan, usia 31 tahun, datang ke poliklinik dengan keluhan jari-jari kedua tangan sering berubah warna menjadi pucat lalu kebiruan disertai rasa baal dan nyeri saat berada di ruangan ber-AC atau mencuci dengan air dingin. Setelah dihangatkan, jari-jari kembali memerah dan berdenyut. Gambaran klinis saat serangan tampak seperti pada gambar berikut. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fenomena Raynaud",
+        "note": "Tepat: perubahan warna trifasik jari tangan (pucat → sianosis → eritema) yang dipicu paparan dingin akibat vasospasme arteriol digitalis."
+      },
+      {
+        "key": "B",
+        "text": "Penyakit Buerger (Tromboangiitis obliterans)",
+        "note": "Khas pada laki-laki perokok berat dengan klaudikasio dan ulkus/gangren iskemik distal."
+      },
+      {
+        "key": "C",
+        "text": "Akrosianosis",
+        "note": "Perubahan warna kebiruan persisten dan tidak nyeri tanpa fase pucat trifasik yang jelas."
+      },
+      {
+        "key": "D",
+        "text": "Eritromelalgia",
+        "note": "Serangan kemerahan, panas, dan nyeri terbakar yang dipicu oleh kehangatan, bukan dingin."
+      },
+      {
+        "key": "E",
+        "text": "Arteritis Takayasu",
+        "note": "Vaskulitis pembuluh besar (aorta dan cabangnya) dengan perbedaan TD ekstremitas dan pulseless disease."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Fenomena Raynaud",
+    "explanation": "Fenomena Raynaud ditandai vasospasme episodik arteriol digitalis yang dipicu dingin atau stres emosional, menimbulkan perubahan warna trifasik klasik: putih/pucat (iskemia/vasokonstriksi) → biru (sianosis/deoksigenasi) → merah (hiperemia reaktif saat reperfusi). Tata laksana awal meliputi hindari dingin dan calcium channel blocker dihidropiridin (mis. nifedipin).",
+    "pearl": "Jari dipicu dingin + perubahan warna trifasik (Putih → Biru → Merah) → Fenomena Raynaud → Hindari dingin + CCB (nifedipin).",
+    "id": "int-176"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Atrial Flutter",
+    "image": "images/fr25-atrial-flutter.jpg",
+    "vignette": "Seorang laki-laki, usia 64 tahun, datang ke IGD dengan keluhan jantung berdebar-debar dan cepat lelah sejak 2 hari yang lalu. Tekanan darah 125/80 mmHg, nadi 76 kali/menit reguler, laju napas 18 kali/menit. Pada pemeriksaan EKG 12 sadapan ditemukan gambaran seperti pada gambar berikut. Apakah interpretasi irama EKG yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Atrial fibrilasi",
+        "note": "Irama irregularly irregular tanpa gelombang P/F yang teratur."
+      },
+      {
+        "key": "B",
+        "text": "Atrial flutter",
+        "note": "Tepat: tampak gelombang flutter berbentuk gigi gergaji (sawtooth pattern) yang jelas di sadapan inferior (II, III, aVF) dengan konduksi AV 4:1."
+      },
+      {
+        "key": "C",
+        "text": "Supraventricular tachycardia (SVT)",
+        "note": "Takikardia QRS sempit reguler cepat (>150 bpm) tanpa gelombang sawtooth."
+      },
+      {
+        "key": "D",
+        "text": "Ventricular tachycardia (VT)",
+        "note": "Takikardia QRS lebar (>0,12 detik) dengan frekuensi tinggi."
+      },
+      {
+        "key": "E",
+        "text": "AV blok derajat 2 Mobitz tipe I",
+        "note": "Pemanjangan interval PR progresif hingga gelombang P tidak diikuti QRS, tanpa gelombang sawtooth."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Atrial Flutter",
+    "explanation": "EKG menunjukkan gambaran klasik gelombang flutter berbentuk gigi gergaji (sawtooth appearance) dengan laju atrium sekitar 300 kali/menit yang paling jelas terlihat pada sadapan inferior (II, III, aVF) disertai blok AV teratur (4:1). Prinsip tata laksana pada pasien stabil meliputi kendali laju (beta-blocker/CCB non-DHP) dan evaluasi antikoagulasi sesuai skor CHA2DS2-VASc.",
+    "pearl": "EKG gelombang gigi gergaji (sawtooth pattern) di lead II, III, aVF → Atrial Flutter.",
+    "id": "int-177"
+  },
+  {
+    "stase": "Kulit",
+    "topic": "Albinisme Okulokutaneus",
+    "image": "images/fr25-albinism.jpg",
+    "vignette": "Seorang anak perempuan, usia 4 tahun, dibawa orang tuanya ke poliklinik karena kulit dan rambut tampak putih pucat sejak lahir, serta mata sering menyipit bila terkena cahaya terang (fotofobia). Kedua orang tua memiliki warna kulit normal. Pemeriksaan fisik menunjukkan hipopigmentasi generalisata pada kulit, rambut, alis, dan iris kebiruan disertai nistagmus ringan, seperti tampak pada gambar berikut. Apakah kelainan genetik/patofisiologi utama pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Defisiensi enzim tirosinase dalam sintesis melanin (Albinisme okulokutaneus)",
+        "note": "Tepat: kelainan autosomal resesif akibat gangguan produksi melanin (sering defisiensi tirosinase) dengan jumlah melanosit normal."
+      },
+      {
+        "key": "B",
+        "text": "Destruksi autoimun melanosit kulit (Vitiligo)",
+        "note": "Depigmentasi didapat berupa makula/patch berbatas tegas, bukan generalisata sejak lahir dengan fotofobia/nistagmus."
+      },
+      {
+        "key": "C",
+        "text": "Defisiensi protein berat (Kwashiorkor)",
+        "note": "Rambut jagung (flag sign) didapat disertai edema pitting dan hepatomegali."
+      },
+      {
+        "key": "D",
+        "text": "Infeksi jamur superfisial (Pitiriasis versikolor)",
+        "note": "Makula hipopigmentasi berskuama halus lokal, bukan kelainan kongenital mata dan rambut."
+      },
+      {
+        "key": "E",
+        "text": "Defisiensi tirosin akibat malabsorpsi",
+        "note": "Albinisme disebabkan mutasi genetik enzim sintesis melanin, bukan malabsorpsi nutrisi."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Albinisme Okulokutaneus",
+    "explanation": "Albinisme okulokutaneus (OCA) adalah kelainan genetik autosomal resesif akibat penurunan atau tidak adanya sintesis melanin (tersering karena mutasi gen tirosinase/TYR) meskipun jumlah melanosit normal. Manifestasinya meliputi hipopigmentasi kulit dan rambut generalisata sejak lahir, fotofobia, penurunan tajam penglihatan, dan nistagmus.",
+    "pearl": "Hipopigmentasi kulit + rambut putih sejak lahir + fotofobia/nistagmus → Albinisme okulokutaneus (autosomal resesif, defisiensi tirosinase).",
+    "id": "kul-069"
+  },
+  {
+    "stase": "Kulit",
+    "topic": "Onikomikosis (Tinea Unguium)",
+    "image": "images/fr25-onikomikosis.jpg",
+    "vignette": "Seorang laki-laki, usia 46 tahun, datang ke puskesmas dengan keluhan kuku jari telunjuk dan jari tengah tangan kanannya menebal, rapuh, dan berubah warna menjadi kuning kehijauan sejak 6 bulan terakhir. Pasien bekerja sebagai petani yang tangannya sering basah. Status lokalis tampak seperti pada gambar berikut. Apakah pemeriksaan penunjang awal yang paling tepat untuk menegakkan diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kerokan kuku dengan pemeriksaan KOH 20%",
+        "note": "Tepat: pemeriksaan KOH 20% pada kerokan subungual/lempeng kuku adalah penunjang awal standar untuk menemukan hifa bersepta pada onikomikosis."
+      },
+      {
+        "key": "B",
+        "text": "Tes Tzanck",
+        "note": "Digunakan untuk infeksi virus herpes (sel datia berinti banyak)."
+      },
+      {
+        "key": "C",
+        "text": "Pewarnaan Ziehl-Neelsen",
+        "note": "Digunakan untuk mendeteksi bakteri tahan asam (Mycobacterium)."
+      },
+      {
+        "key": "D",
+        "text": "Lampu Wood",
+        "note": "Membantu pada eritrasma/pitiriasis versikolor/tinea kapitis, bukan penunjang utama onikomikosis."
+      },
+      {
+        "key": "E",
+        "text": "Patch test (uji tempel)",
+        "note": "Digunakan untuk menegakkan dermatitis kontak alergi."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Onikomikosis (Tinea Unguium)",
+    "explanation": "Onikomikosis (tinea unguium) adalah infeksi jamur pada lempeng kuku yang ditandai diskolorasi kekuningan/kecokelatan, hiperkeratosis subungual, dan onikolisis/kuku rapuh. Pemeriksaan penunjang awal adalah kerokan kuku dengan KOH 20% (konsentrasi lebih tinggi dari kulit karena keratin kuku lebih tebal) untuk melihat hifa panjang bersepta. Terapi lini pertama adalah terbinafin oral.",
+    "pearl": "Kuku menebal, kuning, rapuh → Onikomikosis → Kerokan kuku KOH 20% → Terapi: Terbinafin oral.",
+    "id": "kul-070"
+  },
+  {
+    "stase": "Interna",
+    "topic": "Abses Hati Amoeba",
+    "vignette": "Seorang laki-laki, usia 42 tahun, datang ke IGD dengan keluhan nyeri perut kanan atas sejak 1 minggu yang lalu disertai demam tinggi dan mual. Pasien memiliki riwayat diare berlendir dan berdarah 3 minggu sebelumnya. Pada pemeriksaan fisik didapatkan hepatomegali dengan nyeri tekan sela iga kanan bawah (Ludwig sign positif). Pemeriksaan feses menemukan trofozoit Entamoeba histolytica. Apakah tata laksana definitif yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Metronidazol",
+        "note": "Tepat: metronidazol (750 mg 3×/hari selama 7–10 hari) adalah terapi lini pertama abses hati amoeba."
+      },
+      {
+        "key": "B",
+        "text": "Mebendazol",
+        "note": "Antelmintik untuk infeksi cacing (nematoda), tidak efektif untuk amoeba."
+      },
+      {
+        "key": "C",
+        "text": "Albendazol",
+        "note": "Antelmintik untuk cacing usus/kista hidatidosa, bukan amoebiasis."
+      },
+      {
+        "key": "D",
+        "text": "Eritromisin",
+        "note": "Antibiotik makrolida, bukan terapi pilihan abses hati amoeba."
+      },
+      {
+        "key": "E",
+        "text": "Doksisiklin",
+        "note": "Tetrasiklin untuk leptospirosis/riketsia/kolera, bukan amoebiasis."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Abses Hati Amoeba",
+    "explanation": "Nyeri perut kanan atas, demam, hepatomegali, Ludwig sign positif (nyeri tekan pada sela iga ke-6 garis aksilaris anterior kanan), dan temuan Entamoeba histolytica khas untuk abses hati amoeba. Tata laksana lini pertama adalah Metronidazol (750 mg 3× sehari selama 7–10 hari) diikuti agen luminal (paromomisin/diloksanid furoat).",
+    "pearl": "Demam + nyeri perut kanan atas + Ludwig sign (+) + E. histolytica → Abses Hati Amoeba → Metronidazol.",
+    "id": "int-178"
+  },
+  {
+    "stase": "Neurologi",
+    "topic": "Tarsal Tunnel Syndrome",
+    "vignette": "Seorang laki-laki, usia 45 tahun, datang ke poliklinik dengan keluhan nyeri seperti terbakar dan kebas pada telapak kaki serta jari-jari kaki ke-1 hingga ke-3 sisi kanan sejak 2 bulan terakhir. Keluhan memberat saat berdiri lama atau berjalan jauh. Pada pemeriksaan fisik didapatkan Tinel sign positif saat mengetuk daerah posterior malleolus medialis. Nervus manakah yang mengalami kompresi pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nervus tibialis posterior",
+        "note": "Tepat: kompresi N. tibialis posterior di dalam terowongan tarsal (posterior malleolus medialis) menyebabkan Tarsal Tunnel Syndrome."
+      },
+      {
+        "key": "B",
+        "text": "Nervus peroneus komunis",
+        "note": "Kompresi di kaput fibula menyebabkan foot drop (kelemahan dorsofleksi)."
+      },
+      {
+        "key": "C",
+        "text": "Nervus peroneus superfisialis",
+        "note": "Memberikan sensasi pada dorsum kaki, bukan telapak kaki."
+      },
+      {
+        "key": "D",
+        "text": "Nervus suralis",
+        "note": "Memberikan sensasi pada sisi lateral kaki."
+      },
+      {
+        "key": "E",
+        "text": "Nervus femoralis",
+        "note": "Menginervasi otot kuadriseps femoris di paha anterior."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Tarsal Tunnel Syndrome (Kompresi N. Tibialis Posterior)",
+    "explanation": "Tarsal Tunnel Syndrome merupakan neuropati jebakan pada nervus tibialis posterior saat melintasi terowongan tarsal di belakang malleolus medialis. Gejalanya berupa nyeri terbakar, parestesia, dan kebas pada telapak kaki serta jari-jari medial (1–3) disertai Tinel sign positif di posterior malleolus medialis.",
+    "pearl": "Kebas/nyeri terbakar telapak kaki + Tinel sign (+) di belakang malleolus medialis → Tarsal Tunnel Syndrome → N. tibialis posterior.",
+    "id": "neu-106"
+  },
+  {
+    "stase": "Psikiatri",
+    "topic": "Bulimia Nervosa",
+    "vignette": "Seorang perempuan, usia 22 tahun, datang ke poliklinik dengan keluhan sering merasa bersalah setiap kali selesai makan dalam jumlah sangat banyak. Pasien mengaku makan berlebihan secara tidak terkontrol minimal 3 kali seminggu selama 4 bulan terakhir, lalu selalu memuntahkannya kembali dengan memasukkan jari ke tenggorokan karena takut berat badannya bertambah. Pemeriksaan fisik didapatkan IMT 31 kg/m² dan erosi enamel gigi. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anoreksia nervosa",
+        "note": "Wajib disertai berat badan sangat rendah (IMT <17,5 kg/m² menurut PPDGJ-III) dan restriksi makan berat."
+      },
+      {
+        "key": "B",
+        "text": "Bulimia nervosa",
+        "note": "Tepat: episode binge eating berulang disertai perilaku kompensasi tidak tepat (memuntahkan makanan), dengan IMT normal hingga berlebih."
+      },
+      {
+        "key": "C",
+        "text": "Binge eating disorder",
+        "note": "Episode makan berlebihan berulang TANPA perilaku kompensasi (tidak memuntahkan/laksatif)."
+      },
+      {
+        "key": "D",
+        "text": "Body dysmorphic disorder",
+        "note": "Preokupasi berlebihan pada cacat fisik tertentu yang sebenarnya minimal/tidak ada."
+      },
+      {
+        "key": "E",
+        "text": "Gangguan obsesif kompulsif",
+        "note": "Pikiran obsesif dan perilaku kompulsif umum, tidak spesifik siklus binge-purge."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Bulimia Nervosa",
+    "explanation": "Bulimia nervosa ditandai oleh episode makan berlebihan (binge eating) yang diikuti perilaku kompensasi tidak tepat untuk mencegah kenaikan berat badan (seperti memuntahkan makanan secara sengaja, penyalahgunaan laksatif, atau olahraga ekstrem). Berbeda dengan anoreksia nervosa (IMT <17,5), pasien bulimia nervosa memiliki IMT normal, overweight, bahkan obesitas.",
+    "pearl": "Binge eating + kompensasi muntah/purging + IMT normal/tinggi (≥17,5) + erosi gigi → Bulimia Nervosa.",
+    "id": "psi-058"
+  },
+  {
+    "stase": "IKM",
+    "topic": "Forensik Kekerasan Seksual",
+    "vignette": "Seorang perempuan, usia 27 tahun, dibawa polisi ke IGD untuk pembuatan Visum et Repertum atas dugaan tindak pidana pemerkosaan. Pada pemeriksaan ginekologi ditemukan robekan himen sampai dasar disertai eritema dan perdarahan ringan pada arah jam 5 dan 10, serta robekan himen lama yang tidak eritematosa dan tidak sampai dasar pada arah jam 1. Selain itu, ditemukan 6 buah luka lecet berbentuk bulan sabit pada paha bagian dalam. Bagaimana kesimpulan pemeriksaan luka yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luka lama dengan tanda kekerasan",
+        "note": "Mengabaikan adanya robekan himen baru yang eritematosa di jam 5 dan 10."
+      },
+      {
+        "key": "B",
+        "text": "Luka lama tanpa tanda kekerasan",
+        "note": "Tidak sesuai karena ada luka baru dan luka lecet bulan sabit (bekas kuku) di paha dalam."
+      },
+      {
+        "key": "C",
+        "text": "Luka baru dengan tanda kekerasan",
+        "note": "Mengabaikan adanya robekan lama yang tidak eritematosa pada arah jam 1."
+      },
+      {
+        "key": "D",
+        "text": "Luka lama dan luka baru dengan tanda kekerasan",
+        "note": "Tepat: robekan jam 5 & 10 (eritema/berdarah) = luka baru; robekan jam 1 (tidak eritema) = luka lama; lecet bulan sabit paha dalam = tanda kekerasan."
+      },
+      {
+        "key": "E",
+        "text": "Luka baru tanpa tanda kekerasan",
+        "note": "Salah karena jelas terdapat tanda kekerasan berupa luka lecet bulan sabit di paha dalam."
+      }
+    ],
+    "answer": "D",
+    "diagnosis": "Robekan Himen Lama dan Baru dengan Tanda Kekerasan",
+    "explanation": "Dalam forensik klinik kekerasan seksual, robekan himen dengan tepi hiperemis/eritema dan/atau perdarahan menandakan luka baru (<7 hari), sedangkan robekan dengan tepi pucat/tidak eritematosa dan sudah menyembuh menandakan luka lama. Luka lecet berbentuk bulan sabit (crescent mark) di paha dalam merupakan tanda khas kekerasan fisik akibat cengkeraman kuku.",
+    "pearl": "Robekan himen eritema = luka baru; tidak eritema = luka lama; lecet bulan sabit paha dalam = tanda kekerasan.",
+    "id": "ikm-108"
+  },
+  {
+    "stase": "Psikiatri",
+    "topic": "Vaginismus Non-Organik",
+    "vignette": "Seorang perempuan, usia 25 tahun, datang bersama suaminya ke poliklinik karena belum pernah berhasil melakukan penetrasi sejak menikah 6 bulan yang lalu. Setiap kali hendak berhubungan seksual, pasien merasa sangat takut dan otot sekitar vagina menegang kaku sehingga penis tidak dapat masuk sama sekali. Pemeriksaan ginekologi tidak menemukan kelainan anatomi maupun infeksi. Apakah diagnosis yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dispareunia non-organik",
+        "note": "Nyeri saat berhubungan seksual di mana penetrasi umumnya masih dapat terjadi."
+      },
+      {
+        "key": "B",
+        "text": "Vaginismus non-organik",
+        "note": "Tepat: spasme/kekakuan involunter otot dasar panggul sekitar vagina yang menghalangi penetrasi tanpa kelainan organik."
+      },
+      {
+        "key": "C",
+        "text": "Kurangnya hasrat seksual (hipoaktif)",
+        "note": "Penurunan minat/fantasi seksual, bukan spasme otot vagina saat penetrasi."
+      },
+      {
+        "key": "D",
+        "text": "Disfungsi orgasme",
+        "note": "Kesulitan mencapai orgasme setelah stimulasi seksual adekuat."
+      },
+      {
+        "key": "E",
+        "text": "Gangguan panik",
+        "note": "Serangan kecemasan akut berulang yang tidak terbatas pada situasi penetrasi seksual."
+      }
+    ],
+    "answer": "B",
+    "diagnosis": "Vaginismus Non-Organik",
+    "explanation": "Vaginismus non-organik (F52.5 pada PPDGJ-III) adalah spasme involunter otot-otot sekitar vagina yang menyebabkan penutupan lubang vagina sehingga penetrasi tidak mungkin dilakukan atau sangat nyeri, tanpa ditemukan penyebab organik. Tata laksana meliputi psikoterapi, relaksasi otot dasar panggul, dan dilatasi bertahap.",
+    "pearl": "Takut berhubungan + otot vagina kaku/spasme sehingga tidak bisa penetrasi + anatomi normal → Vaginismus non-organik.",
+    "id": "psi-059"
+  },
+  {
+    "stase": "Anak",
+    "topic": "Defisiensi Vitamin A (Xeroftalmia)",
+    "vignette": "Seorang anak laki-laki, usia 3 tahun, dibawa ibunya ke puskesmas dengan keluhan penglihatan menurun terutama saat sore/malam hari sejak 1 bulan terakhir. Pasien tampak kurus dengan rambut tipis kemerahan seperti rambut jagung. Pada pemeriksaan mata ditemukan bercak keputihan berbusa berbentuk segitiga pada konjungtiva bulbi lateral (Bitot spot positif). Bagaimana jadwal pemberian Vitamin A dosis tinggi yang paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vitamin A dosis tinggi sekali setiap minggu selama 1 bulan",
+        "note": "Bukan protokol terapi xeroftalmia WHO/Kemenkes."
+      },
+      {
+        "key": "B",
+        "text": "Vitamin A dosis tinggi rutin setiap bulan Februari dan Agustus",
+        "note": "Ini adalah jadwal suplementasi profilaksis rutin, bukan terapi xeroftalmia aktif."
+      },
+      {
+        "key": "C",
+        "text": "Vitamin A 200.000 IU pada hari ke-1, hari ke-2, dan hari ke-14",
+        "note": "Tepat: protokol terapi xeroftalmia pada anak usia >12 bulan adalah 200.000 IU (kapsul merah) pada hari ke-1, ke-2, dan 2 minggu kemudian (hari ke-14/15)."
+      },
+      {
+        "key": "D",
+        "text": "Vitamin A 100.000 IU dosis tunggal",
+        "note": "Dosis 100.000 IU (kapsul biru) untuk usia 6–11 bulan, dan terapi xeroftalmia butuh 3 dosis."
+      },
+      {
+        "key": "E",
+        "text": "Vitamin A dosis rendah setiap hari selama 6 bulan",
+        "note": "Tidak cukup cepat untuk mencegah kebutaan permanen pada xeroftalmia."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Xeroftalmia (Defisiensi Vitamin A)",
+    "explanation": "Bitot spot (X1B) dan rabun senja (XN) pada anak gizi buruk merupakan tanda xeroftalmia akibat defisiensi vitamin A. Sesuai pedoman Kemenkes/WHO, terapi xeroftalmia diberikan 3 kali: hari ke-1, hari ke-2, dan 2 minggu kemudian (hari ke-14/15) dengan dosis sesuai usia (<6 bln: 50.000 IU; 6–11 bln: 100.000 IU; ≥12 bln: 200.000 IU).",
+    "pearl": "Bitot spot / Xeroftalmia → Vitamin A dosis tinggi 3×: Hari ke-1, Hari ke-2, dan Hari ke-14 (≥12 bln = 200.000 IU).",
+    "id": "ank-010"
+  },
+  {
+    "stase": "Obgyn",
+    "topic": "Polihidramnion",
+    "vignette": "Seorang perempuan, usia 30 tahun, G2P1A0 usia kehamilan 32 minggu datang ke poliklinik kandungan dengan keluhan perut terasa sangat besar dan agak sesak. Pada pemeriksaan Leopold bagian janin sulit diraba dengan jelas dan tinggi fundus uteri 36 cm (lebih besar dari usia kehamilan). Pemeriksaan USG menunjukkan Amniotic Fluid Index (AFI) 32 cm. Parameter apakah yang menjadi dasar utama penegakan diagnosis polihidramnion pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amniotic Fluid Index (AFI)",
+        "note": "Tepat: diagnosis objektif polihidramnion ditegakkan secara USG dengan AFI >24–25 cm atau Single Deepest Pocket (SDP) >8 cm."
+      },
+      {
+        "key": "B",
+        "text": "Denyut jantung janin (DJJ)",
+        "note": "Menilai kesejahteraan janin, bukan volume cairan ketuban."
+      },
+      {
+        "key": "C",
+        "text": "Usia kehamilan",
+        "note": "Hanya sebagai pembanding ukuran fundus, bukan kriteria diagnostik volume ketuban."
+      },
+      {
+        "key": "D",
+        "text": "Tinggi fundus uteri (TFU)",
+        "note": "TFU lebih besar dari usia kehamilan hanya merupakan tanda klinis kecurigaan (bisa juga makrosomia/gemeli), bukan penentu definitif."
+      },
+      {
+        "key": "E",
+        "text": "Taksiran berat janin (TBJ)",
+        "note": "Menilai pertumbuhan janin, bukan jumlah cairan amnion."
+      }
+    ],
+    "answer": "A",
+    "diagnosis": "Polihidramnion",
+    "explanation": "Polihidramnion adalah akumulasi cairan amnion berlebihan yang ditegakkan secara objektif melalui ultrasonografi dengan kriteria Amniotic Fluid Index (AFI) >24–25 cm atau Single Deepest Pocket (SDP) ≥8 cm. TFU yang lebih besar dari usia kehamilan dan bagian janin sulit diraba hanyalah kecurigaan klinis awal.",
+    "pearl": "Diagnosis objektif Polihidramnion via USG: AFI >24–25 cm atau SDP ≥8 cm.",
+    "id": "obg-032"
+  },
+  {
+    "stase": "Anak",
+    "topic": "Penyakit Celiac",
+    "vignette": "Seorang anak laki-laki, usia 1 tahun, dibawa ibunya ke poliklinik karena sering mengalami diare kronik, perut kembung, dan berat badan sulit naik sejak mulai diberikan makanan pendamping berupa biskuit gandum dan bubur sereal 3 bulan terakhir. Pada pemeriksaan fisik didapatkan abdomen supel dengan bising usus meningkat. Apakah tata laksana non-farmakologis utama pada kasus ini?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diet bebas laktosa",
+        "note": "Terapi untuk intoleransi laktosa (diare asam setelah konsumsi susu sapi/produk susu)."
+      },
+      {
+        "key": "B",
+        "text": "Diet rendah serat",
+        "note": "Bukan terapi kausatif untuk enteropati akibat gandum."
+      },
+      {
+        "key": "C",
+        "text": "Diet bebas gluten (gluten-free diet)",
+        "note": "Tepat: penyakit celiac adalah enteropati autoimun yang dipicu gluten (gandum, jelai, gandum hitam); terapi utamanya adalah diet bebas gluten seumur hidup."
+      },
+      {
+        "key": "D",
+        "text": "Diet rendah histamin",
+        "note": "Bukan tata laksana penyakit celiac."
+      },
+      {
+        "key": "E",
+        "text": "Pemberian susu formula terhidrolisis ekstensif",
+        "note": "Terapi untuk alergi protein susu sapi, bukan penyakit celiac akibat gandum."
+      }
+    ],
+    "answer": "C",
+    "diagnosis": "Penyakit Celiac (Celiac Disease)",
+    "explanation": "Penyakit celiac adalah enteropati autoimun pada individu yang rentan secara genetik akibat konsumsi gluten (protein pada gandum/wheat, barley, rye) yang menyebabkan atrofi vili usus dan malabsorpsi. Gejala muncul saat MPASI berbasis gandum dimulai. Tata laksana utama dan definitif adalah diet bebas gluten (gluten-free diet) secara ketat.",
+    "pearl": "Bayi/anak diare kronik + gagal tumbuh setelah makan biskuit/produk gandum → Penyakit Celiac → Diet bebas gluten.",
+    "id": "ank-011"
   }
 ]
