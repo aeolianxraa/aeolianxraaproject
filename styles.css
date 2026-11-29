@@ -527,13 +527,16 @@ input, textarea {
 
 .vignette {
   font-size: 1.02rem;
-  line-height: 1.78;
-  margin-bottom: 20px;
+  line-height: 1.72;
+  margin-bottom: 18px;
   color: var(--text);
   background: var(--surface-2);
   border-left: 3.5px solid var(--accent);
   padding: 14px 16px;
   border-radius: 12px;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 .quiz-layout {
@@ -737,12 +740,24 @@ input, textarea {
 }
 
 @media (max-width: 520px) {
+  .question-card {
+    padding: 14px 12px;
+  }
+  .vignette {
+    padding: 12px 13px;
+    font-size: 0.96rem;
+    line-height: 1.65;
+  }
+  #viewQuiz[data-quiz-font="md"] .vignette { font-size: 1.08rem; line-height: 1.68; }
+  #viewQuiz[data-quiz-font="lg"] .vignette { font-size: 1.2rem; line-height: 1.72; }
   .quiz-footer {
     gap: 6px;
   }
   .quiz-footer button {
-    padding: 10px 8px;
-    font-size: 0.78rem;
+    flex: 1 1 auto;
+    padding: 10px 7px;
+    font-size: 0.74rem;
+    justify-content: center;
   }
 }
 
