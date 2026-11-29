@@ -1884,19 +1884,31 @@ function renderMateriDetail(data) {
     btn.classList.toggle('playing', !isMuted && !bgm.paused);
   }
 
-  function tryPlay() {
-    if (isMuted || document.hidden) return;
-    bgm.play().then(updateBtn).catch(() => {});
+  function removeUnlockListeners() {
+    window.removeEventListener('pointerdown', unlock);
+    window.removeEventListener('touchstart', unlock);
+    window.removeEventListener('click', unlock);
+    window.removeEventListener('keydown', unlock);
   }
 
-  // Mulai otomatis pada interaksi pertama (aturan autoplay browser)
+  function tryPlay() {
+    if (isMuted || document.hidden) return;
+    bgm.play().then(() => {
+      removeUnlockListeners();
+      updateBtn();
+    }).catch(() => {});
+  }
+
+  // Coba putar otomatis segera saat website dibuka; jika diblokir kebijakan autoplay browser,
+  // langsung mulai otomatis pada sentuhan/klik pertama di mana saja.
   const unlock = () => {
     tryPlay();
-    window.removeEventListener('pointerdown', unlock);
-    window.removeEventListener('keydown', unlock);
   };
   window.addEventListener('pointerdown', unlock, { passive: true });
+  window.addEventListener('touchstart', unlock, { passive: true });
+  window.addEventListener('click', unlock, { passive: true });
   window.addEventListener('keydown', unlock, { passive: true });
+  tryPlay();
 
   // Tombol senyapkan / nyalakan saja
   btn.onclick = (e) => {
